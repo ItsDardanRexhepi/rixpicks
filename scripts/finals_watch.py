@@ -540,6 +540,8 @@ def _repo_mirror_record():
     """Builder-owned mirror (slates/api_record.json), emitted on every apply - a relayed
     row counts as landed when EITHER the worker GET or this mirror shows its record."""
     try:
+        if os.path.exists('slates/api_record.json'):
+            return json.load(open('slates/api_record.json'))  # repo-private: prefer the Actions checkout over raw.githubusercontent
         req = urllib.request.Request(
             'https://raw.githubusercontent.com/ItsDardanRexhepi/rixpicks/main/slates/api_record.json',
             headers={'User-Agent': 'python-urllib/3'})
