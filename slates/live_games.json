@@ -1,7 +1,20 @@
 {
  "version": 1,
- "generated_at": "2026-12-07T23:05:28.966575+00:00",
+ "generated_at": "2026-12-07T23:20:28.148090+00:00",
  "leagues": [
+  {
+   "league": "NFL",
+   "games": [
+    {
+     "espn_event_id": "401873108",
+     "matchup": "DAL @ SEA",
+     "commence": "2026-12-08T01:15Z",
+     "status": "pre",
+     "detail": "12/7 - 5:15 PM PT",
+     "score": "DAL 0 - SEA 0"
+    }
+   ]
+  },
   {
    "league": "NBA",
    "games": [
