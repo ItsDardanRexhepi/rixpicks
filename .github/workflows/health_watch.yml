@@ -63,7 +63,7 @@ jobs:
           # 4. the public record API mirror must equal the graded record on the site (record_final writes both
           #    on every grade; a hand edit or a failed write shows up here within the hour). Skipped if raw is unreachable.
           RAW=https://raw.githubusercontent.com/ItsDardanRexhepi/rixpicks/main
-          MAN=$(curl -s -m 20 -f "$RAW/manifest.json" || true); API=$(curl -s -m 20 -f "$RAW/slates/api_record.json" || true)
+          MAN=$(curl -s -m 20 -f "$RAW/manifest.json" || true); API=$(curl -s -m 20 -f -H "Cache-Control: no-cache" "https://api.rix-picks.com/record?hw=$(date +%s)" || true)  # the LIVE public endpoint, not the repo file
           if [ -n "$MAN" ] && [ -n "$API" ]; then
             DRIFT=$(MAN="$MAN" API="$API" python3 -c "
           import json,os
