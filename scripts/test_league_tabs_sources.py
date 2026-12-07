@@ -260,7 +260,7 @@ for B in BUILDERS:
     check(f'{tag}: tickets carry their leagues; a two-league ticket both; an unbindable one none',
           [sorted(lg_of(tix.get(i, {'attrs': {}}))) for i in ('fx-nfl', 'fx-wnba', 'fx-multi', 'fx-none')] == [['nfl'], ['wnba'], ['nfl', 'nhl'], []])
     check(f'{tag}: the two-league ticket shows whole and says where it shows', 'Fx Back' in tix.get('fx-multi', {}).get('text', '') and 'Fx Wing' in tix.get('fx-multi', {}).get('text', '')
-          and 'Legs in NFL and NHL: the whole ticket shows in each of their tabs.' in tix.get('fx-multi', {}).get('text', ''))
+          and tix.get('fx-multi', {}).get('text', '').startswith('NFL \u00b7 NHL'))  # Nov 8 redesign: league chips replace the 'Legs in ...' note
     wn = out['boxes']['rpTix']
     check(f'{tag}: WNBA legs track their own ESPN event (event id, league path, stat, target, intended-only)',
           'class="rpevtrk" data-eid="401918297" data-espn="basketball/wnba" data-p="Fx Forward" data-stat="points" data-target="10" data-intended="0"' in wn
