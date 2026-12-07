@@ -52,12 +52,16 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "predictions $(date -u +%H:%M) UTC"
           # same bash -e kill as x_feed (chain 36523387751): guard every fallible command.
-          for i in 1 2 3 4 5; do
-            if git pull --rebase --autostash -q; then
+          # self-healing push: slates/predictions.json and the ledger are fully regenerated
+          # artifacts, so when a rebase conflicts the freshly produced version wins (-X theirs
+          # = the commit being replayed). Jittered retries; never leaves a half-done rebase.
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main || { sleep $((i * 4)); continue; }
+            if git rebase -X theirs -q origin/main; then
               if git push -q; then exit 0; fi
             else
               git rebase --abort 2>/dev/null || true
             fi
-            sleep 5
+            sleep $((i * 4 + RANDOM % 5))
           done
           exit 1
