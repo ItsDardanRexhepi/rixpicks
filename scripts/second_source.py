@@ -272,7 +272,10 @@ def repo_nfl_scores_final(pick, primary, commence):
     try:
         d = _repo_cache.get('d')
         if d is None:
-            d = _get(REPO_NFL_SCORES, timeout=12)
+            if os.path.exists('nfl_scores.json'):
+                d = json.load(open('nfl_scores.json'))  # repo-private: prefer the Actions checkout over raw.githubusercontent
+            else:
+                d = _get(REPO_NFL_SCORES, timeout=12)
             _repo_cache['d'] = d
         from datetime import datetime, timezone, timedelta
         pulled = datetime.fromisoformat(d['pulled_at_utc'].replace('Z','+00:00'))
