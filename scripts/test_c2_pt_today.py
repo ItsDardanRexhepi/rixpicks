@@ -89,9 +89,16 @@ def rpdate(index):
 
 def module(index, marker):
     """The inline <script> block that hydrates one module (found by its box id)."""
-    for mo in re.finditer(r'<script>(\(function\(\)\{[\s\S]*?\}\)\(\);)</script>', index):
-        if marker in mo.group(1)[:200]:
-            return mo.group(1)
+    blocks = [mo.group(1) for mo in re.finditer(r'<script>(\(function\(\)\{[\s\S]*?\}\)\(\);)</script>', index)]
+    # the hydrating module owns its box by id; prefer it over any other script that merely lists the id
+    # (the Nov 15 list-wrapper script names "rpDing" in its first 200 chars, which made this fixture grab the
+    # wrong block and fail from then on: root cause of tests.yml red since Nov 15)
+    for js in blocks:
+        if ('var box=document.getElementById("%s")' % marker) in js:
+            return js
+    for js in blocks:
+        if marker in js[:200]:
+            return js
     return ''
 
 def run_module(js, payload, intl_ok):
