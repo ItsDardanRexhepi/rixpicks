@@ -1,0 +1,66 @@
+name: health-watch
+# Watches the things that have silently killed the pipeline before (dead/expiring tokens, the odds
+# credit pool running dry, the NIM client token being rejected). Rides the existing 15-minute
+# external tick but only does real work in the first tick of each hour. Green when healthy; fails
+# (so the normal failure alert fires) only for a real, actionable problem. Read-only, no spend:
+# the odds /v4/sports call costs no credits, and the NIM probe sends bad JSON so no model call runs.
+on:
+  repository_dispatch:
+    types: [external-tick]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: health-watch
+  cancel-in-progress: true
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: hourly gate
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%M)" -lt 15 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "not the first tick of the hour - skip"
+          fi
+      - name: checks
+        if: steps.gate.outputs.run == 'true'
+        env:
+          ODDS_KEY: ${{ secrets.THE_ODDS_API_KEY }}
+          NIM_TOKEN: ${{ secrets.NIM_CLIENT_TOKEN }}
+          ULTRIX_PAT: ${{ secrets.ULTRIX_READ_PAT }}
+        run: |
+          PROBLEMS=""
+          add() { PROBLEMS="${PROBLEMS}- $1"$'\n'; echo "PROBLEM: $1"; }
+          # 1. Odds API key valid, and credits left (GET /v4/sports is free)
+          if [ -z "$ODDS_KEY" ]; then add "THE_ODDS_API_KEY secret is missing"; else
+            H=$(curl -s -m 20 -D - -o /dev/null "https://api.the-odds-api.com/v4/sports?apiKey=${ODDS_KEY}" || true)
+            CODE=$(printf '%s' "$H" | head -1 | awk '{print $2}')
+            REM=$(printf '%s' "$H" | tr -d '\r' | awk -F': ' 'tolower($1)=="x-requests-remaining"{print $2}')
+            if [ "$CODE" != "200" ]; then add "Odds API key rejected or API down (HTTP ${CODE:-none})"
+            elif [ -n "$REM" ] && [ "$REM" -lt 150 ]; then add "Odds API credits low: ${REM} remaining (pulls stop at 200; top up or the card has no odds)"
+            else echo "odds ok (credits remaining: ${REM:-unknown})"; fi
+          fi
+          # 2. ultrix read PAT valid and not expiring within 7 days
+          if [ -z "$ULTRIX_PAT" ]; then add "ULTRIX_READ_PAT secret is missing"; else
+            H=$(curl -s -m 20 -D - -o /dev/null -H "Authorization: token ${ULTRIX_PAT}" https://api.github.com/repos/ItsDardanRexhepi/ultrix || true)
+            CODE=$(printf '%s' "$H" | head -1 | awk '{print $2}')
+            EXP=$(printf '%s' "$H" | tr -d '\r' | awk -F': ' 'tolower($1)=="github-authentication-token-expiration"{print $2}')
+            if [ "$CODE" != "200" ]; then add "ULTRIX_READ_PAT is dead (HTTP ${CODE:-none}); cf-ultrix deploys will fail"
+            elif [ -n "$EXP" ]; then
+              LEFT=$(( ( $(date -u -d "$EXP" +%s) - $(date -u +%s) ) / 86400 ))
+              if [ "$LEFT" -lt 7 ]; then add "ULTRIX_READ_PAT expires in ${LEFT} days (${EXP}); renew it"; else echo "ultrix pat ok (${LEFT} days left)"; fi
+            else echo "ultrix pat ok (no expiry)"; fi
+          fi
+          # 3. NIM client token accepted by ultrix-core (bad JSON: 400 = authenticated, 403 = rejected)
+          if [ -z "$NIM_TOKEN" ]; then add "NIM_CLIENT_TOKEN secret is missing"; else
+            CODE=$(curl -s -m 20 -o /dev/null -w '%{http_code}' -X POST -H "x-nim-key: ${NIM_TOKEN}" -H 'User-Agent: Mozilla/5.0' -d 'x' https://ultrix-core.itsdardanr.workers.dev/nim || true)
+            if [ "$CODE" = "400" ]; then echo "nim token ok"; else add "NIM_CLIENT_TOKEN not accepted by ultrix-core (HTTP ${CODE:-none}); predictions and x-feed matcher go dormant"; fi
+          fi
+          if [ -n "$PROBLEMS" ]; then
+            echo "HEALTH-WATCH: real problems found:"; printf '%s' "$PROBLEMS"; exit 1
+          fi
+          echo "health-watch: all clear"
