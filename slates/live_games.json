@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-07T22:20:29.224946+00:00",
+ "generated_at": "2026-12-07T22:35:26.643898+00:00",
  "leagues": [
   {
    "league": "NBA",
@@ -12,6 +12,14 @@
      "status": "pre",
      "detail": "12/7 - 4:00 PM PT",
      "score": "MIA 0 - IND 0"
+    },
+    {
+     "espn_event_id": "401937104",
+     "matchup": "CHA @ TOR",
+     "commence": "2026-12-08T00:30Z",
+     "status": "pre",
+     "detail": "12/7 - 4:30 PM PT",
+     "score": "CHA 0 - TOR 0"
     }
    ]
   },
