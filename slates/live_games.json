@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-07T22:50:28.687901+00:00",
+ "generated_at": "2026-12-07T23:05:28.966575+00:00",
  "leagues": [
   {
    "league": "NBA",
@@ -20,6 +20,22 @@
      "status": "pre",
      "detail": "12/7 - 4:30 PM PT",
      "score": "CHA 0 - TOR 0"
+    },
+    {
+     "espn_event_id": "401937105",
+     "matchup": "BKN @ CHI",
+     "commence": "2026-12-08T01:00Z",
+     "status": "pre",
+     "detail": "12/7 - 5:00 PM PT",
+     "score": "BKN 0 - CHI 0"
+    },
+    {
+     "espn_event_id": "401937106",
+     "matchup": "GS @ NO",
+     "commence": "2026-12-08T01:00Z",
+     "status": "pre",
+     "detail": "12/7 - 5:00 PM PT",
+     "score": "GS 0 - NO 0"
     }
    ]
   },
@@ -54,6 +70,14 @@
      "status": "pre",
      "detail": "12/7 - 4:00 PM PT",
      "score": "IU 0 - IOWA 0"
+    },
+    {
+     "espn_event_id": "401918458",
+     "matchup": "W&M @ MISS",
+     "commence": "2026-12-08T01:00Z",
+     "status": "pre",
+     "detail": "12/7 - 5:00 PM PT",
+     "score": "W&M 0 - MISS 0"
     }
    ]
   }
