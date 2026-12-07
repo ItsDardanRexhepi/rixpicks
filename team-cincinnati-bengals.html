@@ -121,24 +121,24 @@ h1 .tick{color:#3BEBF5}
 <div class="wrap">
 <a class="back" href="./">&larr; Today&rsquo;s picks</a>
 <div class="sect" style="margin-top:18px">Team</div>
-<div class="pick" data-espn="football/nfl" data-team="Cincinnati Bengals" data-abbr="CIN" data-eid="401873031" data-game-day="2026-11-01">
-  <div class="pick-head"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/cin.png" alt="" style="width:26px;height:26px;object-fit:contain;margin-right:8px" onerror="this.remove()"><span class="name">Cincinnati Bengals</span><span class="odds">4-2</span></div>
-  <div class="sub">Record 4-2 · Streak W2</div>
-  <div class="score" id="rpScore">Next up: vs Tennessee Titans · Sun, Nov 1, 10:00 AM PT</div>
+<div class="pick" data-espn="football/nfl" data-team="Cincinnati Bengals" data-abbr="CIN" data-eid="401873119" data-game-day="2026-12-13">
+  <div class="pick-head"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/cin.png" alt="" style="width:26px;height:26px;object-fit:contain;margin-right:8px" onerror="this.remove()"><span class="name">Cincinnati Bengals</span><span class="odds">8-4</span></div>
+  <div class="sub">Record 8-4 · Streak L1</div>
+  <div class="score" id="rpScore">Next up: vs Kansas City Chiefs · Sun, Dec 13, 10:00 AM PT</div>
 </div>
 
 <div class="sect">Form - last 5</div>
-<div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 35-13 @ BAL · 10-25</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 31-24 @ MIA · 10-11</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">L 17-22 vs JAX · 10-04</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">L 27-30 @ PIT · 09-27</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 20-6 @ HOU · 09-20</div>
+<div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">L 10-27 @ CLE · 12-06</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 19-9 vs NO · 11-29</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">L 20-22 @ WSH · 11-23</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 38-18 vs PIT · 11-15</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 34-17 @ ATL · 11-08</div>
 <div class="sect">Scoring - last 10</div>
-<div class="sub" style="padding:7px 0">Scored 27.2 &middot; allowed 20.3 per game over last 6</div>
+<div class="sub" style="padding:7px 0">Scored 27.4 &middot; allowed 21.8 per game over last 10</div>
 <div class="sect">Next up</div>
-<div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">vs TEN · 11-01</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">@ ATL · 11-08</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">vs PIT · 11-15</div>
+<div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">vs KC · 12-13</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">@ CAR · 12-20</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">@ IND · 12-26</div>
 <div class="sect">Injuries</div>
 <div class="sub">Injury data unavailable.</div>
 <div class="foot">Stats refresh with each page rebuild; today&rsquo;s score ticks live during the game.</div>
 </div>
 <script>
-const RP_BUILD='1793496625';
+const RP_BUILD='1796676640';
 function rpPTDay(iso){const d=new Date(iso);if(!isFinite(d.getTime()))return '';
  const z=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(d);
  const y=z.find(x=>x.type==='year'),m=z.find(x=>x.type==='month'),day=z.find(x=>x.type==='day');return y&&m&&day?y.value+'-'+m.value+'-'+day.value:'';}
