@@ -65,7 +65,7 @@ TICKETS = {'version': 1, 'generated_at': TODAY + 'T09:00:00-07:00', 'tickets': [
 ]}
 COMBOS = {'version': 4, 'generated_at': TODAY + 'T09:00:00-07:00', 'combos': [
     {'id': 'fx-nfl-futures', 'type': 'idea', 'futures': True, 'title': 'FXNFLFUTURESIDEA', 'matchup': 'NFL regular season',
-     'sport': 'nfl', 'league': 'NFL', 'legs': [{'player': 'Fx Wideout', 'market': '1000+ receiving yards'}]},
+     'sport': 'nfl', 'league': 'NFL', 'legs': [{'player': 'FXNFLFUTURESIDEA', 'market': '1000+ receiving yards'}]},
     {'id': 'fx-mlb-20991231', 'type': 'idea', 'date': '2099-12-31', 'title': 'FXMLBIDEA', 'matchup': 'CWS@HOU', 'sport': 'mlb', 'league': 'MLB',
      'legs': [{'player': 'Fx Pitcher', 'market': '7+ strikeouts', 'kalshi': '+117'}]},
     {'id': 'fx-mlb-stale-20000101', 'type': 'idea', 'date': '2000-01-01', 'title': 'FXSTALEIDEA', 'matchup': 'X', 'sport': 'mlb',
