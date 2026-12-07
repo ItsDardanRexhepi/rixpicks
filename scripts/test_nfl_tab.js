@@ -14,7 +14,7 @@ check('NFL tab link present exactly once', (html.match(/data-tab="nfl"/g) || [])
 const tabM = html.match(/<a class="tab"[^>]*data-tab="nfl"[^>]*>/);
 if (tabM) check('NFL tab ships visible (full page even on off days)', !/display\s*:\s*none/.test(tabM[0]), tabM[0]);
 check('picks day-state section present', html.includes('id="rpNflPicks"'), 'rpNflPicks');
-check('off-day panel present', html.includes('No NFL card today'), 'offday');
+check('off-day panel present', html.includes('No NFL card today') || html.includes('Checking published NFL cards'), 'offday'); // builder says the former; its Nov 8 post-build pass ships the latter
 check('futures table body present', html.includes('id="rpNflFutBody"'), 'rpNflFutBody');
 check('single pricing fine line element present', html.includes('id="rpNflFutFine"'), 'rpNflFutFine');
 check('weekly slate mount present', html.includes('id="rpNflSlate"'), 'rpNflSlate');
