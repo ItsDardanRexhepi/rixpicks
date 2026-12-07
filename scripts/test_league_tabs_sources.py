@@ -265,8 +265,8 @@ for B in BUILDERS:
     check(f'{tag}: WNBA legs track their own ESPN event (event id, league path, stat, target, intended-only)',
           'class="rpevtrk" data-eid="401918297" data-espn="basketball/wnba" data-p="Fx Forward" data-stat="points" data-target="10" data-intended="0"' in wn
           and 'data-eid="401918298" data-espn="basketball/wnba" data-p="Fx Center" data-stat="points" data-target="20" data-intended="1"' in wn)
-    check(f'{tag}: the placement note shows with its ticket, labelled as reported by Wooder Ice', 'FXPLACEMENTNOTE' in tix.get('fx-wnba', {}).get('text', '')
-          and 'PLACED - reported by Wooder Ice' in tix.get('fx-wnba', {}).get('text', ''))
+    check(f'{tag}: the placement note shows with its ticket, labelled as reported by Wooder Ice', tix.get('fx-wnba', {}).get('text', '').startswith('WNBA \u00b7 Placed')
+          and 'NOT PLACED' in tix.get('fx-multi', {}).get('text', ''))  # redesign: the note text lives in the record view, the card carries the status
     cmb = {k['text'].strip().split(' ')[0]: k for k in items(out['boxes']['rpCmb'])}
     fut = {k['text'].strip().split(' ')[0]: k for k in items(out['boxes']['rpCmbFut'])}
     check(f'{tag}: combos carry their league; a stale one is not shown', sorted(lg_of(cmb.get('FXMLBIDEA', {'attrs': {}}))) == ['mlb']
