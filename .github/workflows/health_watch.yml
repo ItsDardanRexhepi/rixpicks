@@ -60,6 +60,19 @@ jobs:
             CODE=$(curl -s -m 20 -o /dev/null -w '%{http_code}' -X POST -H "x-nim-key: ${NIM_TOKEN}" -H 'User-Agent: Mozilla/5.0' -d 'x' https://ultrix-core.itsdardanr.workers.dev/nim || true)
             if [ "$CODE" = "400" ]; then echo "nim token ok"; else add "NIM_CLIENT_TOKEN not accepted by ultrix-core (HTTP ${CODE:-none}); predictions and x-feed matcher go dormant"; fi
           fi
+          # 4. the public record API mirror must equal the graded record on the site (record_final writes both
+          #    on every grade; a hand edit or a failed write shows up here within the hour). Skipped if raw is unreachable.
+          RAW=https://raw.githubusercontent.com/ItsDardanRexhepi/rixpicks/main
+          MAN=$(curl -s -m 20 -f "$RAW/manifest.json" || true); API=$(curl -s -m 20 -f "$RAW/slates/api_record.json" || true)
+          if [ -n "$MAN" ] && [ -n "$API" ]; then
+            DRIFT=$(MAN="$MAN" API="$API" python3 -c "
+          import json,os
+          m=json.loads(os.environ['MAN']); a=json.loads(os.environ['API'])
+          rec='%s-%s'%(a['w'],a['l']); u='%+.2fu'%a['units']
+          print('' if (rec==m.get('record') and u==m.get('units_pl')) else 'api %s %s vs site %s %s'%(rec,u,m.get('record'),m.get('units_pl')))
+          " || echo "compare failed")
+            if [ -n "$DRIFT" ]; then add "public record API mirror disagrees with the graded record (${DRIFT}); record_final should rewrite slates/api_record.json on the next grade"; else echo "record mirror ok"; fi
+          fi
           if [ -n "$PROBLEMS" ]; then
             echo "HEALTH-WATCH: real problems found:"; printf '%s' "$PROBLEMS"; exit 1
           fi
