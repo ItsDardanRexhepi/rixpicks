@@ -295,7 +295,7 @@ for B in BUILDERS:
         'home': {'White Sox ML', 'Lynx ML', 'FXDINGER'},
         'mlb': {'White Sox ML', 'FXMLBIDEA', 'FXDINGER'},
         'wnba': {'Lynx ML', 'FXWNBATICKET'},
-        'nfl': {'FXNFLTICKET', 'FXMULTITICKET', 'FXNFLFUTURESIDEA', 'FXFIRSTTDNFL', 'Fxville Futures'},
+        'nfl': {'FXNFLTICKET', 'FXMULTITICKET', 'FXNFLFUTURESIDEA', 'FXFIRSTTDNFL'},
         'ncaaf': {'FXNCAAFCARD'},
         'nhl': {'FXMULTITICKET'},
         'wooder': {'FXNFLTICKET', 'FXWNBATICKET', 'FXMULTITICKET', 'FXNOLEAGUETICKET', 'FXMLBIDEA', 'FXNFLFUTURESIDEA', 'FXNCAAFCARD',
