@@ -285,7 +285,7 @@ for B in BUILDERS:
                ('FXFIRSTTDNFL', lg_of(ftd['FXFIRSTTDNFL'])), ('FXFIRSTTDNONE', lg_of(ftd['FXFIRSTTDNONE'])), ('FXDINGER', {'mlb'})]
     def holds(key):
         own = re.sub(r'<[^>]+>', ' ', panel(page, key))
-        got = {mk for mk in ('White Sox ML', 'Lynx ML', 'Fxville Futures', 'Fxtown Settled') if mk in own}
+        got = {mk for mk in ('White Sox ML', 'Lynx ML', 'Fxtown Settled') if mk in own}
         if key == 'wooder':
             return got | {mk for mk, _ in shared}
         if key == 'home':
