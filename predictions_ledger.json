@@ -4166,8 +4166,9 @@
   "pick_team": "San Francisco 49ers",
   "prediction": "San Francisco 49ers to beat Atlanta Falcons",
   "kickoff_utc": "2026-10-25T17:00:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T04:20:44.627226+00:00"
+  "status": "miss",
+  "created_at": "2026-10-21T04:20:44.627226+00:00",
+  "settled_at": "2026-12-07T20:35:13.642975+00:00"
  },
  {
   "id": "35d6dd4941",
@@ -4179,8 +4180,9 @@
   "pick_team": "Las Vegas Raiders",
   "prediction": "Las Vegas Raiders to beat Los Angeles Rams",
   "kickoff_utc": "2026-10-25T20:25:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T04:25:07.898983+00:00"
+  "status": "miss",
+  "created_at": "2026-10-21T04:25:07.898983+00:00",
+  "settled_at": "2026-12-07T20:35:13.819755+00:00"
  },
  {
   "id": "f02015875b",
@@ -4206,8 +4208,9 @@
   "pick_team": "Miami Dolphins",
   "prediction": "Miami Dolphins to beat New York Jets",
   "kickoff_utc": "2026-10-25T17:00:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T05:50:31.750789+00:00"
+  "status": "hit",
+  "created_at": "2026-10-21T05:50:31.750789+00:00",
+  "settled_at": "2026-12-07T20:35:13.936952+00:00"
  },
  {
   "id": "13a5ea9d2f",
@@ -4219,8 +4222,9 @@
   "pick_team": "Carolina Panthers",
   "prediction": "Carolina Panthers to beat Tampa Bay Buccaneers",
   "kickoff_utc": "2026-10-25T17:00:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T05:50:37.443868+00:00"
+  "status": "miss",
+  "created_at": "2026-10-21T05:50:37.443868+00:00",
+  "settled_at": "2026-12-07T20:35:14.115650+00:00"
  },
  {
   "id": "39928797f3",
@@ -4232,8 +4236,9 @@
   "pick_team": "Pittsburgh Steelers",
   "prediction": "Pittsburgh Steelers to beat New Orleans Saints",
   "kickoff_utc": "2026-10-25T13:30:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T06:19:59.293553+00:00"
+  "status": "hit",
+  "created_at": "2026-10-21T06:19:59.293553+00:00",
+  "settled_at": "2026-12-07T20:35:14.282096+00:00"
  },
  {
   "id": "9cbef6c573",
@@ -4245,8 +4250,9 @@
   "pick_team": "Minnesota Vikings",
   "prediction": "Minnesota Vikings to beat Indianapolis Colts",
   "kickoff_utc": "2026-10-25T17:00:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T06:20:15.634195+00:00"
+  "status": "hit",
+  "created_at": "2026-10-21T06:20:15.634195+00:00",
+  "settled_at": "2026-12-07T20:35:14.433069+00:00"
  },
  {
   "id": "0ac7adfcdd",
@@ -4258,8 +4264,9 @@
   "pick_team": "Houston Texans",
   "prediction": "Houston Texans to beat New York Giants",
   "kickoff_utc": "2026-10-25T17:00:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T06:50:07.207012+00:00"
+  "status": "miss",
+  "created_at": "2026-10-21T06:50:07.207012+00:00",
+  "settled_at": "2026-12-07T20:35:14.540540+00:00"
  },
  {
   "id": "a69bdcfbd0",
@@ -4271,8 +4278,9 @@
   "pick_team": "Philadelphia Eagles",
   "prediction": "Philadelphia Eagles to beat Dallas Cowboys",
   "kickoff_utc": "2026-10-27T00:15:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T07:45:07.245523+00:00"
+  "status": "miss",
+  "created_at": "2026-10-21T07:45:07.245523+00:00",
+  "settled_at": "2026-12-07T20:35:14.686581+00:00"
  },
  {
   "id": "b396603baa",
@@ -4284,8 +4292,9 @@
   "pick_team": "Green Bay Packers",
   "prediction": "Green Bay Packers to beat Detroit Lions",
   "kickoff_utc": "2026-10-25T20:25:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T08:05:46.371589+00:00"
+  "status": "miss",
+  "created_at": "2026-10-21T08:05:46.371589+00:00",
+  "settled_at": "2026-12-07T20:35:14.804564+00:00"
  },
  {
   "id": "7b9777b0e3",
@@ -4297,8 +4306,9 @@
   "pick_team": "Kansas City Chiefs",
   "prediction": "Kansas City Chiefs to beat Seattle Seahawks",
   "kickoff_utc": "2026-10-26T00:20:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T09:13:27.303209+00:00"
+  "status": "miss",
+  "created_at": "2026-10-21T09:13:27.303209+00:00",
+  "settled_at": "2026-12-07T20:35:14.990841+00:00"
  },
  {
   "id": "6d06c3a58b",
@@ -4310,8 +4320,9 @@
   "pick_team": "Baltimore Ravens",
   "prediction": "Baltimore Ravens to beat Cincinnati Bengals",
   "kickoff_utc": "2026-10-25T17:00:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T09:36:34.326374+00:00"
+  "status": "miss",
+  "created_at": "2026-10-21T09:36:34.326374+00:00",
+  "settled_at": "2026-12-07T20:35:15.187368+00:00"
  },
  {
   "id": "2be7bc6a87",
@@ -4323,8 +4334,9 @@
   "pick_team": "Denver Broncos",
   "prediction": "Denver Broncos to beat Arizona Cardinals",
   "kickoff_utc": "2026-10-25T20:05:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-21T11:58:25.193656+00:00"
+  "status": "hit",
+  "created_at": "2026-10-21T11:58:25.193656+00:00",
+  "settled_at": "2026-12-07T20:35:15.310652+00:00"
  },
  {
   "id": "4cb5abb56c",
@@ -4462,8 +4474,9 @@
   "pick_team": "Tennessee Titans",
   "prediction": "Tennessee Titans to beat Cleveland Browns",
   "kickoff_utc": "2026-10-25T17:00:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-22T01:20:49.002698+00:00"
+  "status": "miss",
+  "created_at": "2026-10-22T01:20:49.002698+00:00",
+  "settled_at": "2026-12-07T20:35:15.479715+00:00"
  },
  {
   "id": "34ea7d316e",
@@ -5203,8 +5216,9 @@
   "pick_team": "Kansas City Current",
   "prediction": "Kansas City Current to beat Washington Spirit",
   "kickoff_utc": "2026-10-25T21:00:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-25T07:36:16.034009+00:00"
+  "status": "hit",
+  "created_at": "2026-10-25T07:36:16.034009+00:00",
+  "settled_at": "2026-12-07T20:35:15.735814+00:00"
  },
  {
   "id": "3c811f4a19",
@@ -5216,8 +5230,9 @@
   "pick_team": "LA Galaxy",
   "prediction": "LA Galaxy to beat LAFC",
   "kickoff_utc": "2026-10-26T01:00:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-25T08:35:53.681693+00:00"
+  "status": "miss",
+  "created_at": "2026-10-25T08:35:53.681693+00:00",
+  "settled_at": "2026-12-07T20:35:15.933048+00:00"
  },
  {
   "id": "eadfb08411",
@@ -5229,7 +5244,8 @@
   "pick_team": "San Diego Wave FC",
   "prediction": "San Diego Wave FC to beat Boston Legacy FC",
   "kickoff_utc": "2026-10-25T23:00:00+00:00",
-  "status": "pending",
-  "created_at": "2026-10-25T11:49:49.460619+00:00"
+  "status": "miss",
+  "created_at": "2026-10-25T11:49:49.460619+00:00",
+  "settled_at": "2026-12-07T20:35:16.095745+00:00"
  }
 ]
