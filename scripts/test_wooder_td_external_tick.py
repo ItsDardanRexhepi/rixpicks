@@ -31,7 +31,7 @@ check('wooder_td keeps workflow_dispatch', 'workflow_dispatch' in on)
 src = open(os.path.join(ROOT, 'workers', 'gh-dispatcher', 'src', 'worker.js')).read()
 check("dispatcher sends event_type 'external-tick'", "event_type: 'external-tick'" in src)
 # odds-refresh uses the same tick, so the two lanes share one time base
-check('odds_refresh also on external-tick', 'external-tick' in ((load('odds_refresh.yml').get('repository_dispatch') or {}).get('types') or []))
+check('odds_refresh is disarmed on GHA (runs on Cloudflare rixpicks-jobs)', 'external-tick' not in ((load('odds_refresh.yml').get('repository_dispatch') or {}).get('types') or []))
 if failures:
     print('\nFAILED:\n - ' + '\n - '.join(failures)); sys.exit(1)
 print('\nall checks passed')
