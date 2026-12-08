@@ -6,8 +6,7 @@ name: nfl-rec-yards
 # Fail-closed: scripts/nfl_rec_yards.py refuses to write when no players parse, and a player
 # missing from ESPN is omitted (card renders Unavailable), never zero-filled.
 on:
-  schedule:
-    - cron: '17 */6 * * *'
+  # DISARMED: runs on Cloudflare (rixpicks-jobs Worker). Re-arm = restore: schedule cron '17 */6 * * *'.
   workflow_dispatch:
 permissions:
   contents: write
