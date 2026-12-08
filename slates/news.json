@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:50:54.937Z",
+ "generated_at": "2026-12-08T17:55:46.932Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,12 +95,12 @@
   ],
   "football/nfl": [
    {
-    "headline": "Expected fantasy points (xFP): 2026 leaderboard for RBs",
-    "link": "https://www.espn.com/fantasy/football/story/_/id/49869631/2026-fantasy-football-expected-fantasy-points-xfp-rb",
-    "published": "2026-12-08T17:47:35Z",
+    "headline": "2026 expected fantasy points against (xFPA) by position",
+    "link": "https://www.espn.com/fantasy/football/story/_/id/49869463/2026-fantasy-football-expected-points-xfpa-position-qb-rb-wr-te",
+    "published": "2026-12-08T17:53:19Z",
     "source": "ESPN",
     "image": "",
-    "blurb": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+    "blurb": "Measuring the best defenses against specific positions by using expected points vs. actual fantasy production.",
     "league": "NFL"
    },
    {
@@ -122,9 +122,9 @@
     "league": "NFL"
    },
    {
-    "headline": "Expected fantasy points (xFP): 2026 leaderboard for QBs",
-    "link": "https://www.espn.com/fantasy/football/story/_/id/49869566/2026-fantasy-football-expected-fantasy-points-xfp-qb",
-    "published": "2026-12-08T17:46:13Z",
+    "headline": "Expected fantasy points (xFP): 2026 leaderboard for TEs",
+    "link": "https://www.espn.com/fantasy/football/story/_/id/49869668/2026-fantasy-football-expected-fantasy-points-xfp-te",
+    "published": "2026-12-08T17:50:17Z",
     "source": "ESPN",
     "image": "",
     "blurb": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
@@ -149,20 +149,20 @@
     "league": "NFL"
    },
    {
-    "headline": "NFL expected touchdown (xTD) leaderboard for 2026",
-    "link": "https://www.espn.com/fantasy/football/story/_/id/49869194/2026-fantasy-football-rankings-nfl-expected-td-opportunity-xtd",
-    "published": "2026-12-08T17:44:58Z",
+    "headline": "Expected fantasy points (xFP): 2026 leaderboard for WRs",
+    "link": "https://www.espn.com/fantasy/football/story/_/id/49869659/fantasy-football-2026-expected-fantasy-points-xfp-wr",
+    "published": "2026-12-08T17:48:40Z",
     "source": "ESPN",
     "image": "",
-    "blurb": "Opportunity-adjusted TD leaders tell you not only who's scoring but who's getting the opportunities to score.",
+    "blurb": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
     "league": "NFL"
    },
    {
-    "headline": "AFC playoff watch: Browns continue to win, path to the postseason laid out",
-    "link": "https://sports.yahoo.com/nfl/articles/afc-playoff-watch-browns-continue-172605570.html",
-    "published": "2026-12-08T17:26:05.000Z",
+    "headline": "Vikings\u2019 star pass rusher Andrew Van Ginkel out for season in major blow",
+    "link": "https://sports.yahoo.com/nfl/articles/vikings-star-pass-rusher-andrew-172623084.html",
+    "published": "2026-12-08T17:26:23.000Z",
     "image": "",
-    "blurb": "Not many games left on the schedule, so every contest is crucial for the Cleveland Browns march to the AFC playoffs",
+    "blurb": "The Vikings are down arguably their most important defensive player.",
     "source": "YAHOO",
     "league": "NFL"
    },
@@ -176,16 +176,34 @@
     "league": "NFL"
    },
    {
-    "headline": "Fantasy football 2026 defensive depth charts",
-    "link": "https://www.espn.com/fantasy/football/story/_/id/47879765/fantasy-football-2026-defensive-depth-charts",
-    "published": "2026-12-08T17:42:41Z",
+    "headline": "Expected fantasy points (xFP): 2026 leaderboard for RBs",
+    "link": "https://www.espn.com/fantasy/football/story/_/id/49869631/2026-fantasy-football-expected-fantasy-points-xfp-rb",
+    "published": "2026-12-08T17:47:35Z",
     "source": "ESPN",
     "image": "",
-    "blurb": "Your guide to each NFL team's most valuable fantasy defensive players for the 2026 season.",
+    "blurb": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
     "league": "NFL"
    }
   ],
   "football/college-football": [
+   {
+    "headline": "A pregame speech, a locker room on edge and the end of Tosh Lupoi's short-lived run at Cal",
+    "link": "https://www.cbssports.com/college-football/news/cal-football-tosh-lupoi-exit-ron-rivera-takeover/",
+    "published": "2026-12-08T17:53:19.000Z",
+    "image": "",
+    "blurb": "Lupoi's speech about toughness didn't sit well with some Cal starters. After the NC State loss, Ron Rivera started showing up to nearly every meeting",
+    "source": "CBS",
+    "league": "CFB"
+   },
+   {
+    "headline": "Ranking the 9 most disappointing teams of the 2026 college football season",
+    "link": "https://www.espn.com/college-football/story/_/id/50677459/2026-college-football-top-disappointing-teams",
+    "published": "2026-12-08T17:45:52Z",
+    "source": "ESPN",
+    "image": "",
+    "blurb": "Some teams lived up to the hype, and some didn't. We rank the nine most disappointing teams this season.",
+    "league": "CFB"
+   },
    {
     "headline": "Alabama May Not Have To Look Far For Its Next Offensive Coordinator",
     "link": "https://sports.yahoo.com/college-football/articles/alabama-may-not-look-far-174119630.html",
@@ -256,24 +274,6 @@
     "image": "",
     "blurb": "The Vols have all the pieces to make a run to the national championship",
     "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "Ohio State WR Smith favorite to win Heisman as books hope for upset",
-    "link": "https://www.espn.com/college-football/story/_/id/50721968/ohio-state-jeremiah-smith-favorite-win-heisman-trophy",
-    "published": "2026-12-08T17:11:54.000Z",
-    "image": "",
-    "blurb": "Following the Heisman finalists reveal on Monday, Ohio State receiver Jeremiah Smith is a big favorite to win, but several sportsbooks are hoping for an upset.",
-    "source": "ESPN",
-    "league": "CFB"
-   },
-   {
-    "headline": "Georgia And Texas Could Be Headed For Another High-Stakes Showdown",
-    "link": "https://sports.yahoo.com/college-football/articles/georgia-texas-could-headed-another-173243939.html",
-    "published": "2026-12-08T17:32:43.000Z",
-    "image": "",
-    "blurb": "Saturday\u2019s SEC Championship Game may not have been the final meeting between Georgia and Texas this season. Following Sunday\u2019s College Football Playoff bracket announcement, the two SEC programs find themselves on a potential collision course in the national semifinals. Georgia (",
-    "source": "YAHOO",
     "league": "CFB"
    }
   ],
@@ -1096,22 +1096,40 @@
  },
  "latest": [
   {
-   "headline": "Expected fantasy points (xFP): 2026 leaderboard for RBs",
-   "link": "https://www.espn.com/fantasy/football/story/_/id/49869631/2026-fantasy-football-expected-fantasy-points-xfp-rb",
-   "published": "2026-12-08T17:47:35Z",
+   "headline": "2026 expected fantasy points against (xFPA) by position",
+   "link": "https://www.espn.com/fantasy/football/story/_/id/49869463/2026-fantasy-football-expected-points-xfpa-position-qb-rb-wr-te",
+   "published": "2026-12-08T17:53:19Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "Measuring the best defenses against specific positions by using expected points vs. actual fantasy production.",
+   "league": "NFL"
+  },
+  {
+   "headline": "A pregame speech, a locker room on edge and the end of Tosh Lupoi's short-lived run at Cal",
+   "link": "https://www.cbssports.com/college-football/news/cal-football-tosh-lupoi-exit-ron-rivera-takeover/",
+   "published": "2026-12-08T17:53:19.000Z",
+   "image": "",
+   "blurb": "Lupoi's speech about toughness didn't sit well with some Cal starters. After the NC State loss, Ron Rivera started showing up to nearly every meeting",
+   "source": "CBS",
+   "league": "CFB"
+  },
+  {
+   "headline": "Expected fantasy points (xFP): 2026 leaderboard for TEs",
+   "link": "https://www.espn.com/fantasy/football/story/_/id/49869668/2026-fantasy-football-expected-fantasy-points-xfp-te",
+   "published": "2026-12-08T17:50:17Z",
    "source": "ESPN",
    "image": "",
    "blurb": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
    "league": "NFL"
   },
   {
-   "headline": "Expected fantasy points (xFP): 2026 leaderboard for QBs",
-   "link": "https://www.espn.com/fantasy/football/story/_/id/49869566/2026-fantasy-football-expected-fantasy-points-xfp-qb",
-   "published": "2026-12-08T17:46:13Z",
+   "headline": "Ranking the 9 most disappointing teams of the 2026 college football season",
+   "link": "https://www.espn.com/college-football/story/_/id/50677459/2026-college-football-top-disappointing-teams",
+   "published": "2026-12-08T17:45:52Z",
    "source": "ESPN",
    "image": "",
-   "blurb": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
-   "league": "NFL"
+   "blurb": "Some teams lived up to the hype, and some didn't. We rank the nine most disappointing teams this season.",
+   "league": "CFB"
   },
   {
    "headline": "Stephen A.: Draymond is relieved by Jordan Poole's gesture",
@@ -1195,15 +1213,6 @@
    "league": "NFL"
   },
   {
-   "headline": "Army vs. Navy 2026 uniforms: Ivy Soldiers, Special Warfare Division to be honored by Black Knights, Midshipmen",
-   "link": "https://www.cbssports.com/college-football/news/army-navy-game-2026-uniforms/",
-   "published": "2026-12-08T17:24:11.000Z",
-   "image": "",
-   "blurb": "Army and Navy will pay tribute to the 4th Infantry Division and the Navy Special Warfare division with this year's unis",
-   "source": "CBS",
-   "league": "CFB"
-  },
-  {
    "headline": "Two quick ways to fix Xavier",
    "link": "https://sports.yahoo.com/mens-college-basketball/articles/two-quick-ways-fix-xavier-171825134.html",
    "published": "2026-12-08T17:18:25.000Z",
@@ -1211,15 +1220,6 @@
    "blurb": "In case you missed it or are just coming out of a coma, Xavier lost the Shootout. UC won the game basically by default, because no reasonable sport could have awarded Xavier a win after what they did. (If your coma was 20 years long, by the way, Xavier owns this rivalry now.) Whi",
    "source": "YAHOO",
    "league": "NCAAB"
-  },
-  {
-   "headline": "Georgia Tech names ECU's Hankins new defensive coordinator",
-   "link": "https://www.espn.com/college-football/story/_/id/50722931/georgia-tech-names-ecu-hankins-new-defensive-coordinator",
-   "published": "2026-12-08T17:14:46Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "Georgia Tech has hired East Carolina defensive coordinator Jordon Hankins for the same role, the school announced on Tuesday.",
-   "league": "CFB"
   },
   {
    "headline": "Scott Boras reveals Dodgers let Tarik Skubal walk over one massive unknown",
@@ -1458,8 +1458,8 @@
  ],
  "source_mix": {
   "ESPN": 54,
-  "YAHOO": 62,
-  "CBS": 42
+  "CBS": 43,
+  "YAHOO": 61
  },
  "degraded_sources": []
 }
