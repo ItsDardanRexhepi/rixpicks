@@ -4,8 +4,7 @@ name: official-video
 # optional YT_API_KEY upgrades to authoritative videos.list status check). Writes
 # slates/official_video.json; Home renders validated entries only, fail-closed.
 on:
-  schedule:
-    - cron: '*/15 * * * *'
+  # DISARMED: runs on Cloudflare (rixpicks-jobs Worker). Re-arm = restore the schedule block.
   workflow_dispatch:
     inputs:
       hold_bypass:
