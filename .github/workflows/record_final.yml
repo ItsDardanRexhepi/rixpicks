@@ -17,13 +17,7 @@ on:
         description: 'rebuild+ship site pages from current manifest even with no pending grades (true/false)'
         required: true
         default: 'false'
-  # POST-stage retirement (main 9/27 3:03): the analysis side's queued write IS the trigger -
-  # a push touching record_request.json fires the grade/apply/republish chain with zero manual
-  # dispatch. Self-commit uses GITHUB_TOKEN, which never re-triggers (no recursion). The
-  # site-main-writers concurrency group serializes against odds-refresh/publish races.
-  push:
-    branches: [main]
-    paths: [record_request.json]
+  # DISARMED: runs on Cloudflare (rixpicks-jobs Worker, job record_final, polls record_request.json). Re-arm = restore the push trigger on record_request.json (see git history).
 permissions:
   contents: write
 concurrency:
