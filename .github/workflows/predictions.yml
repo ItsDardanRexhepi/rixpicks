@@ -1,7 +1,6 @@
 name: predictions
 on:
-  repository_dispatch:
-    types: [external-tick]
+  # DISARMED: runs on Cloudflare (rixpicks-jobs Worker). Re-arm = restore the repository_dispatch external-tick trigger.
   workflow_dispatch:
     inputs:
       hold_bypass:
