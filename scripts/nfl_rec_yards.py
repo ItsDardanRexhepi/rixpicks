@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Refresh slates/nfl_rec_yards.json: season receiving yards for the futures card players.
-Source: ESPN site.web.api.espn.com byathlete stats (season-to-date, regular season).
+Source: ESPN site.api.espn.com byathlete (same payload as site.web; the web host 403s Cloudflare egress) stats (season-to-date, regular season).
 Fail-closed: a player missing from the feed is omitted (card renders Unavailable), never zero-filled."""
 import json, sys, datetime, urllib.request
 NAMES = ["Mike Evans","Emeka Egbuka","Tetairoa McMillan","Trey McBride","Zay Flowers",
          "Chris Olave","Ladd McConkey","Drake London","Christian Watson","Wan'Dale Robinson"]
-URL = "https://site.web.api.espn.com/apis/common/v3/sports/football/nfl/statistics/byathlete?season=%d&seasontype=2&sort=receiving.receivingYards:desc&limit=400"
+URL = "https://site.api.espn.com/apis/common/v3/sports/football/nfl/statistics/byathlete?season=%d&seasontype=2&sort=receiving.receivingYards:desc&limit=400"
 def main(out="slates/nfl_rec_yards.json", season=2026):
     d = json.load(urllib.request.urlopen(urllib.request.Request(URL % season, headers={"User-Agent":"Mozilla/5.0"}), timeout=30))
     cat = next(c for c in d["categories"] if c["name"] == "receiving")
