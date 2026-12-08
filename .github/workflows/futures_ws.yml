@@ -4,9 +4,8 @@ name: futures-ws-listener
 # no-ops while any run is active, so a dead feed revives within 30 min even if the
 # self-dispatch chain breaks. Builder wake is the final backstop.
 on:
+  # DISARMED: the listener runs on Cloudflare (rixpicks-ws-shadow Durable Object, batch-commits data/futures_ws_ticks.jsonl every 10 min). Re-arm = restore the schedule below and set WS_COMMIT=off on that Worker.
   workflow_dispatch:
-  schedule:
-    - cron: '*/30 * * * *'
 
 # Auditor 9:41 HIGH: two listeners ran concurrently - dispatched runs bypassed the
 # schedule-only alive-guard. The group is a hard mutex (at most one active run of
@@ -68,7 +67,7 @@ jobs:
           git config user.email "bot@rix-picks.com"
           python3 scripts/futures_ws_listener.py
       - name: Respawn next window
-        if: always()
+        if: ${{ false }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/futures_ws.yml/dispatches" -f ref=main || true
