@@ -1,5 +1,6 @@
 name: failure-watchdog
 on:
+  # odds-refresh, wooder-td, kalshi-quotes now run on Cloudflare (the Worker watcher alerts and every tick retries); the names stay listed so a manual GHA run is still captured.
   workflow_run:
     workflows: [odds-refresh, wooder-td-tracker, kalshi-quotes, extras-sweep, publish-card, nfl-scores-confirm]
     types: [completed]
