@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T00:50:30.401629+00:00",
+ "generated_at": "2026-12-08T01:05:31.881670+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -23,36 +23,20 @@
      "matchup": "MIA @ IND",
      "commence": "2026-12-08T00:00Z",
      "status": "in",
-     "detail": "6:16 - 2nd",
-     "score": "MIA 52 - IND 56",
+     "detail": "1:01 - 2nd",
+     "score": "MIA 66 - IND 70",
      "away_to": 5,
-     "home_to": 6
+     "home_to": 5
     },
     {
      "espn_event_id": "401937104",
      "matchup": "CHA @ TOR",
      "commence": "2026-12-08T00:30Z",
      "status": "in",
-     "detail": "7:30 - 1st",
-     "score": "CHA 10 - TOR 8",
+     "detail": "2:08 - 1st",
+     "score": "CHA 18 - TOR 18",
      "away_to": 7,
-     "home_to": 6
-    },
-    {
-     "espn_event_id": "401937105",
-     "matchup": "BKN @ CHI",
-     "commence": "2026-12-08T01:00Z",
-     "status": "pre",
-     "detail": "12/7 - 5:00 PM PT",
-     "score": "BKN 0 - CHI 0"
-    },
-    {
-     "espn_event_id": "401937106",
-     "matchup": "GS @ NO",
-     "commence": "2026-12-08T01:00Z",
-     "status": "pre",
-     "detail": "12/7 - 5:00 PM PT",
-     "score": "GS 0 - NO 0"
+     "home_to": 5
     }
    ]
   },
@@ -64,7 +48,7 @@
      "matchup": "CBJ @ TB",
      "commence": "2026-12-08T00:00Z",
      "status": "in",
-     "detail": "End of 1st",
+     "detail": "16:35 - 2nd",
      "score": "CBJ 1 - TB 0",
      "away_to": null,
      "home_to": null
@@ -74,7 +58,7 @@
      "matchup": "NJ @ NYR",
      "commence": "2026-12-08T00:00Z",
      "status": "in",
-     "detail": "End of 1st",
+     "detail": "20:00 - 2nd",
      "score": "NJ 1 - NYR 0",
      "away_to": null,
      "home_to": null
@@ -97,8 +81,8 @@
      "matchup": "IU @ IOWA",
      "commence": "2026-12-08T00:00Z",
      "status": "in",
-     "detail": "0:31 - 1st",
-     "score": "IU 47 - IOWA 30",
+     "detail": "Halftime",
+     "score": "IU 47 - IOWA 33",
      "away_to": 0,
      "home_to": 0
     },
@@ -106,9 +90,11 @@
      "espn_event_id": "401918458",
      "matchup": "W&M @ MISS",
      "commence": "2026-12-08T01:00Z",
-     "status": "pre",
-     "detail": "12/7 - 5:00 PM PT",
-     "score": "W&M 0 - MISS 0"
+     "status": "in",
+     "detail": "18:04 - 1st",
+     "score": "W&M 2 - MISS 2",
+     "away_to": 0,
+     "home_to": 0
     }
    ]
   }
