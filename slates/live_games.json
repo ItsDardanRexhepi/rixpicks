@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T01:05:31.881670+00:00",
+ "generated_at": "2026-12-08T01:20:30.760183+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -9,9 +9,11 @@
      "espn_event_id": "401873108",
      "matchup": "DAL @ SEA",
      "commence": "2026-12-08T01:15Z",
-     "status": "pre",
-     "detail": "12/7 - 5:15 PM PT",
-     "score": "DAL 0 - SEA 0"
+     "status": "in",
+     "detail": "13:32 - 1st",
+     "score": "DAL 7 - SEA 0",
+     "away_to": 3,
+     "home_to": 3
     }
    ]
   },
@@ -23,8 +25,8 @@
      "matchup": "MIA @ IND",
      "commence": "2026-12-08T00:00Z",
      "status": "in",
-     "detail": "1:01 - 2nd",
-     "score": "MIA 66 - IND 70",
+     "detail": "Halftime",
+     "score": "MIA 70 - IND 74",
      "away_to": 5,
      "home_to": 5
     },
@@ -33,10 +35,30 @@
      "matchup": "CHA @ TOR",
      "commence": "2026-12-08T00:30Z",
      "status": "in",
-     "detail": "2:08 - 1st",
-     "score": "CHA 18 - TOR 18",
-     "away_to": 7,
+     "detail": "8:31 - 2nd",
+     "score": "CHA 33 - TOR 34",
+     "away_to": 6,
      "home_to": 5
+    },
+    {
+     "espn_event_id": "401937105",
+     "matchup": "BKN @ CHI",
+     "commence": "2026-12-08T01:00Z",
+     "status": "in",
+     "detail": "7:31 - 1st",
+     "score": "BKN 8 - CHI 9",
+     "away_to": 6,
+     "home_to": 7
+    },
+    {
+     "espn_event_id": "401937106",
+     "matchup": "GS @ NO",
+     "commence": "2026-12-08T01:00Z",
+     "status": "in",
+     "detail": "6:51 - 1st",
+     "score": "GS 9 - NO 9",
+     "away_to": 7,
+     "home_to": 6
     }
    ]
   },
@@ -48,7 +70,7 @@
      "matchup": "CBJ @ TB",
      "commence": "2026-12-08T00:00Z",
      "status": "in",
-     "detail": "16:35 - 2nd",
+     "detail": "9:17 - 2nd",
      "score": "CBJ 1 - TB 0",
      "away_to": null,
      "home_to": null
@@ -58,8 +80,8 @@
      "matchup": "NJ @ NYR",
      "commence": "2026-12-08T00:00Z",
      "status": "in",
-     "detail": "20:00 - 2nd",
-     "score": "NJ 1 - NYR 0",
+     "detail": "13:15 - 2nd",
+     "score": "NJ 3 - NYR 1",
      "away_to": null,
      "home_to": null
     },
@@ -81,8 +103,8 @@
      "matchup": "IU @ IOWA",
      "commence": "2026-12-08T00:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "IU 47 - IOWA 33",
+     "detail": "14:07 - 2nd",
+     "score": "IU 57 - IOWA 42",
      "away_to": 0,
      "home_to": 0
     },
@@ -91,8 +113,8 @@
      "matchup": "W&M @ MISS",
      "commence": "2026-12-08T01:00Z",
      "status": "in",
-     "detail": "18:04 - 1st",
-     "score": "W&M 2 - MISS 2",
+     "detail": "13:27 - 1st",
+     "score": "W&M 9 - MISS 13",
      "away_to": 0,
      "home_to": 0
     }
