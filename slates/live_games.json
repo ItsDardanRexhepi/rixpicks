@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T03:35:35.862245+00:00",
+ "generated_at": "2026-12-08T03:50:30.192852+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,10 +10,10 @@
      "matchup": "DAL @ SEA",
      "commence": "2026-12-08T01:15Z",
      "status": "in",
-     "detail": "9:15 - 4th",
-     "score": "DAL 10 - SEA 30",
+     "detail": "6:22 - 4th",
+     "score": "DAL 10 - SEA 33",
      "away_to": 3,
-     "home_to": 3
+     "home_to": 1
     }
    ]
   },
@@ -48,11 +48,9 @@
      "espn_event_id": "401937106",
      "matchup": "GS @ NO",
      "commence": "2026-12-08T01:00Z",
-     "status": "in",
-     "detail": "1:37 - 4th",
-     "score": "GS 116 - NO 115",
-     "away_to": 1,
-     "home_to": 1
+     "status": "post",
+     "detail": "Final",
+     "score": "GS 120 - NO 119"
     }
    ]
   },
@@ -80,7 +78,7 @@
      "matchup": "WAS @ VAN",
      "commence": "2026-12-08T02:00Z",
      "status": "in",
-     "detail": "4:47 - 2nd",
+     "detail": "End of 2nd",
      "score": "WAS 2 - VAN 0",
      "away_to": null,
      "home_to": null
