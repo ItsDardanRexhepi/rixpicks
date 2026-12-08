@@ -1,0 +1,12 @@
+{
+  "name": "rixpicks-jobs",
+  "main": "src/entry.py",
+  "compatibility_date": "2026-09-28",
+  "compatibility_flags": ["python_workers"],
+  "workers_dev": true,
+  "r2_buckets": [{ "binding": "FEEDS", "bucket_name": "rixpicks-feeds" }],
+  "services": [{ "binding": "GATE", "service": "rixpicks-gate" }],
+  "vars": { "JOBS_LIVE": "wooder_td,official_video,nfl_rec_yards,nfl_scores,extras_sweep,predictions,odds_refresh,record_final" },
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "observability": { "enabled": true }
+}
