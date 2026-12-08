@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T06:25:49.932Z",
+ "generated_at": "2026-12-08T06:31:31.429Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,12 +95,12 @@
   ],
   "football/nfl": [
    {
-    "headline": "SVP, McCourty rip 'embarrassing' Cowboys after blowout loss on MNF",
-    "link": "https://www.espn.com/video/clip/_/id/50720120/svp-mccourty-rip-embarrassing-cowboys-blowout-loss-mnf",
-    "published": "2026-12-08T06:22:18Z",
-    "source": "ESPN",
+    "headline": "Seahawks' offense bounces back and defense comes up big against Cowboys on MNF",
+    "link": "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
+    "published": "2026-12-08T06:23:51.000Z",
     "image": "",
-    "blurb": "SVP, McCourty rip 'embarrassing' Cowboys after blowout loss on MNF",
+    "blurb": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
+    "source": "ESPN",
     "league": "NFL"
    },
    {
@@ -122,12 +122,12 @@
     "league": "NFL"
    },
    {
-    "headline": "Sam Darnold, Seahawks' offense have impressive showing against Cowboys",
-    "link": "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
-    "published": "2026-12-08T05:40:59Z",
+    "headline": "SVP, McCourty rip 'embarrassing' Cowboys after blowout loss on MNF",
+    "link": "https://www.espn.com/video/clip/_/id/50720120/svp-mccourty-rip-embarrassing-cowboys-blowout-loss-mnf",
+    "published": "2026-12-08T06:22:18Z",
     "source": "ESPN",
     "image": "",
-    "blurb": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
+    "blurb": "SVP, McCourty rip 'embarrassing' Cowboys after blowout loss on MNF",
     "league": "NFL"
    },
    {
@@ -149,12 +149,12 @@
     "league": "NFL"
    },
    {
-    "headline": "Zach Charbonnet leads dominant Seahawks running game in 36-10 rout of Cowboys",
-    "link": "http://www.espn.com/nfl/recap?gameId=401873108",
-    "published": "2026-12-08T05:40:32Z",
+    "headline": "Sam Darnold, Seahawks' offense have impressive showing against Cowboys",
+    "link": "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
+    "published": "2026-12-08T05:40:59Z",
     "source": "ESPN",
     "image": "",
-    "blurb": "\u2014 Zach Charbonnet rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback Dak Prescott as the Seahawks routed the Cowboys 36-10 on Monday night.",
+    "blurb": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
     "league": "NFL"
    },
    {
@@ -176,12 +176,12 @@
     "league": "NFL"
    },
    {
-    "headline": "Seahawks' offense bounces back and defense comes up big against Cowboys on MNF",
-    "link": "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
-    "published": "2026-12-08T05:12:46.000Z",
-    "image": "",
-    "blurb": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
+    "headline": "Zach Charbonnet leads dominant Seahawks running game in 36-10 rout of Cowboys",
+    "link": "http://www.espn.com/nfl/recap?gameId=401873108",
+    "published": "2026-12-08T05:40:32Z",
     "source": "ESPN",
+    "image": "",
+    "blurb": "\u2014 Zach Charbonnet rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback Dak Prescott as the Seahawks routed the Cowboys 36-10 on Monday night.",
     "league": "NFL"
    }
   ],
@@ -373,7 +373,7 @@
    {
     "headline": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
     "link": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
-    "published": "2026-12-08T06:05:29Z",
+    "published": "2026-12-08T06:27:07Z",
     "source": "ESPN",
     "image": "",
     "blurb": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 at Smoothie King Center.",
@@ -1087,6 +1087,24 @@
  },
  "latest": [
   {
+   "headline": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
+   "link": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
+   "published": "2026-12-08T06:27:07Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 at Smoothie King Center.",
+   "league": "NBA"
+  },
+  {
+   "headline": "Seahawks' offense bounces back and defense comes up big against Cowboys on MNF",
+   "link": "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
+   "published": "2026-12-08T06:23:51.000Z",
+   "image": "",
+   "blurb": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
+   "source": "ESPN",
+   "league": "NFL"
+  },
+  {
    "headline": "SVP, McCourty rip 'embarrassing' Cowboys after blowout loss on MNF",
    "link": "https://www.espn.com/video/clip/_/id/50720120/svp-mccourty-rip-embarrassing-cowboys-blowout-loss-mnf",
    "published": "2026-12-08T06:22:18Z",
@@ -1094,15 +1112,6 @@
    "image": "",
    "blurb": "SVP, McCourty rip 'embarrassing' Cowboys after blowout loss on MNF",
    "league": "NFL"
-  },
-  {
-   "headline": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
-   "link": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
-   "published": "2026-12-08T06:05:29Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 at Smoothie King Center.",
-   "league": "NBA"
   },
   {
    "headline": "Devils win eighth straight, tie franchise record with 9 goals in rout of Rangers",
@@ -1139,15 +1148,6 @@
    "image": "",
    "blurb": "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.",
    "league": "NBA"
-  },
-  {
-   "headline": "Sam Darnold, Seahawks' offense have impressive showing against Cowboys",
-   "link": "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
-   "published": "2026-12-08T05:40:59Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
-   "league": "NFL"
   },
   {
    "headline": "Canucks Lose 4\u20132 To The Capitals In Alex Ovechkin\u2019s Final Game At Rogers Arena",
