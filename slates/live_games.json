@@ -1,56 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T03:50:30.192852+00:00",
+ "generated_at": "2026-12-08T23:45:58.367000+00:00",
  "leagues": [
-  {
-   "league": "NFL",
-   "games": [
-    {
-     "espn_event_id": "401873108",
-     "matchup": "DAL @ SEA",
-     "commence": "2026-12-08T01:15Z",
-     "status": "in",
-     "detail": "6:22 - 4th",
-     "score": "DAL 10 - SEA 33",
-     "away_to": 3,
-     "home_to": 1
-    }
-   ]
-  },
   {
    "league": "NBA",
    "games": [
     {
-     "espn_event_id": "401937103",
-     "matchup": "MIA @ IND",
-     "commence": "2026-12-08T00:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "MIA 110 - IND 138"
-    },
-    {
-     "espn_event_id": "401937104",
-     "matchup": "CHA @ TOR",
-     "commence": "2026-12-08T00:30Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "CHA 111 - TOR 117"
-    },
-    {
-     "espn_event_id": "401937105",
-     "matchup": "BKN @ CHI",
-     "commence": "2026-12-08T01:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "BKN 118 - CHI 91"
-    },
-    {
-     "espn_event_id": "401937106",
-     "matchup": "GS @ NO",
-     "commence": "2026-12-08T01:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "GS 120 - NO 119"
+     "espn_event_id": "401937079",
+     "matchup": "BOS @ ATL",
+     "commence": "2026-12-09T00:00Z",
+     "status": "pre",
+     "detail": "12/8 - 4:00 PM PT",
+     "score": "BOS 0 - ATL 0"
     }
    ]
   },
@@ -58,30 +19,76 @@
    "league": "NHL",
    "games": [
     {
-     "espn_event_id": "401892878",
-     "matchup": "CBJ @ TB",
-     "commence": "2026-12-08T00:00Z",
-     "status": "post",
-     "detail": "Final/SO",
-     "score": "CBJ 3 - TB 2"
+     "espn_event_id": "401892881",
+     "matchup": "VGK @ MTL",
+     "commence": "2026-12-09T00:00Z",
+     "status": "pre",
+     "detail": "12/8 - 4:00 PM PT",
+     "score": "VGK 0 - MTL 0"
     },
     {
-     "espn_event_id": "401892879",
-     "matchup": "NJ @ NYR",
-     "commence": "2026-12-08T00:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "NJ 9 - NYR 2"
+     "espn_event_id": "401892882",
+     "matchup": "ANA @ OTT",
+     "commence": "2026-12-09T00:00Z",
+     "status": "pre",
+     "detail": "12/8 - 4:00 PM PT",
+     "score": "ANA 0 - OTT 0"
     },
     {
-     "espn_event_id": "401892880",
-     "matchup": "WAS @ VAN",
-     "commence": "2026-12-08T02:00Z",
-     "status": "in",
-     "detail": "End of 2nd",
-     "score": "WAS 2 - VAN 0",
-     "away_to": null,
-     "home_to": null
+     "espn_event_id": "401892883",
+     "matchup": "BOS @ FLA",
+     "commence": "2026-12-09T00:00Z",
+     "status": "pre",
+     "detail": "12/8 - 4:00 PM PT",
+     "score": "BOS 0 - FLA 0"
+    },
+    {
+     "espn_event_id": "401892885",
+     "matchup": "NYR @ CAR",
+     "commence": "2026-12-09T00:00Z",
+     "status": "pre",
+     "detail": "12/8 - 4:00 PM PT",
+     "score": "NYR 0 - CAR 0"
+    },
+    {
+     "espn_event_id": "401892887",
+     "matchup": "PHI @ WPG",
+     "commence": "2026-12-09T00:00Z",
+     "status": "pre",
+     "detail": "12/8 - 4:00 PM PT",
+     "score": "PHI 0 - WPG 0"
+    },
+    {
+     "espn_event_id": "401892884",
+     "matchup": "CHI @ PIT",
+     "commence": "2026-12-09T00:30Z",
+     "status": "pre",
+     "detail": "12/8 - 4:30 PM PT",
+     "score": "CHI 0 - PIT 0"
+    },
+    {
+     "espn_event_id": "401892886",
+     "matchup": "COL @ STL",
+     "commence": "2026-12-09T01:00Z",
+     "status": "pre",
+     "detail": "12/8 - 5:00 PM PT",
+     "score": "COL 0 - STL 0"
+    },
+    {
+     "espn_event_id": "401892888",
+     "matchup": "NSH @ CGY",
+     "commence": "2026-12-09T01:00Z",
+     "status": "pre",
+     "detail": "12/8 - 5:00 PM PT",
+     "score": "NSH 0 - CGY 0"
+    },
+    {
+     "espn_event_id": "401892889",
+     "matchup": "EDM @ MIN",
+     "commence": "2026-12-09T01:00Z",
+     "status": "pre",
+     "detail": "12/8 - 5:00 PM PT",
+     "score": "EDM 0 - MIN 0"
     }
    ]
   },
@@ -89,20 +96,72 @@
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401921882",
-     "matchup": "IU @ IOWA",
-     "commence": "2026-12-08T00:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "IU 91 - IOWA 71"
+     "espn_event_id": "401920684",
+     "matchup": "WAG @ SJU",
+     "commence": "2026-12-08T23:30Z",
+     "status": "in",
+     "detail": "12:46 - 1st",
+     "score": "WAG 9 - SJU 18",
+     "away_to": null,
+     "home_to": null
     },
     {
-     "espn_event_id": "401918458",
-     "matchup": "W&M @ MISS",
-     "commence": "2026-12-08T01:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "W&M 72 - MISS 93"
+     "espn_event_id": "401906764",
+     "matchup": "ALA @ HOU",
+     "commence": "2026-12-08T23:30Z",
+     "status": "in",
+     "detail": "15:58 - 1st",
+     "score": "ALA 7 - HOU 7",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401921883",
+     "matchup": "ILL @ MINN",
+     "commence": "2026-12-09T00:00Z",
+     "status": "pre",
+     "detail": "12/8 - 4:00 PM PT",
+     "score": "ILL 0 - MINN 0"
+    },
+    {
+     "espn_event_id": "401920431",
+     "matchup": "BCU @ UVA",
+     "commence": "2026-12-09T00:00Z",
+     "status": "pre",
+     "detail": "12/8 - 4:00 PM PT",
+     "score": "BCU 0 - UVA 0"
+    },
+    {
+     "espn_event_id": "401920688",
+     "matchup": "MVSU @ CONN",
+     "commence": "2026-12-09T00:00Z",
+     "status": "pre",
+     "detail": "12/8 - 4:00 PM PT",
+     "score": "MVSU 0 - CONN 0"
+    },
+    {
+     "espn_event_id": "401921135",
+     "matchup": "OMA @ TTU",
+     "commence": "2026-12-09T00:30Z",
+     "status": "pre",
+     "detail": "12/8 - 4:30 PM PT",
+     "score": "OMA 0 - TTU 0"
+    },
+    {
+     "espn_event_id": "401906871",
+     "matchup": "JKST @ TEX",
+     "commence": "2026-12-09T01:00Z",
+     "status": "pre",
+     "detail": "12/8 - 5:00 PM PT",
+     "score": "JKST 0 - TEX 0"
+    },
+    {
+     "espn_event_id": "401921884",
+     "matchup": "NEB @ PSU",
+     "commence": "2026-12-09T01:00Z",
+     "status": "pre",
+     "detail": "12/8 - 5:00 PM PT",
+     "score": "NEB 0 - PSU 0"
     }
    ]
   }
