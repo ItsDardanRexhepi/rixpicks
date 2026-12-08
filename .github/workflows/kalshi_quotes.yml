@@ -1,10 +1,7 @@
 name: kalshi-quotes
 on:
-  schedule:
-    # every 5 min, 8 AM - 11 PM PT = 15:00-06:00 UTC (PDT) - Kalshi reads are
-    # unauthenticated and uncapped, unlike The Odds API. The wake dispatcher
-    # also fires workflow_dispatch when the last run is >5 min stale.
-    - cron: '*/5 15-23,0-6 * * *'
+  # DISARMED (CF cutover): quotes now produced by the rixpicks-feeds Worker (R2 slates/nfl_kalshi_quotes.json).
+  # Re-arm = restore the schedule block (see git history). workflow_dispatch kept for manual fallback.
   workflow_dispatch:
 permissions:
   contents: write
