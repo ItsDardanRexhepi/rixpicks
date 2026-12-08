@@ -24,8 +24,8 @@ def load(name):
 
 on = load('wooder_td.yml')
 rd = (on.get('repository_dispatch') or {}).get('types') or []
-check('wooder_td listens for external-tick', 'external-tick' in rd, str(rd))
-check('wooder_td keeps the cron backstop', bool(on.get('schedule')))
+check('wooder_td is disarmed on GHA (runs on Cloudflare rixpicks-jobs)', 'external-tick' not in rd, str(rd))
+check('wooder_td has no GHA cron (Cloudflare owns the schedule)', not on.get('schedule'))
 check('wooder_td keeps workflow_dispatch', 'workflow_dispatch' in on)
 # the dispatcher must still send external-tick (the time base this relies on)
 src = open(os.path.join(ROOT, 'workers', 'gh-dispatcher', 'src', 'worker.js')).read()
