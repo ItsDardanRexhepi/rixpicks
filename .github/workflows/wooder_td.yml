@@ -1,22 +1,12 @@
 name: wooder-td-tracker
 on:
-  schedule:
-    # 5-min cadence across plausible NFL windows (9 AM - 11 PM PT = 16:00-06:00 UTC PDT).
-    # Content-gated commits: idle cycles make a few API calls and commit nothing, so the
-    # loop self-scopes to game windows. While tracked games are live, TD/score/quote
-    # changes land within one 5-min cycle.
-    - cron: '*/5 16-23,0-6 * * *'
+  # DISARMED: runs on Cloudflare (rixpicks-jobs Worker). Re-arm = restore schedule + repository_dispatch.
   workflow_dispatch:
     inputs:
       hold_bypass:
         description: 'REPAIR ONLY: set to the word repair to override a posting hold (logged loudly with actor)'
         type: string
         default: ''
-  # Oct 5: hosted cron starved this workflow (0 schedule fires 14:34-16:53 UTC, futures quotes went
-  # stale and tripped the gate). The CF dispatcher's external-tick (every 15 min) is the reliable
-  # time base, same as odds-refresh; the */5 cron stays as backstop.
-  repository_dispatch:
-    types: [external-tick]
 permissions:
   contents: write
 concurrency:
