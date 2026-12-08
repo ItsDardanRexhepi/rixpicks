@@ -1,20 +1,12 @@
 name: odds-refresh
 on:
-  schedule:
-    # every 15 min, 8 AM - 11 PM PT = 15:00-06:00 UTC (PDT).
-    # scripts/refresh.sh gates on game proximity (live or starting within 2h).
-    # Standing rule 9/27: no daily cap; only tripwire is the plan's 20K credits/mo hard limit, fail-loud.
-    - cron: '*/15 15-23,0-6 * * *'
+  # DISARMED: runs on Cloudflare (rixpicks-jobs Worker, job odds_refresh). Re-arm = restore the schedule and repository_dispatch external-tick triggers (see git history).
   workflow_dispatch:
     inputs:
       hold_bypass:
         description: 'REPAIR ONLY: set to the word repair to override a posting hold (logged loudly with actor)'
         type: string
         default: ''
-  # guard 4 starvation class (9/28 7:40 slip: hosted cron 56 min late): the CF dispatcher's
-  # external-tick is the reliable 15-min time base; hosted cron stays as backstop signal only.
-  repository_dispatch:
-    types: [external-tick]
 permissions:
   contents: write
 # Chaos drill #3 (Sep 26): overlapping runs raced the API counter and git push.
