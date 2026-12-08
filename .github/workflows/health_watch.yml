@@ -5,8 +5,7 @@ name: health-watch
 # (so the normal failure alert fires) only for a real, actionable problem. Read-only, no spend:
 # the odds /v4/sports call costs no credits, and the NIM probe sends bad JSON so no model call runs.
 on:
-  repository_dispatch:
-    types: [external-tick]
+  # DISARMED: the checks run in the rixpicks-jobs Worker watcher (alerts via GitHub issues). Re-arm = restore the repository_dispatch external-tick trigger.
   workflow_dispatch:
 permissions:
   contents: read
