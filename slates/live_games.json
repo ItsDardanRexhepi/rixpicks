@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T03:05:34.649649+00:00",
+ "generated_at": "2026-12-08T03:20:27.777218+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,7 +10,7 @@
      "matchup": "DAL @ SEA",
      "commence": "2026-12-08T01:15Z",
      "status": "in",
-     "detail": "14:16 - 3rd",
+     "detail": "3:14 - 3rd",
      "score": "DAL 10 - SEA 30",
      "away_to": 3,
      "home_to": 3
@@ -32,30 +32,26 @@
      "espn_event_id": "401937104",
      "matchup": "CHA @ TOR",
      "commence": "2026-12-08T00:30Z",
-     "status": "in",
-     "detail": "1:34 - 4th",
-     "score": "CHA 111 - TOR 110",
-     "away_to": 2,
-     "home_to": 1
+     "status": "post",
+     "detail": "Final",
+     "score": "CHA 111 - TOR 117"
     },
     {
      "espn_event_id": "401937105",
      "matchup": "BKN @ CHI",
      "commence": "2026-12-08T01:00Z",
-     "status": "in",
-     "detail": "5:08 - 4th",
-     "score": "BKN 107 - CHI 82",
-     "away_to": 3,
-     "home_to": 3
+     "status": "post",
+     "detail": "Final",
+     "score": "BKN 118 - CHI 91"
     },
     {
      "espn_event_id": "401937106",
      "matchup": "GS @ NO",
      "commence": "2026-12-08T01:00Z",
      "status": "in",
-     "detail": "4.5 - 3rd",
-     "score": "GS 90 - NO 87",
-     "away_to": 4,
+     "detail": "7:01 - 4th",
+     "score": "GS 100 - NO 102",
+     "away_to": 3,
      "home_to": 3
     }
    ]
@@ -84,8 +80,8 @@
      "matchup": "WAS @ VAN",
      "commence": "2026-12-08T02:00Z",
      "status": "in",
-     "detail": "End of 1st",
-     "score": "WAS 0 - VAN 0",
+     "detail": "13:18 - 2nd",
+     "score": "WAS 1 - VAN 0",
      "away_to": null,
      "home_to": null
     }
@@ -99,8 +95,8 @@
      "matchup": "W&M @ MISS",
      "commence": "2026-12-08T01:00Z",
      "status": "in",
-     "detail": "4:12 - 2nd",
-     "score": "W&M 65 - MISS 86",
+     "detail": "End of 2nd",
+     "score": "W&M 72 - MISS 93",
      "away_to": 0,
      "home_to": 0
     },
