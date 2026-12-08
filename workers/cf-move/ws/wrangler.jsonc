@@ -1,0 +1,6 @@
+{"name":"rixpicks-ws-shadow","main":"w.js","compatibility_date":"2026-11-01","workers_dev":true,
+ "vars":{"WS_COMMIT":"on","KID":"08d95086-b990-4933-b43f-94ae079a9303"},
+ "r2_buckets":[{"binding":"FEEDS","bucket_name":"rixpicks-feeds"}],
+ "durable_objects":{"bindings":[{"name":"WS","class_name":"FuturesWS"}]},
+ "migrations":[{"tag":"v1","new_sqlite_classes":["FuturesWS"]}],
+ "triggers":{"crons":["*/5 * * * *"]},"observability":{"enabled":true}}
