@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T08:45:51.970Z",
+ "generated_at": "2026-12-09T08:50:55.424Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -828,11 +828,11 @@
   ],
   "racing/nascar-premier": [
    {
-    "headline": "At Least Four NASCAR Drivers Won the Daytona 500 in Their First Race With a New Team",
-    "link": "https://sports.yahoo.com/nascar/articles/least-four-nascar-drivers-won-071000326.html",
-    "published": "2026-12-09T07:10:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/ff75a737b8589a64ee042ababfceb6cb4f6ffd5d171c7c5725929247eb3f75ee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2Fb98a1722b8715505216684f6517e12ea.jpg",
-    "blurb": "Jamie McMurray won the 2010 Daytona 500 in his first race back with Chip Ganassi. Here are the drivers who won fastest after changing teams.",
+    "headline": "Only Five Daytona 500 Poles Have Topped 200 MPH, and NASCAR Wants a Sixth",
+    "link": "https://sports.yahoo.com/nascar/articles/only-five-daytona-500-poles-084000096.html",
+    "published": "2026-12-09T08:40:00.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/d9c0d3420e7cf74cd774514bf30d078d1beafa25c0fb03f6aaa3108375ee6a28/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2Fc5d64d4c9c61eedf5561f4f52078dc4a.jpg",
+    "blurb": "Jeff Gordon won the last Daytona 500 pole above 200 mph in 2015. NASCAR wants to get back there in 2027, and the history shows how rare that speed is.",
     "source": "YAHOO",
     "league": "NASCAR"
    },
@@ -843,6 +843,15 @@
     "image": "",
     "blurb": "In Year 1 of the return of NASCAR's Chase postseason format's return, wins mattered more than ever and everyone can agree on the champion.",
     "source": "ESPN",
+    "league": "NASCAR"
+   },
+   {
+    "headline": "At Least Four NASCAR Drivers Won the Daytona 500 in Their First Race With a New Team",
+    "link": "https://sports.yahoo.com/nascar/articles/least-four-nascar-drivers-won-071000326.html",
+    "published": "2026-12-09T07:10:00.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/ff75a737b8589a64ee042ababfceb6cb4f6ffd5d171c7c5725929247eb3f75ee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2Fb98a1722b8715505216684f6517e12ea.jpg",
+    "blurb": "Jamie McMurray won the 2010 Daytona 500 in his first race back with Chip Ganassi. Here are the drivers who won fastest after changing teams.",
+    "source": "YAHOO",
     "league": "NASCAR"
    },
    {
@@ -905,15 +914,6 @@
     "published": "2026-12-08T13:44:56.000Z",
     "image": "",
     "blurb": "RFK Racing signs reigning Supercars champion Broc Feeney to a multi-year deal, with the Australian set for a NASCAR Cup Series debut in 2027.",
-    "source": "YAHOO",
-    "league": "NASCAR"
-   },
-   {
-    "headline": "Cleetus McFarland to NASCAR CEO: 'We Want Tom Cruise and Jeff Gordon' To Race During Iowa Freedom Weekend",
-    "link": "https://sports.yahoo.com/nascar/articles/cleetus-mcfarland-nascar-ceo-want-130249364.html",
-    "published": "2026-12-08T13:02:49.000Z",
-    "image": "",
-    "blurb": "Cleetus McFarland pitched Tom Cruise, a $200K plan, and a potential Cup Series opportunity to NASCAR CEO Steve O\u2019Donnell for Iowa.",
     "source": "YAHOO",
     "league": "NASCAR"
    }
@@ -1112,6 +1112,15 @@
    "image": "",
    "blurb": "\u2014 Freshman center Joaquim Boumtje Boumtje set season highs with 21 points and 11 rebounds for his first career double-double as No. 6 Duke...",
    "league": "NCAAB"
+  },
+  {
+   "headline": "Only Five Daytona 500 Poles Have Topped 200 MPH, and NASCAR Wants a Sixth",
+   "link": "https://sports.yahoo.com/nascar/articles/only-five-daytona-500-poles-084000096.html",
+   "published": "2026-12-09T08:40:00.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/d9c0d3420e7cf74cd774514bf30d078d1beafa25c0fb03f6aaa3108375ee6a28/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2Fc5d64d4c9c61eedf5561f4f52078dc4a.jpg",
+   "blurb": "Jeff Gordon won the last Daytona 500 pole above 200 mph in 2015. NASCAR wants to get back there in 2027, and the history shows how rare that speed is.",
+   "source": "YAHOO",
+   "league": "NASCAR"
   },
   {
    "headline": "2026 Big 12 Bowl Rundown",
@@ -1454,21 +1463,12 @@
    "blurb": "UFC worker Sal Everett set for promotional fighting debut.",
    "source": "YAHOO",
    "league": "UFC"
-  },
-  {
-   "headline": "Jake Dickert emerging among top options for Michigan as Wolverines' continue search for new head coach",
-   "link": "https://www.cbssports.com/college-football/news/jake-dickert-michigan-coaching-search-wake-forest-cfp/",
-   "published": "2026-12-08T23:15:00.000Z",
-   "image": "",
-   "blurb": "Michigan's search remains active as the Wolverines evaluate multiple candidates, with a fast-moving process expected to gain clarity soon",
-   "source": "CBS",
-   "league": "CFB"
   }
  ],
  "source_mix": {
   "ESPN": 62,
-  "YAHOO": 60,
-  "CBS": 37
+  "YAHOO": 61,
+  "CBS": 36
  },
  "degraded_sources": []
 }
