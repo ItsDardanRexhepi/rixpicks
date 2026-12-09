@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-09T23:15:48.849999+00:00",
+ "generated_at": "2026-12-09T23:30:58.104999+00:00",
  "leagues": [
   {
    "league": "NHL",
@@ -31,10 +31,18 @@
      "matchup": "WVU @ PITT",
      "commence": "2026-12-09T23:00Z",
      "status": "in",
-     "detail": "15:33 - 1st",
-     "score": "WVU 14 - PITT 0",
+     "detail": "9:35 - 1st",
+     "score": "WVU 28 - PITT 4",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401921886",
+     "matchup": "MSU @ MD",
+     "commence": "2026-12-10T01:30Z",
+     "status": "pre",
+     "detail": "12/9 - 5:30 PM PT",
+     "score": "MSU 0 - MD 0"
     }
    ]
   }
