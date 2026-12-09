@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:15:51.133Z",
+ "generated_at": "2026-12-09T12:21:01.079Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,6 +95,15 @@
   ],
   "football/nfl": [
    {
+    "headline": "AFC playoff picture: Ranking wild card contenders as Patriots earn statement win, Texans tumble",
+    "link": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-patriots-texans-steelers/",
+    "published": "2026-12-09T12:16:09.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F07%2F9d760e7c-5f86-4ea3-90a1-d174aeac7bfd%2Fgettyimages-2308603576-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "After Week 14, the postseason bubble is shrinking, and New England and Houston are moving in opposite directions",
+    "source": "CBS",
+    "league": "NFL"
+   },
+   {
     "headline": "Mike McCarthy: We never lost faith in DK Metcalf",
     "link": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-never-lost-faith-120859241.html",
     "published": "2026-12-09T12:08:59.000Z",
@@ -173,15 +182,6 @@
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F08%2F8b86a3e6-4516-4a1e-98d8-60b8f97b30a9%2Fste.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The move comes after Stevenson was benched in Sunday's win over Jacksonville",
     "source": "CBS",
-    "league": "NFL"
-   },
-   {
-    "headline": "NFL Secret Superstars, Week 13: Tommy DeVito, and 2 more surprise standouts in the AFC",
-    "link": "https://sports.yahoo.com/nfl/articles/nfl-secret-superstars-week-13-120000657.html",
-    "published": "2026-12-09T12:00:00.000Z",
-    "image": "",
-    "blurb": "Tommy DeVito took apart one of the NFL's hottest defenses, Josh Downs became Patrick Mahomes' third-down security blanket, and Quincy Williams held the Browns' defense together after a major injury.",
-    "source": "YAHOO",
     "league": "NFL"
    }
   ],
@@ -932,7 +932,7 @@
     "headline": "UFC 335 full card predictions: Charles Oliveira or Diego Lopes \u2014 who's the true BMF?",
     "link": "https://sports.yahoo.com/mma/article/ufc-335-full-card-predictions-charles-oliveira-or-diego-lopes-whos-the-true-bmf-003820532.html",
     "published": "2026-12-09T00:38:20.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/5c776d7c5b92d79877141f6ff129a9b74ac4daa36a847aed56aa0cd873c74066/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F8a5ac854-d307-4689-8c7d-be155bb99b49",
+    "image": "",
     "blurb": "UFC 335 aims to close out 2026 on a high note, with fan-favorite Diego Lopes moving up a division to try to steal the UFC's silver strap from Charles Oliveira.",
     "source": "YAHOO",
     "league": "UFC"
@@ -1104,6 +1104,15 @@
   ]
  },
  "latest": [
+  {
+   "headline": "AFC playoff picture: Ranking wild card contenders as Patriots earn statement win, Texans tumble",
+   "link": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-patriots-texans-steelers/",
+   "published": "2026-12-09T12:16:09.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F07%2F9d760e7c-5f86-4ea3-90a1-d174aeac7bfd%2Fgettyimages-2308603576-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "After Week 14, the postseason bubble is shrinking, and New England and Houston are moving in opposite directions",
+   "source": "CBS",
+   "league": "NFL"
+  },
   {
    "headline": "What to make of the early-season NBA injury wave: Theories, potential solutions",
    "link": "https://www.espn.com/nba/story/_/id/50658808/nba-early-season-injuries-causes",
@@ -1454,21 +1463,12 @@
    "blurb": "Tiger Woods still has it.",
    "source": "YAHOO",
    "league": "PGA"
-  },
-  {
-   "headline": "UFC 335 full card predictions: Charles Oliveira or Diego Lopes \u2014 who's the true BMF?",
-   "link": "https://sports.yahoo.com/mma/article/ufc-335-full-card-predictions-charles-oliveira-or-diego-lopes-whos-the-true-bmf-003820532.html",
-   "published": "2026-12-09T00:38:20.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/5c776d7c5b92d79877141f6ff129a9b74ac4daa36a847aed56aa0cd873c74066/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F8a5ac854-d307-4689-8c7d-be155bb99b49",
-   "blurb": "UFC 335 aims to close out 2026 on a high note, with fan-favorite Diego Lopes moving up a division to try to steal the UFC's silver strap from Charles Oliveira.",
-   "source": "YAHOO",
-   "league": "UFC"
   }
  ],
  "source_mix": {
+  "CBS": 38,
   "ESPN": 61,
-  "YAHOO": 62,
-  "CBS": 36
+  "YAHOO": 60
  },
  "degraded_sources": []
 }
