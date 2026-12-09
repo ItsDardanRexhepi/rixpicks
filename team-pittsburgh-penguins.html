@@ -121,24 +121,24 @@ h1 .tick{color:#3BEBF5}
 <div class="wrap">
 <a class="back" href="./">&larr; Today&rsquo;s picks</a>
 <div class="sect" style="margin-top:18px">Team</div>
-<div class="pick" data-espn="hockey/nhl" data-team="Pittsburgh Penguins" data-abbr="PIT" data-eid="401892884" data-game-day="2026-12-08">
-  <div class="pick-head"><img src="https://a.espncdn.com/i/teamlogos/nhl/500/pit.png" alt="" style="width:26px;height:26px;object-fit:contain;margin-right:8px" onerror="this.remove()"><span class="name">Pittsburgh Penguins</span><span class="odds">11-17</span></div>
-  <div class="sub">Record 11-17 · Streak W1</div>
-  <div class="score" id="rpScore">Today: vs Chicago Blackhawks · 4:30 PM PT</div>
+<div class="pick" data-espn="hockey/nhl" data-team="Pittsburgh Penguins" data-abbr="PIT" data-eid="401892898" data-game-day="2026-12-10">
+  <div class="pick-head"><img src="https://a.espncdn.com/i/teamlogos/nhl/500/pit.png" alt="" style="width:26px;height:26px;object-fit:contain;margin-right:8px" onerror="this.remove()"><span class="name">Pittsburgh Penguins</span><span class="odds">12-17</span></div>
+  <div class="sub">Record 12-17 · Streak W2</div>
+  <div class="score" id="rpScore">Next up: @ Florida Panthers · Thu, Dec 10, 4:00 PM PT</div>
 </div>
 
 <div class="sect">Form - last 5</div>
-<div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 3-2 vs SJ · 12-06</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">L 4-7 vs NJ · 12-05</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 3-2 @ STL · 12-02</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">L 3-5 vs CBJ · 11-30</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 3-2 vs TOR · 11-28</div>
+<div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 5-3 vs CHI · 12-08</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 3-2 vs SJ · 12-06</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">L 4-7 vs NJ · 12-05</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">W 3-2 @ STL · 12-02</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">L 3-5 vs CBJ · 11-30</div>
 <div class="sect">Scoring - last 10</div>
-<div class="sub" style="padding:7px 0">Scored 3.0 &middot; allowed 3.7 per game over last 10</div>
+<div class="sub" style="padding:7px 0">Scored 3.3 &middot; allowed 3.5 per game over last 10</div>
 <div class="sect">Next up</div>
-<div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">vs CHI · 12-08</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">@ FLA · 12-10</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">@ TB · 12-12</div>
+<div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">@ FLA · 12-10</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">@ TB · 12-12</div><div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">vs TB · 12-15</div>
 <div class="sect">Injuries</div>
 <div class="sub">Injury data unavailable.</div>
 <div class="foot">Stats refresh with each page rebuild; today&rsquo;s score ticks live during the game.</div>
 </div>
 <script>
-const RP_BUILD='1796773561';
+const RP_BUILD='1796828455';
 function rpPTDay(iso){const d=new Date(iso);if(!isFinite(d.getTime()))return '';
  const z=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(d);
  const y=z.find(x=>x.type==='year'),m=z.find(x=>x.type==='month'),day=z.find(x=>x.type==='day');return y&&m&&day?y.value+'-'+m.value+'-'+day.value:'';}
