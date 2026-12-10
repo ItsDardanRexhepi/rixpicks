@@ -51,3 +51,4 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 /* Dated league pick module; this loader is retained across page builds. */
 (function(){var s=document.createElement("script");s.src="nba-dec10.js?v=20261210-1";document.head.appendChild(s);})();
+(function(){var s=document.createElement("script");s.src="nhl-dec10.js?v=20261210-1";document.head.appendChild(s);})();
