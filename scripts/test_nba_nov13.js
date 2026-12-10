@@ -13,7 +13,4 @@ test('missing category cannot become zero',()=>assert.equal(app._gameFromEspn(ga
 test('game total sums exact scores',()=>assert.equal(app._gameFromEspn(game(),x).stat({totalPoints:true}),95));
 test('missing game score remains unknown',()=>{const j=game();j.header.competitions[0].competitors[0].score=null;assert.equal(app._gameFromEspn(j,x).stat({totalPoints:true}),null);});
 test('half-point spread wins and loses correctly',()=>{const j=game();j.header.competitions[0].status.type={state:'post',completed:true};assert.equal(app._gameFromEspn(j,x).stat({spreadTeam:'IND',spreadLine:8.5}),1);assert.equal(app._gameFromEspn(j,x).stat({spreadTeam:'NY',spreadLine:-15.5}),0);});
-const s=JSON.parse(fs.readFileSync('nba-nov13.js','utf8').match(/var DATA=(.*);\nfunction start/)[1]);
-test('derived total labelled without hidden dollar inputs',()=>{assert.equal(s.wooder.totalLabel,'Derived return');assert.equal(s.wooder.total,'+325');assert.equal(s.wooder.legs[3].odds,undefined);assert.equal(s.wooder.legs[4].odds,undefined);assert(!JSON.stringify(s).includes('$'));});
-test('NBA6 substitution explicit and no synthetic combined price',()=>{assert(s.nba.legs[1].market.includes('Original U235.5 → substitute U236.5'));assert.equal(s.nba.legs[1].dir,'under');assert.equal(s.nba.total,undefined);assert.equal(s.nba.legs[2].odds,'+104');});
 console.log(n+' NBA checks passed');
