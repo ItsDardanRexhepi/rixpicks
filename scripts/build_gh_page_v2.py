@@ -3320,6 +3320,15 @@ if _V2:
     # Keeps the 9/27 9:40:49 pick-days-only rule: no NFL content, no visible NFL tab.
     _nfl_synth=not any(t['key']=='nfl' for t in RP_TABS)
     if _nfl_synth: RP_TABS.append({'key':'nfl','label':'NFL','espn':'football/nfl'})
+    # Always-on core sport tabs (design owner 2026-10-05: NCAAF and NBA stay in nav even with no
+    # games/picks; reconfirmed 2026-12-10 - the nav collapsing when feeds empty is the bug):
+    # nfl/ncaaf/nba/nhl/ncaab/tennis keep their tab and an empty-state panel with no picks today.
+    # They join the source-only set so the empty copy and league-share CSS match pick-days behavior.
+    # The dated NBA module (nba-dec10.js, loaded by active-day.js) mounts into #st-nba client-side,
+    # so that tab/panel must exist on every build. Other leagues keep the 9/27 pick-days rule.
+    for _k in ('nfl','ncaaf','nba','nhl','ncaab','tennis'):
+        if _k in _LG_LBL and not any(t['key']==_k for t in RP_TABS):
+            RP_TABS.append({'key':_k,'label':_LG_LBL[_k],'espn':_LG_ESPN[_k]});_LG_SRC_ONLY.append(_k)
     RP_TABS.append({'key':'wooder','label':'Picks from Wooder Ice','espn':''})
 
     RP_TABS.append({'key':'past','label':'Past Tickets','espn':''})
