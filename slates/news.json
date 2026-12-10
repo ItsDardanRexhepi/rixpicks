@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:41:17.767Z",
+ "generated_at": "2026-12-10T08:45:44.387Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -1012,6 +1012,15 @@
   ],
   "boxing": [
    {
+    "headline": "Eddie Hearn goads Dana White over three Zuffa Boxing mistakes in explosive clash before Fury v Joshua",
+    "link": "https://sports.yahoo.com/boxing/articles/eddie-hearn-goads-dana-white-082833224.html",
+    "published": "2026-12-10T08:28:33.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/93d2cc2c3f7397917069a6d15c36c4361dcfb99ed8e028c91b3b0281d22d5457/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_us_sports_articles_270%2Fb2fa019b1b60d42af7488a16762209c9.jpg",
+    "blurb": "The heavyweight promoters clashed after White missed the Fury v Joshua press conference before Friday\u2019s world title fight in Cardiff",
+    "source": "YAHOO",
+    "league": "Boxing"
+   },
+   {
     "headline": "Boxing schedule",
     "link": "https://www.espn.com/boxing/story/_/id/12508267/boxing-schedule",
     "published": "2026-12-10T03:18:43.000Z",
@@ -1021,21 +1030,21 @@
     "league": "Boxing"
    },
    {
-    "headline": "Amateur boxing won't see any money from Joshua-Fury fight, says gym founder",
-    "link": "https://sports.yahoo.com/boxing/articles/amateur-boxing-wont-see-money-123827430.html",
-    "published": "2026-12-09T12:38:27.000Z",
-    "image": "",
-    "blurb": "Tony Richard says there is a \"high gain\" for the city centre, but not surrounding areas.",
-    "source": "YAHOO",
-    "league": "Boxing"
-   },
-   {
     "headline": "Zuffa Boxing 14 results: Aaron McKenna dominates Jevgenijs Aleksejevs to retain the IBF middleweight title",
     "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-14-results-highlights-aaron-mckenna-winner/",
     "published": "2026-12-04T20:52:57.000Z",
     "image": "",
     "blurb": "The Irishman handled business on Friday to close out a successful year under the Zuffa Boxing banner",
     "source": "CBS",
+    "league": "Boxing"
+   },
+   {
+    "headline": "Amateur boxing won't see any money from Joshua-Fury fight, says gym founder",
+    "link": "https://sports.yahoo.com/boxing/articles/amateur-boxing-wont-see-money-123827430.html",
+    "published": "2026-12-09T12:38:27.000Z",
+    "image": "",
+    "blurb": "Tony Richard says there is a \"high gain\" for the city centre, but not surrounding areas.",
+    "source": "YAHOO",
     "league": "Boxing"
    },
    {
@@ -1091,19 +1100,19 @@
     "blurb": "The middleweight champion makes his debut at 168 pounds on Saturday in Saudi Arabia",
     "source": "CBS",
     "league": "Boxing"
-   },
-   {
-    "headline": "Women's boxing champions list",
-    "link": "https://www.espn.com/boxing/story/_/id/31302669/women-boxing-champions-list",
-    "published": "2026-12-06T07:20:23.000Z",
-    "image": "",
-    "blurb": "Check all the current women's boxing champions for all four major organizations in each weight division.",
-    "source": "ESPN",
-    "league": "Boxing"
    }
   ]
  },
  "latest": [
+  {
+   "headline": "Eddie Hearn goads Dana White over three Zuffa Boxing mistakes in explosive clash before Fury v Joshua",
+   "link": "https://sports.yahoo.com/boxing/articles/eddie-hearn-goads-dana-white-082833224.html",
+   "published": "2026-12-10T08:28:33.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/93d2cc2c3f7397917069a6d15c36c4361dcfb99ed8e028c91b3b0281d22d5457/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_us_sports_articles_270%2Fb2fa019b1b60d42af7488a16762209c9.jpg",
+   "blurb": "The heavyweight promoters clashed after White missed the Fury v Joshua press conference before Friday\u2019s world title fight in Cardiff",
+   "source": "YAHOO",
+   "league": "Boxing"
+  },
   {
    "headline": "The most important date in MLB lockout? Why TV deadline could make or break 2027 season",
    "link": "https://www.espn.com/mlb/story/_/id/50722858/lockout-tv-rights-deal-2027-season",
@@ -1454,20 +1463,11 @@
    "blurb": "Max Verstappen makes his event debut and Felipe Nasr chases a fourth straight overall win as the season gets underway Jan. 28\u201331",
    "source": "YAHOO",
    "league": "NASCAR"
-  },
-  {
-   "headline": "ATP Tour cuts doubles prize money, reduces field sizes at Masters 1000 events",
-   "link": "https://www.espn.com/tennis/story/_/id/50734863/atp-tour-cuts-doubles-prize-money-reduces-field-sizes-masters-1000-events",
-   "published": "2026-12-09T21:38:25Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "Long-feared cuts in prize money and tournament sizes for doubles players were made official by the men's tennis tour on Wednesday.",
-   "league": "ATP"
   }
  ],
  "source_mix": {
-  "ESPN": 61,
-  "YAHOO": 62,
+  "YAHOO": 64,
+  "ESPN": 59,
   "CBS": 36
  },
  "degraded_sources": []
