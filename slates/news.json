@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T07:40:50.281Z",
+ "generated_at": "2026-12-10T07:45:53.991Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -1039,15 +1039,6 @@
     "league": "Boxing"
    },
    {
-    "headline": "Top 10 heavyweight fighters in boxing before Fury vs Joshua",
-    "link": "https://sports.yahoo.com/articles/top-10-heavyweight-fighters-boxing-104735197.html",
-    "published": "2026-12-08T09:11:28.000Z",
-    "image": "",
-    "blurb": "With big heavyweight fights on the horizon, Independent Sport bids to make sense of the division and the moving pieces to an exciting next year",
-    "source": "YAHOO",
-    "league": "Boxing"
-   },
-   {
     "headline": "Zuffa Boxing 14 start time, fight card, predictions and where to watch Aaron McKenna vs. Jevgenijs Aleksejevs",
     "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-14-start-time-fight-card-date-predictions/",
     "published": "2026-12-04T15:58:49.000Z",
@@ -1090,6 +1081,15 @@
     "image": "",
     "blurb": "The middleweight champion makes his debut at 168 pounds on Saturday in Saudi Arabia",
     "source": "CBS",
+    "league": "Boxing"
+   },
+   {
+    "headline": "Women's boxing champions list",
+    "link": "https://www.espn.com/boxing/story/_/id/31302669/women-boxing-champions-list",
+    "published": "2026-12-06T07:20:23.000Z",
+    "image": "",
+    "blurb": "Check all the current women's boxing champions for all four major organizations in each weight division.",
+    "source": "ESPN",
     "league": "Boxing"
    }
   ]
@@ -1457,8 +1457,8 @@
   }
  ],
  "source_mix": {
-  "ESPN": 57,
-  "YAHOO": 64,
+  "ESPN": 58,
+  "YAHOO": 63,
   "CBS": 37
  },
  "degraded_sources": []
