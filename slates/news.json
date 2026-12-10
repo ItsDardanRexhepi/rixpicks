@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T00:35:54.997Z",
+ "generated_at": "2026-12-10T00:40:45.591Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,12 +95,12 @@
   ],
   "football/nfl": [
    {
-    "headline": "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
-    "link": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season",
-    "published": "2026-12-10T00:26:05.000Z",
-    "image": "",
-    "blurb": "Tyreek Hill is suspended for the remainder of the season, including all regular-season and postseason games, for violating the league's personal conduct policy.",
+    "headline": "Saints' Kellen Moore backs Jalen Kitna after workout, cites growth since arrest",
+    "link": "https://www.espn.com/nfl/story/_/id/50736417/saints-kellen-moore-backs-jalen-kitna-workout-team",
+    "published": "2026-12-10T00:37:27Z",
     "source": "ESPN",
+    "image": "",
+    "blurb": "Saints coach Kellen Moore addressed Jalen Kitna's past after he was among 15 players who worked out for the team, saying the former Florida and UAB quarterback has grown his 2022 arrest.",
     "league": "NFL"
    },
    {
@@ -122,11 +122,11 @@
     "league": "NFL"
    },
    {
-    "headline": "Sources: Hurts visits Eagles' facility again, takes part in some meetings",
-    "link": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
+    "headline": "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
+    "link": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season",
     "published": "2026-12-10T00:26:05.000Z",
     "image": "",
-    "blurb": "Jalen Hurts appeared at the Eagles' practice facility Wednesday, sources said, as he continues to recover after an October diagnosis of blood clots in his lungs.",
+    "blurb": "Tyreek Hill is suspended for the remainder of the season, including all regular-season and postseason games, for violating the league's personal conduct policy.",
     "source": "ESPN",
     "league": "NFL"
    },
@@ -149,11 +149,11 @@
     "league": "NFL"
    },
    {
-    "headline": "Saints' Moore backs QB Kitna after workout, cites growth since 2022 arrest",
-    "link": "https://www.espn.com/nfl/story/_/id/50736417/saints-kellen-moore-backs-jalen-kitna-workout-team",
+    "headline": "Sources: Hurts visits Eagles' facility again, takes part in some meetings",
+    "link": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
     "published": "2026-12-10T00:26:05.000Z",
     "image": "",
-    "blurb": "Saints coach Kellen Moore addressed Jalen Kitna's past after he was among 15 players who worked out for the team, saying the former Florida and UAB quarterback \"grew\" from his 2022 arrest.",
+    "blurb": "Jalen Hurts appeared at the Eagles' practice facility Wednesday, sources said, as he continues to recover after an October diagnosis of blood clots in his lungs.",
     "source": "ESPN",
     "league": "NFL"
    },
@@ -176,11 +176,11 @@
     "league": "NFL"
    },
    {
-    "headline": "Falcons place QB Penix on IR; Jones to be Dalton's backup vs. Browns",
-    "link": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
+    "headline": "Saints' Moore backs QB Kitna after workout, cites growth since 2022 arrest",
+    "link": "https://www.espn.com/nfl/story/_/id/50736417/saints-kellen-moore-backs-jalen-kitna-workout-team",
     "published": "2026-12-10T00:26:05.000Z",
     "image": "",
-    "blurb": "Falcons quarterback Michael Penix Jr. was placed on injured reserve Wednesday because of the shoulder injury he suffered in Sunday's loss to the Lions.",
+    "blurb": "Saints coach Kellen Moore addressed Jalen Kitna's past after he was among 15 players who worked out for the team, saying the former Florida and UAB quarterback \"grew\" from his 2022 arrest.",
     "source": "ESPN",
     "league": "NFL"
    }
@@ -1096,6 +1096,15 @@
  },
  "latest": [
   {
+   "headline": "Saints' Kellen Moore backs Jalen Kitna after workout, cites growth since arrest",
+   "link": "https://www.espn.com/nfl/story/_/id/50736417/saints-kellen-moore-backs-jalen-kitna-workout-team",
+   "published": "2026-12-10T00:37:27Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "Saints coach Kellen Moore addressed Jalen Kitna's past after he was among 15 players who worked out for the team, saying the former Florida and UAB quarterback has grown his 2022 arrest.",
+   "league": "NFL"
+  },
+  {
    "headline": "LSU WR Jayce Brown enters transfer portal after one quiet season under Lane Kiffin",
    "link": "https://sports.yahoo.com/college-football/articles/lsu-wr-jayce-brown-enters-003058857.html",
    "published": "2026-12-10T00:30:58.000Z",
@@ -1119,15 +1128,6 @@
    "published": "2026-12-10T00:26:05.000Z",
    "image": "",
    "blurb": "Tyreek Hill is suspended for the remainder of the season, including all regular-season and postseason games, for violating the league's personal conduct policy.",
-   "source": "ESPN",
-   "league": "NFL"
-  },
-  {
-   "headline": "Sources: Hurts visits Eagles' facility again, takes part in some meetings",
-   "link": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
-   "published": "2026-12-10T00:26:05.000Z",
-   "image": "",
-   "blurb": "Jalen Hurts appeared at the Eagles' practice facility Wednesday, sources said, as he continues to recover after an October diagnosis of blood clots in his lungs.",
    "source": "ESPN",
    "league": "NFL"
   },
@@ -1457,8 +1457,8 @@
   }
  ],
  "source_mix": {
-  "YAHOO": 66,
   "ESPN": 53,
+  "YAHOO": 66,
   "CBS": 39
  },
  "degraded_sources": []
