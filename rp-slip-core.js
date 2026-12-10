@@ -169,9 +169,20 @@
       foot += '<span class="rp-total">Total <b>' + esc(t.total) + "</b></span>";
     }
 
-    var preview = '<span class="rp-slip-preview">' + esc(t.title) +
-      (has(t.type) ? ' &middot; ' + esc(t.type) : '') +
-      (has(t.total) ? ' (' + esc(t.total) + ')' : '') + "</span>";
+    /* Closed-card summary line: total odds + countdown to the first leg (open),
+       live clock (live), or total (settled). Title and kicker stay visible above it. */
+    var firstStart = null;
+    [t.startsAt].concat(legs.map(function (l) { return l.startsAt; })).forEach(function (s) {
+      var ms = has(s) ? new Date(s).getTime() : NaN;
+      if (!isNaN(ms) && (firstStart === null || ms < firstStart)) firstStart = ms;
+    });
+    var pv = [];
+    if (has(t.total)) pv.push((t.totalLabel ? esc(t.totalLabel) : "Total") + " <b>" + esc(t.total) + "</b>");
+    if (status === "open" && firstStart !== null) pv.push(countdown(new Date(firstStart).toISOString(), t.sport));
+    else if (status === "live" && t.clock) pv.push(clockTag(t.clock, t.sport) + (has(t.final) ? " <b>" + esc(t.final) + "</b>" : ""));
+    else if (status === "live") pv.push(hits + "/" + counted + " hit" + (togo ? " · " + togo + " to go" : ""));
+    else if (has(t.final)) pv.push("Final <b>" + esc(t.final) + "</b>");
+    var preview = pv.length ? '<span class="rp-slip-preview">' + pv.join(' <span class="rp-dot">&middot;</span> ') + "</span>" : "";
 
     return '<article class="rp-slip rp-slip-closed" data-status="' + esc(status) + '">' +
       '<header class="rp-slip-head">' +
@@ -205,18 +216,14 @@
     "</div></details>";
   }
 
-  /* Collapse behavior (owner 12/10: every card is a dropdown; first card on the page
-     stays open, the rest open via their arrow; closed cards show the preview line).
+  /* Collapse behavior (owner 12/10, updated: every card is a dropdown and starts CLOSED;
+     people open the ones they want; closed cards show title + summary line).
      Open/closed state survives the live-data remounts below. */
   function setOpen(s, open) {
     s.classList.toggle("rp-slip-open", open);
     s.classList.toggle("rp-slip-closed", !open);
     var b = s.querySelector(".rp-slip-toggle");
     if (b) b.setAttribute("aria-expanded", open ? "true" : "false");
-  }
-  function firstInSection(s) {
-    var sec = s.closest(".state") || s.closest("main") || document.body;
-    return sec.querySelector(".rp-slip") === s;
   }
   function mount(el, tickets) {
     if (typeof el === "string") el = document.querySelector(el);
@@ -227,7 +234,7 @@
     var slips = el.querySelectorAll(".rp-slip");
     for (var i = 0; i < slips.length; i++) {
       (function (s, idx) {
-        var open = (wasOpen !== null && slips.length === 1) ? wasOpen : (idx === 0 && firstInSection(s));
+        var open = (wasOpen !== null && slips.length === 1) ? wasOpen : false;
         setOpen(s, open);
         var head = s.querySelector(".rp-slip-head");
         var btn = s.querySelector(".rp-slip-toggle");

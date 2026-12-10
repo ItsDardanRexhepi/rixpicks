@@ -47,7 +47,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 
 /* Unified slip system (supplied verbatim blocks + data adapter); this loader is retained across page builds. */
-(function(){var h=document.head,l=document.createElement("link");l.rel="stylesheet";l.href="rp-slip.css?v=20261210-2";h.appendChild(l);function ld(src,cb){var s=document.createElement("script");s.src=src;s.async=false;if(cb)s.onload=cb;h.appendChild(s);}ld("rp-slip-core.js?v=20261210-2",function(){ld("rp-slip-adapter.js?v=20261210-archive");});})();
+(function(){var h=document.head,l=document.createElement("link");l.rel="stylesheet";l.href="rp-slip.css?v=20261210-3";h.appendChild(l);function ld(src,cb){var s=document.createElement("script");s.src=src;s.async=false;if(cb)s.onload=cb;h.appendChild(s);}ld("rp-slip-core.js?v=20261210-3",function(){ld("rp-slip-adapter.js?v=20261210-archive");});})();
 
 /* Dated league pick module; this loader is retained across page builds. */
 (function(){var s=document.createElement("script");s.src="nba-dec10.js?v=20261210-1";document.head.appendChild(s);})();

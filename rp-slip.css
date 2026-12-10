@@ -190,15 +190,34 @@
     .rp-book { flex: 1 1 140px; justify-content: space-between; }
   }
 
-/* Collapse dropdown (12/10 owner request): first card on the page stays open,
-   the rest open via their arrow; closed cards show a one-line preview. */
+/* Collapse dropdown (12/10 owner request, updated): every card starts closed.
+   Closed cards keep sport/type + title visible, plus one summary line
+   (total odds and countdown / live clock / final). Click anywhere on the head to open. */
 .rp-slip-head { position: relative; cursor: pointer; }
+.rp-slip-head:hover { background: #121819; }
 .rp-slip-toggle { position: absolute; top: 12px; right: 12px; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--rp-border); background: transparent; color: var(--rp-muted); cursor: pointer; padding: 0; }
+.rp-slip-toggle:focus-visible { outline: 2px solid var(--rp-accent); outline-offset: 2px; }
 .rp-slip-arrow { display: inline-block; font-size: 13px; line-height: 1; transition: transform .15s ease; }
 .rp-slip-open .rp-slip-arrow { transform: rotate(180deg); }
-.rp-slip-preview { display: none; grid-column: 1 / 3; font-size: 12.5px; color: var(--rp-muted); margin-top: 2px; }
+.rp-slip-preview {
+  display: none; grid-column: 1 / 3; margin-top: 4px;
+  font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--rp-muted);
+}
+.rp-slip-preview b { color: var(--rp-text); font-weight: 800; letter-spacing: .02em; }
+.rp-slip-preview .rp-dot { margin: 0 4px; }
+.rp-slip-preview .rp-cd { white-space: nowrap; }
 .rp-slip-closed .rp-slip-preview { display: block; }
-.rp-slip-closed .rp-slip-title, .rp-slip-closed .rp-slip-kicker { display: none; }
 .rp-slip-closed .rp-slip-body { display: none; }
 .rp-slip-closed .rp-slip-head { border-bottom-color: transparent; }
 .rp-slip-result { padding-right: 34px; }
+
+/* Home page layout (owner 12/10): pick panels use the full width so cards sit
+   two across instead of one narrow column; the Dingers/Wooder box only shows on
+   Home when it actually holds a ticket; yesterday line + "tap any book" hint removed. */
+body.tab-home #home > .state:not(#st-home) { grid-column: 1 / -1; }
+body.tab-home #st-ding:not(:has(.rp-slip)) { display: none !important; }
+.rphead .home-yes, .rphead .intro { display: none !important; }
+.rphead:not(:has(> :not(.home-yes):not(.intro))) { display: none !important; }
+/* Leg countdowns inside open cards: label on one line, time under it */
+.rp-slip-table .rp-pm .rp-cd { display: inline-block; white-space: nowrap; text-align: right; }
+.rp-slip-table .rp-pm .rp-cd strong { display: block; }
