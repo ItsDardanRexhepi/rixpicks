@@ -3437,15 +3437,42 @@ if _V2:
     # so it always shows - the old synthetic "hide until a dated ideas file" gate is retired.
     _tabs_html=''.join('<a class="tab" data-tab="'+t['key']+'" href="#'+t['key']+'">'+html.escape(t['label'])+'</a>' for t in RP_TABS)
     _home_pick_tabs={_tab_of_lg(p.get('espn_league',''))[0] for p in man['picks']}
+    # Dated league pick modules loaded by active-day.js (e.g. nba-dec10.js): when the module's
+    # date is today (PT) and it carries cards, those ARE today's picks for that league tab.
+    # Home then says "Today's Rix Picks" and shows the same league panel under it
+    # (data-home-league="1"), exactly like official card picks. Missing/stale/empty module =
+    # the honest "Picks Incoming" off-day state below, unchanged.
+    _dated_home=set()
+    try:
+        _adj=open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])),'active-day.js')).read()
+        for _mmod in re.finditer(r'src="([a-z0-9-]+)\.js\?v=',_adj):
+            _mfile=os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])),_mmod.group(1)+'.js')
+            if not os.path.exists(_mfile): continue
+            _msrc=open(_mfile).read(4000)
+            if not re.search(r'"date":\s*"'+re.escape(_pt_today())+r'"',_msrc): continue
+            if not re.search(r'"cards":\s*\[\s*\{',_msrc): continue
+            _msp=re.search(r'"sport":\s*"([^"]+)"',_msrc)
+            _mk=_LG_TOK.get(_msp.group(1).strip().lower()) if _msp else None
+            if not _mk: _mk=_LG_TOK.get(_mmod.group(1).split('-')[0])
+            if _mk: _dated_home.add(_mk)
+    except Exception as _e:
+        _LG_NOTES.append('dated-module scan failed (%s)'%_e)
+    if _dated_home:
+        _home_pick_tabs |= _dated_home
+        _LG_NOTES.append('Home shows dated-module picks for '+', '.join(sorted(_dated_home)))
     for _k in [t['key'] for t in RP_TABS if t['key'] in _home_pick_tabs]:
         _LG_SHARE_HEAD=_LG_SHARE_HEAD.replace('</style>','body.tab-home #st-%s[data-home-league="1"]::before{content:"%s"}</style>'%(_k,_LG_LBL[_k]),1)
     # The builder's zero-card defense stores its honest empty row under 'other'.
     # Render that row (including Yesterday) on Home. Any genuinely league-less picks
     # also live here; no 'Other' navigation or made-up league label is emitted.
     _home_misc=''.join(_panels.get('other') or [])
+    if _dated_home and 'rp-empty' in _home_misc:
+        # the official feed has no cards today; the dated-module cards ARE today's picks, so the
+        # "No picks today" slate would contradict the "Today's Rix Picks" headline above them
+        _home_misc=''
     _navu=(f'<span>Units <b id="rpNavU">{html.escape(man["units_pl"])}</b></span>' if man.get('units_pl') else '')
     _REC_CLUSTER='<button type="button" class="rec" id="rpNavRec" aria-haspopup="true" aria-expanded="false" aria-controls="rpRecPop" aria-label="View overall record"><span>Record <b><span id="rpNavRecW">'+html.escape(str(_rw))+'</span>-<span id="rpNavRecL">'+html.escape(str(_rl))+'</span></b></span>'+_navpct+_navu+'</button>'+_recpop_html
-    _home_headline=('Today&rsquo;s cards &middot; '+str(len(_home_pick_tabs))) if _home_pick_tabs else 'Picks Incoming'
+    _home_headline='Today&rsquo;s Rix Picks' if _home_pick_tabs else 'Picks Incoming'
     _offday=('<div class="rp-offday" id="rpOffDay">'
       '<div class="card rp-off-main"><div><h2>No cards today</h2><p>'+html.escape(str(man.get('status_note') or 'Cards only go up when the games pass our system. When they do, they land here on game day.'))+'</p></div>'
       '<div class="rp-off-facts"><div><span>Yesterday</span><strong>'+html.escape(str((_hy or man.get('yesterday')) or 'No official picks'))+'</strong></div>'
