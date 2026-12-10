@@ -194,8 +194,10 @@ for B in BUILDERS:
     m = re.search(r'window\.RP_TABS=(\[.*?\]);', page)
     tabs = [t['key'] for t in json.loads(m.group(1))] if m else []
     nav = re.findall(r'<a class="tab"[^>]*data-tab="([a-z0-9]+)"', page)
-    want = ['home', 'mlb', 'wnba', 'nfl', 'ncaaf', 'nhl', 'wooder', 'past', 'trinity']
-    check(f'{tag}: tabs = card leagues, then leagues with picks from other sources (config order), Wooder, Past, Trinity', tabs == want, tabs)
+    # The six core sport tabs are always-on (owner 12/10 design rule: a league with no current
+    # picks keeps its tab with an empty state), then source-bound leagues, Wooder, Past, Trinity.
+    want = ['home', 'mlb', 'wnba', 'nfl', 'ncaaf', 'nhl', 'nba', 'ncaab', 'tennis', 'wooder', 'past', 'trinity']
+    check(f'{tag}: tabs = always-on sport tabs + card leagues, then leagues with picks from other sources (config order), Wooder, Past, Trinity', tabs == want, tabs)
     check(f'{tag}: the nav carries the same tabs, each once, Trinity last', nav == tabs and len(set(nav)) == len(nav) and nav[-1:] == ['trinity'], nav)
     hidden_tabs = re.findall(r'<a class="tab"[^>]*style="display:none"[^>]*data-tab="([a-z0-9]+)"', page)
     check(f'{tag}: a league with picks from other sources shows its tab (NFL is not the hidden ideas-only tab)', not hidden_tabs, hidden_tabs)
@@ -311,8 +313,8 @@ for B in BUILDERS:
     rc2, page2, log2 = build(B, bad)
     m2 = re.search(r'window\.RP_TABS=(\[.*?\]);', page2)
     tabs2 = [t['key'] for t in json.loads(m2.group(1))] if m2 else []
-    check(f'{tag}: malformed Wooder Ice feeds still build the card, its tabs and Trinity last',
-          rc2 == 0 and tabs2[:3] == ['home', 'mlb', 'wnba'] and tabs2[-1:] == ['trinity'] and 'nhl' not in tabs2, (rc2, tabs2, log2[-300:]))
+    check(f'{tag}: malformed Wooder Ice feeds still build the card, the always-on sport tabs and Trinity last',
+          rc2 == 0 and tabs2[:3] == ['home', 'mlb', 'wnba'] and tabs2[-1:] == ['trinity'] and all(k in tabs2 for k in ('nfl', 'ncaaf', 'nba', 'nhl', 'ncaab', 'tennis')), (rc2, tabs2, log2[-300:]))
 
 if failures:
     print('\nFAILED %d' % failures); sys.exit(1)
