@@ -17,7 +17,7 @@ for f in past_tickets wooder_tickets wooder_combos wooder_dingers wooder_first_t
 echo a > other.txt
 git add -A && git commit -qm base && git push -q -u origin main
 FAIL=0
-head -c 1000 slates/wooder_tickets.json > slates/wooder_tickets.json.t && mv slates/wooder_tickets.json.t slates/wooder_tickets.json
+n=$(wc -c < slates/wooder_tickets.json); head -c $((n / 2)) slates/wooder_tickets.json > slates/wooder_tickets.json.t && mv slates/wooder_tickets.json.t slates/wooder_tickets.json
 git add -A && git commit -qm 'bad ticket edit'
 BAD=$(git rev-parse HEAD)
 bash scripts/push_with_guard.sh >"$S/out" 2>&1; RC=$?
