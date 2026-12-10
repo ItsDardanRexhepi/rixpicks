@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-10T22:00:56.980000+00:00",
+ "generated_at": "2026-12-10T22:30:54.048999+00:00",
  "leagues": [
   {
    "league": "NBA",
@@ -36,6 +36,22 @@
      "status": "pre",
      "detail": "12/10 - 4:00 PM PT",
      "score": "DET 0 - PHI 0"
+    },
+    {
+     "espn_event_id": "401937110",
+     "matchup": "NO @ BKN",
+     "commence": "2026-12-11T00:30Z",
+     "status": "pre",
+     "detail": "12/10 - 4:30 PM PT",
+     "score": "NO 0 - BKN 0"
+    },
+    {
+     "espn_event_id": "401937111",
+     "matchup": "CLE @ MIA",
+     "commence": "2026-12-11T00:30Z",
+     "status": "pre",
+     "detail": "12/10 - 4:30 PM PT",
+     "score": "CLE 0 - MIA 0"
     }
    ]
   },
@@ -116,8 +132,8 @@
      "matchup": "LAM @ PORT",
      "commence": "2026-12-10T21:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "LAM 38 - PORT 48",
+     "detail": "15:01 - 2nd",
+     "score": "LAM 50 - PORT 57",
      "away_to": null,
      "home_to": null
     },
@@ -192,6 +208,14 @@
      "status": "pre",
      "detail": "12/10 - 4:00 PM PT",
      "score": "ISU 0 - IOWA 0"
+    },
+    {
+     "espn_event_id": "401925034",
+     "matchup": "USM @ MCN",
+     "commence": "2026-12-11T00:30Z",
+     "status": "pre",
+     "detail": "12/10 - 4:30 PM PT",
+     "score": "USM 0 - MCN 0"
     }
    ]
   }
