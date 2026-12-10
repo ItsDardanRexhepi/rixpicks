@@ -1,14 +1,32 @@
 {
- "generated_at": "2026-12-10T20:46:04.091Z",
+ "generated_at": "2026-12-10T20:50:51.388Z",
  "leagues": {
   "baseball/mlb": [
+   {
+    "headline": "Mets sign Griffin Lockwood-Powell to minor league deal",
+    "link": "https://sports.yahoo.com/mlb/articles/mets-sign-griffin-lockwood-powell-204015838.html",
+    "published": "2026-12-10T20:40:15.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/2ca0dc5708048f6e5d24c3c8b28ccd8d47f047930cdc22688b005cb11975ca91/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F20fb18d0471bdb122523a76e6ce69697.jpg",
+    "blurb": "The Mets have added some catching depth.",
+    "source": "YAHOO",
+    "league": "MLB"
+   },
    {
     "headline": "MLB, MLBPA meet for 1st time since lockout, remain far apart on salary cap",
     "link": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
     "published": "2026-12-10T20:23:30.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2022%252F0309%252Fr984171_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "MLB and the MLBPA met Thursday for the first time since the lockout, but there was no movement on the salary cap issue or the reduction of regular-season games.",
     "source": "ESPN",
+    "league": "MLB"
+   },
+   {
+    "headline": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
+    "link": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+    "published": "2026-12-10T18:40:50.000Z",
+    "image": "",
+    "blurb": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
+    "source": "CBS",
     "league": "MLB"
    },
    {
@@ -21,39 +39,30 @@
     "league": "MLB"
    },
    {
-    "headline": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
-    "link": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
-    "published": "2026-12-10T18:40:50.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F06%2F19%2F4465432d-41bf-4ca8-bdde-cfd9724ed55a%2Fmanfred-tatis-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
-    "source": "CBS",
-    "league": "MLB"
-   },
-   {
     "headline": "MLB, MLBPA meet for 1st time since lockout, make no progress on salary cap issue",
     "link": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
     "published": "2026-12-10T19:41:53Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2022%2F0309%2Fr984171_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "MLB and the MLBPA met Thursday for the first time since the lockout, but there was no movement on the salary cap issue or the reduction of regular-season games.",
-    "league": "MLB"
-   },
-   {
-    "headline": "Which unheralded Dodgers pitchers will find time in 2027?",
-    "link": "https://sports.yahoo.com/mlb/articles/unheralded-dodgers-pitchers-time-2027-200700539.html",
-    "published": "2026-12-10T20:07:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/aac19e6eb27987daa328407cb2a64a54fa13aca52ae7e607df434e3d623b4e78/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F46aeabf60f18a37fb70afbca7dbb07b5.jpg",
-    "blurb": "A quick perusal of the Dodgers\u2019 40-man roster shows 23 pitchers at the moment, but since 2021 the team has used 39, 31, 39, 40, 40, and 33 different pitchers over the course of a season. In other words, there will be several Dodgers pitchers in 2027 who aren\u2019t currently rostered.",
-    "source": "YAHOO",
     "league": "MLB"
    },
    {
     "headline": "MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report",
     "link": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/",
     "published": "2026-12-10T18:40:26.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F216dcbd8-c312-41f6-aa74-fd9a6273c62e%2Falds-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "MLB proposed cutting the regular season to 154 games and expanding to a seven-game Division Series",
     "source": "CBS",
+    "league": "MLB"
+   },
+   {
+    "headline": "Which unheralded Dodgers pitchers will find time in 2027?",
+    "link": "https://sports.yahoo.com/mlb/articles/unheralded-dodgers-pitchers-time-2027-200700539.html",
+    "published": "2026-12-10T20:07:00.000Z",
+    "image": "",
+    "blurb": "A quick perusal of the Dodgers\u2019 40-man roster shows 23 pitchers at the moment, but since 2021 the team has used 39, 31, 39, 40, 40, and 33 different pitchers over the course of a season. In other words, there will be several Dodgers pitchers in 2027 who aren\u2019t currently rostered.",
+    "source": "YAHOO",
     "league": "MLB"
    },
    {
@@ -66,6 +75,15 @@
     "league": "MLB"
    },
    {
+    "headline": "Athletics sued after funding for $250 million entrance plaza for new Las Vegas stadium falls through",
+    "link": "https://www.cbssports.com/mlb/news/athletics-las-vegas-stadium-lawsuit-ballys/",
+    "published": "2026-12-10T16:09:41.000Z",
+    "image": "",
+    "blurb": "Bally's Corp. has sued the MLB team after being unable to secure funds for the construction",
+    "source": "CBS",
+    "league": "MLB"
+   },
+   {
     "headline": "Top 50 St. Louis Cardinals of All Time: #48 Paul Goldschmidt",
     "link": "https://sports.yahoo.com/mlb/articles/top-50-st-louis-cardinals-194431098.html",
     "published": "2026-12-10T19:44:31.000Z",
@@ -73,27 +91,45 @@
     "blurb": "You know you\u2019re dealing with a legendary baseball organization when you look at the top 50 players of all time and #48 includes a league MVP. That\u2019s the reality of counting down the greats for the St. Louis Cardinals as Paul Goldschmidt had an impactful 6 seasons with the team. I",
     "source": "YAHOO",
     "league": "MLB"
-   },
-   {
-    "headline": "Athletics sued after funding for $250 million entrance plaza for new Las Vegas stadium falls through",
-    "link": "https://www.cbssports.com/mlb/news/athletics-las-vegas-stadium-lawsuit-ballys/",
-    "published": "2026-12-10T16:09:41.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2Fd9bdb607-8a54-4db1-a1d4-08f7618aa037%2Fas-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Bally's Corp. has sued the MLB team after being unable to secure funds for the construction",
-    "source": "CBS",
-    "league": "MLB"
-   },
-   {
-    "headline": "Guardians' Clase rigged pitches, Ortiz conspired to launder money, jury finds",
-    "link": "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case",
-    "published": "2026-12-10T19:35:44.000Z",
-    "image": "",
-    "blurb": "A jury on Monday found Cleveland Guardians pitcher Emmanuel Clase guilty of conspiring with bettors to rig pitches, some in exchange for kickbacks.",
-    "source": "ESPN",
-    "league": "MLB"
    }
   ],
   "football/nfl": [
+   {
+    "headline": "Lions riding streak they last accomplished in the 1930s as they prepare to face struggling Titans",
+    "link": "http://www.espn.com/nfl/preview?gameId=401873117",
+    "published": "2026-12-10T20:37:33Z",
+    "source": "ESPN",
+    "image": "",
+    "blurb": "\u2014 The Detroit Lions have clinched a winning record for the fifth straight year, a feat the franchise had not accomplished since the Portsmouth Spartans started a nine-year run of success in Ohio...",
+    "league": "NFL"
+   },
+   {
+    "headline": "Devin Lloyd added to Panthers injury report as a limited practice participant",
+    "link": "https://sports.yahoo.com/nfl/articles/devin-lloyd-added-panthers-injury-203453601.html",
+    "published": "2026-12-10T20:34:53.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/c81f2786ecfb9e747d830cb766f3e6d2724f5faa5209bfd99584915ca98dcb9b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F47e2f955737e0dbe4ebb7887e601c645.jpg",
+    "blurb": "Linebacker Devin Lloyd popped up on the Panthers' injury report on Thursday.",
+    "source": "YAHOO",
+    "league": "NFL"
+   },
+   {
+    "headline": "Today's top games to watch, best bets, odds: Patriots vs. Vikings NFL Week 14 TNF, Pistons at 76ers and more",
+    "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-vikings-nfl-week-14-tnf-pistons-at-76ers-and-more/",
+    "published": "2026-12-10T20:30:48.000Z",
+    "image": "",
+    "blurb": "Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts",
+    "source": "CBS",
+    "league": "NFL"
+   },
+   {
+    "headline": "Panthers look to get back to run game success in NFC South rematch against Saints",
+    "link": "http://www.espn.com/nfl/preview?gameId=401873115",
+    "published": "2026-12-10T20:36:33Z",
+    "source": "ESPN",
+    "image": "",
+    "blurb": "\u2014 The Carolina Panthers know the formula to winning the NFC South and it's pretty simple: establish the run game.",
+    "league": "NFL"
+   },
    {
     "headline": "Week 14 Fantasy Football Toolkit: Start/sit advice, rankings, sleepers, more",
     "link": "https://sports.yahoo.com/fantasy/article/week-14-fantasy-football-toolkit-startsit-advice-rankings-sleepers-more-203317189.html",
@@ -104,56 +140,29 @@
     "league": "NFL"
    },
    {
-    "headline": "Today's top games to watch, best bets, odds: Patriots vs. Vikings NFL Week 14 TNF, Pistons at 76ers and more",
-    "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-vikings-nfl-week-14-tnf-pistons-at-76ers-and-more/",
-    "published": "2026-12-10T20:30:48.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F08%2Fbd84beaa-41b0-4962-954d-dc1dd7fa109e%2Ftommy-devito-new-england-patriots-imagn-images.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts",
+    "headline": "Patriots vs. Vikings odds, picks, prediction: NFL Week 14 best bets, player props for Thursday Night Football",
+    "link": "https://www.cbssports.com/betting/news/patriots-vs-vikings-odds-picks-prediction-nfl-week-14-best-bets-player-props-for-thursday-night-football/",
+    "published": "2026-12-10T20:23:41.000Z",
+    "image": "",
+    "blurb": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 14",
     "source": "CBS",
     "league": "NFL"
    },
    {
-    "headline": "Packers' 1923 throwbacks, 49ers' 'Rivalries' look headline NFL Week 14 uniforms",
-    "link": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-    "published": "2026-12-10T20:30:08.000Z",
-    "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1208%252Fwk14%252Duniforms%252D16x9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+    "headline": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack",
+    "link": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
+    "published": "2026-12-10T20:34:51Z",
     "source": "ESPN",
+    "image": "",
+    "blurb": "Mahomes has been pressured on 35% of his dropbacks this season, yet has been sacked a league-low 14 times.",
     "league": "NFL"
    },
    {
     "headline": "Rams\u2019 Davante Adams is disappointed in this record he holds",
     "link": "https://sports.yahoo.com/nfl/articles/rams-davante-adams-disappointed-record-203125061.html",
     "published": "2026-12-10T20:31:25.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/c7d9a9928b8dc527a2d7df5f4dd2bcb04a12a2740fb37c9b3976533d68a71fff/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fbf2284f9169f6d99acb257f370564cf0.jpg",
-    "blurb": "Does Davante Adams have a Taco Bell in his house?",
-    "source": "YAHOO",
-    "league": "NFL"
-   },
-   {
-    "headline": "Patriots vs. Vikings odds, picks, prediction: NFL Week 14 best bets, player props for Thursday Night Football",
-    "link": "https://www.cbssports.com/betting/news/patriots-vs-vikings-odds-picks-prediction-nfl-week-14-best-bets-player-props-for-thursday-night-football/",
-    "published": "2026-12-10T20:23:41.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F20%2Faa9844a0-5f2c-4706-ad2d-4ac32eab1045%2Fjustin-jefferson-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 14",
-    "source": "CBS",
-    "league": "NFL"
-   },
-   {
-    "headline": "Russell Wilson, Ciara give tour of their 18,000-square-foot home on 19 acres",
-    "link": "https://www.espn.com/nfl/story/_/id/50743564/russell-wilson-ciara-house-tour",
-    "published": "2026-12-10T20:30:08.000Z",
-    "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1210%252Fr1758280_1296x729_16%252D9.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Wilson and Ciara worked with designer Ryan Saghian, who they met through a mutual acquaintance with singer Kelly Rowland.",
-    "source": "ESPN",
-    "league": "NFL"
-   },
-   {
-    "headline": "Cam Jordan selected as the Saints\u2019 nominee for the Walter Payton Man of the Year",
-    "link": "https://sports.yahoo.com/nfl/articles/cam-jordan-selected-saints-nominee-202500140.html",
-    "published": "2026-12-10T20:25:00.000Z",
     "image": "",
-    "blurb": "Jordan was previously nominated in 2017, 2021, and 2024.",
+    "blurb": "Does Davante Adams have a Taco Bell in his house?",
     "source": "YAHOO",
     "league": "NFL"
    },
@@ -161,36 +170,36 @@
     "headline": "Brian Flores expected to remain in Minnesota as DC: How his lawsuit against NFL works in Vikings' favor",
     "link": "https://www.cbssports.com/nfl/news/brian-flores-remain-minnesota-dc-lawsuit-against-nfl-vikings-competitive-advantage/",
     "published": "2026-12-10T19:05:43.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2Fec6e997a-36af-4eb2-af07-464106ed1ebf%2Fflores.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Minnesota's defensive coordinator has built an elite unit, but NFL owners reportedly remain reluctant to consider him for open head-coaching jobs while his discrimination lawsuit against the league is pending",
     "source": "CBS",
     "league": "NFL"
    },
    {
-    "headline": "Houdini 2.0? How Patrick Mahomes became the NFL's toughest QB to sack in 2026",
-    "link": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
-    "published": "2026-12-10T20:28:55.000Z",
+    "headline": "Packers' 1923 throwbacks, 49ers' 'Rivalries' look headline NFL Week 14 uniforms",
+    "link": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
+    "published": "2026-12-10T20:30:08.000Z",
     "image": "",
-    "blurb": "Mahomes has been pressured on 35% of his dropbacks this season, yet has been sacked a league-low 14 times.",
+    "blurb": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
     "source": "ESPN",
-    "league": "NFL"
-   },
-   {
-    "headline": "Dianna Russini wants Aaron Rodgers to \u2018go away\u2019",
-    "link": "https://sports.yahoo.com/nfl/articles/dianna-russini-wants-aaron-rodgers-202259129.html",
-    "published": "2026-12-10T20:22:59.000Z",
-    "image": "",
-    "blurb": "NFL insider Dianna Russini called for Aaron Rodgers to stay out of the spotlight until his Hall of Fame induction after his release from the Steelers.NFL insider Dianna Russini said...",
-    "source": "YAHOO",
     "league": "NFL"
    }
   ],
   "football/college-football": [
    {
+    "headline": "U.S. House votes against moving forward with Protect College Sports Act",
+    "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
+    "published": "2026-12-10T20:43:40Z",
+    "source": "ESPN",
+    "image": "",
+    "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
+    "league": "CFB"
+   },
+   {
     "headline": "Wake Forest offered Jake Dickert over $10M in attempt to ward off Michigan, per report",
     "link": "https://www.cbssports.com/college-football/news/wake-forest-jake-dickert-10m-michigan/",
     "published": "2026-12-10T20:39:41.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F86aa78ed-21ef-4f2a-82cd-45f6e8cc079f%2Fjake-dickert.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "A proposed deal worth more than $10 million would nearly triple his salary and rank him among the ACC's top-earning coaches alongside Dabo Swinney and Mario Cristobal",
     "source": "CBS",
     "league": "CFB"
@@ -205,19 +214,19 @@
     "league": "CFB"
    },
    {
-    "headline": "Pat McAfee weighs in on Jake Dickert leaving Wake Forest for Michigan",
-    "link": "https://www.espn.com/video/clip/_/id/50744431/pat-mcafee-weighs-jake-dickert-leaving-wake-forest-michigan",
-    "published": "2026-12-10T20:35:33Z",
+    "headline": "Marcus Freeman details Notre Dame's CFP preparations",
+    "link": "https://www.espn.com/video/clip/_/id/50744042/marcus-freeman-details-notre-dame-cfp-preparations",
+    "published": "2026-12-10T20:39:08Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1210%2Fss_20261210_152430789_3784756%2Fss_20261210_152430789_3784756.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Pat McAfee weighs in on Jake Dickert leaving Wake Forest for Michigan",
+    "image": "",
+    "blurb": "Marcus Freeman details Notre Dame's CFP preparations",
     "league": "CFB"
    },
    {
     "headline": "Michigan hires Jake Dickert: Wolverines poach CFP-bound Wake Forest coach to replace Kyle Whittingham",
     "link": "https://www.cbssports.com/college-football/news/michigan-hires-jake-dickert-wolverines-football-coach-wake-forest/",
     "published": "2026-12-10T20:30:01.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F4bd27019-6122-4bbd-a941-f1cfd41ad893%2Fjake-dickert-michigan.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The Wolverines are in line to land the Demon Deacons coach to take over for Kyle Whittingham",
     "source": "CBS",
     "league": "CFB"
@@ -232,29 +241,29 @@
     "league": "CFB"
    },
    {
-    "headline": "U.S. House votes against moving forward with Protect College Sports Act",
-    "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
-    "published": "2026-12-10T20:34:52Z",
+    "headline": "Pat McAfee weighs in on Jake Dickert leaving Wake Forest for Michigan",
+    "link": "https://www.espn.com/video/clip/_/id/50744431/pat-mcafee-weighs-jake-dickert-leaving-wake-forest-michigan",
+    "published": "2026-12-10T20:35:33Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2023%2F0720%2Fr1199860_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
+    "image": "",
+    "blurb": "Pat McAfee weighs in on Jake Dickert leaving Wake Forest for Michigan",
     "league": "CFB"
    },
    {
     "headline": "Dylan Stewart declares for the 2027 NFL Draft: South Carolina EDGE projects as top-10 pick",
     "link": "https://www.cbssports.com/college-football/news/dylan-stewart-2027-nfl-draft-south-carolina-edge-top-10-pick/",
     "published": "2026-12-10T19:27:12.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F7a9ca1a4-bd85-4291-85e2-fba0f60d12a1%2Fgettyimages-2303215826-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Stewart is off to the NFL after an up-and-down career in Columbia",
     "source": "CBS",
     "league": "CFB"
    },
    {
-    "headline": "Tennessee football players have won CFP games, just not with the Vols",
-    "link": "https://sports.yahoo.com/college-football/articles/tennessee-football-players-won-cfp-203224622.html",
-    "published": "2026-12-10T20:32:24.000Z",
+    "headline": "Does BYU\u2019s LaVell Edwards Stadium have a cold weather issue? What to know",
+    "link": "https://sports.yahoo.com/college-football/articles/does-byu-lavell-edwards-stadium-203309278.html",
+    "published": "2026-12-10T20:33:09.000Z",
     "image": "",
-    "blurb": "Tennessee players with the most College Football Playoff experience played in it with other teams. It's a fun fact as the Vols prepare to play Iowa.",
+    "blurb": "Field condition concerns in Provo have been raised ahead of the Hoosiers\u2019 first road matchup on the road.",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -263,28 +272,19 @@
     "link": "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert",
     "published": "2026-12-10T20:29:31Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1206%2Fr1756130_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Michigan is finalizing a deal to hire Wake Forest's Jake Dickert as the school's next head coach, sources told ESPN's Pete Thamel and Adam Schefter.",
-    "league": "CFB"
-   },
-   {
-    "headline": "Miami faces tall task in replacing offensive coordinator with Shannon Dawson leaving for FAU job",
-    "link": "https://www.cbssports.com/college-football/news/miami-offensive-coordinator-shannon-dawson-leaving-fau/",
-    "published": "2026-12-10T18:11:22.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2Fd87c70ba-4eac-4a3b-a07f-d82137830fb6%2Fshannon-dawsom-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Dawson has been a huge reason for Miami's offensive success with three different transfer quarterbacks",
-    "source": "CBS",
     "league": "CFB"
    }
   ],
   "basketball/wnba": [
    {
-    "headline": "Sources: Liberty hiring ex-Sky coach Wade as new head coach",
+    "headline": "Sources: New York Liberty hiring ex-Chicago Sky coach James Wade as head coach",
     "link": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
-    "published": "2026-12-10T20:34:50.000Z",
-    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fi%252Fespn%252Fespn_logos%252Fespn_red.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The New York Liberty are hiring former Chicago Sky coach James Wade to be their next head coach, sources told ESPN on Thursday.",
+    "published": "2026-12-10T20:34:50Z",
     "source": "ESPN",
+    "image": "",
+    "blurb": "The New York Liberty are hiring former Chicago Sky coach James Wade to be their next head coach, sources told ESPN on Thursday.",
     "league": "WNBA"
    },
    {
@@ -300,18 +300,18 @@
     "headline": "Where Fever coach Stephanie White stands with Indiana after new GM hired",
     "link": "https://www.cbssports.com/wnba/news/fever-stephanie-white-becky-bonner/",
     "published": "2026-12-09T21:08:37.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F09%2Fb6fd0078-3cb3-4242-8b37-9357286a466f%2Fwhite-getty-1.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "White was granted permission to interview for the open New York Liberty job and it's unclear if Becky Bonner wants to hire her own coach",
     "source": "CBS",
     "league": "WNBA"
    },
    {
-    "headline": "What are Becky Bonner's priorities as new Indiana Fever GM?",
-    "link": "https://www.espn.com/wnba/story/_/id/50724642/wnba-indiana-fever-gm-becky-bonner",
-    "published": "2026-12-09T02:15:48Z",
+    "headline": "Sources: Liberty hiring ex-Sky coach Wade as new head coach",
+    "link": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
+    "published": "2026-12-10T20:34:50.000Z",
+    "image": "",
+    "blurb": "The New York Liberty are hiring former Chicago Sky coach James Wade to be their next head coach, sources told ESPN on Thursday.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1208%2Fr1757372_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "NBA executive Becky Bonner has been named Fever GM. What are her priorities and what strengths does she bring?",
     "league": "WNBA"
    },
    {
@@ -327,18 +327,18 @@
     "headline": "Fever hire Orlando Magic executive as new GM: Becky Bonner takes over team with huge questions",
     "link": "https://www.cbssports.com/wnba/news/indiana-fever-gm-hire-becky-bonner/",
     "published": "2026-12-08T21:02:26.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F08%2F7cd8af2c-d3a5-4c95-b082-ce4b7528793e%2Fbonner-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Bonner will be immediately tasked with making a decision on coach Stephanie White's future, as well as roster choices, including Caitlin Clark and Kelsey Mitchell",
     "source": "CBS",
     "league": "WNBA"
    },
    {
-    "headline": "What are the first priorities for new Fever GM Becky Bonner?",
+    "headline": "What are Becky Bonner's priorities as new Indiana Fever GM?",
     "link": "https://www.espn.com/wnba/story/_/id/50724642/wnba-indiana-fever-gm-becky-bonner",
-    "published": "2026-12-09T00:23:21.000Z",
+    "published": "2026-12-09T02:15:48Z",
+    "source": "ESPN",
     "image": "",
     "blurb": "NBA executive Becky Bonner has been named Fever GM. What are her priorities and what strengths does she bring?",
-    "source": "ESPN",
     "league": "WNBA"
    },
    {
@@ -354,18 +354,18 @@
     "headline": "'We're dream builders': Inside Upshot's mission to expand opportunities in women's basketball",
     "link": "https://www.cbssports.com/wnba/news/upshot-womens-basketball-league-wnba/",
     "published": "2026-11-30T20:54:09.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F24%2F322609fb-c002-42d1-9e50-4aad400cd1c2%2Fupshot-fans-imagn.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "With six players earning WNBA opportunities in its first season, the upstart league has become a G League-like proving ground for overlooked talent",
     "source": "CBS",
     "league": "WNBA"
    },
    {
-    "headline": "Fever hiring Magic executive Becky Bonner as GM",
-    "link": "https://www.espn.com/wnba/story/_/id/50724174/fever-hiring-magic-executive-becky-bonner-gm-sources-say",
-    "published": "2026-12-09T00:20:20Z",
+    "headline": "What are the first priorities for new Fever GM Becky Bonner?",
+    "link": "https://www.espn.com/wnba/story/_/id/50724642/wnba-indiana-fever-gm-becky-bonner",
+    "published": "2026-12-09T00:23:21.000Z",
+    "image": "",
+    "blurb": "NBA executive Becky Bonner has been named Fever GM. What are her priorities and what strengths does she bring?",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1208%2Fr1757368_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The Fever have hired Magic executive Becky Bonner to be the team's new general manager.",
     "league": "WNBA"
    }
   ],
@@ -383,7 +383,7 @@
     "headline": "Grizzlies' Jerome (hamstring) to be reevaluated in 3 weeks",
     "link": "https://www.espn.com/nba/story/_/id/50744140/grizzlies-ty-jerome-least-3-weeks-hamstring-strain",
     "published": "2026-12-10T20:23:30.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1104%252Fr1741065_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Grizzlies guard Ty Jerome has been diagnosed with a moderate right hamstring strain and will be reevaluated in three weeks, the team announced Thursday.",
     "source": "ESPN",
     "league": "NBA"
@@ -392,7 +392,7 @@
     "headline": "How Stephon Castle's improved 3-point shooting has elevated the Spurs to even greater heights",
     "link": "https://www.cbssports.com/nba/news/stephon-castle-improved-shooting-spurs-victor-wembanyama-celtics-nba-cup/",
     "published": "2026-12-10T18:30:32.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F6db54e68-ff4a-42b2-8ce9-3d5c53276a7b%2Fcastle-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Castle is shooting a career-high 40% from deep entering Friday night's NBA Cup final vs. the Celtics",
     "source": "CBS",
     "league": "NBA"
@@ -411,7 +411,7 @@
     "link": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-final-highlights-updates",
     "published": "2026-12-10T20:22:47Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757597_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the NBA Cup final.",
     "league": "NBA"
    },
@@ -419,7 +419,7 @@
     "headline": "Walmart heiress' $13 billion bid for Las Vegas NBA expansion team recommended for approval, per report",
     "link": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-recommendation/",
     "published": "2026-12-10T17:43:41.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F933335ba-1657-438b-be3d-dde9c531891a%2Fvegas-getty-1.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The NBA expansion committee has reportedly recommended Nancy Walton Laurie's bid to the board of governors",
     "source": "CBS",
     "league": "NBA"
@@ -438,7 +438,7 @@
     "link": "https://www.espn.com/nba/story/_/id/50744140/grizzlies-ty-jerome-least-3-weeks-hamstring-strain",
     "published": "2026-12-10T20:06:43Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1104%2Fr1741065_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Grizzlies guard Ty Jerome has been diagnosed with a moderate right hamstring strain and will be reevaluated in three weeks, the team announced Thursday.",
     "league": "NBA"
    },
@@ -446,7 +446,7 @@
     "headline": "NBA trade rumors: Could Pacers take calls for Pascal Siakam? Plus more Anthony Davis, Domantas Sabonis chatter",
     "link": "https://www.cbssports.com/nba/news/nba-trade-rumors-pacers-pascal-siakam-plus-anthony-davis-domantas-sabonis/",
     "published": "2026-12-10T17:06:49.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F505dd5ed-d389-41e4-a0f1-570b1e8b54e2%2Fsiakam.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "If the Pacers don't turn things around by the deadline, they could shake up the trade market as sellers",
     "source": "CBS",
     "league": "NBA"
@@ -484,7 +484,7 @@
     "headline": "Today's top games to watch, best bets, odds: Utah State vs. BYU, Sharks vs. Kings and more",
     "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-utah-state-vs-byu-sharks-vs-kings-and-more/",
     "published": "2026-12-09T20:30:48.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F24%2F58a6fe2b-f5d1-4c7b-b4b2-5c4578f773fa%2Fbyu.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
     "source": "CBS",
     "league": "NHL"
@@ -503,7 +503,7 @@
     "link": "https://www.espn.com/espn/betting/story/_/id/44686270/2026-nhl-stanley-cup-playoffs-championship-odds",
     "published": "2026-12-10T17:22:44Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1210%2Fr1758201_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The Carolina Hurricanes lead Stanley Cup odds, while the Seattle Kraken are part of a busy Pacific race.",
     "league": "NHL"
    },
@@ -511,7 +511,7 @@
     "headline": "NHL Power Rankings: Slumping Canadiens slide to Stanley Cup Playoff bubble amid scoring woes",
     "link": "https://www.cbssports.com/nhl/news/nhl-power-rankings-canadiens-stanley-cup-playoffs-bubble/",
     "published": "2026-12-09T14:54:12.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F09%2F52a4d001-d8c6-4ec3-af74-53c3b3c9a1cf%2Fjakub-dobes-canadiens-power-rankings.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The Canadiens have been heading south in the Eastern Conference playoff race",
     "source": "CBS",
     "league": "NHL"
@@ -530,7 +530,7 @@
     "link": "https://www.espn.com/nhl/story/_/id/50734273/nhl-2026-27-predictions-picks-playoffs-stats-awards-playoffs-stanley-cup-wysh-list",
     "published": "2026-12-10T15:34:43Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757911_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Some of these are spot on. Others ... not so much. Here's how each is progressing.",
     "league": "NHL"
    },
@@ -538,7 +538,7 @@
     "headline": "Today's top games to watch, best bets, odds: Spurs vs. Grizzlies, Omaha vs. Texas Tech and more",
     "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-spurs-vs-grizzlies-omaha-vs-texas-tech-and-more/",
     "published": "2026-12-08T20:30:45.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F27%2Fca297b74-9680-4d4f-b291-c1a909734ed7%2Fvictor-wembanyama-spurs-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
     "source": "CBS",
     "league": "NHL"
@@ -555,12 +555,12 @@
   ],
   "basketball/mens-college-basketball": [
    {
-    "headline": "U.S. House votes against moving forward with PCSA, likely dooming bill",
+    "headline": "U.S. House votes against moving forward with Protect College Sports Act",
     "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
-    "published": "2026-12-10T20:21:46.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2023%252F0720%252Fr1199860_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
+    "published": "2026-12-10T20:43:40Z",
     "source": "ESPN",
+    "image": "",
+    "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
     "league": "NCAAB"
    },
    {
@@ -576,17 +576,17 @@
     "headline": "Grading every Big Ten team after first month of action: Top takeaways, new studs, early concerns",
     "link": "https://www.cbssports.com/college-basketball/news/big-ten-basketball-grades-first-month-illinois-michigan-state/",
     "published": "2026-12-10T18:41:43.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F09%2F306591c7-d645-4f92-8119-0a21bd903ed7%2Fbigten-4wsplice.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The Big Ten has two of the best teams in the country, but not the quality of depth in the middle of the conference compared to previous seasons",
     "source": "CBS",
     "league": "NCAAB"
    },
    {
-    "headline": "'We grew up tonight': Scheyer lauds Boumtje Boumtje, Blue Devils after win",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50729002/boumtje-boumtje-leads-duke-georgia-jimmy-v-classic",
+    "headline": "U.S. House votes against moving forward with PCSA, likely dooming bill",
+    "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
     "published": "2026-12-10T20:21:46.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1209%252Fr1757599_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Freshman center Joaquim Boumtje Boumtje, 17, set season highs with 21 points and 11 rebounds for his first career double-double as No. 6 Duke defeated Georgia 74-63 Tuesday night at Madison Square Garden in New York, the Blue Devils' fifth win in a row.",
+    "image": "",
+    "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
     "source": "ESPN",
     "league": "NCAAB"
    },
@@ -603,17 +603,17 @@
     "headline": "Grading the best and worst hires from the wild 2024 college basketball coaching carousel",
     "link": "https://www.cbssports.com/college-basketball/news/2024-college-basketball-coaching-carousel-mark-pope-pat-kelsey-dusty-may/",
     "published": "2026-12-10T15:59:21.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F09%2F9fd5aaac-5658-4b56-8ee6-311c9794c061%2Fpope-may-kelsey.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Mark Pope, Pat Kelsey, Dusty May, John Calipari, Mark Byington, Andy Enfield and Eric Musselman all took new jobs during the 2024 coaching carousel",
     "source": "CBS",
     "league": "NCAAB"
    },
    {
-    "headline": "No. 19 BYU loses Chandler for 4-6 weeks after wrist surgery",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery",
+    "headline": "'We grew up tonight': Scheyer lauds Boumtje Boumtje, Blue Devils after win",
+    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50729002/boumtje-boumtje-leads-duke-georgia-jimmy-v-classic",
     "published": "2026-12-10T20:21:46.000Z",
     "image": "",
-    "blurb": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
+    "blurb": "Freshman center Joaquim Boumtje Boumtje, 17, set season highs with 21 points and 11 rebounds for his first career double-double as No. 6 Duke defeated Georgia 74-63 Tuesday night at Madison Square Garden in New York, the Blue Devils' fifth win in a row.",
     "source": "ESPN",
     "league": "NCAAB"
    },
@@ -630,17 +630,17 @@
     "headline": "Arizona joins Duke in signing up for multiyear rights deal with Amazon Prime Video that will pay out millions",
     "link": "https://www.cbssports.com/college-basketball/news/arizona-basketball-amazon-prime-video-multiyear-rights-deal/",
     "published": "2026-12-10T04:37:13.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F09%2F196f48a7-e2be-46d6-a69c-8dbc042e0cc3%2Fzonaflaglogo.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The first of the Wildcats' three nonconference games on the streaming service will start in November 2027. Here's what to know",
     "source": "CBS",
     "league": "NCAAB"
    },
    {
-    "headline": "Protect College Sports Act passes committee, moves to House floor for key votes",
-    "link": "https://www.espn.com/college-sports/story/_/id/50735636/protect-college-sports-act-moves-house-floor-key-votes",
+    "headline": "No. 19 BYU loses Chandler for 4-6 weeks after wrist surgery",
+    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery",
     "published": "2026-12-10T20:21:46.000Z",
     "image": "",
-    "blurb": "The U.S. House of Representatives will vote Thursday on the Protect College Sports Act, a bill that could play a role in reshaping the college sports industry.",
+    "blurb": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
     "source": "ESPN",
     "league": "NCAAB"
    }
@@ -651,7 +651,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50733725/mls-playoff-conference-finals-predictions",
     "published": "2026-12-10T08:17:59Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757817_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "MLS is down to its final four, but which will make it to the final with hopes of winning their first MLS Cup? ESPN's analysts make their predictions.",
     "league": "MLS"
    },
@@ -660,7 +660,7 @@
     "link": "https://www.espn.com/video/clip/_/id/50720956/gomez-picks-vancouver-make-mls-cup-final-st-louis",
     "published": "2026-12-08T09:59:51Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1208%2Fdm_261208_COM_SOC_Analysis_Gomez_picks_Vancouver_to_make_MLS_Cup_final_over_St_Louis__GLOBAL_2026-12-07%2Fdm_261208_COM_SOC_Analysis_Gomez_picks_Vancouver_to_make_MLS_Cup_final_over_St_Louis__GLOBAL_2026-12-07.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Gomez picks Vancouver to make MLS Cup final over St. Louis",
     "league": "MLS"
    }
@@ -671,7 +671,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50744030/atlanta-city-fc-bev-yanez-nwsl-head-coach-racing-louisville",
     "published": "2026-12-10T19:46:01Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1210%2Fr1758302_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Atlanta City FC has hired Bev Yanez as the team's first head coach, multiple sources confirmed to ESPN.",
     "league": "NWSL"
    },
@@ -680,7 +680,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50706232/nwsl-expansion-team-columbus-franchise-name",
     "published": "2026-12-07T13:41:06Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1206%2Fr1756495_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Columbus Flight is the name of the NWSL expansion team that will play in Columbus, Ohio, beginning in 2028.",
     "league": "NWSL"
    },
@@ -689,7 +689,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50685853/current-spirit-gotham-nwsl-club-world-cup-qualifier",
     "published": "2026-12-04T18:42:14Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1120%2Fr1748383_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Concacaf has confirmed that the Kansas City Current, Gotham FC and the Washington Spirit will represent the NWSL in the 2027 Concacaf W Champions Cup.",
     "league": "NWSL"
    }
@@ -708,7 +708,7 @@
     "headline": "LPGA commissioner Craig Kessler expands on mission to grow women's golf and what remains ahead",
     "link": "https://www.cbssports.com/golf/news/lpga-commissioner-craig-kessler-growing-womens-golf/",
     "published": "2026-12-09T18:33:43.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F09%2Ff83d217d-0502-4444-a347-253d82b8c433%2Fcraig-kessler-lpga-miami-g.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Kessler sat down with CBS Sports following his first full season leading the LPGA",
     "source": "CBS",
     "league": "PGA"
@@ -735,7 +735,7 @@
     "headline": "Hero World Challenge PGA golf odds, trends, tee times: Tiger Woods returns, taking big action as longest shot",
     "link": "https://www.cbssports.com/betting/news/hero-world-challenge-pga-golf-odds-trends-tee-times-tiger-woods-returns-taking-big-action-as-longest-shot/",
     "published": "2026-12-02T19:13:30.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F01%2Fd06351ee-6a69-4a3a-9999-6eeea944e099%2Ftiger-woods.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Tiger Woods will tee it up at his Hero World Challenge starting Thursday in the Bahamas",
     "source": "CBS",
     "league": "PGA"
@@ -762,7 +762,7 @@
     "headline": "Tiger Woods 'on a good side' in return to golf, plotting future amid first start since DUI arrest",
     "link": "https://www.cbssports.com/golf/news/tiger-woods-return-golf-hero-world-challenge-2026/",
     "published": "2026-12-01T15:41:15.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F01%2Fdfe899b5-cf25-46dc-a752-01df1f03924a%2Ftiger-woods-shirt-green-g.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Woods is set to make his first competitive start since the 2024 Open this week in The Bahamas",
     "source": "CBS",
     "league": "PGA"
@@ -780,7 +780,7 @@
     "headline": "Golf endures as characters come and go, Tiger Woods returns after long layoff, new handicap standard set",
     "link": "https://www.cbssports.com/golf/news/golf-characters-tiger-woods-handicap-standard/",
     "published": "2026-11-30T17:19:49.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F30%2F9d89b350-6970-485d-912a-d3c6ef6c0441%2Ftiger-woods-camo-tgl-g.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "A busy Thanksgiving weekend without much golf got the Monday Tee Sheet thinking about the game",
     "source": "CBS",
     "league": "PGA"
@@ -792,7 +792,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50734863/atp-tour-cuts-doubles-prize-money-reduces-field-sizes-masters-1000-events",
     "published": "2026-12-09T21:38:25Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757873_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Long-feared cuts in prize money and tournament sizes for doubles players were made official by the men's tennis tour on Wednesday.",
     "league": "ATP"
    },
@@ -801,7 +801,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles",
     "published": "2026-12-09T01:41:10Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757531_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Tennis Australia said Wednesday that 99 of the world's top 100 men and 97 of the top 100 women are set to compete at the Australian Open at Melbourne Park in January.",
     "league": "ATP"
    },
@@ -810,7 +810,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50574609/zverev-rybakina-alcaraz-andreeva-top-tennis-players-2026",
     "published": "2026-11-23T22:53:18Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1123%2Fr1750268_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "As the 2026 tennis season comes to a close, we name the top players and moments of the year.",
     "league": "ATP"
    }
@@ -821,7 +821,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles",
     "published": "2026-12-09T01:41:10Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757531_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Tennis Australia said Wednesday that 99 of the world's top 100 men and 97 of the top 100 women are set to compete at the Australian Open at Melbourne Park in January.",
     "league": "WTA"
    },
@@ -830,7 +830,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50574609/zverev-rybakina-alcaraz-andreeva-top-tennis-players-2026",
     "published": "2026-11-23T22:53:18Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1123%2Fr1750268_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "As the 2026 tennis season comes to a close, we name the top players and moments of the year.",
     "league": "WTA"
    }
@@ -855,10 +855,19 @@
     "league": "NASCAR"
    },
    {
+    "headline": "Richard Childress Racing is making changes for the 2027 NASCAR season",
+    "link": "https://sports.yahoo.com/nascar/articles/richard-childress-racing-making-changes-200527111.html",
+    "published": "2026-12-10T20:05:27.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/6f3d812678b5b4cb68c0637dfabba4769494ee002f058a684ac2b3530ca4c576/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwdaf_articles_412%2F30d82d85cd340fb068acce5785558714.jpg_up.jpg",
+    "blurb": "Richard Childress Racing begins preparations for the 2027 season by announcing the crew chief line up for all levels of the NASCAR Racing.",
+    "source": "YAHOO",
+    "league": "NASCAR"
+   },
+   {
     "headline": "Is Ram-Dodge Just the Start? NASCAR CEO Hints at Another Manufacturer Joining the Grid",
     "link": "https://sports.yahoo.com/nascar/articles/ram-dodge-just-start-nascar-183311746.html",
     "published": "2026-12-10T18:33:11.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/cc63d86b98e2ecb72c70176364e06f4e3c2eb5405917fcbc4b797ac923316458/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2F5f4f7bb849e4bb9830401c05c5caa6ee.jpg",
+    "image": "",
     "blurb": "Ram\u2019s 2026 return to NASCAR in the Truck Series and Dodge\u2019s upcoming Cup Series comeback have already given the sport a much-needed manufacturer boost. But NASCAR CEO Steve O\u2019Donnell believes the two announcements could be just the beginning of a bigger shift.",
     "source": "YAHOO",
     "league": "NASCAR"
@@ -916,15 +925,6 @@
     "blurb": "Richard Childress Racing announces its 2027 crew chief lineup, including a new leader for Austin Dillon and changes across its other programs.",
     "source": "YAHOO",
     "league": "NASCAR"
-   },
-   {
-    "headline": "Haas Factory Team Sues Defunct NASCAR Team AM Racing Over Unpaid $32,720 Balance",
-    "link": "https://sports.yahoo.com/nascar/articles/haas-factory-team-sues-defunct-132736399.html",
-    "published": "2026-12-10T13:27:36.000Z",
-    "image": "",
-    "blurb": "Haas Factory Team has sued former NASCAR organization AM Racing and owner Tim Self.",
-    "source": "YAHOO",
-    "league": "NASCAR"
    }
   ],
   "mma/ufc": [
@@ -933,7 +933,7 @@
     "link": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
     "published": "2026-12-10T20:11:00Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1210%2Fr1758163_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Multiple former UFC fighters, a trainer, a bookmaker and a professional bettor have been accused of conspiring in a gambling scheme that included rigged fights and attempts to bribe UFC judges, according to an indictment unsealed Thursday.",
     "league": "UFC"
    },
@@ -950,7 +950,7 @@
     "headline": "UFC Fight Night odds, lines, predictions, time: Song Yadong vs. Deiveson Figueiredo picks by elite MMA expert",
     "link": "https://www.cbssports.com/mma/news/ufc-fight-night-odds-lines-predictions-time-song-yadong-deiveson-figueiredo-picks-saturday/",
     "published": "2026-08-12T12:47:25.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F05%2F30%2F85388ae7-f394-487d-9f18-a80b375ccbe6%2Fsong-yadong.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "SportsLine's Kyle Marley reveals his picks for the UFC Fight Night: Song vs. Figueiredo card on Saturday on Paramount+",
     "source": "CBS",
     "league": "UFC"
@@ -959,7 +959,7 @@
     "headline": "Ex-UFC fighters, trainer indicted; allegedly rigged bouts, tried to bribe judges",
     "link": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
     "published": "2026-12-10T20:11:00.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1210%252Fr1758163_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Multiple former UFC fighters, a trainer, a bookmaker and a professional bettor have been accused of conspiring in a gambling scheme that included rigged fights and attempts to bribe UFC judges, according to an indictment unsealed Thursday.",
     "source": "ESPN",
     "league": "UFC"
@@ -977,7 +977,7 @@
     "headline": "UFC Fight Night odds, lines, predictions, time: Belal Muhammad vs. Gabriel Bonfim picks by elite MMA expert",
     "link": "https://www.cbssports.com/mma/news/ufc-fight-night-odds-lines-predictions-time-belal-muhammad-gabriel-bonfim-picks-best-bets/",
     "published": "2026-08-12T12:45:39.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F06%2F05%2F35e7c191-acf1-48b9-98a9-d9609fdcb272%2Fgabriel-bonfim-ufc-mma-imagn-images.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "SportsLine's Kyle Marley reveals his picks for the UFC Fight Night: Muhammad vs. Bonfim card on Saturday on Paramount+",
     "source": "CBS",
     "league": "UFC"
@@ -987,7 +987,7 @@
     "link": "https://www.espn.com/mma/story/_/id/50723778/ufc-white-says-apologized-obamas-hokit-insult",
     "published": "2026-12-09T11:12:18Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1208%2Fr1757345_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Dana White says he called former President Barack Obama to apologize after UFC fighter Josh Hokit insulted former first lady Michelle Obama.",
     "league": "UFC"
    },
@@ -1004,7 +1004,7 @@
     "headline": "UFC Freedom 250 odds, predictions, time: Ilia Topuria vs. Justin Gaethje White House picks from top MMA expert",
     "link": "https://www.cbssports.com/mma/news/ufc-freedom-250-odds-predictions-lines-time-ilia-topuria-justin-gaethje-bets-white-house-card-picks/",
     "published": "2026-08-12T12:43:40.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F06%2F14%2F6d29aedf-2e0d-43ee-b9cd-4b6875f35af9%2F2024-02-18t064835z-1039844987-mt1usatoday22553723-rtrmadp-3-mma-ufc-298-volkanovski-vs-topuria1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "SportsLine's Kyle Marley reveals his picks for the UFC Freedom 250: Topuria vs. Gaethje card on Sunday at the White House on Paramount+",
     "source": "CBS",
     "league": "UFC"
@@ -1042,7 +1042,7 @@
     "headline": "Zuffa Boxing 14 results: Aaron McKenna dominates Jevgenijs Aleksejevs to retain the IBF middleweight title",
     "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-14-results-highlights-aaron-mckenna-winner/",
     "published": "2026-12-04T20:52:57.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F04%2F74eaa164-9bcf-41a2-97dc-a85b7d9b7949%2Faaron-mckenna-winner-zuffa-13.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The Irishman handled business on Friday to close out a successful year under the Zuffa Boxing banner",
     "source": "CBS",
     "league": "Boxing"
@@ -1069,7 +1069,7 @@
     "headline": "Zuffa Boxing 14 start time, fight card, predictions and where to watch Aaron McKenna vs. Jevgenijs Aleksejevs",
     "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-14-start-time-fight-card-date-predictions/",
     "published": "2026-12-04T15:58:49.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F04%2F2651c1e8-b423-4e88-b47b-6a85157ebe2c%2Faaron-mckenna-jevgenijs-aleksejevs.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The IBF middleweight title is on the line on Friday in Saudi Arabia",
     "source": "CBS",
     "league": "Boxing"
@@ -1096,7 +1096,7 @@
     "headline": "Zuffa Boxing 13 results, highlights: Carlos Adames picks up win over Gerome Warburton in promotional debut",
     "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-13-results-highlights-carlos-adames-winner/",
     "published": "2026-11-14T22:37:29.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F14%2F959cbbb8-f27a-4639-ae78-7f121d62fbc2%2Fcarlos-adames-winner.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Adames took the decision in his first super middleweight fight under the Zuffa Boxing banner",
     "source": "CBS",
     "league": "Boxing"
@@ -1114,13 +1114,58 @@
  },
  "latest": [
   {
+   "headline": "U.S. House votes against moving forward with Protect College Sports Act",
+   "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
+   "published": "2026-12-10T20:43:40Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
+   "league": "CFB"
+  },
+  {
+   "headline": "U.S. House votes against moving forward with Protect College Sports Act",
+   "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
+   "published": "2026-12-10T20:43:40Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "Mets sign Griffin Lockwood-Powell to minor league deal",
+   "link": "https://sports.yahoo.com/mlb/articles/mets-sign-griffin-lockwood-powell-204015838.html",
+   "published": "2026-12-10T20:40:15.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/2ca0dc5708048f6e5d24c3c8b28ccd8d47f047930cdc22688b005cb11975ca91/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F20fb18d0471bdb122523a76e6ce69697.jpg",
+   "blurb": "The Mets have added some catching depth.",
+   "source": "YAHOO",
+   "league": "MLB"
+  },
+  {
    "headline": "Wake Forest offered Jake Dickert over $10M in attempt to ward off Michigan, per report",
    "link": "https://www.cbssports.com/college-football/news/wake-forest-jake-dickert-10m-michigan/",
    "published": "2026-12-10T20:39:41.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F86aa78ed-21ef-4f2a-82cd-45f6e8cc079f%2Fjake-dickert.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "A proposed deal worth more than $10 million would nearly triple his salary and rank him among the ACC's top-earning coaches alongside Dabo Swinney and Mario Cristobal",
    "source": "CBS",
    "league": "CFB"
+  },
+  {
+   "headline": "Marcus Freeman details Notre Dame's CFP preparations",
+   "link": "https://www.espn.com/video/clip/_/id/50744042/marcus-freeman-details-notre-dame-cfp-preparations",
+   "published": "2026-12-10T20:39:08Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "Marcus Freeman details Notre Dame's CFP preparations",
+   "league": "CFB"
+  },
+  {
+   "headline": "Lions riding streak they last accomplished in the 1930s as they prepare to face struggling Titans",
+   "link": "http://www.espn.com/nfl/preview?gameId=401873117",
+   "published": "2026-12-10T20:37:33Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "\u2014 The Detroit Lions have clinched a winning record for the fifth straight year, a feat the franchise had not accomplished since the Portsmouth Spartans started a nine-year run of success in Ohio...",
+   "league": "NFL"
   },
   {
    "headline": "Georgia Bulldogs Hold Top AP Rank After SEC Title Win",
@@ -1132,13 +1177,13 @@
    "league": "CFB"
   },
   {
-   "headline": "Pat McAfee weighs in on Jake Dickert leaving Wake Forest for Michigan",
-   "link": "https://www.espn.com/video/clip/_/id/50744431/pat-mcafee-weighs-jake-dickert-leaving-wake-forest-michigan",
-   "published": "2026-12-10T20:35:33Z",
+   "headline": "Panthers look to get back to run game success in NFC South rematch against Saints",
+   "link": "http://www.espn.com/nfl/preview?gameId=401873115",
+   "published": "2026-12-10T20:36:33Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1210%2Fss_20261210_152430789_3784756%2Fss_20261210_152430789_3784756.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Pat McAfee weighs in on Jake Dickert leaving Wake Forest for Michigan",
-   "league": "CFB"
+   "image": "",
+   "blurb": "\u2014 The Carolina Panthers know the formula to winning the NFC South and it's pretty simple: establish the run game.",
+   "league": "NFL"
   },
   {
    "headline": "From Division III to The Big House: The Jake Dickert Story",
@@ -1150,19 +1195,28 @@
    "league": "CFB"
   },
   {
-   "headline": "U.S. House votes against moving forward with Protect College Sports Act",
-   "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
-   "published": "2026-12-10T20:34:52Z",
+   "headline": "Devin Lloyd added to Panthers injury report as a limited practice participant",
+   "link": "https://sports.yahoo.com/nfl/articles/devin-lloyd-added-panthers-injury-203453601.html",
+   "published": "2026-12-10T20:34:53.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/c81f2786ecfb9e747d830cb766f3e6d2724f5faa5209bfd99584915ca98dcb9b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F47e2f955737e0dbe4ebb7887e601c645.jpg",
+   "blurb": "Linebacker Devin Lloyd popped up on the Panthers' injury report on Thursday.",
+   "source": "YAHOO",
+   "league": "NFL"
+  },
+  {
+   "headline": "Sources: New York Liberty hiring ex-Chicago Sky coach James Wade as head coach",
+   "link": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
+   "published": "2026-12-10T20:34:50Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2023%2F0720%2Fr1199860_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
-   "league": "CFB"
+   "image": "",
+   "blurb": "The New York Liberty are hiring former Chicago Sky coach James Wade to be their next head coach, sources told ESPN on Thursday.",
+   "league": "WNBA"
   },
   {
    "headline": "Sources: Liberty hiring ex-Sky coach Wade as new head coach",
    "link": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
    "published": "2026-12-10T20:34:50.000Z",
-   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fi%252Fespn%252Fespn_logos%252Fespn_red.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "The New York Liberty are hiring former Chicago Sky coach James Wade to be their next head coach, sources told ESPN on Thursday.",
    "source": "ESPN",
    "league": "WNBA"
@@ -1177,46 +1231,19 @@
    "league": "NFL"
   },
   {
-   "headline": "Rams\u2019 Davante Adams is disappointed in this record he holds",
-   "link": "https://sports.yahoo.com/nfl/articles/rams-davante-adams-disappointed-record-203125061.html",
-   "published": "2026-12-10T20:31:25.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/c7d9a9928b8dc527a2d7df5f4dd2bcb04a12a2740fb37c9b3976533d68a71fff/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fbf2284f9169f6d99acb257f370564cf0.jpg",
-   "blurb": "Does Davante Adams have a Taco Bell in his house?",
-   "source": "YAHOO",
-   "league": "NFL"
-  },
-  {
    "headline": "Today's top games to watch, best bets, odds: Patriots vs. Vikings NFL Week 14 TNF, Pistons at 76ers and more",
    "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-vikings-nfl-week-14-tnf-pistons-at-76ers-and-more/",
    "published": "2026-12-10T20:30:48.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F08%2Fbd84beaa-41b0-4962-954d-dc1dd7fa109e%2Ftommy-devito-new-england-patriots-imagn-images.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts",
    "source": "CBS",
-   "league": "NFL"
-  },
-  {
-   "headline": "Packers' 1923 throwbacks, 49ers' 'Rivalries' look headline NFL Week 14 uniforms",
-   "link": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-   "published": "2026-12-10T20:30:08.000Z",
-   "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1208%252Fwk14%252Duniforms%252D16x9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-   "source": "ESPN",
-   "league": "NFL"
-  },
-  {
-   "headline": "Russell Wilson, Ciara give tour of their 18,000-square-foot home on 19 acres",
-   "link": "https://www.espn.com/nfl/story/_/id/50743564/russell-wilson-ciara-house-tour",
-   "published": "2026-12-10T20:30:08.000Z",
-   "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1210%252Fr1758280_1296x729_16%252D9.png&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Wilson and Ciara worked with designer Ryan Saghian, who they met through a mutual acquaintance with singer Kelly Rowland.",
-   "source": "ESPN",
    "league": "NFL"
   },
   {
    "headline": "Michigan hires Jake Dickert: Wolverines poach CFP-bound Wake Forest coach to replace Kyle Whittingham",
    "link": "https://www.cbssports.com/college-football/news/michigan-hires-jake-dickert-wolverines-football-coach-wake-forest/",
    "published": "2026-12-10T20:30:01.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F4bd27019-6122-4bbd-a941-f1cfd41ad893%2Fjake-dickert-michigan.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "The Wolverines are in line to land the Demon Deacons coach to take over for Kyle Whittingham",
    "source": "CBS",
    "league": "CFB"
@@ -1252,7 +1279,7 @@
    "headline": "Patriots vs. Vikings odds, picks, prediction: NFL Week 14 best bets, player props for Thursday Night Football",
    "link": "https://www.cbssports.com/betting/news/patriots-vs-vikings-odds-picks-prediction-nfl-week-14-best-bets-player-props-for-thursday-night-football/",
    "published": "2026-12-10T20:23:41.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F20%2Faa9844a0-5f2c-4706-ad2d-4ac32eab1045%2Fjustin-jefferson-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 14",
    "source": "CBS",
    "league": "NFL"
@@ -1261,7 +1288,7 @@
    "headline": "MLB, MLBPA meet for 1st time since lockout, remain far apart on salary cap",
    "link": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
    "published": "2026-12-10T20:23:30.000Z",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2022%252F0309%252Fr984171_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "MLB and the MLBPA met Thursday for the first time since the lockout, but there was no movement on the salary cap issue or the reduction of regular-season games.",
    "source": "ESPN",
    "league": "MLB"
@@ -1270,7 +1297,7 @@
    "headline": "Grizzlies' Jerome (hamstring) to be reevaluated in 3 weeks",
    "link": "https://www.espn.com/nba/story/_/id/50744140/grizzlies-ty-jerome-least-3-weeks-hamstring-strain",
    "published": "2026-12-10T20:23:30.000Z",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1104%252Fr1741065_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Grizzlies guard Ty Jerome has been diagnosed with a moderate right hamstring strain and will be reevaluated in three weeks, the team announced Thursday.",
    "source": "ESPN",
    "league": "NBA"
@@ -1280,7 +1307,7 @@
    "link": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-final-highlights-updates",
    "published": "2026-12-10T20:22:47Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757597_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the NBA Cup final.",
    "league": "NBA"
   },
@@ -1288,17 +1315,8 @@
    "headline": "U.S. House votes against moving forward with PCSA, likely dooming bill",
    "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
    "published": "2026-12-10T20:21:46.000Z",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2023%252F0720%252Fr1199860_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
-   "source": "ESPN",
-   "league": "NCAAB"
-  },
-  {
-   "headline": "'We grew up tonight': Scheyer lauds Boumtje Boumtje, Blue Devils after win",
-   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50729002/boumtje-boumtje-leads-duke-georgia-jimmy-v-classic",
-   "published": "2026-12-10T20:21:46.000Z",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1209%252Fr1757599_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Freshman center Joaquim Boumtje Boumtje, 17, set season highs with 21 points and 11 rebounds for his first career double-double as No. 6 Duke defeated Georgia 74-63 Tuesday night at Madison Square Garden in New York, the Blue Devils' fifth win in a row.",
    "source": "ESPN",
    "league": "NCAAB"
   },
@@ -1316,7 +1334,7 @@
    "link": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
    "published": "2026-12-10T20:11:00Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1210%2Fr1758163_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Multiple former UFC fighters, a trainer, a bookmaker and a professional bettor have been accused of conspiring in a gambling scheme that included rigged fights and attempts to bribe UFC judges, according to an indictment unsealed Thursday.",
    "league": "UFC"
   },
@@ -1324,7 +1342,7 @@
    "headline": "Ex-UFC fighters, trainer indicted; allegedly rigged bouts, tried to bribe judges",
    "link": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
    "published": "2026-12-10T20:11:00.000Z",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1210%252Fr1758163_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Multiple former UFC fighters, a trainer, a bookmaker and a professional bettor have been accused of conspiring in a gambling scheme that included rigged fights and attempts to bribe UFC judges, according to an indictment unsealed Thursday.",
    "source": "ESPN",
    "league": "UFC"
@@ -1339,13 +1357,13 @@
    "league": "PGA"
   },
   {
-   "headline": "Which unheralded Dodgers pitchers will find time in 2027?",
-   "link": "https://sports.yahoo.com/mlb/articles/unheralded-dodgers-pitchers-time-2027-200700539.html",
-   "published": "2026-12-10T20:07:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/aac19e6eb27987daa328407cb2a64a54fa13aca52ae7e607df434e3d623b4e78/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F46aeabf60f18a37fb70afbca7dbb07b5.jpg",
-   "blurb": "A quick perusal of the Dodgers\u2019 40-man roster shows 23 pitchers at the moment, but since 2021 the team has used 39, 31, 39, 40, 40, and 33 different pitchers over the course of a season. In other words, there will be several Dodgers pitchers in 2027 who aren\u2019t currently rostered.",
+   "headline": "Richard Childress Racing is making changes for the 2027 NASCAR season",
+   "link": "https://sports.yahoo.com/nascar/articles/richard-childress-racing-making-changes-200527111.html",
+   "published": "2026-12-10T20:05:27.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6f3d812678b5b4cb68c0637dfabba4769494ee002f058a684ac2b3530ca4c576/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwdaf_articles_412%2F30d82d85cd340fb068acce5785558714.jpg_up.jpg",
+   "blurb": "Richard Childress Racing begins preparations for the 2027 season by announcing the crew chief line up for all levels of the NASCAR Racing.",
    "source": "YAHOO",
-   "league": "MLB"
+   "league": "NASCAR"
   },
   {
    "headline": "Eeli Tolvanen out up to 4 months in yet another Rangers injury crusher",
@@ -1397,7 +1415,7 @@
    "link": "https://www.espn.com/soccer/story/_/id/50744030/atlanta-city-fc-bev-yanez-nwsl-head-coach-racing-louisville",
    "published": "2026-12-10T19:46:01Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1210%2Fr1758302_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Atlanta City FC has hired Bev Yanez as the team's first head coach, multiple sources confirmed to ESPN.",
    "league": "NWSL"
   },
@@ -1415,7 +1433,7 @@
    "link": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
    "published": "2026-12-10T19:41:53Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2022%2F0309%2Fr984171_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "MLB and the MLBPA met Thursday for the first time since the lockout, but there was no movement on the salary cap issue or the reduction of regular-season games.",
    "league": "MLB"
   },
@@ -1432,7 +1450,7 @@
    "headline": "Grading every Big Ten team after first month of action: Top takeaways, new studs, early concerns",
    "link": "https://www.cbssports.com/college-basketball/news/big-ten-basketball-grades-first-month-illinois-michigan-state/",
    "published": "2026-12-10T18:41:43.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F09%2F306591c7-d645-4f92-8119-0a21bd903ed7%2Fbigten-4wsplice.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "The Big Ten has two of the best teams in the country, but not the quality of depth in the middle of the conference compared to previous seasons",
    "source": "CBS",
    "league": "NCAAB"
@@ -1441,7 +1459,7 @@
    "headline": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
    "link": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
    "published": "2026-12-10T18:40:50.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F06%2F19%2F4465432d-41bf-4ca8-bdde-cfd9724ed55a%2Fmanfred-tatis-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
    "source": "CBS",
    "league": "MLB"
@@ -1450,34 +1468,16 @@
    "headline": "MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report",
    "link": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/",
    "published": "2026-12-10T18:40:26.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F216dcbd8-c312-41f6-aa74-fd9a6273c62e%2Falds-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "MLB proposed cutting the regular season to 154 games and expanding to a seven-game Division Series",
    "source": "CBS",
    "league": "MLB"
-  },
-  {
-   "headline": "Is Ram-Dodge Just the Start? NASCAR CEO Hints at Another Manufacturer Joining the Grid",
-   "link": "https://sports.yahoo.com/nascar/articles/ram-dodge-just-start-nascar-183311746.html",
-   "published": "2026-12-10T18:33:11.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/cc63d86b98e2ecb72c70176364e06f4e3c2eb5405917fcbc4b797ac923316458/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2F5f4f7bb849e4bb9830401c05c5caa6ee.jpg",
-   "blurb": "Ram\u2019s 2026 return to NASCAR in the Truck Series and Dodge\u2019s upcoming Cup Series comeback have already given the sport a much-needed manufacturer boost. But NASCAR CEO Steve O\u2019Donnell believes the two announcements could be just the beginning of a bigger shift.",
-   "source": "YAHOO",
-   "league": "NASCAR"
-  },
-  {
-   "headline": "How Stephon Castle's improved 3-point shooting has elevated the Spurs to even greater heights",
-   "link": "https://www.cbssports.com/nba/news/stephon-castle-improved-shooting-spurs-victor-wembanyama-celtics-nba-cup/",
-   "published": "2026-12-10T18:30:32.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F6db54e68-ff4a-42b2-8ce9-3d5c53276a7b%2Fcastle-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Castle is shooting a career-high 40% from deep entering Friday night's NBA Cup final vs. the Celtics",
-   "source": "CBS",
-   "league": "NBA"
   }
  ],
  "source_mix": {
-  "CBS": 40,
+  "ESPN": 61,
   "YAHOO": 61,
-  "ESPN": 59
+  "CBS": 38
  },
  "degraded_sources": []
 }
