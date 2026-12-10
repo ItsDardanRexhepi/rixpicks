@@ -301,6 +301,8 @@ var grid=document.createElement('div');grid.className='rp-slip-grid';box.appendC
 panel.prepend(box);
 var empty=panel.querySelector('.rp-empty');if(empty)empty.style.display='none';
 window.RPApp.register(grid,DATA.cards);
+/* Home board (home-board.js): this sport's cards go on the shared Home board */
+(window.RPHomeCards=window.RPHomeCards||[]).push({key:'nhl',label:'NHL',panel:'st-nhl',cards:DATA.cards});window.dispatchEvent(new Event('rp-home-cards'));
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();

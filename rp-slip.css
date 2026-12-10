@@ -226,3 +226,30 @@ body.tab-home #st-ding:not(:has(.rp-slip)) { display: none !important; }
    whole row so its leg table has room. Dense flow lets closed cards backfill. */
 .rp-slip-grid > .rp-slip-open,
 .rp-slip-grid > :has(.rp-slip-open) { grid-column: 1 / -1; }
+
+/* Home board (owner 12/10, layout B): one board for every sport with cards today.
+   Featured card first and open, the rest closed in sport groups, sport chips filter. */
+#rpHomeBoard { display: none; }
+body.tab-home #rpHomeBoard {
+  display: block; grid-column: 1 / -1;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 18px 20px;
+}
+body.tab-home [data-on-board="1"] { display: none !important; }
+#rpHomeBoard .rpb-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+#rpHomeBoard .rpb-head .sect { margin: 0; }
+#rpHomeBoard .rpb-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+#rpHomeBoard .rpb-chip {
+  font: inherit; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--rp-muted, #8a9597); background: transparent; border: 1px solid var(--line); border-radius: 999px;
+  padding: 5px 12px; cursor: pointer; min-height: 32px;
+}
+#rpHomeBoard .rpb-chip .rpb-n { opacity: .7; margin-left: 2px; }
+#rpHomeBoard .rpb-chip:hover { border-color: var(--acc); }
+#rpHomeBoard .rpb-chip[aria-pressed="true"] { color: var(--acc); border-color: var(--acc); }
+#rpHomeBoard .rpb-chip:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+#rpHomeBoard .rpb-group { margin-top: 18px; }
+#rpHomeBoard .rpb-lab {
+  font-size: 11px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; color: var(--acc);
+  margin-bottom: 8px;
+}
+#rpHomeBoard [hidden] { display: none !important; }
