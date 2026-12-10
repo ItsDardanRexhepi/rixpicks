@@ -1,48 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-09T23:45:54.323000+00:00",
+ "generated_at": "2026-12-10T19:00:56.968999+00:00",
  "leagues": [
-  {
-   "league": "NHL",
-   "games": [
-    {
-     "espn_event_id": "401892891",
-     "matchup": "DET @ NJ",
-     "commence": "2026-12-10T00:00Z",
-     "status": "pre",
-     "detail": "12/9 - 4:00 PM PT",
-     "score": "DET 0 - NJ 0"
-    },
-    {
-     "espn_event_id": "401892892",
-     "matchup": "TOR @ DAL",
-     "commence": "2026-12-10T00:30Z",
-     "status": "pre",
-     "detail": "12/9 - 4:30 PM PT",
-     "score": "TOR 0 - DAL 0"
-    }
-   ]
-  },
   {
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401909712",
-     "matchup": "WVU @ PITT",
-     "commence": "2026-12-09T23:00Z",
-     "status": "in",
-     "detail": "3:28 - 1st",
-     "score": "WVU 36 - PITT 12",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401921886",
-     "matchup": "MSU @ MD",
-     "commence": "2026-12-10T01:30Z",
+     "espn_event_id": "401917565",
+     "matchup": "LAM @ PORT",
+     "commence": "2026-12-10T21:00Z",
      "status": "pre",
-     "detail": "12/9 - 5:30 PM PT",
-     "score": "MSU 0 - MD 0"
+     "detail": "12/10 - 1:00 PM PT",
+     "score": "LAM 0 - PORT 0"
     }
    ]
   }
