@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-10T19:41:13.503Z",
+ "generated_at": "2026-12-10T19:45:46.290Z",
  "leagues": {
   "baseball/mlb": [
+   {
+    "headline": "MLB, MLBPA meet for 1st time since lockout, make no progress on salary cap issue",
+    "link": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
+    "published": "2026-12-10T19:39:34Z",
+    "source": "ESPN",
+    "image": "",
+    "blurb": "MLB and the MLBPA met Thursday for the first time since the lockout, but there was no movement on the salary cap issue or the reduction of regular-season games.",
+    "league": "MLB"
+   },
+   {
+    "headline": "Why MLB players said no to a shorter season amid lockout battle",
+    "link": "https://sports.yahoo.com/mlb/articles/why-mlb-players-said-no-193342767.html",
+    "published": "2026-12-10T19:33:42.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/450861fe1e2358b9bd21a622fbb3190f6047903cb09cc8e94dd8cc920a417ea2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F5e6ce1acd1e71f25fde6ac291c01e9ae.jpg",
+    "blurb": "MLB suggested a shorter season \u2013 with a salary cap. That's a non-starter for players.",
+    "source": "YAHOO",
+    "league": "MLB"
+   },
+   {
+    "headline": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
+    "link": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+    "published": "2026-12-10T18:40:50.000Z",
+    "image": "",
+    "blurb": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
+    "source": "CBS",
+    "league": "MLB"
+   },
    {
     "headline": "MLB, MLBPA meet for 1st time since lockout, remain far apart on salary cap",
     "link": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
@@ -21,11 +48,11 @@
     "league": "MLB"
    },
    {
-    "headline": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
-    "link": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
-    "published": "2026-12-10T18:40:50.000Z",
+    "headline": "MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report",
+    "link": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/",
+    "published": "2026-12-10T18:40:26.000Z",
     "image": "",
-    "blurb": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
+    "blurb": "MLB proposed cutting the regular season to 154 games and expanding to a seven-game Division Series",
     "source": "CBS",
     "league": "MLB"
    },
@@ -42,35 +69,8 @@
     "headline": "Ranking the Rockies, 2026: No. 2, Hunter Goodman",
     "link": "https://sports.yahoo.com/mlb/articles/ranking-rockies-2026-no-2-190000789.html",
     "published": "2026-12-10T19:00:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/cd2a084db1c9a52de190252b9d513642f126733502d2c6d06311410dfabbebe8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F65cf64561cdf6681cdc282f0653cba14.jpg",
+    "image": "",
     "blurb": "The Rockies catcher hit a career-high 41 homers",
-    "source": "YAHOO",
-    "league": "MLB"
-   },
-   {
-    "headline": "MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report",
-    "link": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/",
-    "published": "2026-12-10T18:40:26.000Z",
-    "image": "",
-    "blurb": "MLB proposed cutting the regular season to 154 games and expanding to a seven-game Division Series",
-    "source": "CBS",
-    "league": "MLB"
-   },
-   {
-    "headline": "Guardians' Clase rigged pitches, Ortiz conspired to launder money, jury finds",
-    "link": "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case",
-    "published": "2026-12-10T19:35:44.000Z",
-    "image": "",
-    "blurb": "A jury on Monday found Cleveland Guardians pitcher Emmanuel Clase guilty of conspiring with bettors to rig pitches, some in exchange for kickbacks.",
-    "source": "ESPN",
-    "league": "MLB"
-   },
-   {
-    "headline": "Survey says\u2026 D-backs nation speaks",
-    "link": "https://sports.yahoo.com/mlb/articles/survey-says-d-backs-nation-190000638.html",
-    "published": "2026-12-10T19:00:00.000Z",
-    "image": "",
-    "blurb": "Fascinating thread on X yesterday. Thomas Nestico ran a survey to check in on fan sentiment on a variety of player-related topics. Who\u2019s your favorite? Most hated? Over- and under-rated? Breakout candidate? There were six thousand responses received, though all fanbases were defi",
     "source": "YAHOO",
     "league": "MLB"
    },
@@ -84,16 +84,25 @@
     "league": "MLB"
    },
    {
-    "headline": "Former Cubs broadcaster Quinlan to get Baseball Hall of Fame's Frick Award",
-    "link": "https://www.espn.com/mlb/story/_/id/50733119/former-cubs-broadcaster-jack-quinlan-honored-hall-fame",
+    "headline": "Guardians' Clase rigged pitches, Ortiz conspired to launder money, jury finds",
+    "link": "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case",
     "published": "2026-12-10T19:35:44.000Z",
     "image": "",
-    "blurb": "Jack Quinlan, a Cubs play-by-play commentator from 1955 until his death in a car crash during spring training in 1965, has been selected to receive the Hall of Fame's Ford C. Frick Award for excellence in broadcasting.",
+    "blurb": "A jury on Monday found Cleveland Guardians pitcher Emmanuel Clase guilty of conspiring with bettors to rig pitches, some in exchange for kickbacks.",
     "source": "ESPN",
     "league": "MLB"
    }
   ],
   "football/nfl": [
+   {
+    "headline": "Fantasy Football Rankings: Hayden Winks' WR Blueprint for Week 14",
+    "link": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-wr-blueprint-for-week-14-193950120.html",
+    "published": "2026-12-10T19:39:50.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/6fffcceca67e460ca89f12f429aac7d44436d46281ba57e571a37e5b1c596e75/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F2a8a1cdb-c2f3-49dc-a11a-0d6ec9f5ed15",
+    "blurb": "Fantasy football analyst Hayden Winks lays out the blueprint for the WR position in Week 14.",
+    "source": "YAHOO",
+    "league": "NFL"
+   },
    {
     "headline": "Stefanski returns with Falcons to face Browns and Sanders for first time with familiar QB issues",
     "link": "http://www.espn.com/nfl/preview?gameId=401873110",
@@ -101,15 +110,6 @@
     "source": "ESPN",
     "image": "",
     "blurb": "\u2014 Kevin Stefanski spent most of his six seasons with Cleveland desperate for a franchise quarterback to lead his team.",
-    "league": "NFL"
-   },
-   {
-    "headline": "Seahawks sign punter following Michael Dickson\u2019 recent absence",
-    "link": "https://sports.yahoo.com/nfl/articles/seahawks-sign-punter-following-michael-190751711.html",
-    "published": "2026-12-10T19:07:51.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/4139af2d477ffaf7eb8362e3fcaa9e8fb562806147fc884a85aa46c8355b19c6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ff2d3161eddd1c7dd3ca710e51810652b.jpg",
-    "blurb": "The Seahawks have added Matt Haack to the practice squad with Michael Dickson absent from practice.",
-    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -122,21 +122,21 @@
     "league": "NFL"
    },
    {
+    "headline": "Is Jahmyr Gibbs playing Week 14? Latest injury update on Lions RB",
+    "link": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-playing-week-14-193435358.html",
+    "published": "2026-12-10T19:34:35.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/a42692d32c25f9e22f4f51cb0d7df59eae82eb1ae8d2356621eea7079cbbb313/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fd4971824353a686178a2e03d619b2925.jpg",
+    "blurb": "Will Jahmyr Gibbs play in NFL Week 14? Here's the latest on Gibbs' ankle injury as the Lions prepare to play the Titans.",
+    "source": "YAHOO",
+    "league": "NFL"
+   },
+   {
     "headline": "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
     "link": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season",
     "published": "2026-12-10T19:21:29.000Z",
     "image": "",
     "blurb": "Tyreek Hill is suspended for the remainder of the season, including the playoffs, for violating the NFL's personal conduct policy.",
     "source": "ESPN",
-    "league": "NFL"
-   },
-   {
-    "headline": "Raiders Week 14 rooting interest guide",
-    "link": "https://sports.yahoo.com/nfl/articles/raiders-week-14-rooting-interest-190731021.html",
-    "published": "2026-12-10T19:07:31.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/0ae7a220b8f13a0f75a1c74465e26922b889515838c73cc4b14f94634d59a3dd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fb9c7039e038e928cf6a87afc4532d2c3.jpg",
-    "blurb": "Here\u2019s who to root against this week",
-    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -149,21 +149,21 @@
     "league": "NFL"
    },
    {
+    "headline": "Jahmyr Gibbs out of practice again on Thursday",
+    "link": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-practice-again-thursday-192853966.html",
+    "published": "2026-12-10T19:28:53.000Z",
+    "image": "",
+    "blurb": "Lions running back Jahmyr Gibbs was not back on the practice field on Thursday.",
+    "source": "YAHOO",
+    "league": "NFL"
+   },
+   {
     "headline": "South Carolina star edge rusher Stewart declaring for NFL draft",
     "link": "https://www.espn.com/nfl/story/_/id/50743012/south-carolina-star-dylan-stewart-declaring-nfl-draft",
     "published": "2026-12-10T19:21:29.000Z",
     "image": "",
     "blurb": "South Carolina star edge rusher Dylan Stewart is declaring for the NFL draft, he told ESPN, a move that brings one of the best defensive players in college football to the next level.",
     "source": "ESPN",
-    "league": "NFL"
-   },
-   {
-    "headline": "Cowboys no-show on Monday night somehow gets worse",
-    "link": "https://sports.yahoo.com/nfl/articles/cowboys-no-show-monday-night-190000363.html",
-    "published": "2026-12-10T19:00:00.000Z",
-    "image": "",
-    "blurb": "The Cowboys are a train wreck.",
-    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -176,16 +176,25 @@
     "league": "NFL"
    },
    {
-    "headline": "Saints' Moore backs QB Kitna after workout, cites growth since 2022 arrest",
-    "link": "https://www.espn.com/nfl/story/_/id/50736417/saints-kellen-moore-backs-jalen-kitna-workout-team",
-    "published": "2026-12-10T19:21:29.000Z",
+    "headline": "49ers finally have a target week for De\u2019Zhaun Stribling\u2019s return to practice",
+    "link": "https://sports.yahoo.com/nfl/articles/49ers-finally-target-week-zhaun-191737347.html",
+    "published": "2026-12-10T19:17:37.000Z",
     "image": "",
-    "blurb": "Saints coach Kellen Moore addressed Jalen Kitna's past after he was among 15 players who worked out for the team, saying the former Florida and UAB quarterback has grown from his 2022 arrest.",
-    "source": "ESPN",
+    "blurb": "The timeline is becoming clear for a 49ers offensive weapon who could be back in time for the playoffs.",
+    "source": "YAHOO",
     "league": "NFL"
    }
   ],
   "football/college-football": [
+   {
+    "headline": "Marcus Freeman details Notre Dame's CFP preparations",
+    "link": "https://www.espn.com/video/clip/_/id/50744042/marcus-freeman-details-notre-dame-cfp-preparations",
+    "published": "2026-12-10T19:44:04Z",
+    "source": "ESPN",
+    "image": "",
+    "blurb": "Marcus Freeman details Notre Dame's CFP preparations",
+    "league": "CFB"
+   },
    {
     "headline": "Five Colorado players who could be selected in the 2027 NFL Draft",
     "link": "https://sports.yahoo.com/nfl/articles/five-colorado-players-could-selected-193047164.html",
@@ -196,21 +205,21 @@
     "league": "CFB"
    },
    {
-    "headline": "Source: Wake Forest's Jake Dickert gets offer from Michigan",
-    "link": "https://www.espn.com/college-football/story/_/id/50743761/source-wake-forest-jake-dickert-gets-offer-michigan",
-    "published": "2026-12-10T19:27:05Z",
-    "source": "ESPN",
+    "headline": "Dylan Stewart declares for the 2027 NFL Draft: South Carolina EDGE projects as top-10 pick",
+    "link": "https://www.cbssports.com/college-football/news/dylan-stewart-2027-nfl-draft-south-carolina-edge-top-10-pick/",
+    "published": "2026-12-10T19:27:12.000Z",
     "image": "",
-    "blurb": "Wake Forest head coach Jake Dickert was officially offered the Michigan job on Thursday, and he continues to ponder his decision, a source told ESPN.",
+    "blurb": "Stewart is off to the NFL after an up-and-down career in Columbia",
+    "source": "CBS",
     "league": "CFB"
    },
    {
-    "headline": "Miami faces tall task in replacing offensive coordinator with Shannon Dawson leaving for FAU job",
-    "link": "https://www.cbssports.com/college-football/news/miami-offensive-coordinator-shannon-dawson-leaving-fau/",
-    "published": "2026-12-10T18:11:22.000Z",
+    "headline": "Source: Wake Forest's Jake Dickert gets offer from Michigan",
+    "link": "https://www.espn.com/college-football/story/_/id/50743761/source-wake-forest-jake-dickert-gets-offer-michigan",
+    "published": "2026-12-10T19:40:50Z",
+    "source": "ESPN",
     "image": "",
-    "blurb": "Dawson has been a huge reason for Miami's offensive success with three different transfer quarterbacks",
-    "source": "CBS",
+    "blurb": "Wake Forest head coach Jake Dickert was officially offered the Michigan job on Thursday, and he continues to ponder his decision, a source told ESPN.",
     "league": "CFB"
    },
    {
@@ -223,21 +232,21 @@
     "league": "CFB"
    },
    {
+    "headline": "Miami faces tall task in replacing offensive coordinator with Shannon Dawson leaving for FAU job",
+    "link": "https://www.cbssports.com/college-football/news/miami-offensive-coordinator-shannon-dawson-leaving-fau/",
+    "published": "2026-12-10T18:11:22.000Z",
+    "image": "",
+    "blurb": "Dawson has been a huge reason for Miami's offensive success with three different transfer quarterbacks",
+    "source": "CBS",
+    "league": "CFB"
+   },
+   {
     "headline": "BYU's Sitake downplays field conditions for CFP game vs. Indiana",
     "link": "https://www.espn.com/college-football/story/_/id/50743726/byu-sitake-downplays-field-conditions-cfp-game-vs-indiana",
     "published": "2026-12-10T19:18:44Z",
     "source": "ESPN",
     "image": "",
     "blurb": "BYU coach Kalani Sitake downplayed the idea the Cougars' natural-grass field would be a significant factor in their College Football Playoff first-round game against Indiana.",
-    "league": "CFB"
-   },
-   {
-    "headline": "Jake Dickert emerging among top Michigan options as Wolverines continue communication with Wake Forest coach",
-    "link": "https://www.cbssports.com/college-football/news/jake-dickert-michigan-coaching-search-wake-forest-cfp/",
-    "published": "2026-12-10T18:02:08.000Z",
-    "image": "",
-    "blurb": "Michigan's search remains active as the Wolverines evaluate multiple candidates, with a fast-moving process expected to gain clarity soon",
-    "source": "CBS",
     "league": "CFB"
    },
    {
@@ -250,30 +259,21 @@
     "league": "CFB"
    },
    {
+    "headline": "Jake Dickert emerging among top Michigan options as Wolverines continue communication with Wake Forest coach",
+    "link": "https://www.cbssports.com/college-football/news/jake-dickert-michigan-coaching-search-wake-forest-cfp/",
+    "published": "2026-12-10T18:02:08.000Z",
+    "image": "",
+    "blurb": "Michigan's search remains active as the Wolverines evaluate multiple candidates, with a fast-moving process expected to gain clarity soon",
+    "source": "CBS",
+    "league": "CFB"
+   },
+   {
     "headline": "Source: Wake's Dickert gets Michigan offer, still pondering decision",
     "link": "https://www.espn.com/college-football/story/_/id/50743761/source-wake-forest-jake-dickert-gets-offer-michigan",
     "published": "2026-12-10T19:15:55.000Z",
     "image": "",
     "blurb": "Wake Forest head coach Jake Dickert was officially offered the Michigan job on Thursday, and he continues to ponder his decision, a source told ESPN.",
     "source": "ESPN",
-    "league": "CFB"
-   },
-   {
-    "headline": "ACC final grades for 2026 season: Wake Forest awarded 'A+'; Cal, Georgia Tech get 'Fs'",
-    "link": "https://www.cbssports.com/college-football/news/acc-final-grades-every-team-2026-season/",
-    "published": "2026-12-10T16:09:00.000Z",
-    "image": "",
-    "blurb": "Grading every team in the ACC based on their preseason outlook and in-season performance",
-    "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "Former SEC Nation Host Laura Rutledge Shares Festive Update Ahead Of College Football Playoff",
-    "link": "https://sports.yahoo.com/college-football/articles/former-sec-nation-host-laura-192821166.html",
-    "published": "2026-12-10T19:28:21.000Z",
-    "image": "",
-    "blurb": "Laura Rutledge continues to maintain a busy schedule as the college football and NFL postseasons approach. However, the longtime ESPN personality found an opportunity to embrace the holiday season during her latest appearance on NFL Live. Rutledge shared a festive look with her I",
-    "source": "YAHOO",
     "league": "CFB"
    }
   ],
@@ -371,11 +371,11 @@
   ],
   "basketball/nba": [
    {
-    "headline": "Grizzlies announce Ty Jerome will miss at least 3 weeks with hamstring strain",
-    "link": "https://sports.yahoo.com/nba/breaking-news/article/grizzlies-announce-ty-jerome-will-miss-at-least-3-weeks-with-hamstring-strain-191812562.html",
-    "published": "2026-12-10T19:18:12.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/c7f128473d6dc0eb8669c17c3c92c760f7c2e940c2f1e702ad9f5a91893e7461/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa8394797-f15e-4579-b78c-879d160e185f",
-    "blurb": "Ty Jerome is averaging a career high 21.9 points per game.",
+    "headline": "Victor Wembanyama, Dylan Harper questionable for NBA Cup final vs. Celtics",
+    "link": "https://sports.yahoo.com/nba/articles/victor-wembanyama-dylan-harper-questionable-193346873.html",
+    "published": "2026-12-10T19:33:46.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/1e8e296ec35c7382cce0929f7098dea9ed6d3fa8366deb8d00d3ad0e771b6eab/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F21d02cb6d0609080795c26412ad5623e.jpg",
+    "blurb": "San Antonio faces uncertainty ahead of Friday's NBA Cup championship game. Here's the latest on Wembanyama's knee injury and Harper's ankle sprain.",
     "source": "YAHOO",
     "league": "NBA"
    },
@@ -398,11 +398,11 @@
     "league": "NBA"
    },
    {
-    "headline": "NBA owners urged to give Las Vegas expansion franchise to Stan Kroenke's Walmart heiress relative",
-    "link": "https://sports.yahoo.com/nba/articles/nba-owners-urged-las-vegas-190252032.html",
-    "published": "2026-12-10T19:02:52.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/05905daebf934d4019f7f9671473d79ea04b07454aa7b251a27ac585df2c1ef3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fla_times_articles_853%2Fd7fa79e83aec95bd64586100e2a22497.jpg_up.jpg",
-    "blurb": "The NBA expansion committee has recommended Nancy and Bill Laurie's $13-billion bid for a Las Vegas franchise, including a $10.5-billion franchise fee and plans for a new arena.",
+    "headline": "Grizzlies announce Ty Jerome will miss at least 3 weeks with hamstring strain",
+    "link": "https://sports.yahoo.com/nba/breaking-news/article/grizzlies-announce-ty-jerome-will-miss-at-least-3-weeks-with-hamstring-strain-191812562.html",
+    "published": "2026-12-10T19:18:12.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/c7f128473d6dc0eb8669c17c3c92c760f7c2e940c2f1e702ad9f5a91893e7461/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa8394797-f15e-4579-b78c-879d160e185f",
+    "blurb": "Ty Jerome is averaging a career high 21.9 points per game.",
     "source": "YAHOO",
     "league": "NBA"
    },
@@ -425,11 +425,11 @@
     "league": "NBA"
    },
    {
-    "headline": "Knicks shopping Miles McBride in trade situation complicated by cap concerns",
-    "link": "https://sports.yahoo.com/nba/articles/knicks-shopping-miles-mcbride-trade-182100149.html",
-    "published": "2026-12-10T18:21:00.000Z",
+    "headline": "NBA owners urged to give Las Vegas expansion franchise to Stan Kroenke's Walmart heiress relative",
+    "link": "https://sports.yahoo.com/nba/articles/nba-owners-urged-las-vegas-190252032.html",
+    "published": "2026-12-10T19:02:52.000Z",
     "image": "",
-    "blurb": "Sources have said for months that it\u2019s unlikely he gets an extension with the Knicks.",
+    "blurb": "The NBA expansion committee has recommended Nancy and Bill Laurie's $13-billion bid for a Las Vegas franchise, including a $10.5-billion franchise fee and plans for a new arena.",
     "source": "YAHOO",
     "league": "NBA"
    },
@@ -452,11 +452,11 @@
     "league": "NBA"
    },
    {
-    "headline": "NBA Rookie Rankings: Yaxel Lendeborg, AJ Dybantsa, Darius Acuff Jr. on the rise in new top 10",
-    "link": "https://sports.yahoo.com/nba/article/nba-rookie-rankings-yaxel-lendeborg-aj-dybantsa-darius-acuff-jr-on-the-rise-in-new-top-10-181430858.html",
-    "published": "2026-12-10T18:14:30.000Z",
+    "headline": "Knicks shopping Miles McBride in trade situation complicated by cap concerns",
+    "link": "https://sports.yahoo.com/nba/articles/knicks-shopping-miles-mcbride-trade-182100149.html",
+    "published": "2026-12-10T18:21:00.000Z",
     "image": "",
-    "blurb": "With one quarter of the season in the books, it's a good time to check back in on the top rookies.",
+    "blurb": "Sources have said for months that it\u2019s unlikely he gets an extension with the Knicks.",
     "source": "YAHOO",
     "league": "NBA"
    }
@@ -920,21 +920,21 @@
   ],
   "mma/ufc": [
    {
+    "headline": "Former UFC fighters charged in alleged fight-rigging scheme",
+    "link": "https://sports.yahoo.com/mma/breaking-news/article/former-ufc-fighters-charged-in-alleged-fight-rigging-scheme-193857198.html",
+    "published": "2026-12-10T19:38:57.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/3e9aa8ba3f20a2bdd953946203e450950191123e70be70c7e50a2d6fe57fcbf9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe2280014-2164-4961-8282-4ddf0d658a8d",
+    "blurb": "Multiple former UFC fighters, including fighter turned coach James Krause, were charged this week in an alleged conspiracy to profit off rigged UFC bouts.",
+    "source": "YAHOO",
+    "league": "UFC"
+   },
+   {
     "headline": "Ex-UFC fighters, trainer indicted, accused of rigging fights",
     "link": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
     "published": "2026-12-10T18:40:08Z",
     "source": "ESPN",
     "image": "",
     "blurb": "Multiple former UFC fighters, a trainer and two bettors have been accused of agreeing to rig fights to benefit gamblers, according to an indictment unsealed by the U.S. Attorney's Office in the Eastern District of New York.",
-    "league": "UFC"
-   },
-   {
-    "headline": "Multiple ex-UFC fighters linked to alleged gambling scheme, receive conspiracy charges",
-    "link": "https://sports.yahoo.com/betting/articles/multiple-ex-ufc-fighters-linked-182547318.html",
-    "published": "2026-12-10T18:25:47.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/10e049bbdd0c0630264695bb20a07adee42089160f5bdb6e4f0c1eeecd58226f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F8ff7cf71850f7c248ee11ad3af9e31f2.jpg_up.jpg",
-    "blurb": "A major legal development has rocked the mixed martial arts world, as David Payne Purdum reported that four former UFC fighters, James Krause, Darrick Minner, Jeffrey Molina, and Isaac Dulgarian, along with two bettors have been charged with conspiracy related to an alleged gambl",
-    "source": "YAHOO",
     "league": "UFC"
    },
    {
@@ -947,21 +947,21 @@
     "league": "UFC"
    },
    {
+    "headline": "Multiple ex-UFC fighters linked to alleged gambling scheme, receive conspiracy charges",
+    "link": "https://sports.yahoo.com/betting/articles/multiple-ex-ufc-fighters-linked-182547318.html",
+    "published": "2026-12-10T18:25:47.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/10e049bbdd0c0630264695bb20a07adee42089160f5bdb6e4f0c1eeecd58226f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F8ff7cf71850f7c248ee11ad3af9e31f2.jpg_up.jpg",
+    "blurb": "A major legal development has rocked the mixed martial arts world, as David Payne Purdum reported that four former UFC fighters, James Krause, Darrick Minner, Jeffrey Molina, and Isaac Dulgarian, along with two bettors have been charged with conspiracy related to an alleged gambl",
+    "source": "YAHOO",
+    "league": "UFC"
+   },
+   {
     "headline": "Former UFC fighters, trainer indicted, accused of rigging fights",
     "link": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
     "published": "2026-12-10T18:40:08.000Z",
     "image": "",
     "blurb": "Multiple former UFC fighters, a trainer and two bettors have been accused of agreeing to rig fights to benefit gamblers, according to an indictment unsealed by the U.S. Attorney's Office in the Eastern District of New York.",
     "source": "ESPN",
-    "league": "UFC"
-   },
-   {
-    "headline": "UFC 335's 6 big questions: Could Charles Oliveira actually kill the BMF title?",
-    "link": "https://sports.yahoo.com/mma/article/ufc-335s-6-big-questions-could-charles-oliveira-actually-kill-the-bmf-title-180406814.html",
-    "published": "2026-12-10T18:04:06.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/fa400e2778432c214888edf12062f0dd85871be320207848a97b5f229aeb53f1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F216bfc6e-c4f2-4d8a-bf9d-78a3f76047e1",
-    "blurb": "There's no undisputed championship on the line Saturday in Las Vegas, but the stakes are plenty high for some of the UFC's biggest stars.",
-    "source": "YAHOO",
     "league": "UFC"
    },
    {
@@ -974,21 +974,21 @@
     "league": "UFC"
    },
    {
+    "headline": "UFC 335's 6 big questions: Could Charles Oliveira actually kill the BMF title?",
+    "link": "https://sports.yahoo.com/mma/article/ufc-335s-6-big-questions-could-charles-oliveira-actually-kill-the-bmf-title-180406814.html",
+    "published": "2026-12-10T18:04:06.000Z",
+    "image": "",
+    "blurb": "There's no undisputed championship on the line Saturday in Las Vegas, but the stakes are plenty high for some of the UFC's biggest stars.",
+    "source": "YAHOO",
+    "league": "UFC"
+   },
+   {
     "headline": "UFC's Dana White says he apologized to Obamas for Josh Hokit insult",
     "link": "https://www.espn.com/mma/story/_/id/50723778/ufc-white-says-apologized-obamas-hokit-insult",
     "published": "2026-12-09T11:12:18Z",
     "source": "ESPN",
     "image": "",
     "blurb": "Dana White says he called former President Barack Obama to apologize after UFC fighter Josh Hokit insulted former first lady Michelle Obama.",
-    "league": "UFC"
-   },
-   {
-    "headline": "UFC newcomer Chris Ewert: Damian Pinas 'tough fight, but not impossible'",
-    "link": "https://sports.yahoo.com/mma/articles/ufc-newcomer-chris-ewert-damian-180030041.html",
-    "published": "2026-12-10T18:00:30.000Z",
-    "image": "",
-    "blurb": "UFC newcomer Christopher Ewert doesn't see beating Damian Pinas as an impossible task at UFC 335.",
-    "source": "YAHOO",
     "league": "UFC"
    },
    {
@@ -1001,12 +1001,12 @@
     "league": "UFC"
    },
    {
-    "headline": "UFC's White says he apologized to Obamas for Hokit insult",
-    "link": "https://www.espn.com/mma/story/_/id/50723778/ufc-white-says-apologized-obamas-hokit-insult",
-    "published": "2026-12-09T11:12:18.000Z",
+    "headline": "UFC newcomer Chris Ewert: Damian Pinas 'tough fight, but not impossible'",
+    "link": "https://sports.yahoo.com/mma/articles/ufc-newcomer-chris-ewert-damian-180030041.html",
+    "published": "2026-12-10T18:00:30.000Z",
     "image": "",
-    "blurb": "Dana White says he called former President Barack Obama to apologize after UFC fighter Josh Hokit insulted former first lady Michelle Obama.",
-    "source": "ESPN",
+    "blurb": "UFC newcomer Christopher Ewert doesn't see beating Damian Pinas as an impossible task at UFC 335.",
+    "source": "YAHOO",
     "league": "UFC"
    }
   ],
@@ -1105,6 +1105,51 @@
  },
  "latest": [
   {
+   "headline": "Marcus Freeman details Notre Dame's CFP preparations",
+   "link": "https://www.espn.com/video/clip/_/id/50744042/marcus-freeman-details-notre-dame-cfp-preparations",
+   "published": "2026-12-10T19:44:04Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "Marcus Freeman details Notre Dame's CFP preparations",
+   "league": "CFB"
+  },
+  {
+   "headline": "Source: Wake Forest's Jake Dickert gets offer from Michigan",
+   "link": "https://www.espn.com/college-football/story/_/id/50743761/source-wake-forest-jake-dickert-gets-offer-michigan",
+   "published": "2026-12-10T19:40:50Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "Wake Forest head coach Jake Dickert was officially offered the Michigan job on Thursday, and he continues to ponder his decision, a source told ESPN.",
+   "league": "CFB"
+  },
+  {
+   "headline": "Fantasy Football Rankings: Hayden Winks' WR Blueprint for Week 14",
+   "link": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-wr-blueprint-for-week-14-193950120.html",
+   "published": "2026-12-10T19:39:50.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6fffcceca67e460ca89f12f429aac7d44436d46281ba57e571a37e5b1c596e75/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F2a8a1cdb-c2f3-49dc-a11a-0d6ec9f5ed15",
+   "blurb": "Fantasy football analyst Hayden Winks lays out the blueprint for the WR position in Week 14.",
+   "source": "YAHOO",
+   "league": "NFL"
+  },
+  {
+   "headline": "MLB, MLBPA meet for 1st time since lockout, make no progress on salary cap issue",
+   "link": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
+   "published": "2026-12-10T19:39:34Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "MLB and the MLBPA met Thursday for the first time since the lockout, but there was no movement on the salary cap issue or the reduction of regular-season games.",
+   "league": "MLB"
+  },
+  {
+   "headline": "Former UFC fighters charged in alleged fight-rigging scheme",
+   "link": "https://sports.yahoo.com/mma/breaking-news/article/former-ufc-fighters-charged-in-alleged-fight-rigging-scheme-193857198.html",
+   "published": "2026-12-10T19:38:57.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/3e9aa8ba3f20a2bdd953946203e450950191123e70be70c7e50a2d6fe57fcbf9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe2280014-2164-4961-8282-4ddf0d658a8d",
+   "blurb": "Multiple former UFC fighters, including fighter turned coach James Krause, were charged this week in an alleged conspiracy to profit off rigged UFC bouts.",
+   "source": "YAHOO",
+   "league": "UFC"
+  },
+  {
    "headline": "MLB, MLBPA meet for 1st time since lockout, remain far apart on salary cap",
    "link": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
    "published": "2026-12-10T19:36:24.000Z",
@@ -1114,13 +1159,13 @@
    "league": "MLB"
   },
   {
-   "headline": "Bally's Corp. files lawsuit against Athletics over stadium funding issues",
-   "link": "https://www.espn.com/mlb/story/_/id/50737578/bally-corp-sues-athletics-las-vegas-stadium-issues",
-   "published": "2026-12-10T19:35:44.000Z",
-   "image": "",
-   "blurb": "Bally's Corp. has filed a lawsuit in Delaware against the Athletics after funding fell through on a $250 million plaza entrance for the club's Las Vegas stadium.",
-   "source": "ESPN",
-   "league": "MLB"
+   "headline": "Is Jahmyr Gibbs playing Week 14? Latest injury update on Lions RB",
+   "link": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-playing-week-14-193435358.html",
+   "published": "2026-12-10T19:34:35.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/a42692d32c25f9e22f4f51cb0d7df59eae82eb1ae8d2356621eea7079cbbb313/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fd4971824353a686178a2e03d619b2925.jpg",
+   "blurb": "Will Jahmyr Gibbs play in NFL Week 14? Here's the latest on Gibbs' ankle injury as the Lions prepare to play the Titans.",
+   "source": "YAHOO",
+   "league": "NFL"
   },
   {
    "headline": "Stefanski returns with Falcons to face Browns and Sanders for first time with familiar QB issues",
@@ -1130,6 +1175,24 @@
    "image": "",
    "blurb": "\u2014 Kevin Stefanski spent most of his six seasons with Cleveland desperate for a franchise quarterback to lead his team.",
    "league": "NFL"
+  },
+  {
+   "headline": "Victor Wembanyama, Dylan Harper questionable for NBA Cup final vs. Celtics",
+   "link": "https://sports.yahoo.com/nba/articles/victor-wembanyama-dylan-harper-questionable-193346873.html",
+   "published": "2026-12-10T19:33:46.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/1e8e296ec35c7382cce0929f7098dea9ed6d3fa8366deb8d00d3ad0e771b6eab/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F21d02cb6d0609080795c26412ad5623e.jpg",
+   "blurb": "San Antonio faces uncertainty ahead of Friday's NBA Cup championship game. Here's the latest on Wembanyama's knee injury and Harper's ankle sprain.",
+   "source": "YAHOO",
+   "league": "NBA"
+  },
+  {
+   "headline": "Why MLB players said no to a shorter season amid lockout battle",
+   "link": "https://sports.yahoo.com/mlb/articles/why-mlb-players-said-no-193342767.html",
+   "published": "2026-12-10T19:33:42.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/450861fe1e2358b9bd21a622fbb3190f6047903cb09cc8e94dd8cc920a417ea2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F5e6ce1acd1e71f25fde6ac291c01e9ae.jpg",
+   "blurb": "MLB suggested a shorter season \u2013 with a salary cap. That's a non-starter for players.",
+   "source": "YAHOO",
+   "league": "MLB"
   },
   {
    "headline": "Five Colorado players who could be selected in the 2027 NFL Draft",
@@ -1150,12 +1213,12 @@
    "league": "CFB"
   },
   {
-   "headline": "Source: Wake Forest's Jake Dickert gets offer from Michigan",
-   "link": "https://www.espn.com/college-football/story/_/id/50743761/source-wake-forest-jake-dickert-gets-offer-michigan",
-   "published": "2026-12-10T19:27:05Z",
-   "source": "ESPN",
+   "headline": "Dylan Stewart declares for the 2027 NFL Draft: South Carolina EDGE projects as top-10 pick",
+   "link": "https://www.cbssports.com/college-football/news/dylan-stewart-2027-nfl-draft-south-carolina-edge-top-10-pick/",
+   "published": "2026-12-10T19:27:12.000Z",
    "image": "",
-   "blurb": "Wake Forest head coach Jake Dickert was officially offered the Michigan job on Thursday, and he continues to ponder his decision, a source told ESPN.",
+   "blurb": "Stewart is off to the NFL after an up-and-down career in Columbia",
+   "source": "CBS",
    "league": "CFB"
   },
   {
@@ -1166,15 +1229,6 @@
    "blurb": "Tyreek Hill is suspended for the remainder of the season, including the playoffs, for violating the NFL's personal conduct policy.",
    "source": "ESPN",
    "league": "NFL"
-  },
-  {
-   "headline": "BYU's Sitake downplays field conditions for CFP game vs. Indiana",
-   "link": "https://www.espn.com/college-football/story/_/id/50743726/byu-sitake-downplays-field-conditions-cfp-game-vs-indiana",
-   "published": "2026-12-10T19:18:44Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "BYU coach Kalani Sitake downplayed the idea the Cougars' natural-grass field would be a significant factor in their College Football Playoff first-round game against Indiana.",
-   "league": "CFB"
   },
   {
    "headline": "Grizzlies announce Ty Jerome will miss at least 3 weeks with hamstring strain",
@@ -1204,24 +1258,6 @@
    "league": "NBA"
   },
   {
-   "headline": "Seahawks sign punter following Michael Dickson\u2019 recent absence",
-   "link": "https://sports.yahoo.com/nfl/articles/seahawks-sign-punter-following-michael-190751711.html",
-   "published": "2026-12-10T19:07:51.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/4139af2d477ffaf7eb8362e3fcaa9e8fb562806147fc884a85aa46c8355b19c6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ff2d3161eddd1c7dd3ca710e51810652b.jpg",
-   "blurb": "The Seahawks have added Matt Haack to the practice squad with Michael Dickson absent from practice.",
-   "source": "YAHOO",
-   "league": "NFL"
-  },
-  {
-   "headline": "Raiders Week 14 rooting interest guide",
-   "link": "https://sports.yahoo.com/nfl/articles/raiders-week-14-rooting-interest-190731021.html",
-   "published": "2026-12-10T19:07:31.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/0ae7a220b8f13a0f75a1c74465e26922b889515838c73cc4b14f94634d59a3dd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fb9c7039e038e928cf6a87afc4532d2c3.jpg",
-   "blurb": "Here\u2019s who to root against this week",
-   "source": "YAHOO",
-   "league": "NFL"
-  },
-  {
    "headline": "Brian Flores expected to remain in Minnesota as DC: How his lawsuit against NFL works in Vikings' favor",
    "link": "https://www.cbssports.com/nfl/news/brian-flores-remain-minnesota-dc-lawsuit-against-nfl-vikings-competitive-advantage/",
    "published": "2026-12-10T19:05:43.000Z",
@@ -1229,24 +1265,6 @@
    "blurb": "Minnesota's defensive coordinator has built an elite unit, but NFL owners reportedly remain reluctant to consider him for open head-coaching jobs while his discrimination lawsuit against the league is pending",
    "source": "CBS",
    "league": "NFL"
-  },
-  {
-   "headline": "NBA owners urged to give Las Vegas expansion franchise to Stan Kroenke's Walmart heiress relative",
-   "link": "https://sports.yahoo.com/nba/articles/nba-owners-urged-las-vegas-190252032.html",
-   "published": "2026-12-10T19:02:52.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/05905daebf934d4019f7f9671473d79ea04b07454aa7b251a27ac585df2c1ef3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fla_times_articles_853%2Fd7fa79e83aec95bd64586100e2a22497.jpg_up.jpg",
-   "blurb": "The NBA expansion committee has recommended Nancy and Bill Laurie's $13-billion bid for a Las Vegas franchise, including a $10.5-billion franchise fee and plans for a new arena.",
-   "source": "YAHOO",
-   "league": "NBA"
-  },
-  {
-   "headline": "Ranking the Rockies, 2026: No. 2, Hunter Goodman",
-   "link": "https://sports.yahoo.com/mlb/articles/ranking-rockies-2026-no-2-190000789.html",
-   "published": "2026-12-10T19:00:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/cd2a084db1c9a52de190252b9d513642f126733502d2c6d06311410dfabbebe8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F65cf64561cdf6681cdc282f0653cba14.jpg",
-   "blurb": "The Rockies catcher hit a career-high 41 homers",
-   "source": "YAHOO",
-   "league": "MLB"
   },
   {
    "headline": "Sean Durzi Takes A Look Back At Unconventional Journey That Shaped His NHL Career",
@@ -1393,24 +1411,6 @@
    "league": "CFB"
   },
   {
-   "headline": "UFC 335's 6 big questions: Could Charles Oliveira actually kill the BMF title?",
-   "link": "https://sports.yahoo.com/mma/article/ufc-335s-6-big-questions-could-charles-oliveira-actually-kill-the-bmf-title-180406814.html",
-   "published": "2026-12-10T18:04:06.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/fa400e2778432c214888edf12062f0dd85871be320207848a97b5f229aeb53f1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F216bfc6e-c4f2-4d8a-bf9d-78a3f76047e1",
-   "blurb": "There's no undisputed championship on the line Saturday in Las Vegas, but the stakes are plenty high for some of the UFC's biggest stars.",
-   "source": "YAHOO",
-   "league": "UFC"
-  },
-  {
-   "headline": "Jake Dickert emerging among top Michigan options as Wolverines continue communication with Wake Forest coach",
-   "link": "https://www.cbssports.com/college-football/news/jake-dickert-michigan-coaching-search-wake-forest-cfp/",
-   "published": "2026-12-10T18:02:08.000Z",
-   "image": "",
-   "blurb": "Michigan's search remains active as the Wolverines evaluate multiple candidates, with a fast-moving process expected to gain clarity soon",
-   "source": "CBS",
-   "league": "CFB"
-  },
-  {
    "headline": "'They want him in a good mood': Golf Channel analyst speaks out on media's treatment of Tiger Woods",
    "link": "https://sports.yahoo.com/golf/articles/want-him-good-mood-golf-180045179.html",
    "published": "2026-12-10T18:00:45.000Z",
@@ -1466,8 +1466,8 @@
   }
  ],
  "source_mix": {
-  "ESPN": 55,
-  "YAHOO": 63,
+  "ESPN": 54,
+  "YAHOO": 64,
   "CBS": 41
  },
  "degraded_sources": []
