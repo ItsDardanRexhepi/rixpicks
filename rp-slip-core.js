@@ -216,14 +216,18 @@
     "</div></details>";
   }
 
-  /* Collapse behavior (owner 12/10, updated: every card is a dropdown and starts CLOSED;
-     people open the ones they want; closed cards show title + summary line).
-     Open/closed state survives the live-data remounts below. */
+  /* Collapse behavior (owner 12/10, layout C): every card is a dropdown. The first card
+     in each section starts open; the rest start closed and show title + summary line.
+     An open card spans the full grid row (rp-slip.css). State survives live remounts. */
   function setOpen(s, open) {
     s.classList.toggle("rp-slip-open", open);
     s.classList.toggle("rp-slip-closed", !open);
     var b = s.querySelector(".rp-slip-toggle");
     if (b) b.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  function firstInSection(s) {
+    var sec = s.closest(".state") || s.closest("main") || document.body;
+    return sec.querySelector(".rp-slip") === s;
   }
   function mount(el, tickets) {
     if (typeof el === "string") el = document.querySelector(el);
@@ -234,7 +238,7 @@
     var slips = el.querySelectorAll(".rp-slip");
     for (var i = 0; i < slips.length; i++) {
       (function (s, idx) {
-        var open = (wasOpen !== null && slips.length === 1) ? wasOpen : false;
+        var open = (wasOpen !== null && slips.length === 1) ? wasOpen : (idx === 0 && firstInSection(s));
         setOpen(s, open);
         var head = s.querySelector(".rp-slip-head");
         var btn = s.querySelector(".rp-slip-toggle");

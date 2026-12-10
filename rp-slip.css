@@ -17,7 +17,7 @@
 
   .rp-slip-grid {
     display: grid; gap: 16px; align-items: start;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); grid-auto-flow: row dense;
   }
 
   .rp-slip {
@@ -221,3 +221,8 @@ body.tab-home #st-ding:not(:has(.rp-slip)) { display: none !important; }
 /* Leg countdowns inside open cards: label on one line, time under it */
 .rp-slip-table .rp-pm .rp-cd { display: inline-block; white-space: nowrap; text-align: right; }
 .rp-slip-table .rp-pm .rp-cd strong { display: block; }
+
+/* Layout C (owner 12/10): closed cards sit three across; an open card takes the
+   whole row so its leg table has room. Dense flow lets closed cards backfill. */
+.rp-slip-grid > .rp-slip-open,
+.rp-slip-grid > :has(.rp-slip-open) { grid-column: 1 / -1; }
