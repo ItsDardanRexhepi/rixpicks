@@ -189,3 +189,16 @@
     .rp-books { width: 100%; flex-wrap: wrap; }
     .rp-book { flex: 1 1 140px; justify-content: space-between; }
   }
+
+/* Collapse dropdown (12/10 owner request): first card on the page stays open,
+   the rest open via their arrow; closed cards show a one-line preview. */
+.rp-slip-head { position: relative; cursor: pointer; }
+.rp-slip-toggle { position: absolute; top: 12px; right: 12px; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--rp-border); background: transparent; color: var(--rp-muted); cursor: pointer; padding: 0; }
+.rp-slip-arrow { display: inline-block; font-size: 13px; line-height: 1; transition: transform .15s ease; }
+.rp-slip-open .rp-slip-arrow { transform: rotate(180deg); }
+.rp-slip-preview { display: none; grid-column: 1 / 3; font-size: 12.5px; color: var(--rp-muted); margin-top: 2px; }
+.rp-slip-closed .rp-slip-preview { display: block; }
+.rp-slip-closed .rp-slip-title, .rp-slip-closed .rp-slip-kicker { display: none; }
+.rp-slip-closed .rp-slip-body { display: none; }
+.rp-slip-closed .rp-slip-head { border-bottom-color: transparent; }
+.rp-slip-result { padding-right: 34px; }

@@ -169,12 +169,19 @@
       foot += '<span class="rp-total">Total <b>' + esc(t.total) + "</b></span>";
     }
 
-    return '<article class="rp-slip" data-status="' + esc(status) + '">' +
+    var preview = '<span class="rp-slip-preview">' + esc(t.title) +
+      (has(t.type) ? ' &middot; ' + esc(t.type) : '') +
+      (has(t.total) ? ' (' + esc(t.total) + ')' : '') + "</span>";
+
+    return '<article class="rp-slip rp-slip-closed" data-status="' + esc(status) + '">' +
       '<header class="rp-slip-head">' +
         '<p class="rp-slip-kicker"><b>' + esc(t.sport) + "</b>" + (has(t.type) ? " · " + esc(t.type) : "") + "</p>" +
         '<h3 class="rp-slip-title" title="' + esc(t.title) + '">' + esc(t.title) + "</h3>" +
         '<div class="rp-slip-result"><span class="rp-stamp">' + STAMP[status] + '</span><span class="rp-slip-count">' + count + "</span></div>" +
+        preview +
+        '<button type="button" class="rp-slip-toggle" aria-expanded="false" aria-label="Expand card"><span class="rp-slip-arrow">&#9662;</span></button>' +
       "</header>" +
+      '<div class="rp-slip-body">' +
       ((gameLeft || gameRight) ? '<div class="rp-slip-game"><span>' + gameLeft + "</span><span>" + gameRight + "</span></div>" : "") +
       '<table class="rp-slip-table' + (legs.length && legs.every(function (l) { return (l.status || "open") === "open"; }) ? " rp-pre" : "") + '"><thead><tr>' +
         '<th>Leg</th><th>Line</th><th class="rp-col-final">' + (status === "live" ? "Now" : "Final") + '</th><th class="rp-col-meter">Margin</th><th>' +
@@ -183,6 +190,7 @@
       (has(t.note) ? '<p class="rp-slip-note">' + esc(t.note) + "</p>" : "") +
       '<footer class="rp-slip-foot">' + foot + "</footer>" +
       more(t) +
+      "</div>" +
     "</article>";
   }
 
@@ -197,10 +205,40 @@
     "</div></details>";
   }
 
+  /* Collapse behavior (owner 12/10: every card is a dropdown; first card on the page
+     stays open, the rest open via their arrow; closed cards show the preview line).
+     Open/closed state survives the live-data remounts below. */
+  function setOpen(s, open) {
+    s.classList.toggle("rp-slip-open", open);
+    s.classList.toggle("rp-slip-closed", !open);
+    var b = s.querySelector(".rp-slip-toggle");
+    if (b) b.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  function firstInSection(s) {
+    var sec = s.closest(".state") || s.closest("main") || document.body;
+    return sec.querySelector(".rp-slip") === s;
+  }
   function mount(el, tickets) {
     if (typeof el === "string") el = document.querySelector(el);
     if (!el) return;
+    var prev = el.querySelector(".rp-slip");
+    var wasOpen = prev ? prev.classList.contains("rp-slip-open") : null;
     el.innerHTML = (tickets || []).map(render).join("");
+    var slips = el.querySelectorAll(".rp-slip");
+    for (var i = 0; i < slips.length; i++) {
+      (function (s, idx) {
+        var open = (wasOpen !== null && slips.length === 1) ? wasOpen : (idx === 0 && firstInSection(s));
+        setOpen(s, open);
+        var head = s.querySelector(".rp-slip-head");
+        var btn = s.querySelector(".rp-slip-toggle");
+        function toggle(ev) { if (ev) ev.stopPropagation(); setOpen(s, !s.classList.contains("rp-slip-open")); }
+        if (btn) btn.addEventListener("click", toggle);
+        if (head) head.addEventListener("click", function (ev) {
+          if (ev.target.closest("a")) return;
+          toggle(ev);
+        });
+      })(slips[i], i);
+    }
   }
 
   window.RPSlip = { render: render, mount: mount };
