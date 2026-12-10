@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-10T20:45:59.280999+00:00",
+ "generated_at": "2026-12-10T21:46:13.123000+00:00",
  "leagues": [
   {
    "league": "NCAAB",
@@ -9,9 +9,19 @@
      "espn_event_id": "401917565",
      "matchup": "LAM @ PORT",
      "commence": "2026-12-10T21:00Z",
+     "status": "in",
+     "detail": "3:29 - 1st",
+     "score": "LAM 31 - PORT 38",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401926205",
+     "matchup": "BLU @ VMI",
+     "commence": "2026-12-10T23:00Z",
      "status": "pre",
-     "detail": "12/10 - 1:00 PM PT",
-     "score": "LAM 0 - PORT 0"
+     "detail": "12/10 - 3:00 PM PT",
+     "score": "BLU 0 - VMI 0"
     }
    ]
   }
