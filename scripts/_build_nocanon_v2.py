@@ -3436,7 +3436,7 @@ if _V2:
     _home_misc=''.join(_panels.get('other') or [])
     _navu=(f'<span>Units <b id="rpNavU">{html.escape(man["units_pl"])}</b></span>' if man.get('units_pl') else '')
     _REC_CLUSTER='<button type="button" class="rec" id="rpNavRec" aria-haspopup="true" aria-expanded="false" aria-controls="rpRecPop" aria-label="View overall record"><span>Record <b><span id="rpNavRecW">'+html.escape(str(_rw))+'</span>-<span id="rpNavRecL">'+html.escape(str(_rl))+'</span></b></span>'+_navpct+_navu+'</button>'+_recpop_html
-    _home_headline=('Today&rsquo;s cards &middot; '+str(len(_home_pick_tabs))) if _home_pick_tabs else 'Off day'
+    _home_headline=('Today&rsquo;s cards &middot; '+str(len(_home_pick_tabs))) if _home_pick_tabs else 'Picks Incoming'
     _offday=('<div class="rp-offday" id="rpOffDay">'
       '<div class="card rp-off-main"><div><h2>No cards today</h2><p>'+html.escape(str(man.get('status_note') or 'Cards only go up when the games pass our system. When they do, they land here on game day.'))+'</p></div>'
       '<div class="rp-off-facts"><div><span>Yesterday</span><strong>'+html.escape(str((_hy or man.get('yesterday')) or 'No official picks'))+'</strong></div>'
