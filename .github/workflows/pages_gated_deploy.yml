@@ -72,7 +72,7 @@ jobs:
           bash scripts/test_push_ticket_guard.sh
           rm -rf /tmp/broken && mkdir /tmp/broken && cp -r . /tmp/broken/ && cd /tmp/broken
           python3 - <<'PY'
-          p='slates/wooder_tickets.json'; s=open(p).read(); open(p,'w').write(s[:1000])
+          p='slates/wooder_tickets.json'; s=open(p).read(); open(p,'w').write(s[:len(s)//2])
           PY
           if node scripts/health_gate.js > /tmp/g2.log 2>&1; then echo "GATE DID NOT BITE"; exit 1; else echo "gate bit as expected"; grep '^FAIL' /tmp/g2.log | head -3; fi
   package:
