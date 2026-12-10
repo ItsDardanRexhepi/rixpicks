@@ -12,7 +12,7 @@
  window.fetch=function(input,opts){var u=String(typeof input==='string'?input:input.url||''),m=u.match(/(?:^|\/)slates\/([^/?]+)(?:\?|$)/);if(!m||!(specs[m[1]]||/^(nfl_night|nfl_latest)\.json$/.test(m[1])))return nativeFetch(input,opts);var name=m[1],work=nativeFetch(input,opts).then(function(r){if(!r.ok)return r;var copy=r.clone();return copy.json().then(function(j){return new Response(JSON.stringify(filter(name,j)),{status:r.status,statusText:r.statusText,headers:r.headers});}).catch(function(){return r;});});if(name==='wooder_dingers.json')dingReady=work.catch(function(){});return work;};
  var opened=day();
  function boundary(now){var lo=now,hi=now+27*3600000,today=day(now);while(hi-lo>1){var mid=Math.floor((lo+hi)/2);if(day(mid)===today)lo=mid;else hi=mid;}return hi;}
- function check(){if(day()===opened)return;/* Hide old active views before navigation, including offline resumes. */document.querySelectorAll('#st-home,#st-wooder,#st-ding,[data-home-league]').forEach(function(el){el.style.display='none';});var u=new URL(location.href);u.searchParams.set('dayroll',day());location.replace(u.href);}
+ function check(){if(day()===opened)return;/* Hide old active views before navigation, including offline resumes. */document.querySelectorAll('#st-home,#st-wooder,#st-ding,#rixDec10Nba,[data-home-league]').forEach(function(el){el.style.display='none';});var u=new URL(location.href);u.searchParams.set('dayroll',day());location.replace(u.href);}
  setTimeout(check,Math.max(1,boundary(Date.now())-Date.now()));document.addEventListener('visibilitychange',function(){if(!document.hidden)check();});window.addEventListener('focus',check);window.addEventListener('pageshow',check);
  /* Only the official date-bound schedule can establish an offday. Failure hides stale picks silently. */
  function offday(){var d=day();nativeFetch('https://statsapi.mlb.com/api/v1/schedule?sportId=1&date='+d,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){return dingReady.then(function(){return Promise.resolve().then(function(){if(day()!==d||j.totalGames!==0||!Array.isArray(j.dates)||j.dates.length!==0)return;var box=document.getElementById('rpDing');if(!box)return;box.innerHTML='<div style="font-size:13px;color:#8a8f98;padding:6px 0">No MLB games today</div>';box.parentNode.parentNode.style.display='';});});}).catch(function(){});}
@@ -48,3 +48,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 /* Unified slip system (supplied verbatim blocks + data adapter); this loader is retained across page builds. */
 (function(){var h=document.head,l=document.createElement("link");l.rel="stylesheet";l.href="rp-slip.css?v=20261112-4";h.appendChild(l);function ld(src,cb){var s=document.createElement("script");s.src=src;s.async=false;if(cb)s.onload=cb;h.appendChild(s);}ld("rp-slip-core.js?v=20261112-4",function(){ld("rp-slip-adapter.js?v=20261113-1");});})();
+
+/* Dated league pick module; this loader is retained across page builds. */
+(function(){var s=document.createElement("script");s.src="nba-dec10.js?v=20261210-1";document.head.appendChild(s);})();
