@@ -3465,7 +3465,7 @@ if _V2:
         # back to "Picks Incoming" and hides the Home panel.
         _RPDATE_ISO=_pt_today()
         try:
-            _d0=_dt.strptime(_RPDATE_ISO,'%Y-%m-%d')
+            _d0=__import__('datetime').date.fromisoformat(_RPDATE_ISO)
             man['date_label']=_d0.strftime('%A, %B ')+str(_d0.day)
         except Exception:
             pass
