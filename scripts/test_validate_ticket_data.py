@@ -27,10 +27,14 @@ d = fresh(); rc, out = run(d); check('positive: real files pass', rc == 0 and 'T
 # positive: a valid archive move (active ticket -> past entry) passes, also with the append-only base check
 d = fresh(); subprocess.run(['git', 'init', '-q', d]); subprocess.run(['git', '-C', d, 'add', '-A'], capture_output=True)
 subprocess.run(['git', '-C', d, '-c', 'user.email=t@t', '-c', 'user.name=t', 'commit', '-qm', 'base'], capture_output=True)
-w = load(d, 'wooder_tickets'); p = load(d, 'past_tickets'); t = w['tickets'].pop()
-p['entries'].append({'id': t['id'], 'kind': 'ticket', 'title': t['title'], 'result': 'lost', 'legs': t['legs'], 'archived_at': '2026-11-06T10:00:00-08:00'})
-save(d, 'wooder_tickets', w); save(d, 'past_tickets', p)
-rc, out = run(d, '--base', 'HEAD'); check('positive: valid archive edit passes vs base', rc == 0)
+w = load(d, 'wooder_tickets'); p = load(d, 'past_tickets')
+if w['tickets']:
+    t = w['tickets'].pop()
+    p['entries'].append({'id': t['id'], 'kind': 'ticket', 'title': t['title'], 'result': 'lost', 'legs': t['legs'], 'archived_at': '2026-11-06T10:00:00-08:00'})
+    save(d, 'wooder_tickets', w); save(d, 'past_tickets', p)
+    rc, out = run(d, '--base', 'HEAD'); check('positive: valid archive edit passes vs base', rc == 0)
+else:
+    print('SKIP positive: valid archive edit passes vs base (no active tickets)')
 # negative cases
 def neg(name, f, fn, *extra, setup=None):
     d = fresh()
@@ -44,6 +48,7 @@ for f in FILES:
 neg('BOM', 'past_tickets', lambda b: b'\xef\xbb\xbf' + b)
 neg('NaN value', 'wooder_tickets', lambda b: b.replace(b'"generated_at"', b'"x": NaN, "generated_at"', 1))
 neg('duplicate key', 'wooder_tickets', lambda b: b.replace(b'"version"', b'"version": 1, "version"', 1))
+NEEDS_ACTIVE = {'ticket without legs', 'duplicate ticket id', 'ticket missing title', 'dollar amount on active ticket', 'id both active and archived'}
 for name, f, fn in [
     ('ticket without legs', 'wooder_tickets', lambda o: o['tickets'][0].update(legs=[])),
     ('duplicate ticket id', 'wooder_tickets', lambda o: o['tickets'].append(dict(o['tickets'][0]))),
@@ -55,7 +60,10 @@ for name, f, fn in [
     ('entries not a list', 'past_tickets', lambda o: o.update(entries=None)),
     ('id both active and archived', 'past_tickets', lambda o: o['entries'].append({'id': json.load(open(f'{ROOT}/slates/wooder_tickets.json'))['tickets'][0]['id'], 'title': 'x', 'result': 'lost'})),
 ]:
-    d = fresh(); o = load(d, f); fn(o); save(d, f, o); rc, out = run(d); check('negative blocked: ' + name, rc == 1)
+    d = fresh(); o = load(d, f)
+    if name in NEEDS_ACTIVE and not load(d, 'wooder_tickets')['tickets']:
+        print('SKIP negative blocked: ' + name + ' (no active tickets)'); continue
+    fn(o); save(d, f, o); rc, out = run(d); check('negative blocked: ' + name, rc == 1)
 # append-only: dropping an archived entry vs a committed base
 d = fresh(); subprocess.run(['git', 'init', '-q', d]); subprocess.run(['git', '-C', d, 'add', '-A'], capture_output=True)
 subprocess.run(['git', '-C', d, '-c', 'user.email=t@t', '-c', 'user.name=t', 'commit', '-qm', 'base'], capture_output=True)
