@@ -602,6 +602,8 @@
     return 'other';
   }
   function hPlaced(e) {
+    if (e.selection_only === true && e.placement_provenance === 'reported') return 'Placement reported';
+    if (e.selection_only === true && e.placement_provenance === 'not_placed') return 'Not placed';
     var st = String(e.status || '');
     if (e.origin === 'bought') return (/reported/i.test(st) || e.placement_reported === true) ? 'Bought' : 'Legacy bought';
     var blob = st + ' ' + String(e.title || '') + ' ' + String(e.detail || '') + ' ' + String(e.placement_note || '') + ' ' + String(e.reason || '');
@@ -645,7 +647,7 @@
       title: tt.title, date: hDayShort(d), source: hPlaced(e) + ' \u00b7 ' + (e.author || 'Wooder Ice'),
       legs: [], sources: [], record: []
     };
-    if (e.selection_only === true && hPlaced(e) === 'Not placed') spec.selectionOnly = true;
+    if (e.selection_only === true && !e.placement_provenance && hPlaced(e) === 'Not placed') spec.selectionOnly = true;
     if (tt.total) spec.total = tt.total;
     if (has(e.combo_american)) spec.total = String(e.combo_american);
     if (anyKal) spec.oddsLabel = 'KAL ref';
@@ -757,8 +759,11 @@
     function build() {
       if (started || !box.children.length) return;
       started = true;
-      window.fetch('slates/past_tickets.json?cb=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
-        var all = ((j && j.entries) || []).slice().sort(function (a, b) { var x = hDay(a), y = hDay(b); return x < y ? 1 : (x > y ? -1 : 0); });
+      var data = Array.isArray(box.rpArchiveEntries) ? Promise.resolve(box.rpArchiveEntries) :
+        window.fetch('slates/past_tickets.json?cb=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+          return ((j && j.entries) || []).slice().sort(function (a, b) { var x = hDay(a), y = hDay(b); return x < y ? 1 : (x > y ? -1 : 0); });
+        });
+      data.then(function (all) {
         var olds = Array.prototype.slice.call(box.children);
         var tks = olds.filter(function (el) { return el.classList.contains('hp-tk'); });
         if (tks.length !== all.length) { started = false; return; }
