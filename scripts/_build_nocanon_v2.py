@@ -3460,6 +3460,15 @@ if _V2:
     if _dated_home:
         _home_pick_tabs |= _dated_home
         _LG_NOTES.append('Home shows dated-module picks for '+', '.join(sorted(_dated_home)))
+        # The dated module's cards ARE today's picks: the date block must say today (PT),
+        # or the client-side stale-card check (data-date < PT today) flips the headline
+        # back to "Picks Incoming" and hides the Home panel.
+        _RPDATE_ISO=_pt_today()
+        try:
+            _d0=_dt.strptime(_RPDATE_ISO,'%Y-%m-%d')
+            man['date_label']=_d0.strftime('%A, %B ')+str(_d0.day)
+        except Exception:
+            pass
     for _k in [t['key'] for t in RP_TABS if t['key'] in _home_pick_tabs]:
         _LG_SHARE_HEAD=_LG_SHARE_HEAD.replace('</style>','body.tab-home #st-%s[data-home-league="1"]::before{content:"%s"}</style>'%(_k,_LG_LBL[_k]),1)
     # The builder's zero-card defense stores its honest empty row under 'other'.
