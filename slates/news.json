@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:45:54.877Z",
+ "generated_at": "2026-12-11T19:50:57.437Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,12 +95,12 @@
   ],
   "football/nfl": [
    {
-    "headline": "LB Wagner joins Lions' active roster, to play vs. Titans",
-    "link": "https://www.espn.com/nfl/story/_/id/50752239/source-lions-sign-lb-bobby-wagner-active-roster",
-    "published": "2026-12-11T19:41:25.000Z",
-    "image": "",
-    "blurb": "Veteran linebacker Bobby Wagner has been added to the Lions' active roster and will play in Sunday's game against the Titans.",
+    "headline": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+    "link": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
+    "published": "2026-12-11T19:49:00Z",
     "source": "ESPN",
+    "image": "",
+    "blurb": "Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury.",
     "league": "NFL"
    },
    {
@@ -122,12 +122,12 @@
     "league": "NFL"
    },
    {
-    "headline": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
+    "headline": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
     "link": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
-    "published": "2026-12-11T19:41:25.000Z",
+    "published": "2026-12-11T19:48:49Z",
+    "source": "ESPN",
     "image": "",
     "blurb": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
-    "source": "ESPN",
     "league": "NFL"
    },
    {
@@ -149,11 +149,11 @@
     "league": "NFL"
    },
    {
-    "headline": "Sources: Dart's return highly unlikely this season",
-    "link": "https://www.espn.com/nfl/story/_/id/50753108/jaxson-dart-return-highly-unlikely-season",
-    "published": "2026-12-11T19:41:25.000Z",
+    "headline": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
+    "link": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+    "published": "2026-12-11T19:46:49.000Z",
     "image": "",
-    "blurb": "New York Giants quarterback Jaxson Dart's return this season is highly unlikely, multiple sources told ESPN.",
+    "blurb": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
     "source": "ESPN",
     "league": "NFL"
    },
@@ -176,11 +176,11 @@
     "league": "NFL"
    },
    {
-    "headline": "Ravens DE Hendrickson (elbow) ruled out vs. Bucs",
-    "link": "https://www.espn.com/nfl/story/_/id/50753785/ravens-de-trey-hendrickson-elbow-vs-buccaneers",
+    "headline": "LB Wagner joins Lions' active roster, to play vs. Titans",
+    "link": "https://www.espn.com/nfl/story/_/id/50752239/source-lions-sign-lb-bobby-wagner-active-roster",
     "published": "2026-12-11T19:41:25.000Z",
     "image": "",
-    "blurb": "The Ravens will be without Trey Hendrickson on Sunday against the Bucs as he deals with an elbow injury.",
+    "blurb": "Veteran linebacker Bobby Wagner has been added to the Lions' active roster and will play in Sunday's game against the Titans.",
     "source": "ESPN",
     "league": "NFL"
    }
@@ -1105,6 +1105,24 @@
  },
  "latest": [
   {
+   "headline": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+   "link": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
+   "published": "2026-12-11T19:49:00Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury.",
+   "league": "NFL"
+  },
+  {
+   "headline": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
+   "link": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+   "published": "2026-12-11T19:48:49Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+   "league": "NFL"
+  },
+  {
    "headline": "Capitals owner Ted Leonsis says Alex Ovechkin won't retire before end of season",
    "link": "https://www.espn.com/nhl/story/_/id/50754051/capitals-owner-says-ovechkin-retire-end-season",
    "published": "2026-12-11T19:43:47Z",
@@ -1112,24 +1130,6 @@
    "image": "",
    "blurb": "Capitals owner Ted Leonsis said there's been no discussion or concerns about star Alex Ovechkin retiring earlier than the end of this season.",
    "league": "NHL"
-  },
-  {
-   "headline": "LB Wagner joins Lions' active roster, to play vs. Titans",
-   "link": "https://www.espn.com/nfl/story/_/id/50752239/source-lions-sign-lb-bobby-wagner-active-roster",
-   "published": "2026-12-11T19:41:25.000Z",
-   "image": "",
-   "blurb": "Veteran linebacker Bobby Wagner has been added to the Lions' active roster and will play in Sunday's game against the Titans.",
-   "source": "ESPN",
-   "league": "NFL"
-  },
-  {
-   "headline": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
-   "link": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
-   "published": "2026-12-11T19:41:25.000Z",
-   "image": "",
-   "blurb": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
-   "source": "ESPN",
-   "league": "NFL"
   },
   {
    "headline": "Caps owner says Ovechkin won't retire early: 'He wants to go out a winner'",
