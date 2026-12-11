@@ -1,0 +1,46 @@
+name: cf-jobs-score-version
+on:
+  push:
+    branches: ['fix/cf-nfl-scores-20261211']
+    paths: ['.github/workflows/cf-jobs-score-version.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cf-jobs-score-version
+  cancel-in-progress: false
+jobs:
+  upload-version:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: false
+      - name: Test the score fix and build the candidate
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          set -euo pipefail
+          python3 scripts/test_cf_nfl_scores.py
+          cd workers/cf-move/jobs
+          uv run --locked pywrangler versions upload --keep-vars --dry-run --outdir "$RUNNER_TEMP/cf-score-build"
+      - name: Verify and upload only the existing Worker version
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          set -euo pipefail
+          test "$CLOUDFLARE_ACCOUNT_ID" = 'e2c886eb6f3c0530620e22b18e3a6b1a'
+          python3 .github/cf-score-version-check.py "$RUNNER_TEMP/cf-score-build"
+          cd workers/cf-move/jobs
+          uv run --locked pywrangler versions upload --keep-vars --name rixpicks-jobs --message 'NFL score recovery and watcher repair (ff8f9ac50)'
