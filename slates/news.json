@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:05:55.879Z",
+ "generated_at": "2026-12-11T15:10:51.264Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,12 +95,12 @@
   ],
   "football/nfl": [
    {
-    "headline": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-    "link": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
-    "published": "2026-12-11T14:59:25Z",
-    "source": "ESPN",
+    "headline": "Vikings prevail over Patriots in tight defensive battle",
+    "link": "https://www.espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf",
+    "published": "2026-12-11T15:04:43.000Z",
     "image": "",
-    "blurb": "Patrick Mahomes vs. Joe Burrow? Rams facing the 49ers? Bills visiting Green Bay? We have picks, predictions and more for 14 remaining NFL games this weekend.",
+    "blurb": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
+    "source": "ESPN",
     "league": "NFL"
    },
    {
@@ -122,12 +122,12 @@
     "league": "NFL"
    },
    {
-    "headline": "Vikings prevail over Patriots in tight defensive battle",
-    "link": "https://www.espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf",
-    "published": "2026-12-11T14:57:38.000Z",
-    "image": "",
-    "blurb": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
+    "headline": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+    "link": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+    "published": "2026-12-11T14:59:25Z",
     "source": "ESPN",
+    "image": "",
+    "blurb": "Patrick Mahomes vs. Joe Burrow? Rams facing the 49ers? Bills visiting Green Bay? We have picks, predictions and more for 14 remaining NFL games this weekend.",
     "league": "NFL"
    },
    {
@@ -1105,6 +1105,15 @@
  },
  "latest": [
   {
+   "headline": "Vikings prevail over Patriots in tight defensive battle",
+   "link": "https://www.espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf",
+   "published": "2026-12-11T15:04:43.000Z",
+   "image": "",
+   "blurb": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
+   "source": "ESPN",
+   "league": "NFL"
+  },
+  {
    "headline": "Heisman Trophy finalists: Breaking down the 4 contenders for college football's biggest individual award",
    "link": "https://sports.yahoo.com/college-football/article/heisman-trophy-finalists-breaking-down-the-4-contenders-for-college-footballs-biggest-individual-award-150000772.html",
    "published": "2026-12-11T15:00:00.000Z",
@@ -1139,15 +1148,6 @@
    "blurb": "Washington announced two more key re-signings late on Thursday as Jedd Fisch emphasizes roster retention for 2027.",
    "source": "YAHOO",
    "league": "CFB"
-  },
-  {
-   "headline": "Vikings prevail over Patriots in tight defensive battle",
-   "link": "https://www.espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf",
-   "published": "2026-12-11T14:57:38.000Z",
-   "image": "",
-   "blurb": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
-   "source": "ESPN",
-   "league": "NFL"
   },
   {
    "headline": "CFP decision on Jake Dickert coaching Wake Forest coming Fri.",
@@ -1466,8 +1466,8 @@
   }
  ],
  "source_mix": {
-  "YAHOO": 65,
   "ESPN": 56,
+  "YAHOO": 65,
   "CBS": 38
  },
  "degraded_sources": []
