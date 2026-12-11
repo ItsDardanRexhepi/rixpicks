@@ -404,6 +404,10 @@
     }
     // Explicitly unplaced selections use selection-result wording. Keep the
     // supplied renderer/CSS and every other card's label unchanged.
+    if (h.spec.selectionOnly === true && t.status === 'won') {
+      var preview = h.slipEl.querySelector('.rp-slip-preview');
+      if (preview) preview.appendChild(document.createTextNode(' · Not placed'));
+    }
     if (h.spec.selectionOnly === true && t.status === 'lost') {
       var stamp = h.slipEl.querySelector('.rp-stamp');
       if (stamp) stamp.textContent = 'Pick failed';
@@ -695,7 +699,8 @@
     var spec = {
       status: 'won', sport: w.sport || String(w.title || '').split(' - ')[0] || 'NFL',
       type: legs.length + '-leg parlay', title: w.short_title || w.title, date: w.game_date || '',
-      source: /placed/i.test(w.status || '') ? 'Placed \u00b7 Wooder Ice' : 'Wooder Ice', oddsLabel: 'KAL ref',
+      source: w.selection_only === true ? 'Not placed \u00b7 RixPicks' : (/^placed/i.test(w.status || '') ? 'Placement reported \u00b7 Wooder Ice' : 'Wooder Ice'),
+      selectionOnly: w.selection_only === true, oddsLabel: 'KAL ref',
       legs: [], sources: [], record: []
     };
     if (w.game_label && !/^\d+ games?$/.test(w.game_label)) spec.game = w.game_label;
@@ -704,14 +709,14 @@
     legs.forEach(function (l) {
       var o = { player: l.name || l.player, market: l.mkt || l.market, archived: true, status: 'hit' };
       if (l.line === 'ML') { o.lineText = 'ML'; o.finalText = l.final; o.margin = l.diff; o.market = (l.mkt || l.market) + ' \u00b7 ' + l.matchup + (l.score ? ' \u00b7 ' + l.score : ''); }
-      else { o.line = l.line_n; o.lineText = l.line; o.final = l.final_n; }
+      else { o.line = l.line_n; o.lineText = l.line; o.final = w.selection_only === true ? l.final : l.final_n; }
       if (has(l.kal_ref)) o.odds = String(l.kal_ref).replace('\u2212', '-');
       spec.legs.push(o);
       if (l.kalshi_source_url) spec.sources.push({ label: 'Kalshi market', url: l.kalshi_source_url });
       if (l.espn_source_url) spec.sources.push({ label: 'ESPN final', url: l.espn_source_url });
     });
     var seen = {}; spec.sources = spec.sources.filter(function (s) { if (seen[s.url]) return false; seen[s.url] = 1; return true; });
-    if (w.note) spec.details = w.note;
+    if (w.note && w.selection_only !== true) spec.details = w.note;
     return spec;
   }
 
@@ -795,7 +800,12 @@
     var wooOld = document.getElementById('rpWinBox');
     if (!homeOld && !wooOld) return;
     window.fetch('slates/recent_winners.json?cb=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
-      var specs = ((j && j.winners) || []).map(mapWinner);
+      var specs = ((j && j.winners) || []).filter(function (w) {
+        if (!w || !Array.isArray(w.legs) || !w.legs.length) return false;
+        var sel = w.selection_only === true && w.placement === 'not_placed' && w.result === 'won' && w.grade_basis === 'verified_selection_stats';
+        if (w.selection_only === true && !sel) return false;
+        return w.legs.every(function (l) { return l.threshold_met === true && (sel || l.kalshi_result === 'yes'); });
+      }).slice(0, 4).map(mapWinner);
       if (!specs.length) return;
       if (homeOld) { hideOld(homeOld); mountSpecs(makeGrid(homeOld, 'rpxHomeWin'), specs); }
       if (wooOld) {
