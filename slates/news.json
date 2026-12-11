@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:40:56.166Z",
+ "generated_at": "2026-12-11T22:46:22.883Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -12,57 +12,12 @@
     "league": "MLB"
    },
    {
-    "headline": "Notable pro sports trades between opponents on game day",
-    "link": "https://www.espn.com/nba/story/_/id/50752523/trades-opponents-game-day",
-    "published": "2026-12-11T20:25:13Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "A Brooklyn Nets-Pelicans trade swapped players who played each other earlier that evening.",
-    "league": "MLB"
-   },
-   {
     "headline": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
     "link": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
     "published": "2026-12-11T15:26:21.000Z",
     "image": "",
     "blurb": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
     "source": "CBS",
-    "league": "MLB"
-   },
-   {
-    "headline": "This week in baseball\u2019s highest paid player",
-    "link": "https://sports.yahoo.com/mlb/articles/week-baseball-highest-paid-player-210000437.html",
-    "published": "2026-12-11T21:00:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/63c0d28ba6c49e352a5bec713509a7616823a1aa9c2d5c7afdc53f88d5f18fe4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F1b19ef0402cf46f17b8f73e0375ce670.jpg",
-    "blurb": "Are two of baseball\u2019s highest paid players worth the compensation they\u2019ll receive from MLB?",
-    "source": "YAHOO",
-    "league": "MLB"
-   },
-   {
-    "headline": "Stock Watch: Where all 30 MLB teams stand after pre-lockout moves",
-    "link": "https://www.espn.com/mlb/story/_/id/50741502/ranking-teams-offseason-lockout-2027-projections",
-    "published": "2026-12-11T16:37:50Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "We rate the offseason so far and break down what each club needs to do next.",
-    "league": "MLB"
-   },
-   {
-    "headline": "MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report",
-    "link": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/",
-    "published": "2026-12-11T15:18:13.000Z",
-    "image": "",
-    "blurb": "MLB proposed cutting the regular season to 154 games and expanding to a seven-game Division Series",
-    "source": "CBS",
-    "league": "MLB"
-   },
-   {
-    "headline": "Dodgers 2026 season reviews",
-    "link": "https://sports.yahoo.com/articles/dodgers-2026-season-reviews-172114439.html",
-    "published": "2026-12-11T20:33:10.000Z",
-    "image": "",
-    "blurb": "Here are all the player reviews of the 2026 season for the Los Angeles Dodgers, writing about 67 players who spent at least some time on the 40-man roster from the start of the 2025-26 offseason through the 2026 postseason. Fifty-six different folks played for the Dodgers during ",
-    "source": "YAHOO",
     "league": "MLB"
    },
    {
@@ -75,12 +30,57 @@
     "league": "MLB"
    },
    {
+    "headline": "This week in baseball\u2019s highest paid player",
+    "link": "https://sports.yahoo.com/mlb/articles/week-baseball-highest-paid-player-210000437.html",
+    "published": "2026-12-11T21:00:00.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/63c0d28ba6c49e352a5bec713509a7616823a1aa9c2d5c7afdc53f88d5f18fe4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F1b19ef0402cf46f17b8f73e0375ce670.jpg",
+    "blurb": "Are two of baseball\u2019s highest paid players worth the compensation they\u2019ll receive from MLB?",
+    "source": "YAHOO",
+    "league": "MLB"
+   },
+   {
+    "headline": "MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report",
+    "link": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/",
+    "published": "2026-12-11T15:18:13.000Z",
+    "image": "",
+    "blurb": "MLB proposed cutting the regular season to 154 games and expanding to a seven-game Division Series",
+    "source": "CBS",
+    "league": "MLB"
+   },
+   {
+    "headline": "MLB, MLBPA meet for 1st time since lockout, remain far apart on salary cap",
+    "link": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
+    "published": "2026-12-11T13:29:35.000Z",
+    "image": "",
+    "blurb": "MLB and the MLBPA met Thursday for the first time since the lockout, but there was no movement on the salary cap issue or the reduction of regular-season games.",
+    "source": "ESPN",
+    "league": "MLB"
+   },
+   {
+    "headline": "Dodgers 2026 season reviews",
+    "link": "https://sports.yahoo.com/articles/dodgers-2026-season-reviews-172114439.html",
+    "published": "2026-12-11T20:33:10.000Z",
+    "image": "",
+    "blurb": "Here are all the player reviews of the 2026 season for the Los Angeles Dodgers, writing about 67 players who spent at least some time on the 40-man roster from the start of the 2025-26 offseason through the 2026 postseason. Fifty-six different folks played for the Dodgers during ",
+    "source": "YAHOO",
+    "league": "MLB"
+   },
+   {
     "headline": "Jon Lester's Hall of Fame case: Three-time World Series champion broke curses, but rarely records",
     "link": "https://www.cbssports.com/mlb/news/jon-lester-hall-of-fame-case/",
     "published": "2026-12-11T14:15:19.000Z",
     "image": "",
     "blurb": "The ballot newcomer spent 16 seasons in the majors and racked up 200 wins, along with an NLCS MVP and three rings",
     "source": "CBS",
+    "league": "MLB"
+   },
+   {
+    "headline": "U.S. representatives question Manfred, urge league to 'bargain in good faith'",
+    "link": "https://www.espn.com/mlb/story/_/id/50746182/us-representatives-query-manfred-mlb-lockout",
+    "published": "2026-12-11T13:29:35.000Z",
+    "image": "",
+    "blurb": "Twelve Democratic members of the U.S. House of Representatives sent a letter to MLB commissioner Rob Manfred on Thursday.",
+    "source": "ESPN",
     "league": "MLB"
    },
    {
@@ -104,12 +104,12 @@
     "league": "NFL"
    },
    {
-    "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
-    "link": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
-    "published": "2026-12-11T22:19:39Z",
-    "source": "ESPN",
+    "headline": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
+    "link": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+    "published": "2026-12-11T21:59:20.000Z",
     "image": "",
-    "blurb": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
+    "blurb": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+    "source": "ESPN",
     "league": "NFL"
    },
    {
@@ -131,12 +131,12 @@
     "league": "NFL"
    },
    {
-    "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+    "headline": "Lions RB Gibbs (ankle) returns to practice, feels 'really good'",
     "link": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
-    "published": "2026-12-11T22:02:48Z",
-    "source": "ESPN",
+    "published": "2026-12-11T21:30:22.000Z",
     "image": "",
     "blurb": "Lions RB Jahmyr Gibbs, who had not practiced all week due to an ankle injury, says he \"felt really good\" after returning to practice Friday.",
+    "source": "ESPN",
     "league": "NFL"
    },
    {
@@ -158,11 +158,11 @@
     "league": "NFL"
    },
    {
-    "headline": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
-    "link": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
-    "published": "2026-12-11T21:59:20.000Z",
+    "headline": "Lions, TE LaPorta reach 4-year, $76M extension to end contract tension",
+    "link": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
+    "published": "2026-12-11T21:30:22.000Z",
     "image": "",
-    "blurb": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+    "blurb": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
     "source": "ESPN",
     "league": "NFL"
    },
@@ -187,11 +187,11 @@
   ],
   "football/college-football": [
    {
-    "headline": "Kentucky football loses another position coach",
-    "link": "https://sports.yahoo.com/college-football/articles/kentucky-football-loses-another-position-223024679.html",
-    "published": "2026-12-11T22:30:24.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/ee95178b319fbe39da885c570133fa21bb24f0b01bd80270c6cc5fa66fa5a5eb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwildcats_wire_articles_598%2F41fc4e1ae9c5e80c8d1b66d95f50e1bb.jpg",
-    "blurb": "The Kentucky football team is losing another position coach, as Joe Price III gets set to head to Baylor.",
+    "headline": "Alabama Lands LSU Offensive Coordinator Charlie Weis Jr. In Major SEC Coaching Move",
+    "link": "https://sports.yahoo.com/college-football/articles/alabama-lands-lsu-offensive-coordinator-223148851.html",
+    "published": "2026-12-11T22:31:48.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/e6d6639611336622c025b4a6714dfb5fae22d692af84d492874551677c434253/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsec_country_157%2Fe8af157634d1010e6d8f91dec5cc30e6.jpg",
+    "blurb": "TUSCALOOSA, Ala. \u2014 Kalen DeBoer has reportedly found his next offensive coordinator. Alabama will hire LSU offensive coordinator Charlie Weis Jr. to fill its offensive coordinator vacancy, according to On3\u2019s Pete Nakos. The development follows an earlier Friday report from ESPN\u2019s",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -214,11 +214,11 @@
     "league": "CFB"
    },
    {
-    "headline": "Alabama reportedly hiring LSU offensive coordinator Charlie Weis Jr. for same job in Tuscaloosa",
-    "link": "https://sports.yahoo.com/college-football/article/alabama-reportedly-hiring-lsu-offensive-coordinator-charlie-weis-jr-for-same-job-in-tuscaloosa-222910865.html",
-    "published": "2026-12-11T22:29:10.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/24fc02256f46f166d4057888f73675b7b637be7c6748b5975509766906970076/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe16091b1-9d95-4961-ac63-140c98fe4e3f",
-    "blurb": "Charlie Weis Jr. is leaving one SEC power program for another.",
+    "headline": "Kentucky football loses another position coach",
+    "link": "https://sports.yahoo.com/college-football/articles/kentucky-football-loses-another-position-223024679.html",
+    "published": "2026-12-11T22:30:24.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/ee95178b319fbe39da885c570133fa21bb24f0b01bd80270c6cc5fa66fa5a5eb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwildcats_wire_articles_598%2F41fc4e1ae9c5e80c8d1b66d95f50e1bb.jpg",
+    "blurb": "The Kentucky football team is losing another position coach, as Joe Price III gets set to head to Baylor.",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -241,11 +241,11 @@
     "league": "CFB"
    },
    {
-    "headline": "Longtime Minnesota high school football coach Jeff Erdmann announces retirement",
-    "link": "https://sports.yahoo.com/high-school-sports/articles/longtime-minnesota-high-school-football-222105943.html",
-    "published": "2026-12-11T22:21:05.000Z",
+    "headline": "SEC Football Stars Prepare For Their Moment In The National Spotlight Friday Night",
+    "link": "https://sports.yahoo.com/college-football/articles/sec-football-stars-prepare-moment-222924004.html",
+    "published": "2026-12-11T22:29:24.000Z",
     "image": "",
-    "blurb": "He's retiring from coaching tackle football, which means he'll likely stay on as the girls flag football head coach.",
+    "blurb": "Several Southeastern Conference standouts could add to their individual trophy collections Friday evening. ESPN will televise the 36th annual Home Depot College Football Awards, recognizing many of the nation\u2019s premier players from the 2026 season. Texas, Georgia, Tennessee and T",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -268,11 +268,11 @@
     "league": "CFB"
    },
    {
-    "headline": "Lane Kiffin Already Has A Former Alabama Coach On Staff Amid Charlie Weis Jr. News",
-    "link": "https://sports.yahoo.com/college-football/articles/lane-kiffin-already-former-alabama-222027005.html",
-    "published": "2026-12-11T22:20:27.000Z",
+    "headline": "Alabama reportedly hiring LSU offensive coordinator Charlie Weis Jr. for same job in Tuscaloosa",
+    "link": "https://sports.yahoo.com/college-football/article/alabama-reportedly-hiring-lsu-offensive-coordinator-charlie-weis-jr-for-same-job-in-tuscaloosa-222910865.html",
+    "published": "2026-12-11T22:29:10.000Z",
     "image": "",
-    "blurb": "BATON ROUGE, La. \u2014 Lane Kiffin could find himself searching for a new offensive coordinator following Friday\u2019s developments involving Alabama. According to ESPN\u2019s Pete Thamel, the Crimson Tide has identified LSU offensive coordinator Charlie Weis Jr. as its preferred candidate. H",
+    "blurb": "Charlie Weis Jr. is leaving one SEC power program for another.",
     "source": "YAHOO",
     "league": "CFB"
    }
@@ -290,10 +290,10 @@
    {
     "headline": "Why James Wade is a good fit as the New York Liberty's next coach",
     "link": "https://www.espn.com/wnba/story/_/id/50745054/new-york-liberty-hire-james-wade-coach",
-    "published": "2026-12-11T00:20:37Z",
-    "source": "ESPN",
+    "published": "2026-12-10T22:39:51.000Z",
     "image": "",
     "blurb": "What are the expectations for James Wade in New York, and where does the Liberty hire leave Stephanie White?",
+    "source": "ESPN",
     "league": "WNBA"
    },
    {
@@ -315,12 +315,12 @@
     "league": "WNBA"
    },
    {
-    "headline": "New York Liberty hire former Chicago Sky coach James Wade as new head coach",
+    "headline": "Liberty hire former Sky coach, GM Wade as new head coach",
     "link": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
-    "published": "2026-12-10T21:57:13Z",
-    "source": "ESPN",
+    "published": "2026-12-10T21:57:13.000Z",
     "image": "",
     "blurb": "The New York Liberty announced the hiring of former Chicago Sky coach James Wade as their new head coach Thursday.",
+    "source": "ESPN",
     "league": "WNBA"
    },
    {
@@ -342,11 +342,11 @@
     "league": "WNBA"
    },
    {
-    "headline": "Liberty hire former Sky coach, GM Wade as new head coach",
-    "link": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
-    "published": "2026-12-10T21:57:13.000Z",
+    "headline": "What are the first priorities for new Fever GM Becky Bonner?",
+    "link": "https://www.espn.com/wnba/story/_/id/50724642/wnba-indiana-fever-gm-becky-bonner",
+    "published": "2026-12-09T00:23:21.000Z",
     "image": "",
-    "blurb": "The New York Liberty announced the hiring of former Chicago Sky coach James Wade as their new head coach Thursday.",
+    "blurb": "NBA executive Becky Bonner has been named Fever GM. What are her priorities and what strengths does she bring?",
     "source": "ESPN",
     "league": "WNBA"
    },
@@ -391,10 +391,10 @@
    {
     "headline": "Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
     "link": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team",
-    "published": "2026-12-11T22:01:37Z",
-    "source": "ESPN",
+    "published": "2026-12-11T20:19:09.000Z",
     "image": "",
     "blurb": "Bill Foley, owner of the NHL's Golden Knights, announced Friday that he was abandoning his pursuit of bringing an NBA expansion team to Las Vegas.",
+    "source": "ESPN",
     "league": "NBA"
    },
    {
@@ -416,12 +416,12 @@
     "league": "NBA"
    },
    {
-    "headline": "Perk: Cavs 'are not serious about winning'",
-    "link": "https://www.espn.com/video/clip/_/id/50754528/cavs-not-serious-winning",
-    "published": "2026-12-11T21:20:59Z",
-    "source": "ESPN",
+    "headline": "Sources: NBA slam dunk contest winner to be awarded $1M Topps trading card",
+    "link": "https://www.espn.com/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card",
+    "published": "2026-12-11T20:19:09.000Z",
     "image": "",
-    "blurb": "Perk: Cavs 'are not serious about winning'",
+    "blurb": "Fanatics Studios -- the NBA's new event producer -- will award a one-of-one Topps trading card estimated to be worth $1 million to the winner of the dunk contest at All-Star Weekend in Phoenix in February, sources told ESPN on Friday.",
+    "source": "ESPN",
     "league": "NBA"
    },
    {
@@ -443,20 +443,20 @@
     "league": "NBA"
    },
    {
-    "headline": "Sources: NBA slam dunk contest winner to be awarded $1M Topps trading card",
-    "link": "https://www.espn.com/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card",
-    "published": "2026-12-11T20:41:38Z",
-    "source": "ESPN",
+    "headline": "Sources: Nets acquiring Murphy, Poole from Pelicans for Porter, two 1st-round picks",
+    "link": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
+    "published": "2026-12-11T20:19:09.000Z",
     "image": "",
-    "blurb": "Fanatics Studios -- the NBA's new event producer -- will award a one-of-one Topps trading card estimated to be worth $1 million to the winner of the dunk contest at All-Star Weekend in Phoenix in February, sources told ESPN on Friday.",
+    "blurb": "The Nets are trading Michael Porter Jr., Terance Mann, two first-rounders and two second-rounders to the Pelicans for Trey Murphy III and Jordan Poole, sources said.",
+    "source": "ESPN",
     "league": "NBA"
    },
    {
-    "headline": "Lakers fan completely crashes out after Jazz steal win in final seconds",
-    "link": "https://sports.yahoo.com/nba/articles/lakers-fan-completely-crashes-jazz-195422017.html",
-    "published": "2026-12-11T19:54:22.000Z",
+    "headline": "Boston Celtics Daily Links 12/11/26",
+    "link": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-202906069.html",
+    "published": "2026-12-11T20:29:06.000Z",
     "image": "",
-    "blurb": "A Lakers fan was going through it Thursday night. The Jazz handed Los Angeles a gut-wrenching loss at Crypto.com Arena after the Purple and Gold blew an 18-point second-half lead....",
+    "blurb": "All the Celtics news you need in one convenient place.",
     "source": "YAHOO",
     "league": "NBA"
    }
@@ -573,12 +573,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Symons scores 25 as Evansville takes down Brescia 105-62",
-    "link": "http://www.espn.com/ncb/recap?gameId=401927372",
-    "published": "2026-12-11T20:18:32Z",
-    "source": "ESPN",
+    "headline": "U.S. House votes against moving forward with PCSA, likely dooming bill",
+    "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
+    "published": "2026-12-11T19:36:37.000Z",
     "image": "",
-    "blurb": "\u2014 Caden Symons led Evansville past Brescia on Friday with 25 points off of the bench in a 105-62 victory.",
+    "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
+    "source": "ESPN",
     "league": "NCAAB"
    },
    {
@@ -600,11 +600,11 @@
     "league": "NCAAB"
    },
    {
-    "headline": "U.S. House votes against moving forward with PCSA, likely dooming bill",
-    "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
+    "headline": "Kansas' Self returns after one-game absence for heart procedure",
+    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50744930/kansas-bill-self-returns-absence-heart-procedure",
     "published": "2026-12-11T19:36:37.000Z",
     "image": "",
-    "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
+    "blurb": "Kansas coach Bill Self has rejoined the team after missing Saturday's game against Missouri following a heart procedure resulting from him feeling \"off.\"",
     "source": "ESPN",
     "league": "NCAAB"
    },
@@ -627,11 +627,11 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Kansas' Self returns after one-game absence for heart procedure",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50744930/kansas-bill-self-returns-absence-heart-procedure",
+    "headline": "No place like home: Return to Hinkle, Butler special for Celtics' Stevens",
+    "link": "https://www.espn.com/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup",
     "published": "2026-12-11T19:36:37.000Z",
     "image": "",
-    "blurb": "Kansas coach Bill Self has rejoined the team after missing Saturday's game against Missouri following a heart procedure resulting from him feeling \"off.\"",
+    "blurb": "Celtics president Brad Stevens said it was surreal to return to Butler's Hinkle Fieldhouse for the NBA Cup Final. \"This place continues to show up in a great way,\" he said.",
     "source": "ESPN",
     "league": "NCAAB"
    },
@@ -645,62 +645,15 @@
     "league": "NCAAB"
    }
   ],
-  "soccer/usa.1": [
-   {
-    "headline": "MLS conference finals predictions: Who's going to MLS Cup?",
-    "link": "https://www.espn.com/soccer/story/_/id/50733725/mls-playoff-conference-finals-predictions",
-    "published": "2026-12-10T08:17:59Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "MLS is down to its final four, but which will make it to the final with hopes of winning their first MLS Cup? ESPN's analysts make their predictions.",
-    "league": "MLS"
-   },
-   {
-    "headline": "Gomez picks Vancouver to make MLS Cup final over St. Louis",
-    "link": "https://www.espn.com/video/clip/_/id/50720956/gomez-picks-vancouver-make-mls-cup-final-st-louis",
-    "published": "2026-12-08T09:59:51Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "Gomez picks Vancouver to make MLS Cup final over St. Louis",
-    "league": "MLS"
-   }
-  ],
-  "soccer/usa.nwsl": [
-   {
-    "headline": "NWSL newcomer Atlanta City hires Bev Yanez as team's first head coach",
-    "link": "https://www.espn.com/soccer/story/_/id/50744030/atlanta-city-fc-bev-yanez-nwsl-head-coach-racing-louisville",
-    "published": "2026-12-10T21:45:34Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "Atlanta City FC has hired Bev Yanez as the team's first head coach, the NWSL expansion side confirmed Thursday.",
-    "league": "NWSL"
-   },
-   {
-    "headline": "Taking Flight: NWSL expansion team in Columbus drops franchise name, logo",
-    "link": "https://www.espn.com/soccer/story/_/id/50706232/nwsl-expansion-team-columbus-franchise-name",
-    "published": "2026-12-07T13:41:06Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "Columbus Flight is the name of the NWSL expansion team that will play in Columbus, Ohio, beginning in 2028.",
-    "league": "NWSL"
-   },
-   {
-    "headline": "Current, Gotham, Spirit to represent NWSL in qualifier for first Club World Cup",
-    "link": "https://www.espn.com/soccer/story/_/id/50685853/current-spirit-gotham-nwsl-club-world-cup-qualifier",
-    "published": "2026-12-04T18:42:14Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "Concacaf has confirmed that the Kansas City Current, Gotham FC and the Washington Spirit will represent the NWSL in the 2027 Concacaf W Champions Cup.",
-    "league": "NWSL"
-   }
-  ],
+  "soccer/usa.1": [],
+  "soccer/usa.nwsl": [],
   "golf/pga": [
    {
-    "headline": "Brandel Chamblee demands PGA Tour rule change after example set by Tiger Woods and Phil Mickelson",
-    "link": "https://sports.yahoo.com/golf/articles/brandel-chamblee-demands-pga-tour-173000125.html",
-    "published": "2026-12-11T17:30:00.000Z",
-    "image": "",
-    "blurb": "Tiger Woods and Phil Mickelson are two of the most successful golfers in the history of the PGA Tour. Woods has 82 PGA Tour titles to his name, including 15 major championships.",
+    "headline": "Saudi\u2019s PIF \u2018increases LIV Golf bankruptcy settlement offer\u2019 but huge debts remain",
+    "link": "https://sports.yahoo.com/golf/articles/saudi-pif-increases-liv-golf-223122152.html",
+    "published": "2026-12-11T22:31:22.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/11ecf3d4333e0f1066f30fb5e1214924ef7c43199b95bd094a3f95b5516fb0d9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_us_sports_articles_270%2F92bb1377564d125b61bf64fe2ce7be32.jpg_up.jpg",
+    "blurb": "Saudi\u2019s PIF pulled back on funding LIV Golf at the end of the 2026 season before the breakaway league failed to secure a new deal",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -723,11 +676,11 @@
     "league": "PGA"
    },
    {
-    "headline": "Vice Golf's Boost+ is the complete club set built for your next level",
-    "link": "https://shopping.yahoo.com/health/fitness/articles/vice-golfs-boost-complete-club-163731332.html",
-    "published": "2026-12-11T16:37:31.000Z",
-    "image": "",
-    "blurb": "Vice Golf's Boost+ offers a more serious equipment setup without the premium price tag.",
+    "headline": "Travis Trace, playing on 2 familiar golf courses, shares PGA Tour Q-School lead",
+    "link": "https://sports.yahoo.com/golf/articles/travis-trace-playing-2-familiar-223036726.html",
+    "published": "2026-12-11T22:30:36.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/6860fe9733a19545f37408ca6ad5869f96e3b3c649d90462ea77d8ec6049b676/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_golfweek_articles_635%2Fef3bfe49be59e47f0d7aca8104850d11.jpg",
+    "blurb": "Travis Trace is staying the course, at what amounts to his two home courses, through 36 holes of the PGA Tour Q-School.",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -750,11 +703,11 @@
     "league": "PGA"
    },
    {
-    "headline": "Texas junior golfer, Oklahoma State commit dies at 17",
-    "link": "https://sports.yahoo.com/high-school-sports/articles/texas-junior-golfer-oklahoma-state-153127177.html",
-    "published": "2026-12-11T15:31:27.000Z",
+    "headline": "Brandel Chamblee demands PGA Tour rule change after example set by Tiger Woods and Phil Mickelson",
+    "link": "https://sports.yahoo.com/golf/articles/brandel-chamblee-demands-pga-tour-173000125.html",
+    "published": "2026-12-11T17:30:00.000Z",
     "image": "",
-    "blurb": "Ryan Lee, a top high school golf recruit in the Class of 2028 who was committed to Oklahoma State, died earlier this week.",
+    "blurb": "Tiger Woods and Phil Mickelson are two of the most successful golfers in the history of the PGA Tour. Woods has 82 PGA Tour titles to his name, including 15 major championships.",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -768,11 +721,11 @@
     "league": "PGA"
    },
    {
-    "headline": "Stupid Golf Problems: Three rules for getting a gift for the golfer in your life",
-    "link": "https://shopping.yahoo.com/gift-ideas/articles/stupid-golf-problems-three-rules-152601782.html",
-    "published": "2026-12-11T15:26:01.000Z",
+    "headline": "Vice Golf's Boost+ is the complete club set built for your next level",
+    "link": "https://shopping.yahoo.com/health/fitness/articles/vice-golfs-boost-complete-club-163731332.html",
+    "published": "2026-12-11T16:37:31.000Z",
     "image": "",
-    "blurb": "It's the most difficult time of the year when it comes to gift-giving for a golfer.",
+    "blurb": "Vice Golf's Boost+ offers a more serious equipment setup without the premium price tag.",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -786,46 +739,8 @@
     "league": "PGA"
    }
   ],
-  "tennis/atp": [
-   {
-    "headline": "ATP Tour cuts doubles prize money, reduces field sizes at Masters 1000 events",
-    "link": "https://www.espn.com/tennis/story/_/id/50734863/atp-tour-cuts-doubles-prize-money-reduces-field-sizes-masters-1000-events",
-    "published": "2026-12-09T21:38:25Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "Long-feared cuts in prize money and tournament sizes for doubles players were made official by the men's tennis tour on Wednesday.",
-    "league": "ATP"
-   },
-   {
-    "headline": "Australian Open releases entry list for men's and women's singles",
-    "link": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles",
-    "published": "2026-12-09T01:41:10Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "Tennis Australia said Wednesday that 99 of the world's top 100 men and 97 of the top 100 women are set to compete at the Australian Open at Melbourne Park in January.",
-    "league": "ATP"
-   }
-  ],
-  "tennis/wta": [
-   {
-    "headline": "Australian Open releases entry list for men's and women's singles",
-    "link": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles",
-    "published": "2026-12-09T01:41:10Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "Tennis Australia said Wednesday that 99 of the world's top 100 men and 97 of the top 100 women are set to compete at the Australian Open at Melbourne Park in January.",
-    "league": "WTA"
-   },
-   {
-    "headline": "The best tennis players of 2026: Zverev, Rybakina and many more",
-    "link": "https://www.espn.com/tennis/story/_/id/50574609/zverev-rybakina-alcaraz-andreeva-top-tennis-players-2026",
-    "published": "2026-11-23T22:53:18Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "As the 2026 tennis season comes to a close, we name the top players and moments of the year.",
-    "league": "WTA"
-   }
-  ],
+  "tennis/atp": [],
+  "tennis/wta": [],
   "racing/nascar-premier": [
    {
     "headline": "NASCAR CEO Points to Unexpected Route for Next Manufacturer to Join the Sport",
@@ -867,7 +782,7 @@
     "headline": "From 850 To 670 To 750: Every NASCAR Cup Series Horsepower Change Since 2014",
     "link": "https://sports.yahoo.com/nascar/articles/850-670-750-every-nascar-190454986.html",
     "published": "2026-12-11T19:04:54.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/b0eeb57e7292805ef040ded692ac848a51e1b0a3f89fe032c0a17b6f6b004324/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fddf599698a6cc4ab99b58fe5b6716b39.jpg",
+    "image": "",
     "blurb": "NASCAR Cup Series horsepower is about to climb again. NASCAR will raise power at intermediate tracks from 670 to 750 starting with the Coca-Cola 600 in May 2027. The change reverses more than a decade of cuts. The 2019 rules package captured the low point, when most big ovals dro",
     "source": "YAHOO",
     "league": "NASCAR"
@@ -956,12 +871,12 @@
     "league": "UFC"
    },
    {
-    "headline": "Ex-UFC fighters, trainer indicted, accused of rigging fights",
+    "headline": "Ex-UFC fighters, trainer indicted; allegedly rigged bouts, tried to bribe judges",
     "link": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
-    "published": "2026-12-10T22:23:42Z",
-    "source": "ESPN",
+    "published": "2026-12-10T22:23:42.000Z",
     "image": "",
     "blurb": "Multiple former UFC fighters, a trainer, a bookmaker and a professional bettor have been accused of conspiring in a gambling scheme that included rigged fights and attempts to bribe UFC judges, according to an indictment unsealed Thursday.",
+    "source": "ESPN",
     "league": "UFC"
    },
    {
@@ -983,11 +898,11 @@
     "league": "UFC"
    },
    {
-    "headline": "Ex-UFC fighters, trainer indicted; allegedly rigged bouts, tried to bribe judges",
-    "link": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
-    "published": "2026-12-10T22:23:42.000Z",
+    "headline": "UFC's White says he apologized to Obamas for Hokit insult",
+    "link": "https://www.espn.com/mma/story/_/id/50723778/ufc-white-says-apologized-obamas-hokit-insult",
+    "published": "2026-12-09T11:12:18.000Z",
     "image": "",
-    "blurb": "Multiple former UFC fighters, a trainer, a bookmaker and a professional bettor have been accused of conspiring in a gambling scheme that included rigged fights and attempts to bribe UFC judges, according to an indictment unsealed Thursday.",
+    "blurb": "Dana White says he called former President Barack Obama to apologize after UFC fighter Josh Hokit insulted former first lady Michelle Obama.",
     "source": "ESPN",
     "league": "UFC"
    },
@@ -1105,6 +1020,33 @@
  },
  "latest": [
   {
+   "headline": "Alabama Lands LSU Offensive Coordinator Charlie Weis Jr. In Major SEC Coaching Move",
+   "link": "https://sports.yahoo.com/college-football/articles/alabama-lands-lsu-offensive-coordinator-223148851.html",
+   "published": "2026-12-11T22:31:48.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/e6d6639611336622c025b4a6714dfb5fae22d692af84d492874551677c434253/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsec_country_157%2Fe8af157634d1010e6d8f91dec5cc30e6.jpg",
+   "blurb": "TUSCALOOSA, Ala. \u2014 Kalen DeBoer has reportedly found his next offensive coordinator. Alabama will hire LSU offensive coordinator Charlie Weis Jr. to fill its offensive coordinator vacancy, according to On3\u2019s Pete Nakos. The development follows an earlier Friday report from ESPN\u2019s",
+   "source": "YAHOO",
+   "league": "CFB"
+  },
+  {
+   "headline": "Saudi\u2019s PIF \u2018increases LIV Golf bankruptcy settlement offer\u2019 but huge debts remain",
+   "link": "https://sports.yahoo.com/golf/articles/saudi-pif-increases-liv-golf-223122152.html",
+   "published": "2026-12-11T22:31:22.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/11ecf3d4333e0f1066f30fb5e1214924ef7c43199b95bd094a3f95b5516fb0d9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_us_sports_articles_270%2F92bb1377564d125b61bf64fe2ce7be32.jpg_up.jpg",
+   "blurb": "Saudi\u2019s PIF pulled back on funding LIV Golf at the end of the 2026 season before the breakaway league failed to secure a new deal",
+   "source": "YAHOO",
+   "league": "PGA"
+  },
+  {
+   "headline": "Travis Trace, playing on 2 familiar golf courses, shares PGA Tour Q-School lead",
+   "link": "https://sports.yahoo.com/golf/articles/travis-trace-playing-2-familiar-223036726.html",
+   "published": "2026-12-11T22:30:36.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6860fe9733a19545f37408ca6ad5869f96e3b3c649d90462ea77d8ec6049b676/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_golfweek_articles_635%2Fef3bfe49be59e47f0d7aca8104850d11.jpg",
+   "blurb": "Travis Trace is staying the course, at what amounts to his two home courses, through 36 holes of the PGA Tour Q-School.",
+   "source": "YAHOO",
+   "league": "PGA"
+  },
+  {
    "headline": "Greg Gard on 2026 Badgers: \u2018We have to be a good defensive team or we have no chance\u2019",
    "link": "https://sports.yahoo.com/mens-college-basketball/articles/greg-gard-2026-badgers-good-223028272.html",
    "published": "2026-12-11T22:30:28.000Z",
@@ -1119,15 +1061,6 @@
    "published": "2026-12-11T22:30:24.000Z",
    "image": "https://s.yimg.com/lo/mysterio/api/ee95178b319fbe39da885c570133fa21bb24f0b01bd80270c6cc5fa66fa5a5eb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwildcats_wire_articles_598%2F41fc4e1ae9c5e80c8d1b66d95f50e1bb.jpg",
    "blurb": "The Kentucky football team is losing another position coach, as Joe Price III gets set to head to Baylor.",
-   "source": "YAHOO",
-   "league": "CFB"
-  },
-  {
-   "headline": "Alabama reportedly hiring LSU offensive coordinator Charlie Weis Jr. for same job in Tuscaloosa",
-   "link": "https://sports.yahoo.com/college-football/article/alabama-reportedly-hiring-lsu-offensive-coordinator-charlie-weis-jr-for-same-job-in-tuscaloosa-222910865.html",
-   "published": "2026-12-11T22:29:10.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/24fc02256f46f166d4057888f73675b7b637be7c6748b5975509766906970076/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe16091b1-9d95-4961-ac63-140c98fe4e3f",
-   "blurb": "Charlie Weis Jr. is leaving one SEC power program for another.",
    "source": "YAHOO",
    "league": "CFB"
   },
@@ -1159,15 +1092,6 @@
    "league": "CFB"
   },
   {
-   "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
-   "link": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
-   "published": "2026-12-11T22:19:39Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
-   "league": "NFL"
-  },
-  {
    "headline": "Flailing Cavs could see \u201cmajor changes\u201d coming",
    "link": "https://sports.yahoo.com/nba/articles/flailing-cavs-could-see-major-221416564.html",
    "published": "2026-12-11T22:14:16.000Z",
@@ -1195,15 +1119,6 @@
    "league": "NBA"
   },
   {
-   "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
-   "link": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
-   "published": "2026-12-11T22:02:48Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "Lions RB Jahmyr Gibbs, who had not practiced all week due to an ankle injury, says he \"felt really good\" after returning to practice Friday.",
-   "league": "NFL"
-  },
-  {
    "headline": "NCAA volleyball bracket 2026: Full list of selections, schedule and seeds for college tournament",
    "link": "https://sports.yahoo.com/college-sports/articles/ncaa-volleyball-bracket-2026-live-223001863.html",
    "published": "2026-12-11T22:02:01.000Z",
@@ -1213,21 +1128,21 @@
    "league": "NCAAB"
   },
   {
-   "headline": "Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
-   "link": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team",
-   "published": "2026-12-11T22:01:37Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "Bill Foley, owner of the NHL's Golden Knights, announced Friday that he was abandoning his pursuit of bringing an NBA expansion team to Las Vegas.",
-   "league": "NBA"
-  },
-  {
    "headline": "Bye week performance evaluation of Cowboys\u2019 head coach Brian Schottenheimer",
    "link": "https://sports.yahoo.com/nfl/articles/bye-week-performance-evaluation-cowboys-220000683.html",
    "published": "2026-12-11T22:00:00.000Z",
    "image": "https://s.yimg.com/lo/mysterio/api/bf293bc3afe7fde4d7ebb2af06d829e5c1dbdb2a4e60b373ea24efdc4b81d2f4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ff18d24bb91b7c544b9f7d167e0502667.jpg",
    "blurb": "Brian Schottenheimer has failed every test so far",
    "source": "YAHOO",
+   "league": "NFL"
+  },
+  {
+   "headline": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
+   "link": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+   "published": "2026-12-11T21:59:20.000Z",
+   "image": "",
+   "blurb": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+   "source": "ESPN",
    "league": "NFL"
   },
   {
@@ -1303,6 +1218,15 @@
    "league": "NBA"
   },
   {
+   "headline": "Lions RB Gibbs (ankle) returns to practice, feels 'really good'",
+   "link": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
+   "published": "2026-12-11T21:30:22.000Z",
+   "image": "",
+   "blurb": "Lions RB Jahmyr Gibbs, who had not practiced all week due to an ankle injury, says he \"felt really good\" after returning to practice Friday.",
+   "source": "ESPN",
+   "league": "NFL"
+  },
+  {
    "headline": "Caps owner says Ovechkin won't retire early: 'He wants to go out a winner'",
    "link": "https://www.espn.com/nhl/story/_/id/50754051/capitals-owner-says-ovechkin-retire-end-season",
    "published": "2026-12-11T21:21:16.000Z",
@@ -1310,15 +1234,6 @@
    "blurb": "Capitals owner Ted Leonsis said there's been no discussion or concerns about star Alex Ovechkin retiring earlier than the end of this season.",
    "source": "ESPN",
    "league": "NHL"
-  },
-  {
-   "headline": "Perk: Cavs 'are not serious about winning'",
-   "link": "https://www.espn.com/video/clip/_/id/50754528/cavs-not-serious-winning",
-   "published": "2026-12-11T21:20:59Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "Perk: Cavs 'are not serious about winning'",
-   "league": "NBA"
   },
   {
    "headline": "Lions extend Pro Bowler Sam LaPorta on a massive contract, making him one of highest paid TEs",
@@ -1411,22 +1326,22 @@
    "league": "CFB"
   },
   {
-   "headline": "Notable pro sports trades between opponents on game day",
-   "link": "https://www.espn.com/nba/story/_/id/50752523/trades-opponents-game-day",
-   "published": "2026-12-11T20:25:13Z",
-   "source": "ESPN",
+   "headline": "Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
+   "link": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team",
+   "published": "2026-12-11T20:19:09.000Z",
    "image": "",
-   "blurb": "A Brooklyn Nets-Pelicans trade swapped players who played each other earlier that evening.",
-   "league": "MLB"
+   "blurb": "Bill Foley, owner of the NHL's Golden Knights, announced Friday that he was abandoning his pursuit of bringing an NBA expansion team to Las Vegas.",
+   "source": "ESPN",
+   "league": "NBA"
   },
   {
-   "headline": "Symons scores 25 as Evansville takes down Brescia 105-62",
-   "link": "http://www.espn.com/ncb/recap?gameId=401927372",
-   "published": "2026-12-11T20:18:32Z",
-   "source": "ESPN",
+   "headline": "Sources: NBA slam dunk contest winner to be awarded $1M Topps trading card",
+   "link": "https://www.espn.com/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card",
+   "published": "2026-12-11T20:19:09.000Z",
    "image": "",
-   "blurb": "\u2014 Caden Symons led Evansville past Brescia on Friday with 25 points off of the bench in a 105-62 victory.",
-   "league": "NCAAB"
+   "blurb": "Fanatics Studios -- the NBA's new event producer -- will award a one-of-one Topps trading card estimated to be worth $1 million to the winner of the dunk contest at All-Star Weekend in Phoenix in February, sources told ESPN on Friday.",
+   "source": "ESPN",
+   "league": "NBA"
   },
   {
    "headline": "Rankings: Werenski rises to No. 3, Oilers pair still leads overall",
@@ -1456,18 +1371,18 @@
    "league": "NCAAB"
   },
   {
-   "headline": "From 850 To 670 To 750: Every NASCAR Cup Series Horsepower Change Since 2014",
-   "link": "https://sports.yahoo.com/nascar/articles/850-670-750-every-nascar-190454986.html",
-   "published": "2026-12-11T19:04:54.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/b0eeb57e7292805ef040ded692ac848a51e1b0a3f89fe032c0a17b6f6b004324/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fddf599698a6cc4ab99b58fe5b6716b39.jpg",
-   "blurb": "NASCAR Cup Series horsepower is about to climb again. NASCAR will raise power at intermediate tracks from 670 to 750 starting with the Coca-Cola 600 in May 2027. The change reverses more than a decade of cuts. The 2019 rules package captured the low point, when most big ovals dro",
-   "source": "YAHOO",
-   "league": "NASCAR"
+   "headline": "Kansas' Self returns after one-game absence for heart procedure",
+   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50744930/kansas-bill-self-returns-absence-heart-procedure",
+   "published": "2026-12-11T19:36:37.000Z",
+   "image": "",
+   "blurb": "Kansas coach Bill Self has rejoined the team after missing Saturday's game against Missouri following a heart procedure resulting from him feeling \"off.\"",
+   "source": "ESPN",
+   "league": "NCAAB"
   }
  ],
  "source_mix": {
-  "YAHOO": 69,
-  "ESPN": 50,
+  "YAHOO": 70,
+  "ESPN": 40,
   "CBS": 40
  },
  "degraded_sources": []
