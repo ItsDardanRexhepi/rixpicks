@@ -177,6 +177,8 @@
       if (!isNaN(ms) && (firstStart === null || ms < firstStart)) firstStart = ms;
     });
     var pv = [];
+    /* Settled cards lead their summary with the game date (owner 12/10), weekday dropped to keep it short. */
+    if ((status === "won" || status === "lost" || status === "void") && has(t.date)) pv.push("<b>" + esc(String(t.date).replace(/\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s+/g, "")) + "</b>");
     if (has(t.total)) pv.push((t.totalLabel ? esc(t.totalLabel) : "Total") + " <b>" + esc(t.total) + "</b>");
     if (status === "open" && firstStart !== null) pv.push(countdown(new Date(firstStart).toISOString(), t.sport));
     else if (status === "live" && t.clock) pv.push(clockTag(t.clock, t.sport) + (has(t.final) ? " <b>" + esc(t.final) + "</b>" : ""));
