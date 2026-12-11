@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "rix-card-v1-f8e670ca69322b59ee0209b04a0a24a24f876d8f8007df6b75423c40aa1d7529",
+      "date": "2026-12-10",
+      "league": "NFL",
+      "title": "MIN @ NE",
+      "published_source": {
+        "sha": "03741e23d94f356684fe456cea32e939c7fb8c48",
+        "path": "nfl-dec10.js"
+      },
+      "selection_only": true,
+      "placement": "not_placed",
+      "result": "won",
+      "legs": [
+        {
+          "event_id": "401873109",
+          "team": "MIN",
+          "athlete_id": null,
+          "selection": [
+            "moneyline"
+          ],
+          "threshold": 1,
+          "observed": 1,
+          "result": "won",
+          "sources": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873109",
+            "https://static.www.nfl.com/image/upload/v1796988263/gamecenter/ac208212-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        },
+        {
+          "event_id": "401873109",
+          "team": "MIN",
+          "athlete_id": "4262921",
+          "selection": [
+            "receptions"
+          ],
+          "threshold": 6,
+          "observed": 7,
+          "result": "won",
+          "sources": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873109",
+            "https://static.www.nfl.com/image/upload/v1796988263/gamecenter/ac208212-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        },
+        {
+          "event_id": "401873109",
+          "team": "NE",
+          "athlete_id": "4569173",
+          "selection": [
+            "rushingYards"
+          ],
+          "threshold": 30,
+          "observed": 34,
+          "result": "won",
+          "sources": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873109",
+            "https://static.www.nfl.com/image/upload/v1796988263/gamecenter/ac208212-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rix-card-v1-aada35954a5d47226ab1d3a5d6ce31d9cd44f82f36f4738679ef69d96439854d",
+      "date": "2026-12-10",
+      "league": "NFL",
+      "title": "MIN @ NE \u00b7 PROPS",
+      "published_source": {
+        "sha": "03741e23d94f356684fe456cea32e939c7fb8c48",
+        "path": "nfl-dec10.js"
+      },
+      "selection_only": true,
+      "placement": "not_placed",
+      "result": "won",
+      "legs": [
+        {
+          "event_id": "401873109",
+          "team": "MIN",
+          "athlete_id": "14880",
+          "selection": [
+            "passingYards"
+          ],
+          "threshold": 175,
+          "observed": 266,
+          "result": "won",
+          "sources": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873109",
+            "https://static.www.nfl.com/image/upload/v1796988263/gamecenter/ac208212-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        },
+        {
+          "event_id": "401873109",
+          "team": "MIN",
+          "athlete_id": "4036133",
+          "selection": [
+            "receptions"
+          ],
+          "threshold": 3,
+          "observed": 5,
+          "result": "won",
+          "sources": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873109",
+            "https://static.www.nfl.com/image/upload/v1796988263/gamecenter/ac208212-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        },
+        {
+          "event_id": "401873109",
+          "team": "NE",
+          "athlete_id": "4569173",
+          "selection": [
+            "receptions"
+          ],
+          "threshold": 2,
+          "observed": 4,
+          "result": "won",
+          "sources": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873109",
+            "https://static.www.nfl.com/image/upload/v1796988263/gamecenter/ac208212-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rix-card-v1-0f264355fb8ad01f511f695e4780147860a7daf051da98ab5f987b73bcfd81f3",
+      "date": "2026-12-10",
+      "league": "NHL",
+      "title": "ANYTIME GOALSCORER",
+      "published_source": {
+        "sha": "9b92f3540c8b649aa3915fb0401eeb39f172a7b9",
+        "path": "nhl-dec10.js"
+      },
+      "selection_only": true,
+      "placement": "not_placed",
+      "result": "lost",
+      "legs": [
+        {
+          "event_id": "401892894",
+          "team": "EDM",
+          "athlete_id": "3114727",
+          "selection": [
+            "goals"
+          ],
+          "threshold": 1,
+          "observed": 1,
+          "result": "won",
+          "sources": [
+            "https://api-web.nhle.com/v1/gamecenter/2026020499/boxscore",
+            "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892894"
+          ]
+        },
+        {
+          "event_id": "401892901",
+          "team": "WPG",
+          "athlete_id": "3899952",
+          "selection": [
+            "goals"
+          ],
+          "threshold": 1,
+          "observed": 2,
+          "result": "won",
+          "sources": [
+            "https://api-web.nhle.com/v1/gamecenter/2026020506/boxscore",
+            "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892901"
+          ]
+        },
+        {
+          "event_id": "401892895",
+          "team": "MTL",
+          "athlete_id": "4565236",
+          "selection": [
+            "goals"
+          ],
+          "threshold": 1,
+          "observed": 0,
+          "result": "lost",
+          "sources": [
+            "https://api-web.nhle.com/v1/gamecenter/2026020500/boxscore",
+            "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892895"
+          ]
+        },
+        {
+          "event_id": "401892903",
+          "team": "NSH",
+          "athlete_id": "5037",
+          "selection": [
+            "goals"
+          ],
+          "threshold": 1,
+          "observed": 0,
+          "result": "lost",
+          "sources": [
+            "https://api-web.nhle.com/v1/gamecenter/2026020508/boxscore",
+            "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892903",
+            "https://api-web.nhle.com/v1/gamecenter/2026020508/landing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rix-card-v1-8c5237dfe753e260d66864ea5d385c2b7c9269453cf50aeac58d81725437fdc0",
+      "date": "2026-12-10",
+      "league": "NHL",
+      "title": "EDM @ BUF",
+      "published_source": {
+        "sha": "9b92f3540c8b649aa3915fb0401eeb39f172a7b9",
+        "path": "nhl-dec10.js"
+      },
+      "selection_only": true,
+      "placement": "not_placed",
+      "result": "won",
+      "legs": [
+        {
+          "event_id": "401892894",
+          "team": "EDM",
+          "athlete_id": "3895074",
+          "selection": [
+            "assists"
+          ],
+          "threshold": 1,
+          "observed": 1,
+          "result": "won",
+          "sources": [
+            "https://api-web.nhle.com/v1/gamecenter/2026020499/boxscore",
+            "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892894"
+          ]
+        },
+        {
+          "event_id": "401892894",
+          "team": "EDM",
+          "athlete_id": "4352722",
+          "selection": [
+            "assists"
+          ],
+          "threshold": 1,
+          "observed": 1,
+          "result": "won",
+          "sources": [
+            "https://api-web.nhle.com/v1/gamecenter/2026020499/boxscore",
+            "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892894"
+          ]
+        },
+        {
+          "event_id": "401892894",
+          "team": "BUF",
+          "athlete_id": "4024988",
+          "selection": [
+            "goals",
+            "assists"
+          ],
+          "threshold": 1,
+          "observed": 1,
+          "result": "won",
+          "sources": [
+            "https://api-web.nhle.com/v1/gamecenter/2026020499/boxscore",
+            "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892894"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rix-card-v1-6c5eb8a3b5fcbb949f93cf225245531907c7e996ebfdf7130215e033cf3d33ed",
+      "date": "2026-12-10",
+      "league": "NHL",
+      "title": "NSH @ VAN",
+      "published_source": {
+        "sha": "9b92f3540c8b649aa3915fb0401eeb39f172a7b9",
+        "path": "nhl-dec10.js"
+      },
+      "selection_only": true,
+      "placement": "not_placed",
+      "result": "lost",
+      "legs": [
+        {
+          "event_id": "401892903",
+          "team": "NSH",
+          "athlete_id": "5436",
+          "selection": [
+            "assists"
+          ],
+          "threshold": 1,
+          "observed": 0,
+          "result": "lost",
+          "sources": [
+            "https://api-web.nhle.com/v1/gamecenter/2026020508/boxscore",
+            "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892903"
+          ]
+        },
+        {
+          "event_id": "401892903",
+          "team": "NSH",
+          "athlete_id": "2968772",
+          "selection": [
+            "goals",
+            "assists"
+          ],
+          "threshold": 1,
+          "observed": 0,
+          "result": "lost",
+          "sources": [
+            "https://api-web.nhle.com/v1/gamecenter/2026020508/boxscore",
+            "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892903"
+          ]
+        },
+        {
+          "event_id": "401892903",
+          "team": "NSH",
+          "athlete_id": null,
+          "selection": [
+            "moneyline"
+          ],
+          "threshold": 1,
+          "observed": 1,
+          "result": "won",
+          "sources": [
+            "https://api-web.nhle.com/v1/gamecenter/2026020508/boxscore",
+            "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892903"
+          ]
+        }
+      ]
+    }
+  ]
+}

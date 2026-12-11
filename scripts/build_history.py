@@ -206,6 +206,31 @@ var a=typeof ix==='string'&&ix.match(/<a class="yesrec home-yes"[^>]*>/),q=a&&a[
 if((hp&&hp.indexOf(y)>=0)||(m&&cd(m)===y)){say('results pending.');return;}
 if(hp)say('0-0 - no official picks.');}).catch(function(){});}catch(e){}})();</script>"""
 
+def published_selection_counts(base):
+    """Count archived, unplaced selections without rendering them as historical cards."""
+    path = os.path.join(base, 'published_card_results.json')
+    try:
+        with open(path, encoding='utf-8') as stream:
+            archive = json.load(stream)
+    except FileNotFoundError:
+        return 0, 0
+    if archive.get('schema_version') != 1 or not isinstance(archive.get('entries'), list):
+        raise SystemExit('build_history: invalid published-card archive schema')
+    ids = set()
+    wins = losses = 0
+    for row in archive['entries']:
+        cid = row.get('id', '')
+        result = row.get('result')
+        if (not re.fullmatch(r'rix-card-v1-[0-9a-f]{64}', cid) or cid in ids
+                or row.get('selection_only') is not True or row.get('placement') != 'not_placed'
+                or result not in ('won', 'lost', 'pending', 'void')):
+            raise SystemExit('build_history: invalid or duplicate published-card archive entry')
+        ids.add(cid)
+        wins += result == 'won'
+        losses += result == 'lost'
+    return wins, losses
+
+
 def main(hist_path):
     h = json.load(open(hist_path))
     days = h['days']
@@ -225,9 +250,10 @@ def main(hist_path):
         day_html(d, 'What the system learned', hidden=i > 0) for i, d in enumerate(reversed(days[-2:]))) + YESTERDAY_JS
     open('yesterday.html','w').write(page(
         f"Last graded day: {yd['record']}", f"Last graded day - {yd['label']}", ybody, slug='yesterday.html'))
-    # record.html = all days, newest first
-    tot_w = sum(int(d['record'].split('-')[0]) for d in days)
-    tot_l = sum(int(d['record'].split('-')[1]) for d in days)
+    # Archived selection-only results count toward Overall but do not mount here.
+    add_w, add_l = published_selection_counts(os.path.dirname(os.path.abspath(hist_path)))
+    tot_w = sum(int(d['record'].split('-')[0]) for d in days) + add_w
+    tot_l = sum(int(d['record'].split('-')[1]) for d in days) + add_l
     clvs=[p['clv'] for d in days for p in d['picks'] if p.get('clv') is not None]
     clv_line=''
     if clvs:
@@ -235,8 +261,15 @@ def main(hist_path):
         pos=sum(1 for c in clvs if c>0)
         col='#2f8f7d' if avg>0 else '#c0392b'
         clv_line=f'<div style="font-size:13px;color:#6b6b72;margin-top:4px">CLV vs close: <b style="color:{col}">{avg:+.1f}%</b> avg &middot; beat the close on {pos}/{len(clvs)} graded picks</div>'
-    body = '<section id="rpToday" aria-live="polite"></section>' + f'<div class="dayhead"><span class="d">Overall</span><span class="r" id="rpOverall">{tot_w}-{tot_l}</span><span class="u" id="rpOverallU"></span></div>{clv_line}'
-    # every graded day, newest first: the static blocks always add up to the Overall line
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(hist_path)), 'manifest.json'), encoding='utf-8') as stream:
+            canonical = json.load(stream)
+        u = canonical.get('units_pl', '')
+        base_units = u if canonical.get('record') == f'{tot_w}-{tot_l}' and isinstance(u, str) and re.fullmatch(r'[+-]\d+\.\d{2}u', u) else ''
+    except (OSError, ValueError, AttributeError):
+        base_units = ''
+    body = '<section id="rpToday" aria-live="polite"></section>' + f'<div class="dayhead"><span class="d">Overall</span><span class="r" id="rpOverall">{tot_w}-{tot_l}</span><span class="u" id="rpOverallU">{html.escape(base_units)}</span></div>{clv_line}'
+    # Existing graded day history stays as-is; archived selections are aggregate only.
     body += ''.join(day_html(d, 'What the system learned') for d in reversed(days))
     open('record.html','w').write(page(
         f"Overall Record: {tot_w}-{tot_l}", "Overall record - day by day", body, live=True, slug='record.html'))
