@@ -307,7 +307,10 @@ except Exception as e:
 events = d.get("events", [])
 live = sum(1 for e in events if e["status"]["type"]["state"] == "in")
 try:
-    games = json.load(open("nfl_scores.json")).get("games") or []
+    with open("nfl_scores.json") as f:
+        games = json.load(f).get("games")
+    if not isinstance(games, list):
+        games = []
 except Exception:
     games = []
 NOPE = ("POSTPONED", "CANCELED", "CANCELLED", "SUSPENDED")
@@ -324,17 +327,31 @@ def played(st):
     if any(w in name for w in NOPE):
         return False
     return st.get("state") == "in" or (st.get("state") == "post" and st.get("completed") is True)
-now = datetime.now(timezone.utc); win = timedelta(hours=CHASE_HOURS); chase = 0
-for g in games:
+def kickoff(g):
     try:
-        ko = datetime.fromisoformat(str(g.get("commence_time")).replace("Z", "+00:00"))
+        dt = datetime.fromisoformat(str(g.get("commence_time")).replace("Z", "+00:00"))
+        return dt if dt.tzinfo is not None else None
     except (TypeError, ValueError):
+        return None
+
+
+def matchup(g):
+    return (str(g.get("home_team", "")).lower(), str(g.get("away_team", "")).lower())
+
+
+now = datetime.now(timezone.utc); win = timedelta(hours=CHASE_HOURS)
+chasing = set()
+for g in games:
+    if not isinstance(g, dict) or g.get("completed") is not False:
         continue
-    if g.get("completed") or not timedelta(0) <= now - ko <= win:
+    ko = kickoff(g)
+    if ko is None or not timedelta(0) <= now - ko <= win:
         continue
-    st = espn.get((str(g.get("home_team", "")).lower(), str(g.get("away_team", "")).lower()))
+    side = matchup(g)
+    st = espn.get(side)
     if st is not None and played(st):
-        chase += 1
+        chasing.add(side)
+chase = len(chasing)
 if live == 0 and chase == 0:
     print("no live NFL - no credit spent"); sys.exit(0)
 if live == 0:
@@ -344,9 +361,33 @@ try:
         "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/scores/?daysFrom=1&apiKey=" + KEY), timeout=25))
 except Exception as e:
     print("odds scores pull failed (%s) - nfl_scores.json unchanged" % getattr(e, "code", type(e).__name__)); sys.exit(1)
+def score_pair(g):
+    scores = g.get("scores")
+    return (isinstance(scores, list) and len(scores) == 2
+            and all(isinstance(x, dict) and isinstance(x.get("name"), str)
+                    and str(x.get("score")).isascii() and str(x.get("score")).isdigit() for x in scores)
+            and {x["name"].lower() for x in scores} == set(matchup(g)))
+
+
+def valid_game(g):
+    return (isinstance(g, dict) and isinstance(g.get("id"), str) and bool(g["id"].strip())
+            and g.get("sport_key") == "americanfootball_nfl" and kickoff(g) is not None
+            and all(isinstance(g.get(k), str) and g[k].strip() for k in ("home_team", "away_team"))
+            and len(set(matchup(g))) == 2 and isinstance(g.get("completed"), bool)
+            and (score_pair(g) or (g["completed"] is False and g.get("scores") is None)))
+
+
+eligible = chasing | {side for side, st in espn.items() if st.get("state") == "in" and played(st)}
+if (not isinstance(raw, list) or not raw or not all(valid_game(g) for g in raw)
+        or len({g["id"] for g in raw}) != len(raw)
+        or not any(matchup(g) in eligible and timedelta(0) <= now - kickoff(g) <= win
+                   and score_pair(g) and (espn[matchup(g)].get("state") != "post" or g["completed"])
+                   for g in raw)):
+    print("odds scores pull returned no valid score for an eligible game - nfl_scores.json unchanged"); sys.exit(1)
 out = {"pulled_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
        "source": "the-odds-api v4 nfl scores (daysFrom=1)", "games": raw}
-json.dump(out, open("nfl_scores.json", "w"), indent=1)
+with open("nfl_scores.json", "w") as f:
+    json.dump(out, f, indent=1)
 print("nfl_scores.json: %d games" % len(raw))
 '''
 
@@ -1059,6 +1100,9 @@ async def run_job(env, name, orig, live):
         del misses[:]
         restore(orig)
         rep.pop("errors", None)
+        if name == "nfl_scores":
+            # Prefetch misses are provisional. Only the last score-script exit counts.
+            rep.pop("exits", None)
         run_cmds(job["cmds"], rep)
         todo = []
         seen = set()
@@ -1075,7 +1119,10 @@ async def run_job(env, name, orig, live):
     rep["urls"] = len(cache)
     if job.get("apost") and CONVERGED and live:
         await job["apost"](env)
-    files, msg = job["decide"](orig)
+    if name == "nfl_scores" and job_report_failed(name, rep):
+        files, msg = [], "failed - score file unchanged"
+    else:
+        files, msg = job["decide"](orig)
     rep["decision"] = msg if not files else "commit"
     rep["files"] = [f for f, _ in files]
     if files:
@@ -1094,6 +1141,11 @@ async def _get_json(url, headers=None):
     return int(r.status), txt, r
 
 
+def job_report_failed(name, rep):
+    return bool(rep.get("error") or rep.get("errors") or
+                (name == "nfl_scores" and (rep.get("exits") or rep.get("converged") is False)))
+
+
 async def run_watch(env, gate, live_jobs):
     problems = {}
     if gate.get("held"):
@@ -1109,9 +1161,8 @@ async def run_watch(env, gate, live_jobs):
             rep = json.loads(await o.text())
         except Exception:
             continue
-        age = now - time.mktime(time.strptime(rep.get("ts", "1970-01-01T00:00:00Z"), "%Y-%m-%dT%H:%M:%SZ")) + time.timezone * 0
-        if rep.get("error"):
-            problems["job-error-" + name] = "%s job raised an exception (see R2 jobs/%s.json)" % (name, name)
+        if job_report_failed(name, rep):
+            problems["job-error-" + name] = "%s job failed (see R2 jobs/%s.json)" % (name, name)
         elif name in ("record_final", "odds_refresh") and str(rep.get("decision", "")).startswith("no commit (exit") and "nothing" not in str(rep.get("decision")) and "backoff" not in str(rep.get("decision")) and "skip" not in str(rep.get("decision")):
             problems["job-fail-" + name] = "%s failed closed: %s" % (name, str(rep.get("decision"))[:200])
         p = str(rep.get("push", "")).lower()
