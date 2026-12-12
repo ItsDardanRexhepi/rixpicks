@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:55:48.362Z",
+ "generated_at": "2026-12-12T13:00:58.914Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -187,6 +187,15 @@
   ],
   "football/college-football": [
    {
+    "headline": "Ohio State DC Matt Patricia resigns: Buckeyes' four-loss season yields first major staff change",
+    "link": "https://www.cbssports.com/college-football/news/matt-patricia-resigns-ohio-state-defensive-coordinator/",
+    "published": "2026-12-12T12:56:40.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F11%2Fa616b4f2-df3a-4d09-83ff-7650c7926e2a%2Fpatricia.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Ohio State failed to recover from losing seven NFL Draft picks on Patricia's side of the football in 2026",
+    "source": "CBS",
+    "league": "CFB"
+   },
+   {
     "headline": "Bowl season is here, and there are plenty of reasons to watch",
     "link": "https://www.espn.com/college-football/story/_/id/50753076/bowl-season-watch",
     "published": "2026-12-12T12:31:19Z",
@@ -265,15 +274,6 @@
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F12%2Fcb46a698-b47b-4b34-ac78-925cfc105a2c%2Fjake0dickert-wake.png&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "A leaked Zoom call with Wolverines players from inside the football facility and a split locker room pushed athletic director John Currie to make a move",
     "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "Ohio State's Jeremiah Smith wins Maxwell, Biletnikoff on eve of Heisman ceremony",
-    "link": "https://www.espn.com/college-football/story/_/id/50757237/ohio-state-jeremiah-smith-wins-maxwell-biletnikoff-awards",
-    "published": "2026-12-12T05:08:41Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1011%2Fr1729040_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Ohio State's Jeremiah Smith won the Maxwell Award, given to college football's most outstanding player, and the Biletnikoff Award, given to the top receiver, during ESPN's college football awards show.",
     "league": "CFB"
    }
   ],
@@ -1105,6 +1105,15 @@
  },
  "latest": [
   {
+   "headline": "Ohio State DC Matt Patricia resigns: Buckeyes' four-loss season yields first major staff change",
+   "link": "https://www.cbssports.com/college-football/news/matt-patricia-resigns-ohio-state-defensive-coordinator/",
+   "published": "2026-12-12T12:56:40.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F11%2Fa616b4f2-df3a-4d09-83ff-7650c7926e2a%2Fpatricia.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Ohio State failed to recover from losing seven NFL Draft picks on Patricia's side of the football in 2026",
+   "source": "CBS",
+   "league": "CFB"
+  },
+  {
    "headline": "Fever make another front office change days after hiring Becky Bonner",
    "link": "https://sports.yahoo.com/wnba/articles/fever-another-front-office-change-125000260.html",
    "published": "2026-12-12T12:50:00.000Z",
@@ -1420,15 +1429,6 @@
    "league": "CFB"
   },
   {
-   "headline": "2026 College football awards winners: Jeremiah Smith takes Maxwell, Biletnikoff; Jake Dickert named top coach",
-   "link": "https://www.cbssports.com/college-football/news/college-football-awards-2026-winners-where-to-watch/",
-   "published": "2026-12-12T02:07:57.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F11%2F73b49c53-2993-445c-850f-5dff65a529dd%2Fjeremiah-smith.png&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The major awards in college football for the 2026 season were handed out on Friday night",
-   "source": "CBS",
-   "league": "CFB"
-  },
-  {
    "headline": "NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable",
    "link": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/",
    "published": "2026-12-12T01:36:31.000Z",
@@ -1466,9 +1466,9 @@
   }
  ],
  "source_mix": {
+  "CBS": 37,
   "YAHOO": 68,
-  "ESPN": 55,
-  "CBS": 36
+  "ESPN": 54
  },
  "degraded_sources": []
 }
