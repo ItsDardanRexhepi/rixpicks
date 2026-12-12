@@ -1,7 +1,16 @@
 {
- "generated_at": "2026-12-12T21:51:21.944Z",
+ "generated_at": "2026-12-12T21:55:53.490Z",
  "leagues": {
   "baseball/mlb": [
+   {
+    "headline": "Report: Reliever Carlos Hernandez signs with Yokohama of NPB",
+    "link": "https://www.espn.com/mlb/story/_/id/50763849/report-reliever-carlos-hernandez-signs-yokohama-npb",
+    "published": "2026-12-12T21:51:47Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1212%2Fr1759178_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Veteran major league relief pitcher Carlos Hernandez has signed with the Yokohama BayStars of Nippon Professional Baseball in Japan, according to a report.",
+    "league": "MLB"
+   },
    {
     "headline": "Can Jacob Young sustain his offensive breakout for the Washington Nationals in 2027?",
     "link": "https://sports.yahoo.com/mlb/articles/jacob-young-sustain-offensive-breakout-204000231.html",
@@ -82,18 +91,18 @@
     "blurb": "When baseball's work stoppage started, most standard offseason communication stopped -- until whenever the sport returns.",
     "source": "ESPN",
     "league": "MLB"
-   },
-   {
-    "headline": "Where in the world are Red Sox fans?",
-    "link": "https://sports.yahoo.com/mlb/articles/where-world-red-sox-fans-180907632.html",
-    "published": "2026-12-12T18:09:07.000Z",
-    "image": "",
-    "blurb": "Almost everywhere all at once",
-    "source": "YAHOO",
-    "league": "MLB"
    }
   ],
   "football/nfl": [
+   {
+    "headline": "Daniel Jones elevated from practice squad to back up Andy Dalton in Falcons vs. Browns",
+    "link": "https://sports.yahoo.com/nfl/articles/daniel-jones-elevated-practice-squad-214629661.html",
+    "published": "2026-12-12T21:46:29.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/bb8e4f24e690f05662374f6a8b618c2d35a092d7c34301a63756b909b5ed6493/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F48e385a66daa9863866265972bd47c4d.jpg",
+    "blurb": "The Falcons will not be able to have an emergency third QB on Sunday because of NFL rules.",
+    "source": "YAHOO",
+    "league": "NFL"
+   },
    {
     "headline": "Unveiling our NFL cornerback scores metric -- a new way to size up coverage: How it works, takeaways",
     "link": "https://www.espn.com/nfl/story/_/id/50734997/cornerback-scores-new-coverage-metrics-stats-positioning",
@@ -101,15 +110,6 @@
     "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1209%252Fr1757880_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "ESPN's cornerback scores grade positioning before the throw, ability to deter targets and what happens when the ball comes in a CB's direction.",
     "source": "ESPN",
-    "league": "NFL"
-   },
-   {
-    "headline": "Commanders roster moves: Luke McCaffrey to IR, two elevated vs. Texans",
-    "link": "https://sports.yahoo.com/nfl/articles/commanders-roster-moves-luke-mccaffrey-213112058.html",
-    "published": "2026-12-12T21:31:12.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/00a97ad2c25ec22d2c7f7f4c9bc124abbb2c59eb94e6fa98020dda6a1e8dacd5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa7ab8beb094f019d95037fb0e4443e12.jpg",
-    "blurb": "The Commanders elevated receiver Jaden Bradley and defensive lineman Byron Cowart from the practice squad to play Texans",
-    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -122,21 +122,21 @@
     "league": "NFL"
    },
    {
+    "headline": "ESPN doesn\u2019t think very highly of the Colts potential head coach opening at season\u2019s end",
+    "link": "https://sports.yahoo.com/nfl/articles/espn-doesn-t-think-very-214255810.html",
+    "published": "2026-12-12T21:42:55.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/466e7fa6650d1387a7032435ad61c9e90b7893ef42ec2ea2b0dd5e4ba01dcbb7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ffc2981e19cf67ca70d4dc37005008ffa.jpg",
+    "blurb": "It\u2019s certainly not the most glamorous potential head coaching opening, but the Colts have some pieces to work with.",
+    "source": "YAHOO",
+    "league": "NFL"
+   },
+   {
     "headline": "Solak picks 10 races to watch in the NFL's final weeks: NFC North, DPOY, more",
     "link": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding",
     "published": "2026-12-12T21:35:42.000Z",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1210%252Fr1758320_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
     "source": "ESPN",
-    "league": "NFL"
-   },
-   {
-    "headline": "Broncos activate DL Eyioma Uwazurike from IR to their 53-man roster",
-    "link": "https://sports.yahoo.com/nfl/articles/broncos-activate-dl-eyioma-uwazurike-212852735.html",
-    "published": "2026-12-12T21:28:52.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/f363f22dd5004389bb4f8d4d5abbf1ecbc16df7dd4aaccf79acf88dc5d22f122/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fbc4064de97860fb33d15ad2a04f718d9.jpg",
-    "blurb": "According to 9NEWS Denver\u2019s Broncos insider Mike Klis, the Denver Broncos have activated defensive lineman Eyioma Uwazurike from the injured reserve and have added him to their 53-man roster. Uwazurike returned to practice this week, practiced fully all week, and was listed as qu",
-    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -149,21 +149,21 @@
     "league": "NFL"
    },
    {
+    "headline": "We asked, you answered: Ravens\u2019 approval rating drops to 12%",
+    "link": "https://sports.yahoo.com/nfl/articles/asked-answered-ravens-approval-rating-214216356.html",
+    "published": "2026-12-12T21:42:16.000Z",
+    "image": "",
+    "blurb": "Check out the results of this week\u2019s Ravens Reacts survey!",
+    "source": "YAHOO",
+    "league": "NFL"
+   },
+   {
     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
     "link": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
     "published": "2026-12-12T21:25:15Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1127%2Fr1752092_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Jaguars WR Parker Washington will not play Monday night because of a shoulder injury, while new RB acquisition J.K. Dobbins will see action vs. the Steelers.",
-    "league": "NFL"
-   },
-   {
-    "headline": "Isaiah Davis has proven capable in any role Jets throw his way: \u2018No job too big or too small\u2019",
-    "link": "https://sports.yahoo.com/nfl/articles/isaiah-davis-proven-capable-role-212712320.html",
-    "published": "2026-12-12T21:27:12.000Z",
-    "image": "",
-    "blurb": "\u201cThis guy embodies everything when it comes to the Jets,\u201d Glenn said in the postgame locker room, revealed in a video released by the team.",
-    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -176,31 +176,31 @@
     "league": "NFL"
    },
    {
-    "headline": "Oklahoma State's Mestemaker, projected QB1, declaring for NFL draft",
-    "link": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
-    "published": "2026-12-12T21:16:42.000Z",
+    "headline": "Browns elevate 2 on roster, Falcons make QB move for Week 14 matchup",
+    "link": "https://sports.yahoo.com/nfl/articles/browns-elevate-2-roster-falcons-213834424.html",
+    "published": "2026-12-12T21:38:34.000Z",
     "image": "",
-    "blurb": "Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he will loom as the favorite to be the top QB taken.",
-    "source": "ESPN",
+    "blurb": "Cleveland Browns and Atlanta Falcons prepare to matchup in Week 14 with 5 roster moves, including Daniel Jones\u2019 elevated",
+    "source": "YAHOO",
     "league": "NFL"
    }
   ],
   "football/college-football": [
    {
-    "headline": "Is Ohio State's Jeremiah Smith the best WR college football has ever seen?",
-    "link": "https://www.espn.com/college-football/story/_/id/50175070/college-football-ohio-state-jeremiah-smith-best-ever",
-    "published": "2026-12-13T07:27:48.000Z",
-    "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1014%252Fr1719161_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Larry Fitzgerald, Jaxon Smith-Njigba are among those endorsing the Buckeyes star.",
+    "headline": "Western Michigan names Brian Kelly next head coach on 5-year deal, sources say",
+    "link": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
+    "published": "2026-12-12T21:49:10.000Z",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%2Fi%2Fteamlogos%2Fncaa%2F500%2F2711.png%26w%3D110%26h%3D110%26transparent%3Dtrue&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Western Michigan hired former Notre Dame and LSU coach Brian Kelly on Saturday, bringing him back to a region where he spent most of his career.",
     "source": "ESPN",
     "league": "CFB"
    },
    {
-    "headline": "Rutgers football re-signs 2 promising defensive players for 2027",
-    "link": "https://sports.yahoo.com/college-football/articles/rutgers-football-signs-2-promising-214253112.html",
-    "published": "2026-12-12T21:42:53.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/5adddab4e8de91db45dcaa9dccf3e46d671cb95789e9f9903932138125f0eb9f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fapp-com-asbury-park-press%2F61aa2cefa2715d2012995d2a0e53c585.jpg",
-    "blurb": "Rutgers football announced that it had re-signed two key members of its defense for next season.",
+    "headline": "Miami 5-star signee Brysen Wright caps high school career with pick-six",
+    "link": "https://sports.yahoo.com/high-school-sports/articles/miami-5-star-signee-brysen-214715544.html",
+    "published": "2026-12-12T21:47:15.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/d930eaf1991d3aa36e895766e611697669af0cd0dfa966e63e942c105b46d87e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F759e530df96603fe80ef88b740002cae.jpg",
+    "blurb": "Miami five-star signee Brysen Wright capped his high school career with two touchdowns, including a 90-yard pick-six, to lead Mandarin to a state title.",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -214,20 +214,20 @@
     "league": "CFB"
    },
    {
-    "headline": "Steve Spurrier 60 years after winning Florida's first Heisman",
-    "link": "https://www.espn.com/college-football/story/_/id/50635298/steve-spurrier-heisman-florida-gators",
-    "published": "2026-12-13T07:27:48.000Z",
-    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1129%252Fr1753115_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "ESPN sat in Gainesville with the Head Ball Coach to talk about six decades of innovation.",
+    "headline": "Oklahoma State's Mestemaker, projected QB1, declaring for NFL draft",
+    "link": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
+    "published": "2026-12-12T21:49:10.000Z",
+    "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1212%252Fr1758886_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he will loom as the favorite to be the top QB taken.",
     "source": "ESPN",
     "league": "CFB"
    },
    {
-    "headline": "Ex-Notre Dame coach Brian Kelly taking over 2nd MAC program in career",
-    "link": "https://sports.yahoo.com/college-football/articles/ex-notre-dame-coach-brian-214051216.html",
-    "published": "2026-12-12T21:40:51.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/9cecd017abff3aadac338cebfce163c3194f9c1452445834b9fbd7595b7763d2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffighting_irish_wire_usa_today_articles_281%2F967ab62c3f81f651387a5ab5f059343f.jpg",
-    "blurb": "Former Notre Dame coach Brian Kelly is returning to college football after being out of it for over a year. Kelly is set to coach another MAC team.",
+    "headline": "Rutgers football re-signs 2 promising defensive players for 2027",
+    "link": "https://sports.yahoo.com/college-football/articles/rutgers-football-signs-2-promising-214253112.html",
+    "published": "2026-12-12T21:42:53.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/5adddab4e8de91db45dcaa9dccf3e46d671cb95789e9f9903932138125f0eb9f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fapp-com-asbury-park-press%2F61aa2cefa2715d2012995d2a0e53c585.jpg",
+    "blurb": "Rutgers football announced that it had re-signed two key members of its defense for next season.",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -241,20 +241,20 @@
     "league": "CFB"
    },
    {
-    "headline": "Sources: Brian Kelly agrees to 5-year deal to coach Western Michigan",
-    "link": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
-    "published": "2026-12-13T06:57:58.000Z",
+    "headline": "Former Florida RB Rainey arrested on battery charges amid CTE concerns",
+    "link": "https://www.espn.com/college-football/story/_/id/50762663/former-florida-rb-chris-rainey-arrested-battery-charges",
+    "published": "2026-12-12T21:49:10.000Z",
     "image": "",
-    "blurb": "Western Michigan hired former Notre Dame and LSU coach Brian Kelly on Saturday, bringing him back to a region where he spent most of his career.",
+    "blurb": "Former NFL running back and Florida standout Chris Rainey was arrested earlier this week on two counts of battery amid concerns about possible CTE symptoms.",
     "source": "ESPN",
     "league": "CFB"
    },
    {
-    "headline": "Jake Dickert making staff changes to Michigan football",
-    "link": "https://sports.yahoo.com/college-football/articles/jake-dickert-making-staff-changes-213745077.html",
-    "published": "2026-12-12T21:37:45.000Z",
+    "headline": "Ex-Notre Dame coach Brian Kelly taking over 2nd MAC program in career",
+    "link": "https://sports.yahoo.com/college-football/articles/ex-notre-dame-coach-brian-214051216.html",
+    "published": "2026-12-12T21:40:51.000Z",
     "image": "",
-    "blurb": "\"Members of the football coaching and strength staffs ... have been relieved of their duties,\" team spokesman Dave Ablauf told the Detroit Free Press.",
+    "blurb": "Former Notre Dame coach Brian Kelly is returning to college football after being out of it for over a year. Kelly is set to coach another MAC team.",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -268,11 +268,11 @@
     "league": "CFB"
    },
    {
-    "headline": "Oklahoma State's Mestemaker, projected QB1, declaring for NFL draft",
-    "link": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
-    "published": "2026-12-13T06:57:58.000Z",
+    "headline": "Prairie View A&M dominates South Carolina State for first Celebration Bowl win",
+    "link": "https://www.espn.com/college-football/story/_/id/50763626/prairie-view-crushes-south-carolina-st-celebration-bowl",
+    "published": "2026-12-12T21:49:10.000Z",
     "image": "",
-    "blurb": "Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he will loom as the favorite to be the top QB taken.",
+    "blurb": "Tevin Carter threw two touchdown passes and ran for two more scores, leading Prairie View A&M to a 51-34 victory over South Carolina State to win the 11th Celebration Bowl, the HBCU national championship game.",
     "source": "ESPN",
     "league": "CFB"
    }
@@ -282,7 +282,7 @@
     "headline": "\u2018We Don\u2019t Need Another Scorer\u2019 \u2014 ESPN Legend Urges Fever to Rethink Kelsey Mitchell\u2019s Future Alongside Caitlin Clark",
     "link": "https://sports.yahoo.com/wnba/articles/don-t-another-scorer-espn-173727231.html",
     "published": "2026-12-12T17:37:27.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/02325ba0d4e0674fd73573507f90af4d17353e25f9a4b80a03918e13a45f49fe/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F5c168993435fef6bce8463d54a35ec9f.jpg",
+    "image": "",
     "blurb": "The Indiana Fever made the playoffs in the 2026 WNBA season, but their campaign came to an early end after being eliminated by the Las Vegas Aces in the first round. Since their exit, there has been plenty of discussion about Kelsey Mitchell\u2019s future with the Indiana Fever.",
     "source": "YAHOO",
     "league": "WNBA"
@@ -555,20 +555,20 @@
   ],
   "basketball/mens-college-basketball": [
    {
-    "headline": "UMass, Martin agree to part ways after leak of profanity-laced recording",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50756434/umass-parts-ways-frank-martin-leaked-recording",
-    "published": "2026-12-13T07:33:17.000Z",
-    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1204%252Fr1755529_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "UMass and men's basketball coach Frank Martin announced they had \"mutually and amicably agreed\" to part ways, one week after a recording of him making profanity-laced comments to his players was leaked.",
+    "headline": "Jackson's 27 help North Florida down South Dakota 89-82",
+    "link": "http://www.espn.com/ncb/recap?gameId=401922227",
+    "published": "2026-12-12T21:47:41Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401922227.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Kent Jackson's 27 points helped North Florida defeat South Dakota 89-82 on Saturday.",
     "league": "NCAAB"
    },
    {
-    "headline": "Holt scores 40 points, Krivas adds a triple-double and No. 13 Arizona beats Tennessee Tech 132-101",
-    "link": "https://sports.yahoo.com/mens-college-basketball/articles/holt-scores-40-points-krivas-214210399.html",
-    "published": "2026-12-12T21:42:10.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/97a304548e73e341d475f414fd843f6580f7193a8a38e6927ceb2d37dc3f8d68/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F7b611ae22935a0f0bad276e13ae6dcd9.jpg",
-    "blurb": "(AP) \u2014 Caleb Holt set a freshman school record with 40 points, Motiejus Krivas had a triple-double with 26 points, 10 rebounds and 10 assists and No. 13 Arizona cruised to a 132-101 win over Tennessee Tech on Saturday.",
+    "headline": "Caleb Holt breaks Arizona freshman scoring record, Motiejus Krivas drops triple-double in blowout of Tennessee Tech",
+    "link": "https://sports.yahoo.com/mens-college-basketball/articles/caleb-holt-breaks-arizona-freshman-214546213.html",
+    "published": "2026-12-12T21:45:46.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/96e5902d54c3404253bc55c7a4f56e31fbab431b88606832570e5a6d999a621f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F696c7c737ee0221eb405e982be3d56d9.jpg",
+    "blurb": "Records are meant to be broken. Sometimes a whole bunch of them all at once. Arizona had arguably the best offensive performance in program history, both as a team and individually, in a 132-101 win over Tennessee Tech on Saturday afternoon. The far-from-sold out crowd inside ALK",
     "source": "YAHOO",
     "league": "NCAAB"
    },
@@ -582,12 +582,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "U.S. House votes against moving forward with PCSA, likely dooming bill",
-    "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
-    "published": "2026-12-13T07:33:17.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2023%252F0720%252Fr1199860_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
+    "headline": "Eastern Michigan defeats Central Michigan 67-44",
+    "link": "http://www.espn.com/ncb/recap?gameId=401911049",
+    "published": "2026-12-12T21:44:32Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401911049.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Emanuel Richards had 21 points in Eastern Michigan's 67-44 win against Central Michigan on Saturday.",
     "league": "NCAAB"
    },
    {
@@ -609,12 +609,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Kansas' Self returns after one-game absence for heart procedure",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50744930/kansas-bill-self-returns-absence-heart-procedure",
-    "published": "2026-12-13T07:33:17.000Z",
-    "image": "",
-    "blurb": "Kansas coach Bill Self has rejoined the team after missing Saturday's game against Missouri following a heart procedure resulting from him feeling \"off.\"",
+    "headline": "Parker's 22 lead Delaware State over Longwood 91-80",
+    "link": "http://www.espn.com/ncb/recap?gameId=401922051",
+    "published": "2026-12-12T21:43:46Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401922051.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Anthony Parker scored 22 points as Delaware State beat Longwood 91-80 on Saturday.",
     "league": "NCAAB"
    },
    {
@@ -636,12 +636,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "No place like home: Return to Hinkle, Butler special for Celtics' Stevens",
-    "link": "https://www.espn.com/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup",
-    "published": "2026-12-13T07:33:17.000Z",
-    "image": "",
-    "blurb": "Celtics president Brad Stevens said it was surreal to return to Butler's Hinkle Fieldhouse for the NBA Cup Final. \"This place continues to show up in a great way,\" he said.",
+    "headline": "Robinson's 13 help Lindenwood defeat Northern Illinois 67-61",
+    "link": "http://www.espn.com/ncb/recap?gameId=401920918",
+    "published": "2026-12-12T21:43:44Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401920918.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Kellen Robinson's 13 points helped Lindenwood defeat Northern Illinois 67-61 on Saturday.",
     "league": "NCAAB"
    }
   ],
@@ -1105,40 +1105,85 @@
  },
  "latest": [
   {
-   "headline": "UMass, Martin agree to part ways after leak of profanity-laced recording",
-   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50756434/umass-parts-ways-frank-martin-leaked-recording",
-   "published": "2026-12-13T07:33:17.000Z",
-   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1204%252Fr1755529_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "UMass and men's basketball coach Frank Martin announced they had \"mutually and amicably agreed\" to part ways, one week after a recording of him making profanity-laced comments to his players was leaked.",
+   "headline": "Report: Reliever Carlos Hernandez signs with Yokohama of NPB",
+   "link": "https://www.espn.com/mlb/story/_/id/50763849/report-reliever-carlos-hernandez-signs-yokohama-npb",
+   "published": "2026-12-12T21:51:47Z",
    "source": "ESPN",
-   "league": "NCAAB"
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1212%2Fr1759178_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Veteran major league relief pitcher Carlos Hernandez has signed with the Yokohama BayStars of Nippon Professional Baseball in Japan, according to a report.",
+   "league": "MLB"
   },
   {
-   "headline": "U.S. House votes against moving forward with PCSA, likely dooming bill",
-   "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
-   "published": "2026-12-13T07:33:17.000Z",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2023%252F0720%252Fr1199860_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
-   "source": "ESPN",
-   "league": "NCAAB"
-  },
-  {
-   "headline": "Is Ohio State's Jeremiah Smith the best WR college football has ever seen?",
-   "link": "https://www.espn.com/college-football/story/_/id/50175070/college-football-ohio-state-jeremiah-smith-best-ever",
-   "published": "2026-12-13T07:27:48.000Z",
-   "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1014%252Fr1719161_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Larry Fitzgerald, Jaxon Smith-Njigba are among those endorsing the Buckeyes star.",
+   "headline": "Western Michigan names Brian Kelly next head coach on 5-year deal, sources say",
+   "link": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
+   "published": "2026-12-12T21:49:10.000Z",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%2Fi%2Fteamlogos%2Fncaa%2F500%2F2711.png%26w%3D110%26h%3D110%26transparent%3Dtrue&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Western Michigan hired former Notre Dame and LSU coach Brian Kelly on Saturday, bringing him back to a region where he spent most of his career.",
    "source": "ESPN",
    "league": "CFB"
   },
   {
-   "headline": "Steve Spurrier 60 years after winning Florida's first Heisman",
-   "link": "https://www.espn.com/college-football/story/_/id/50635298/steve-spurrier-heisman-florida-gators",
-   "published": "2026-12-13T07:27:48.000Z",
-   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1129%252Fr1753115_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "ESPN sat in Gainesville with the Head Ball Coach to talk about six decades of innovation.",
+   "headline": "Oklahoma State's Mestemaker, projected QB1, declaring for NFL draft",
+   "link": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
+   "published": "2026-12-12T21:49:10.000Z",
+   "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1212%252Fr1758886_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he will loom as the favorite to be the top QB taken.",
    "source": "ESPN",
    "league": "CFB"
+  },
+  {
+   "headline": "Jackson's 27 help North Florida down South Dakota 89-82",
+   "link": "http://www.espn.com/ncb/recap?gameId=401922227",
+   "published": "2026-12-12T21:47:41Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401922227.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "\u2014 Kent Jackson's 27 points helped North Florida defeat South Dakota 89-82 on Saturday.",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "Miami 5-star signee Brysen Wright caps high school career with pick-six",
+   "link": "https://sports.yahoo.com/high-school-sports/articles/miami-5-star-signee-brysen-214715544.html",
+   "published": "2026-12-12T21:47:15.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/d930eaf1991d3aa36e895766e611697669af0cd0dfa966e63e942c105b46d87e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F759e530df96603fe80ef88b740002cae.jpg",
+   "blurb": "Miami five-star signee Brysen Wright capped his high school career with two touchdowns, including a 90-yard pick-six, to lead Mandarin to a state title.",
+   "source": "YAHOO",
+   "league": "CFB"
+  },
+  {
+   "headline": "Daniel Jones elevated from practice squad to back up Andy Dalton in Falcons vs. Browns",
+   "link": "https://sports.yahoo.com/nfl/articles/daniel-jones-elevated-practice-squad-214629661.html",
+   "published": "2026-12-12T21:46:29.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/bb8e4f24e690f05662374f6a8b618c2d35a092d7c34301a63756b909b5ed6493/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F48e385a66daa9863866265972bd47c4d.jpg",
+   "blurb": "The Falcons will not be able to have an emergency third QB on Sunday because of NFL rules.",
+   "source": "YAHOO",
+   "league": "NFL"
+  },
+  {
+   "headline": "Caleb Holt breaks Arizona freshman scoring record, Motiejus Krivas drops triple-double in blowout of Tennessee Tech",
+   "link": "https://sports.yahoo.com/mens-college-basketball/articles/caleb-holt-breaks-arizona-freshman-214546213.html",
+   "published": "2026-12-12T21:45:46.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/96e5902d54c3404253bc55c7a4f56e31fbab431b88606832570e5a6d999a621f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F696c7c737ee0221eb405e982be3d56d9.jpg",
+   "blurb": "Records are meant to be broken. Sometimes a whole bunch of them all at once. Arizona had arguably the best offensive performance in program history, both as a team and individually, in a 132-101 win over Tennessee Tech on Saturday afternoon. The far-from-sold out crowd inside ALK",
+   "source": "YAHOO",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "Eastern Michigan defeats Central Michigan 67-44",
+   "link": "http://www.espn.com/ncb/recap?gameId=401911049",
+   "published": "2026-12-12T21:44:32Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401911049.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "\u2014 Emanuel Richards had 21 points in Eastern Michigan's 67-44 win against Central Michigan on Saturday.",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "ESPN doesn\u2019t think very highly of the Colts potential head coach opening at season\u2019s end",
+   "link": "https://sports.yahoo.com/nfl/articles/espn-doesn-t-think-very-214255810.html",
+   "published": "2026-12-12T21:42:55.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/466e7fa6650d1387a7032435ad61c9e90b7893ef42ec2ea2b0dd5e4ba01dcbb7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ffc2981e19cf67ca70d4dc37005008ffa.jpg",
+   "blurb": "It\u2019s certainly not the most glamorous potential head coaching opening, but the Colts have some pieces to work with.",
+   "source": "YAHOO",
+   "league": "NFL"
   },
   {
    "headline": "Rutgers football re-signs 2 promising defensive players for 2027",
@@ -1146,24 +1191,6 @@
    "published": "2026-12-12T21:42:53.000Z",
    "image": "https://s.yimg.com/lo/mysterio/api/5adddab4e8de91db45dcaa9dccf3e46d671cb95789e9f9903932138125f0eb9f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fapp-com-asbury-park-press%2F61aa2cefa2715d2012995d2a0e53c585.jpg",
    "blurb": "Rutgers football announced that it had re-signed two key members of its defense for next season.",
-   "source": "YAHOO",
-   "league": "CFB"
-  },
-  {
-   "headline": "Holt scores 40 points, Krivas adds a triple-double and No. 13 Arizona beats Tennessee Tech 132-101",
-   "link": "https://sports.yahoo.com/mens-college-basketball/articles/holt-scores-40-points-krivas-214210399.html",
-   "published": "2026-12-12T21:42:10.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/97a304548e73e341d475f414fd843f6580f7193a8a38e6927ceb2d37dc3f8d68/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F7b611ae22935a0f0bad276e13ae6dcd9.jpg",
-   "blurb": "(AP) \u2014 Caleb Holt set a freshman school record with 40 points, Motiejus Krivas had a triple-double with 26 points, 10 rebounds and 10 assists and No. 13 Arizona cruised to a 132-101 win over Tennessee Tech on Saturday.",
-   "source": "YAHOO",
-   "league": "NCAAB"
-  },
-  {
-   "headline": "Ex-Notre Dame coach Brian Kelly taking over 2nd MAC program in career",
-   "link": "https://sports.yahoo.com/college-football/articles/ex-notre-dame-coach-brian-214051216.html",
-   "published": "2026-12-12T21:40:51.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/9cecd017abff3aadac338cebfce163c3194f9c1452445834b9fbd7595b7763d2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffighting_irish_wire_usa_today_articles_281%2F967ab62c3f81f651387a5ab5f059343f.jpg",
-   "blurb": "Former Notre Dame coach Brian Kelly is returning to college football after being out of it for over a year. Kelly is set to coach another MAC team.",
    "source": "YAHOO",
    "league": "CFB"
   },
@@ -1193,24 +1220,6 @@
    "blurb": "Urban Klavzar\u2019s shooting and Alex Lloyd\u2019s bench production powered Florida basketball against Georgia Tech. Here are five takeaways from the win.",
    "source": "YAHOO",
    "league": "NCAAB"
-  },
-  {
-   "headline": "Commanders roster moves: Luke McCaffrey to IR, two elevated vs. Texans",
-   "link": "https://sports.yahoo.com/nfl/articles/commanders-roster-moves-luke-mccaffrey-213112058.html",
-   "published": "2026-12-12T21:31:12.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/00a97ad2c25ec22d2c7f7f4c9bc124abbb2c59eb94e6fa98020dda6a1e8dacd5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa7ab8beb094f019d95037fb0e4443e12.jpg",
-   "blurb": "The Commanders elevated receiver Jaden Bradley and defensive lineman Byron Cowart from the practice squad to play Texans",
-   "source": "YAHOO",
-   "league": "NFL"
-  },
-  {
-   "headline": "Broncos activate DL Eyioma Uwazurike from IR to their 53-man roster",
-   "link": "https://sports.yahoo.com/nfl/articles/broncos-activate-dl-eyioma-uwazurike-212852735.html",
-   "published": "2026-12-12T21:28:52.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f363f22dd5004389bb4f8d4d5abbf1ecbc16df7dd4aaccf79acf88dc5d22f122/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fbc4064de97860fb33d15ad2a04f718d9.jpg",
-   "blurb": "According to 9NEWS Denver\u2019s Broncos insider Mike Klis, the Denver Broncos have activated defensive lineman Eyioma Uwazurike from the injured reserve and have added him to their 53-man roster. Uwazurike returned to practice this week, practiced fully all week, and was listed as qu",
-   "source": "YAHOO",
-   "league": "NFL"
   },
   {
    "headline": "UFC 335 live results, highlights, play-by-play | Oliveira vs. Lopes",
@@ -1454,20 +1463,11 @@
    "blurb": "Las Vegas is getting more attention, but that's because Seattle's fanbase and arena are ready to go",
    "source": "CBS",
    "league": "NBA"
-  },
-  {
-   "headline": "\u2018We Don\u2019t Need Another Scorer\u2019 \u2014 ESPN Legend Urges Fever to Rethink Kelsey Mitchell\u2019s Future Alongside Caitlin Clark",
-   "link": "https://sports.yahoo.com/wnba/articles/don-t-another-scorer-espn-173727231.html",
-   "published": "2026-12-12T17:37:27.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/02325ba0d4e0674fd73573507f90af4d17353e25f9a4b80a03918e13a45f49fe/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F5c168993435fef6bce8463d54a35ec9f.jpg",
-   "blurb": "The Indiana Fever made the playoffs in the 2026 WNBA season, but their campaign came to an early end after being eliminated by the Las Vegas Aces in the first round. Since their exit, there has been plenty of discussion about Kelsey Mitchell\u2019s future with the Indiana Fever.",
-   "source": "YAHOO",
-   "league": "WNBA"
   }
  ],
  "source_mix": {
-  "ESPN": 55,
-  "YAHOO": 67,
+  "ESPN": 56,
+  "YAHOO": 66,
   "CBS": 37
  },
  "degraded_sources": []
