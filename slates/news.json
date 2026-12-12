@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:36:04.535Z",
+ "generated_at": "2026-12-12T17:40:57.998Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -187,12 +187,57 @@
   ],
   "football/college-football": [
    {
-    "headline": "Report has Idaho State DC joining Jay Hill's UC Bearcats staff",
-    "link": "https://sports.yahoo.com/college-football/articles/report-idaho-state-dc-joining-171841077.html",
-    "published": "2026-12-12T17:18:41.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/cc8ab64facccb716218d44cf3ab4a0c77de249ef5a15ed9ee186abc6e884c32b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_enquirer_natl_articles_358%2F7d1fa89d861ee3b006bcc22b3f18a486.jpg",
-    "blurb": "Reports have the Cincinnati Bearcats bringing on Idaho State defensive coordinator Grant Duff for head coach Jay Hill's new staff",
+    "headline": "Zac Brown has special prize for Army-Navy winner, McAfee gets booed for his pick",
+    "link": "https://www.espn.com/video/clip/_/id/50761399/zac-brown-special-prize-army-navy-winner-mcafee-gets-booed-pick",
+    "published": "2026-12-12T17:34:31Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1212%2Fss_20261212_122231512_3786948754%2Fss_20261212_122231512_3786948754.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Zac Brown has special prize for Army-Navy winner, McAfee gets booed for his pick",
+    "league": "CFB"
+   },
+   {
+    "headline": "Former Wake Forest coach calls Jake Dickert's move to Michigan 'bad form'",
+    "link": "https://sports.yahoo.com/college-football/articles/former-wake-forest-coach-calls-172908106.html",
+    "published": "2026-12-12T17:29:08.000Z",
+    "image": "",
+    "blurb": "Former Wake Forest football coach Dave Clawson criticized Jake Dickert's move to Michigan after he signed an extension with the Demon Deacons",
     "source": "YAHOO",
+    "league": "CFB"
+   },
+   {
+    "headline": "Army vs. Navy 2026 uniforms: Ivy Soldiers, Special Warfare Division to be honored by Black Knights, Midshipmen",
+    "link": "https://www.cbssports.com/college-football/news/army-navy-game-2026-uniforms/",
+    "published": "2026-12-12T17:27:46.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F08%2F23a2bf2e-4724-443e-8d71-6952dd77d7b6%2Farmy.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Army and Navy will pay tribute to the 4th Infantry Division and the Navy Special Warfare division with this year's unis",
+    "source": "CBS",
+    "league": "CFB"
+   },
+   {
+    "headline": "Army cadet, Navy midshipman try for McAfee's $1M kick",
+    "link": "https://www.espn.com/video/clip/_/id/50761149/army-cadet-navy-midshipman-try-mcafee-1m-kick",
+    "published": "2026-12-12T17:34:04Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1212%2Fss_20261212_114512108_3786906753%2Fss_20261212_114512108_3786906753.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Army cadet, Navy midshipman try for McAfee's $1M kick",
+    "league": "CFB"
+   },
+   {
+    "headline": "Lincoln Christian vs Washington live updates, score in OSSAA football Class 2A-I title game",
+    "link": "https://sports.yahoo.com/high-school-sports/articles/lincoln-christian-vs-washington-live-172547465.html",
+    "published": "2026-12-12T17:25:47.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/35f2b6f52bfbfc22d66e02f7b3b78ad5c207dd315887642b73bbc5e1d2af51cc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_oklahoman_natl_articles_469%2Fc62e2dde03c54b89324d12fc12ac183b.jpg",
+    "blurb": "It's the Lincoln Christian Bulldogs and Washington Warriors facing off in the Oklahoma high school football Class 2A-I state title game. Follow for live updates:",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
+   {
+    "headline": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+    "link": "https://www.cbssports.com/college-football/news/charlie-weis-jr-attitude-alabamas-offense-keelon-russell/",
+    "published": "2026-12-12T17:05:44.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F12%2Fac562e8a-6c95-478f-8f06-da0d9e88608c%2Fweis.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Weis' nasty, run-first approach should help unlock Russell's massive potential",
+    "source": "CBS",
     "league": "CFB"
    },
    {
@@ -205,6 +250,15 @@
     "league": "CFB"
    },
    {
+    "headline": "Who won the NCAA college football awards?",
+    "link": "https://sports.yahoo.com/college-football/articles/won-ncaa-college-football-awards-171955180.html",
+    "published": "2026-12-12T17:19:55.000Z",
+    "image": "",
+    "blurb": "The College Football Awards were on Friday. See the big winners fo this season.",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
+   {
     "headline": "Inside Jake Dickert's messy Wake Forest exit: Divided locker room, Michigan Zoom call trigger CFP departure",
     "link": "https://www.cbssports.com/college-football/news/jake-dickert-wake-forest-exit-divided-locker-room-michigan-zoom-call/",
     "published": "2026-12-12T16:31:57.000Z",
@@ -214,66 +268,12 @@
     "league": "CFB"
    },
    {
-    "headline": "Former Jim Knowles hybrid defensive recruit plans to transfer",
-    "link": "https://sports.yahoo.com/college-football/articles/former-jim-knowles-hybrid-defensive-171507965.html",
-    "published": "2026-12-12T17:15:07.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/1da2b77810bfbb4167887e727a79611a9b177e9e90d18e4edfad7a4d16142e2b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvols_wire_usa_today_articles_138%2F517c5a9cc48c813943b7e5dcb62519c8.jpg",
-    "blurb": "Former Jim Knowles recruit plans to enter the NCAA transfer portal.",
-    "source": "YAHOO",
-    "league": "CFB"
-   },
-   {
-    "headline": "Army cadet, Navy midshipman try for McAfee's $1M kick",
-    "link": "https://www.espn.com/video/clip/_/id/50761149/army-cadet-navy-midshipman-try-mcafee-1m-kick",
-    "published": "2026-12-12T17:02:39Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1212%2Fss_20261212_114512108_3786906%2Fss_20261212_114512108_3786906.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Army cadet, Navy midshipman try for McAfee's $1M kick",
-    "league": "CFB"
-   },
-   {
-    "headline": "2026-27 College football bowl schedule, odds, TV info: Betting lines, spreads for every postseason game",
-    "link": "https://www.cbssports.com/college-football/news/college-football-bowl-games-odds-2026-27/",
-    "published": "2026-12-12T16:07:40.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F07%2F7c35b3fc-4cca-4a21-bf8b-1c52f96d9f14%2Fmayo-bowl-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The schedule is set for the CFP and bowl season, and betting lines are out for each game",
-    "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "Michigan Had Surprising Plan for Jake Dickert\u2019s Formal Introduction",
-    "link": "https://sports.yahoo.com/college-football/articles/michigan-had-surprising-plan-jake-171500075.html",
-    "published": "2026-12-12T17:15:00.000Z",
-    "image": "",
-    "blurb": "New reporting reveals that Michigan was prepared to delay more than just Jake Dickert's introductory press conference.",
-    "source": "YAHOO",
-    "league": "CFB"
-   },
-   {
     "headline": "Jeremiah Smith thankful for his time at Ohio State",
     "link": "https://www.espn.com/video/clip/_/id/50761017/jeremiah-smith-thankful-ohio-state",
     "published": "2026-12-12T16:50:20Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1212%2Fss_20261212_113046472_3786898705%2Fss_20261212_113046472_3786898705.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Jeremiah Smith thankful for his time at Ohio State",
-    "league": "CFB"
-   },
-   {
-    "headline": "Where to watch 2026 Army vs. Navy: Live stream, TV, kickoff time, prediction for 127th edition of rivalry game",
-    "link": "https://www.cbssports.com/college-football/news/army-navy-2026-game-where-to-watch-tv-channel-live-stream/",
-    "published": "2026-12-12T16:02:57.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F070ade23-4de7-469c-8bba-6bc8f99c631c%2Fgettyimages-2251787659-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "This historic rivalry kicks off for the 127th time on Saturday",
-    "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "Former Wake Forest coach points out worst thing Jake Dickert did",
-    "link": "https://sports.yahoo.com/college-football/articles/former-wake-forest-coach-points-171142356.html",
-    "published": "2026-12-12T17:11:42.000Z",
-    "image": "",
-    "blurb": "Former Wake Forest head coach Dave Clawson discussed Jake Dickert taking the Michigan job on Friday.",
-    "source": "YAHOO",
     "league": "CFB"
    }
   ],
@@ -1014,7 +1014,7 @@
    {
     "headline": "Anthony Joshua and Tyson Fury\u2019s devotion to boxing has cost them dearly \u2013\u00a0it\u2019s time to walk away",
     "link": "https://sports.yahoo.com/boxing/articles/anthony-joshua-tyson-fury-devotion-160331106.html",
-    "published": "2026-12-12T16:03:31.000Z",
+    "published": "2026-12-12T17:32:58.000Z",
     "image": "https://s.yimg.com/lo/mysterio/api/6c88b09dbcfda4a5b937f04982a2963320f657a6c9fce897c92b4bf6b189de98/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_us_sports_articles_270%2Fb538d27dfde6755e44387606caa2327f.jpg",
     "blurb": "Comment: The former champions have nothing left to prove, only legacies to damage",
     "source": "YAHOO",
@@ -1105,6 +1105,51 @@
  },
  "latest": [
   {
+   "headline": "Zac Brown has special prize for Army-Navy winner, McAfee gets booed for his pick",
+   "link": "https://www.espn.com/video/clip/_/id/50761399/zac-brown-special-prize-army-navy-winner-mcafee-gets-booed-pick",
+   "published": "2026-12-12T17:34:31Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1212%2Fss_20261212_122231512_3786948754%2Fss_20261212_122231512_3786948754.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Zac Brown has special prize for Army-Navy winner, McAfee gets booed for his pick",
+   "league": "CFB"
+  },
+  {
+   "headline": "Army cadet, Navy midshipman try for McAfee's $1M kick",
+   "link": "https://www.espn.com/video/clip/_/id/50761149/army-cadet-navy-midshipman-try-mcafee-1m-kick",
+   "published": "2026-12-12T17:34:04Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1212%2Fss_20261212_114512108_3786906753%2Fss_20261212_114512108_3786906753.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Army cadet, Navy midshipman try for McAfee's $1M kick",
+   "league": "CFB"
+  },
+  {
+   "headline": "Anthony Joshua and Tyson Fury\u2019s devotion to boxing has cost them dearly \u2013\u00a0it\u2019s time to walk away",
+   "link": "https://sports.yahoo.com/boxing/articles/anthony-joshua-tyson-fury-devotion-160331106.html",
+   "published": "2026-12-12T17:32:58.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6c88b09dbcfda4a5b937f04982a2963320f657a6c9fce897c92b4bf6b189de98/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_us_sports_articles_270%2Fb538d27dfde6755e44387606caa2327f.jpg",
+   "blurb": "Comment: The former champions have nothing left to prove, only legacies to damage",
+   "source": "YAHOO",
+   "league": "Boxing"
+  },
+  {
+   "headline": "Former Wake Forest coach calls Jake Dickert's move to Michigan 'bad form'",
+   "link": "https://sports.yahoo.com/college-football/articles/former-wake-forest-coach-calls-172908106.html",
+   "published": "2026-12-12T17:29:08.000Z",
+   "image": "",
+   "blurb": "Former Wake Forest football coach Dave Clawson criticized Jake Dickert's move to Michigan after he signed an extension with the Demon Deacons",
+   "source": "YAHOO",
+   "league": "CFB"
+  },
+  {
+   "headline": "Army vs. Navy 2026 uniforms: Ivy Soldiers, Special Warfare Division to be honored by Black Knights, Midshipmen",
+   "link": "https://www.cbssports.com/college-football/news/army-navy-game-2026-uniforms/",
+   "published": "2026-12-12T17:27:46.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F08%2F23a2bf2e-4724-443e-8d71-6952dd77d7b6%2Farmy.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Army and Navy will pay tribute to the 4th Infantry Division and the Navy Special Warfare division with this year's unis",
+   "source": "CBS",
+   "league": "CFB"
+  },
+  {
    "headline": "College basketball picks, schedule: Predictions for Kansas vs. UConn, Kentucky vs. Louisville, more top games",
    "link": "https://www.cbssports.com/college-basketball/news/college-basketball-picks-schedule-predictions-kansas-uconn-kentucky-louisville-top-25-games/",
    "published": "2026-12-12T17:27:13.000Z",
@@ -1114,20 +1159,11 @@
    "league": "NCAAB"
   },
   {
-   "headline": "Report has Idaho State DC joining Jay Hill's UC Bearcats staff",
-   "link": "https://sports.yahoo.com/college-football/articles/report-idaho-state-dc-joining-171841077.html",
-   "published": "2026-12-12T17:18:41.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/cc8ab64facccb716218d44cf3ab4a0c77de249ef5a15ed9ee186abc6e884c32b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_enquirer_natl_articles_358%2F7d1fa89d861ee3b006bcc22b3f18a486.jpg",
-   "blurb": "Reports have the Cincinnati Bearcats bringing on Idaho State defensive coordinator Grant Duff for head coach Jay Hill's new staff",
-   "source": "YAHOO",
-   "league": "CFB"
-  },
-  {
-   "headline": "Former Jim Knowles hybrid defensive recruit plans to transfer",
-   "link": "https://sports.yahoo.com/college-football/articles/former-jim-knowles-hybrid-defensive-171507965.html",
-   "published": "2026-12-12T17:15:07.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/1da2b77810bfbb4167887e727a79611a9b177e9e90d18e4edfad7a4d16142e2b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvols_wire_usa_today_articles_138%2F517c5a9cc48c813943b7e5dcb62519c8.jpg",
-   "blurb": "Former Jim Knowles recruit plans to enter the NCAA transfer portal.",
+   "headline": "Lincoln Christian vs Washington live updates, score in OSSAA football Class 2A-I title game",
+   "link": "https://sports.yahoo.com/high-school-sports/articles/lincoln-christian-vs-washington-live-172547465.html",
+   "published": "2026-12-12T17:25:47.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/35f2b6f52bfbfc22d66e02f7b3b78ad5c207dd315887642b73bbc5e1d2af51cc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_oklahoman_natl_articles_469%2Fc62e2dde03c54b89324d12fc12ac183b.jpg",
+   "blurb": "It's the Lincoln Christian Bulldogs and Washington Warriors facing off in the Oklahoma high school football Class 2A-I state title game. Follow for live updates:",
    "source": "YAHOO",
    "league": "CFB"
   },
@@ -1139,15 +1175,6 @@
    "blurb": "The FIA recently granted a proposal saying that NASCAR and IndyCar can hold up to three international events each without issue in a decade-long waiver",
    "source": "YAHOO",
    "league": "NASCAR"
-  },
-  {
-   "headline": "Sources: New Mexico QB Toa Fa'avae plans to enter transfer portal",
-   "link": "https://www.espn.com/college-football/story/_/id/50761110/sources-new-mexico-qb-toa-faavae-plans-transfer",
-   "published": "2026-12-12T17:10:47Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1212%2Fr1759034_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "New Mexico QB Toa Fa'avae, who threw for 1,081 yards and had 10 total TDs in 10 starts as a redshirt freshman, plans to enter the transfer portal, sources told ESPN.",
-   "league": "CFB"
   },
   {
    "headline": "NFL predictions: Browns may play in rain again, but it\u2019s full steam ahead against the Falcons",
@@ -1168,12 +1195,12 @@
    "league": "NFL"
   },
   {
-   "headline": "Army cadet, Navy midshipman try for McAfee's $1M kick",
-   "link": "https://www.espn.com/video/clip/_/id/50761149/army-cadet-navy-midshipman-try-mcafee-1m-kick",
-   "published": "2026-12-12T17:02:39Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1212%2Fss_20261212_114512108_3786906%2Fss_20261212_114512108_3786906.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Army cadet, Navy midshipman try for McAfee's $1M kick",
+   "headline": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+   "link": "https://www.cbssports.com/college-football/news/charlie-weis-jr-attitude-alabamas-offense-keelon-russell/",
+   "published": "2026-12-12T17:05:44.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F12%2Fac562e8a-6c95-478f-8f06-da0d9e88608c%2Fweis.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Weis' nasty, run-first approach should help unlock Russell's massive potential",
+   "source": "CBS",
    "league": "CFB"
   },
   {
@@ -1303,15 +1330,6 @@
    "league": "NBA"
   },
   {
-   "headline": "Inside Jake Dickert's messy Wake Forest exit: Divided locker room, Michigan Zoom call trigger CFP departure",
-   "link": "https://www.cbssports.com/college-football/news/jake-dickert-wake-forest-exit-divided-locker-room-michigan-zoom-call/",
-   "published": "2026-12-12T16:31:57.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F12%2Fcb46a698-b47b-4b34-ac78-925cfc105a2c%2Fjake0dickert-wake.png&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "A leaked Zoom call with Wolverines players from inside the football facility and a split locker room pushed athletic director John Currie to make a move",
-   "source": "CBS",
-   "league": "CFB"
-  },
-  {
    "headline": "Phil Mickelson Dealt Harsh PGA Tour Reality: Analyst",
    "link": "https://sports.yahoo.com/golf/articles/phil-mickelson-dealt-harsh-pga-163118250.html",
    "published": "2026-12-12T16:31:18.000Z",
@@ -1366,15 +1384,6 @@
    "league": "NBA"
   },
   {
-   "headline": "2026-27 College football bowl schedule, odds, TV info: Betting lines, spreads for every postseason game",
-   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-games-odds-2026-27/",
-   "published": "2026-12-12T16:07:40.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F07%2F7c35b3fc-4cca-4a21-bf8b-1c52f96d9f14%2Fmayo-bowl-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The schedule is set for the CFP and bowl season, and betting lines are out for each game",
-   "source": "CBS",
-   "league": "CFB"
-  },
-  {
    "headline": "If the Pelicans have a plan, it should start with flipping Michael Porter Jr. and trading Zion Williamson",
    "link": "https://www.cbssports.com/nba/news/pelicans-michael-porter-jr-trade-zion-williamson-joe-dumars/",
    "published": "2026-12-12T16:07:15.000Z",
@@ -1382,15 +1391,6 @@
    "blurb": "Chances are, Joe Dumars will do the exact opposite",
    "source": "CBS",
    "league": "NBA"
-  },
-  {
-   "headline": "Anthony Joshua and Tyson Fury\u2019s devotion to boxing has cost them dearly \u2013\u00a0it\u2019s time to walk away",
-   "link": "https://sports.yahoo.com/boxing/articles/anthony-joshua-tyson-fury-devotion-160331106.html",
-   "published": "2026-12-12T16:03:31.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/6c88b09dbcfda4a5b937f04982a2963320f657a6c9fce897c92b4bf6b189de98/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_us_sports_articles_270%2Fb538d27dfde6755e44387606caa2327f.jpg",
-   "blurb": "Comment: The former champions have nothing left to prove, only legacies to damage",
-   "source": "YAHOO",
-   "league": "Boxing"
   },
   {
    "headline": "Bruins' Zadorov out at least two months with forearm fracture",
@@ -1466,9 +1466,9 @@
   }
  ],
  "source_mix": {
-  "CBS": 40,
-  "YAHOO": 71,
-  "ESPN": 48
+  "ESPN": 49,
+  "YAHOO": 70,
+  "CBS": 40
  },
  "degraded_sources": []
 }
