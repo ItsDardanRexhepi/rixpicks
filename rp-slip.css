@@ -253,3 +253,5 @@ body.tab-home [data-on-board="1"] { display: none !important; }
   margin-bottom: 8px;
 }
 #rpHomeBoard [hidden] { display: none !important; }
+/* Home board live (owner 12/13): the off-day panel only belongs on days without picks. */
+body.tab-home.rp-board-live #rpOffDay { display: none !important; }

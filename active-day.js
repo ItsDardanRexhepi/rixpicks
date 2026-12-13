@@ -47,7 +47,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 
 /* Unified slip system (supplied verbatim blocks + data adapter); this loader is retained across page builds. */
-(function(){var h=document.head,l=document.createElement("link");l.rel="stylesheet";l.href="rp-slip.css?v=20261210-5";h.appendChild(l);function ld(src,cb){var s=document.createElement("script");s.src=src;s.async=false;if(cb)s.onload=cb;h.appendChild(s);}ld("rp-slip-core.js?v=20261210-5",function(){ld("rp-slip-adapter.js?v=20261211-winners");});})();
+(function(){var h=document.head,l=document.createElement("link");l.rel="stylesheet";l.href="rp-slip.css?v=20261213-1";h.appendChild(l);function ld(src,cb){var s=document.createElement("script");s.src=src;s.async=false;if(cb)s.onload=cb;h.appendChild(s);}ld("rp-slip-core.js?v=20261210-5",function(){ld("rp-slip-adapter.js?v=20261211-winners");});})();
 
 /* Dated league pick module; this loader is retained across page builds. */
 (function(){var s=document.createElement("script");s.src="nba-dec10.js?v=20261210-2";document.head.appendChild(s);})();
@@ -55,4 +55,4 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 (function(){var s=document.createElement("script");s.src="nfl-dec10.js?v=20261210-1";document.head.appendChild(s);})();
 (function(){var s=document.createElement("script");s.src="nfl-dec13.js?v=20261213-2";document.head.appendChild(s);})();
 /* Home board: one board for every sport with dated cards today (owner 12/10). */
-(function(){var s=document.createElement("script");s.src="home-board.js?v=20261210-1";document.head.appendChild(s);})();
+(function(){var s=document.createElement("script");s.src="home-board.js?v=20261213-1";document.head.appendChild(s);})();

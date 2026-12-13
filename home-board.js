@@ -26,7 +26,7 @@ function build(){
   var feat=pick(all.filter(function(e){return e.t!==null&&e.t>now;}))||pick(all);
   var old=document.getElementById('rpHomeBoard');if(old)old.parentNode.removeChild(old);
   var board=el('section','nx-section rx-shot');board.id='rpHomeBoard';board.dataset.filter='all';
-  var head=el('div','rpb-head');head.appendChild(el('h2','sect',"Tonight's picks"));
+  var head=el('div','rpb-head');head.appendChild(el('h2','sect',"Today's picks"));
   var chips=el('div','rpb-chips');chips.setAttribute('role','group');chips.setAttribute('aria-label','Filter by sport');
   function chip(key,label,n){var b=el('button','rpb-chip');b.type='button';b.dataset.key=key;b.appendChild(document.createTextNode(label+' '));b.appendChild(el('span','rpb-n',String(n)));b.setAttribute('aria-pressed',key==='all'?'true':'false');chips.appendChild(b);}
   chip('all','All',all.length);sports.forEach(function(s){chip(s.key,s.label,s.cards.length);});
@@ -46,11 +46,18 @@ function build(){
   window.RPApp.register(fg,[feat.c]);
   groups.forEach(function(g){window.RPApp.register(g.grid,g.cards);});
   sports.forEach(function(s){var p=document.getElementById(s.panel);if(p)p.setAttribute('data-on-board','1');});
+  /* Picks are up: drop the off-day panel ("No active ... cards", "While you wait") and the off-day headline. */
+  document.body.classList.add('rp-board-live');
+  liveHeadline();
   chips.addEventListener('click',function(e){
     var b=e.target.closest('.rpb-chip');if(!b)return;var k=b.dataset.key;board.dataset.filter=k;
     [].forEach.call(chips.children,function(c){c.setAttribute('aria-pressed',c===b?'true':'false');});
     [].forEach.call(board.querySelectorAll('[data-sport]'),function(n){n.hidden=!(k==='all'||n.dataset.sport===k);});
   });
+}
+function liveHeadline(){
+  var h=document.getElementById('rp-today-h');if(!h)return;
+  [].forEach.call(h.childNodes,function(n){if(n.nodeType===3&&/Picks Incoming/.test(n.textContent))n.textContent=n.textContent.replace('Picks Incoming',"Today's Rix Picks");});
 }
 function soon(){if(!timer)timer=setTimeout(build,120);}
 window.addEventListener('rp-home-cards',soon);
