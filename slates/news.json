@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T10:00:55.232Z",
+ "generated_at": "2026-12-13T10:05:49.607Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -42,7 +42,7 @@
     "headline": "Biggest contender holes coming from free agent frenzy",
     "link": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout",
     "published": "2026-12-12T23:13:19.000Z",
-    "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1209%252Fr1757764_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Here's who entered the MLB lockout with work left to do on the free agent and trade market.",
     "source": "ESPN",
     "league": "MLB"
@@ -94,6 +94,15 @@
    }
   ],
   "football/nfl": [
+   {
+    "headline": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+    "link": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/",
+    "published": "2026-12-13T10:00:49.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F01%2Fb032f58e-64b0-46dc-8e15-f7131af3a537%2Fmahomes.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+    "source": "CBS",
+    "league": "NFL"
+   },
    {
     "headline": "Jaguars vs Steelers key matchups: Familiar face returns to Jacksonville",
     "link": "https://sports.yahoo.com/nfl/articles/jaguars-vs-steelers-key-matchups-093624041.html",
@@ -173,15 +182,6 @@
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F12%2F8a01a2af-33f1-4c10-af4a-610ea92a2a0b%2Fjosh-allen-bills-11.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Jordan Love and Green Bay look to defend home turf",
     "source": "CBS",
-    "league": "NFL"
-   },
-   {
-    "headline": "Daily Norseman Staff NFL Picks, Week 14",
-    "link": "https://sports.yahoo.com/nfl/articles/daily-norseman-staff-nfl-picks-063449140.html",
-    "published": "2026-12-13T06:34:49.000Z",
-    "image": "",
-    "blurb": "Time to make the picks!",
-    "source": "YAHOO",
     "league": "NFL"
    }
   ],
@@ -1105,6 +1105,15 @@
  },
  "latest": [
   {
+   "headline": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+   "link": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/",
+   "published": "2026-12-13T10:00:49.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F01%2Fb032f58e-64b0-46dc-8e15-f7131af3a537%2Fmahomes.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+   "source": "CBS",
+   "league": "NFL"
+  },
+  {
    "headline": "Utah Tech hosts Denver following Johnson's 34-point performance",
    "link": "http://www.espn.com/ncb/preview?gameId=401925945",
    "published": "2026-12-13T09:44:32Z",
@@ -1454,21 +1463,12 @@
    "blurb": "We rate the offseason so far and break down what each club needs to do next.",
    "source": "ESPN",
    "league": "MLB"
-  },
-  {
-   "headline": "Biggest contender holes coming from free agent frenzy",
-   "link": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout",
-   "published": "2026-12-12T23:13:19.000Z",
-   "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1209%252Fr1757764_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Here's who entered the MLB lockout with work left to do on the free agent and trade market.",
-   "source": "ESPN",
-   "league": "MLB"
   }
  ],
  "source_mix": {
-  "ESPN": 59,
-  "YAHOO": 65,
-  "CBS": 35
+  "CBS": 37,
+  "ESPN": 58,
+  "YAHOO": 64
  },
  "degraded_sources": []
 }
