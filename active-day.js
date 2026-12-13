@@ -53,6 +53,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 (function(){var s=document.createElement("script");s.src="nba-dec10.js?v=20261210-2";document.head.appendChild(s);})();
 (function(){var s=document.createElement("script");s.src="nhl-dec10.js?v=20261210-2";document.head.appendChild(s);})();
 (function(){var s=document.createElement("script");s.src="nfl-dec10.js?v=20261210-1";document.head.appendChild(s);})();
-(function(){var s=document.createElement("script");s.src="nfl-dec13.js?v=20261213-1";document.head.appendChild(s);})();
+(function(){var s=document.createElement("script");s.src="nfl-dec13.js?v=20261213-2";document.head.appendChild(s);})();
 /* Home board: one board for every sport with dated cards today (owner 12/10). */
 (function(){var s=document.createElement("script");s.src="home-board.js?v=20261210-1";document.head.appendChild(s);})();
