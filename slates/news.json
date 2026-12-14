@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T07:50:48.521Z",
+ "generated_at": "2026-12-14T07:55:44.759Z",
  "leagues": {
   "baseball/mlb": [
    {
     "headline": "Did your favorite team get better -- or worse -- before the lockout? Where all 30 MLB teams stand",
     "link": "https://www.espn.com/mlb/story/_/id/50741502/ranking-teams-offseason-lockout-2027-projections",
-    "published": "2026-12-14T07:38:59.000Z",
+    "published": "2026-12-14T07:48:52.000Z",
     "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1210%252Fr1758135_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "We rate the offseason so far and break down what each club needs to do next.",
     "source": "ESPN",
@@ -32,7 +32,7 @@
    {
     "headline": "Biggest contender holes coming from free agent frenzy",
     "link": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout",
-    "published": "2026-12-14T07:38:59.000Z",
+    "published": "2026-12-14T07:48:52.000Z",
     "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1209%252Fr1757764_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Here's who entered the MLB lockout with work left to do on the free agent and trade market.",
     "source": "ESPN",
@@ -1105,6 +1105,24 @@
  },
  "latest": [
   {
+   "headline": "Did your favorite team get better -- or worse -- before the lockout? Where all 30 MLB teams stand",
+   "link": "https://www.espn.com/mlb/story/_/id/50741502/ranking-teams-offseason-lockout-2027-projections",
+   "published": "2026-12-14T07:48:52.000Z",
+   "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1210%252Fr1758135_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "We rate the offseason so far and break down what each club needs to do next.",
+   "source": "ESPN",
+   "league": "MLB"
+  },
+  {
+   "headline": "Biggest contender holes coming from free agent frenzy",
+   "link": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout",
+   "published": "2026-12-14T07:48:52.000Z",
+   "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1209%252Fr1757764_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Here's who entered the MLB lockout with work left to do on the free agent and trade market.",
+   "source": "ESPN",
+   "league": "MLB"
+  },
+  {
    "headline": "Matt LaFleur regrets 59-yard field goal try that swung momentum from Packers",
    "link": "https://www.espn.com/nfl/story/_/id/50777989/matt-lafleur-regrets-59-yard-field-goal-try-swung-momentum-away-packers-loss-bills",
    "published": "2026-12-14T07:41:03Z",
@@ -1121,24 +1139,6 @@
    "blurb": "Ahead of Super Bowl LXI, we ranked the most iconic catches in the big game -- from David Tyree's helmet catch to Santonio Holmes' toe-tapper.",
    "source": "ESPN",
    "league": "NFL"
-  },
-  {
-   "headline": "Did your favorite team get better -- or worse -- before the lockout? Where all 30 MLB teams stand",
-   "link": "https://www.espn.com/mlb/story/_/id/50741502/ranking-teams-offseason-lockout-2027-projections",
-   "published": "2026-12-14T07:38:59.000Z",
-   "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1210%252Fr1758135_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "We rate the offseason so far and break down what each club needs to do next.",
-   "source": "ESPN",
-   "league": "MLB"
-  },
-  {
-   "headline": "Biggest contender holes coming from free agent frenzy",
-   "link": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout",
-   "published": "2026-12-14T07:38:59.000Z",
-   "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1209%252Fr1757764_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Here's who entered the MLB lockout with work left to do on the free agent and trade market.",
-   "source": "ESPN",
-   "league": "MLB"
   },
   {
    "headline": "NBA trade intel: What we're hearing on AD, Zion, Herro and more top targets",
