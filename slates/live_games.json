@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-14T20:00:48.615000+00:00",
+ "generated_at": "2026-12-14T20:30:51.612000+00:00",
  "leagues": [
   {
    "league": "NHL",
@@ -10,8 +10,8 @@
      "matchup": "BUF @ OTT",
      "commence": "2026-12-14T19:00Z",
      "status": "in",
-     "detail": "End of 1st",
-     "score": "BUF 0 - OTT 2",
+     "detail": "6:52 - 2nd",
+     "score": "BUF 1 - OTT 2",
      "away_to": null,
      "home_to": null
     }
@@ -21,22 +21,20 @@
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401919833",
-     "matchup": "MTAL @ MERC",
-     "commence": "2026-12-14T17:00Z",
-     "status": "in",
-     "detail": "0:34 - 2nd",
-     "score": "MTAL 51 - MERC 87",
-     "away_to": null,
-     "home_to": null
-    },
-    {
      "espn_event_id": "401927869",
      "matchup": "JUS @ NAU",
      "commence": "2026-12-14T17:00Z",
      "status": "post",
      "detail": "Final",
      "score": "JUS 65 - NAU 93"
+    },
+    {
+     "espn_event_id": "401919833",
+     "matchup": "MTAL @ MERC",
+     "commence": "2026-12-14T17:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "MTAL 51 - MERC 87"
     }
    ]
   }
