@@ -67,6 +67,14 @@ for day in hist['days']:
     total += exact
     W, L = W + w, L + l
 
+# Archived selection-only cards (published_card_results.json, added 12/11 in ded8094b9f) count toward
+# the overall W-L but stake no units, so they change the record and never the P&L.
+_arch = os.path.join(ROOT, 'published_card_results.json')
+if os.path.exists(_arch):
+    for row in json.load(open(_arch)).get('entries') or []:
+        W += row.get('result') == 'won'
+        L += row.get('result') == 'lost'
+
 done = json.load(open(os.path.join(ROOT, 'record_done.json')))
 anchor = Fraction(str(done.get('units_after_exact')))
 check(f"record_done.json units_after_exact = exact total {float(total):+.9f}", abs(anchor - total) <= TOL,

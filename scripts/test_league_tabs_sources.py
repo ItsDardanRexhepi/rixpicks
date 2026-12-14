@@ -195,9 +195,10 @@ for B in BUILDERS:
     tabs = [t['key'] for t in json.loads(m.group(1))] if m else []
     nav = re.findall(r'<a class="tab"[^>]*data-tab="([a-z0-9]+)"', page)
     # The six core sport tabs are always-on (owner 12/10 design rule: a league with no current
-    # picks keeps its tab with an empty state), then source-bound leagues, Wooder, Past, Trinity.
-    want = ['home', 'mlb', 'wnba', 'nfl', 'ncaaf', 'nhl', 'nba', 'ncaab', 'wooder', 'past', 'trinity']
-    check(f'{tag}: tabs = always-on sport tabs + card leagues, then leagues with picks from other sources (config order), Wooder, Past, Trinity', tabs == want, tabs)
+    # picks keeps its tab with an empty state), then source-bound leagues, Wooder, Trinity.
+    # Past Tickets has no public tab since 12/11 (575bb7c196); its archive data is kept.
+    want = ['home', 'mlb', 'wnba', 'nfl', 'ncaaf', 'nhl', 'nba', 'ncaab', 'wooder', 'trinity']
+    check(f'{tag}: tabs = always-on sport tabs + card leagues, then leagues with picks from other sources (config order), Wooder, Trinity', tabs == want, tabs)
     check(f'{tag}: the nav carries the same tabs, each once, Trinity last', nav == tabs and len(set(nav)) == len(nav) and nav[-1:] == ['trinity'], nav)
     hidden_tabs = re.findall(r'<a class="tab"[^>]*style="display:none"[^>]*data-tab="([a-z0-9]+)"', page)
     check(f'{tag}: a league with picks from other sources shows its tab (NFL is not the hidden ideas-only tab)', not hidden_tabs, hidden_tabs)
