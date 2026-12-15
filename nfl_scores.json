@@ -1,5 +1,5 @@
 {
- "pulled_at_utc": "2026-12-15T01:30:24Z",
+ "pulled_at_utc": "2026-12-15T01:45:22Z",
  "source": "the-odds-api v4 nfl scores (daysFrom=1)",
  "games": [
   {
@@ -17,10 +17,10 @@
     },
     {
      "name": "Pittsburgh Steelers",
-     "score": "0"
+     "score": "3"
     }
    ],
-   "last_update": "2026-12-15T01:30:21Z"
+   "last_update": "2026-12-15T01:45:10Z"
   },
   {
    "id": "790af233087803c297861901ffa271d7",
@@ -67,17 +67,6 @@
    "last_update": null
   },
   {
-   "id": "2f4b1899c1c278947920e0254b682d90",
-   "sport_key": "americanfootball_nfl",
-   "sport_title": "NFL",
-   "commence_time": "2026-12-20T18:00:00Z",
-   "completed": false,
-   "home_team": "Pittsburgh Steelers",
-   "away_team": "Baltimore Ravens",
-   "scores": null,
-   "last_update": null
-  },
-  {
    "id": "000fc688beb4fc004ecdad115d9adb1c",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
@@ -107,17 +96,6 @@
    "completed": false,
    "home_team": "Green Bay Packers",
    "away_team": "Miami Dolphins",
-   "scores": null,
-   "last_update": null
-  },
-  {
-   "id": "29211b6e78461220a2833184233f70e5",
-   "sport_key": "americanfootball_nfl",
-   "sport_title": "NFL",
-   "commence_time": "2026-12-20T18:00:00Z",
-   "completed": false,
-   "home_team": "Houston Texans",
-   "away_team": "Jacksonville Jaguars",
    "scores": null,
    "last_update": null
   },
