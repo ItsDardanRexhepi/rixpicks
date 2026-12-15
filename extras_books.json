@@ -1,5 +1,5 @@
 {
- "pulled_at_utc": "2026-12-14T18:30:25Z",
+ "pulled_at_utc": "2026-12-15T00:30:24Z",
  "sports": {
   "soccer_usa_mls": [
    {
@@ -13,11 +13,11 @@
      {
       "key": "betmgm",
       "title": "BetMGM",
-      "last_update": "2026-12-14T18:29:14Z",
+      "last_update": "2026-12-15T00:29:55Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:14Z",
+        "last_update": "2026-12-15T00:29:55Z",
         "outcomes": [
          {
           "name": "New England Revolution",
@@ -38,11 +38,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:26:18Z",
+      "last_update": "2026-12-15T00:25:30Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:18Z",
+        "last_update": "2026-12-15T00:25:30Z",
         "outcomes": [
          {
           "name": "New England Revolution",
@@ -63,11 +63,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:29:40Z",
+      "last_update": "2026-12-15T00:30:16Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:40Z",
+        "last_update": "2026-12-15T00:30:16Z",
         "outcomes": [
          {
           "name": "New England Revolution",
@@ -75,7 +75,7 @@
          },
          {
           "name": "Vancouver Whitecaps FC",
-          "price": -200
+          "price": -195
          },
          {
           "name": "Draw",
@@ -88,11 +88,11 @@
      {
       "key": "mybookieag",
       "title": "MyBookie.ag",
-      "last_update": "2026-12-14T18:28:45Z",
+      "last_update": "2026-12-15T00:29:32Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:45Z",
+        "last_update": "2026-12-15T00:29:32Z",
         "outcomes": [
          {
           "name": "New England Revolution",
@@ -113,11 +113,11 @@
      {
       "key": "betrivers",
       "title": "BetRivers",
-      "last_update": "2026-12-14T18:30:10Z",
+      "last_update": "2026-12-15T00:29:32Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:10Z",
+        "last_update": "2026-12-15T00:29:32Z",
         "outcomes": [
          {
           "name": "New England Revolution",
@@ -134,11 +134,439 @@
         ]
        }
       ]
+     },
+     {
+      "key": "betus",
+      "title": "BetUS",
+      "last_update": "2026-12-15T00:29:55Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:29:55Z",
+        "outcomes": [
+         {
+          "name": "New England Revolution",
+          "price": 439
+         },
+         {
+          "name": "Vancouver Whitecaps FC",
+          "price": -182
+         },
+         {
+          "name": "Draw",
+          "price": 322
+         }
+        ]
+       }
+      ]
      }
     ]
    }
   ],
   "mma_mixed_martial_arts": [
+   {
+    "id": "ab53f684f620e0094dd584362b3c4f16",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T01:00:00Z",
+    "home_team": "Brahyan Zurcher",
+    "away_team": "Damion Nelson",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Brahyan Zurcher",
+          "price": -200
+         },
+         {
+          "name": "Damion Nelson",
+          "price": 150
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "d5a91c429c0505727fb4bd190a6aacf1",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T01:00:00Z",
+    "home_team": "Charlie Cleveland",
+    "away_team": "Luther Egerson",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Charlie Cleveland",
+          "price": -300
+         },
+         {
+          "name": "Luther Egerson",
+          "price": 200
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "51cd0b9d4876332d9f1a64fc0a393db7",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T01:00:00Z",
+    "home_team": "Roberto Hernandez",
+    "away_team": "Chris Mecate",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Chris Mecate",
+          "price": -500
+         },
+         {
+          "name": "Roberto Hernandez",
+          "price": 300
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "4410598424f8ef02002b6d653d3762c1",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T01:00:00Z",
+    "home_team": "Davi Bittencourt",
+    "away_team": "Mason Carzino-Hartshorn",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Davi Bittencourt",
+          "price": -300
+         },
+         {
+          "name": "Mason Carzino-Hartshorn",
+          "price": 200
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "6302a775072191cd4a2d78a2407a3e2f",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T01:00:00Z",
+    "home_team": "Shealor Ladd",
+    "away_team": "Wildemar Santos",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Shealor Ladd",
+          "price": -300
+         },
+         {
+          "name": "Wildemar Santos",
+          "price": 200
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "827c86031be3d3944d169edebacfaad0",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "home_team": "Abdoul Abdouraguimov",
+    "away_team": "Andreeas Binder",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Abdoul Abdouraguimov",
+          "price": -400
+         },
+         {
+          "name": "Andreeas Binder",
+          "price": 300
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "f8d29ade3d52ee1c0cf48810f2143ba7",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "home_team": "Oualy Tandia",
+    "away_team": "Alex Lohore",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Alex Lohore",
+          "price": 200
+         },
+         {
+          "name": "Oualy Tandia",
+          "price": -240
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "760ab3e83638664c01db29d8c585f7cc",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "home_team": "Baris Adiguzel",
+    "away_team": "Jack Shore",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Baris Adiguzel",
+          "price": -110
+         },
+         {
+          "name": "Jack Shore",
+          "price": -110
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "d446ded0e7fcc5949045bfe7523bdeb0",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "home_team": "Boris Mbarga Atangana",
+    "away_team": "Bryan Battle",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Boris Mbarga Atangana",
+          "price": -160
+         },
+         {
+          "name": "Bryan Battle",
+          "price": 140
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "257113198ad1d25b323e47137c92116c",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "home_team": "Dean Garnett",
+    "away_team": "Bryce Meredith",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Bryce Meredith",
+          "price": -205
+         },
+         {
+          "name": "Dean Garnett",
+          "price": 177
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "33f7cab9c5e0aa576f3f5438db88b29a",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "home_team": "Ciaran Clarke",
+    "away_team": "Gocha Shainidze",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Ciaran Clarke",
+          "price": 135
+         },
+         {
+          "name": "Gocha Shainidze",
+          "price": -155
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7d39b234b628dfa2dccfaac2ffe5ad2c",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "home_team": "Fabian Edwards",
+    "away_team": "Ilian Bouafia",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Fabian Edwards",
+          "price": -200
+         },
+         {
+          "name": "Ilian Bouafia",
+          "price": 174
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ae3369ddd1b2e37355bf2a72d4d17575",
+    "sport_key": "mma_mixed_martial_arts",
+    "sport_title": "MMA",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "home_team": "Lorenzo Parente",
+    "away_team": "Stiven Shehu",
+    "bookmakers": [
+     {
+      "key": "betonlineag",
+      "title": "BetOnline.ag",
+      "last_update": "2026-12-15T00:28:05Z",
+      "markets": [
+       {
+        "key": "h2h",
+        "last_update": "2026-12-15T00:28:04Z",
+        "outcomes": [
+         {
+          "name": "Lorenzo Parente",
+          "price": -150
+         },
+         {
+          "name": "Stiven Shehu",
+          "price": 130
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
    {
     "id": "c0d24eeb24d69c7f938f38f857924c72",
     "sport_key": "mma_mixed_martial_arts",
@@ -150,11 +578,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Ilia Topuria",
@@ -181,11 +609,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Conor McGregor",
@@ -212,11 +640,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Alexa Grasso",
@@ -243,11 +671,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Khamzat Chimaev",
@@ -274,11 +702,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Khamzat Chimaev",
@@ -305,11 +733,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Max Holloway",
@@ -336,11 +764,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Nassourdine Imavov",
@@ -367,11 +795,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Natalia Silva",
@@ -398,11 +826,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:05Z",
         "outcomes": [
          {
           "name": "Gabriel Bonfim",
@@ -419,11 +847,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:30:21Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:21Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Gabriel Bonfim",
@@ -440,11 +868,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:08Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:08Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Gabriel Bonfim",
@@ -461,11 +889,11 @@
      {
       "key": "betrivers",
       "title": "BetRivers",
-      "last_update": "2026-12-14T18:29:50Z",
+      "last_update": "2026-12-15T00:30:13Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:50Z",
+        "last_update": "2026-12-15T00:30:13Z",
         "outcomes": [
          {
           "name": "Gabriel Bonfim",
@@ -482,11 +910,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:28:30Z",
+      "last_update": "2026-12-15T00:27:15Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:30Z",
+        "last_update": "2026-12-15T00:27:15Z",
         "outcomes": [
          {
           "name": "Gabriel Bonfim",
@@ -513,11 +941,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:30:21Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:21Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Carlos Prates",
@@ -534,11 +962,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:05Z",
         "outcomes": [
          {
           "name": "Carlos Prates",
@@ -555,11 +983,11 @@
      {
       "key": "betrivers",
       "title": "BetRivers",
-      "last_update": "2026-12-14T18:29:50Z",
+      "last_update": "2026-12-15T00:30:13Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:50Z",
+        "last_update": "2026-12-15T00:30:13Z",
         "outcomes": [
          {
           "name": "Carlos Prates",
@@ -576,11 +1004,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:30:07Z",
+      "last_update": "2026-12-15T00:29:52Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:07Z",
+        "last_update": "2026-12-15T00:29:52Z",
         "outcomes": [
          {
           "name": "Carlos Prates",
@@ -597,11 +1025,11 @@
      {
       "key": "betmgm",
       "title": "BetMGM",
-      "last_update": "2026-12-14T18:30:06Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:06Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Carlos Prates",
@@ -628,11 +1056,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:30:21Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:21Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Joshua Van",
@@ -649,19 +1077,19 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:05Z",
         "outcomes": [
          {
           "name": "Joshua Van",
-          "price": -135
+          "price": -130
          },
          {
           "name": "Manel Kape",
-          "price": 116
+          "price": 111
          }
         ]
        }
@@ -670,19 +1098,19 @@
      {
       "key": "betrivers",
       "title": "BetRivers",
-      "last_update": "2026-12-14T18:29:50Z",
+      "last_update": "2026-12-15T00:30:13Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:50Z",
+        "last_update": "2026-12-15T00:30:13Z",
         "outcomes": [
          {
           "name": "Joshua Van",
-          "price": -121
+          "price": -132
          },
          {
           "name": "Manel Kape",
-          "price": -103
+          "price": 107
          }
         ]
        }
@@ -691,11 +1119,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:30:07Z",
+      "last_update": "2026-12-15T00:29:52Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:07Z",
+        "last_update": "2026-12-15T00:29:52Z",
         "outcomes": [
          {
           "name": "Joshua Van",
@@ -712,11 +1140,11 @@
      {
       "key": "betmgm",
       "title": "BetMGM",
-      "last_update": "2026-12-14T18:30:06Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:06Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Joshua Van",
@@ -743,11 +1171,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:05Z",
         "outcomes": [
          {
           "name": "Bogdan Guskov",
@@ -764,11 +1192,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:08Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:08Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Bogdan Guskov",
@@ -785,11 +1213,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:30:21Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:21Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Bogdan Guskov",
@@ -806,11 +1234,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:30:07Z",
+      "last_update": "2026-12-15T00:29:52Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:07Z",
+        "last_update": "2026-12-15T00:29:52Z",
         "outcomes": [
          {
           "name": "Bogdan Guskov",
@@ -827,11 +1255,11 @@
      {
       "key": "betrivers",
       "title": "BetRivers",
-      "last_update": "2026-12-14T18:29:50Z",
+      "last_update": "2026-12-15T00:30:13Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:50Z",
+        "last_update": "2026-12-15T00:30:13Z",
         "outcomes": [
          {
           "name": "Bogdan Guskov",
@@ -848,11 +1276,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:28:30Z",
+      "last_update": "2026-12-15T00:27:15Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:30Z",
+        "last_update": "2026-12-15T00:27:15Z",
         "outcomes": [
          {
           "name": "Bogdan Guskov",
@@ -879,11 +1307,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:05Z",
         "outcomes": [
          {
           "name": "Benoit Saint-Denis",
@@ -900,11 +1328,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:08Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:08Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Benoit Saint-Denis",
@@ -921,11 +1349,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:30:21Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:21Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Benoit Saint-Denis",
@@ -942,11 +1370,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:30:07Z",
+      "last_update": "2026-12-15T00:29:52Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:07Z",
+        "last_update": "2026-12-15T00:29:52Z",
         "outcomes": [
          {
           "name": "Benoit Saint-Denis",
@@ -963,11 +1391,11 @@
      {
       "key": "betrivers",
       "title": "BetRivers",
-      "last_update": "2026-12-14T18:29:50Z",
+      "last_update": "2026-12-15T00:30:13Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:50Z",
+        "last_update": "2026-12-15T00:30:13Z",
         "outcomes": [
          {
           "name": "Benoit Saint-Denis",
@@ -984,11 +1412,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:28:30Z",
+      "last_update": "2026-12-15T00:27:15Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:30Z",
+        "last_update": "2026-12-15T00:27:15Z",
         "outcomes": [
          {
           "name": "Benoit Saint-Denis",
@@ -1015,19 +1443,19 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Cris Cyborg",
-          "price": -160
+          "price": -230
          },
          {
           "name": "Julianna Pena",
-          "price": 130
+          "price": 160
          }
         ]
        }
@@ -1046,11 +1474,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:30:21Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:21Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Jorge Masvidal",
@@ -1067,11 +1495,11 @@
      {
       "key": "betrivers",
       "title": "BetRivers",
-      "last_update": "2026-12-14T18:29:50Z",
+      "last_update": "2026-12-15T00:30:13Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:50Z",
+        "last_update": "2026-12-15T00:30:13Z",
         "outcomes": [
          {
           "name": "Jorge Masvidal",
@@ -1088,11 +1516,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:05Z",
         "outcomes": [
          {
           "name": "Jorge Masvidal",
@@ -1109,11 +1537,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:28:30Z",
+      "last_update": "2026-12-15T00:27:15Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:30Z",
+        "last_update": "2026-12-15T00:27:15Z",
         "outcomes": [
          {
           "name": "Jorge Masvidal",
@@ -1140,11 +1568,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:30:21Z",
+      "last_update": "2026-12-15T00:30:12Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:21Z",
+        "last_update": "2026-12-15T00:30:12Z",
         "outcomes": [
          {
           "name": "Nassourdine Imavov",
@@ -1161,11 +1589,11 @@
      {
       "key": "betrivers",
       "title": "BetRivers",
-      "last_update": "2026-12-14T18:29:50Z",
+      "last_update": "2026-12-15T00:30:13Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:50Z",
+        "last_update": "2026-12-15T00:30:13Z",
         "outcomes": [
          {
           "name": "Nassourdine Imavov",
@@ -1182,11 +1610,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:05Z",
         "outcomes": [
          {
           "name": "Nassourdine Imavov",
@@ -1203,11 +1631,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:28:30Z",
+      "last_update": "2026-12-15T00:27:15Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:30Z",
+        "last_update": "2026-12-15T00:27:15Z",
         "outcomes": [
          {
           "name": "Nassourdine Imavov",
@@ -1234,11 +1662,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Carlos Prates",
@@ -1265,11 +1693,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Islam Makhachev",
@@ -1296,11 +1724,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Alex Pereira",
@@ -1327,11 +1755,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Alex Pereira",
@@ -1358,11 +1786,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Alex Volkanovski",
@@ -1389,11 +1817,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Petr Yan",
@@ -1420,11 +1848,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Islam Makhachev",
@@ -1451,11 +1879,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Conor McGregor",
@@ -1482,11 +1910,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Petr Yan",
@@ -1513,11 +1941,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Carlos Ulberg",
@@ -1544,11 +1972,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Jiri Prochazka",
@@ -1575,11 +2003,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Kayla Harrison",
@@ -1606,11 +2034,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Alex Volkanovski",
@@ -1637,11 +2065,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Alexander Volkov",
@@ -1668,11 +2096,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Ciryl Gane",
@@ -1699,11 +2127,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Joselyne Edwards",
@@ -1730,11 +2158,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Diego Lopes",
@@ -1761,11 +2189,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Diego Lopes",
@@ -1792,11 +2220,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:28:31Z",
+      "last_update": "2026-12-15T00:28:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:31Z",
+        "last_update": "2026-12-15T00:28:04Z",
         "outcomes": [
          {
           "name": "Arman Tsarukyan",
@@ -1825,11 +2253,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:26:47Z",
+      "last_update": "2026-12-15T00:29:23Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:46Z",
+        "last_update": "2026-12-15T00:29:23Z",
         "outcomes": [
          {
           "name": "Lewis Crocker",
@@ -1846,11 +2274,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Lewis Crocker",
@@ -1867,11 +2295,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Lewis Crocker",
@@ -1888,11 +2316,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:20Z",
         "outcomes": [
          {
           "name": "Lewis Crocker",
@@ -1909,11 +2337,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:05Z",
         "outcomes": [
          {
           "name": "Lewis Crocker",
@@ -1930,11 +2358,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:24Z",
         "outcomes": [
          {
           "name": "Lewis Crocker",
@@ -1961,11 +2389,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Anthony Cacace",
@@ -1982,19 +2410,19 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Anthony Cacace",
-          "price": -170
+          "price": -185
          },
          {
           "name": "Nick Ball",
-          "price": 130
+          "price": 142
          }
         ]
        }
@@ -2003,19 +2431,19 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Anthony Cacace",
-          "price": -170
+          "price": -185
          },
          {
           "name": "Nick Ball",
-          "price": 132
+          "price": 143
          }
         ]
        }
@@ -2024,19 +2452,19 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:24Z",
         "outcomes": [
          {
           "name": "Anthony Cacace",
-          "price": -170
+          "price": -185
          },
          {
           "name": "Nick Ball",
-          "price": 132
+          "price": 143
          }
         ]
        }
@@ -2045,11 +2473,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:26:47Z",
+      "last_update": "2026-12-15T00:29:23Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:46Z",
+        "last_update": "2026-12-15T00:29:23Z",
         "outcomes": [
          {
           "name": "Anthony Cacace",
@@ -2066,19 +2494,19 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:20Z",
         "outcomes": [
          {
           "name": "Anthony Cacace",
-          "price": -175
+          "price": -185
          },
          {
           "name": "Nick Ball",
-          "price": 135
+          "price": 140
          }
         ]
        }
@@ -2097,11 +2525,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Delante Johnson",
@@ -2118,11 +2546,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Delante Johnson",
@@ -2139,11 +2567,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:24Z",
         "outcomes": [
          {
           "name": "Delante Johnson",
@@ -2160,11 +2588,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Delante Johnson",
@@ -2181,11 +2609,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:20Z",
         "outcomes": [
          {
           "name": "Delante Johnson",
@@ -2212,11 +2640,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:26:47Z",
+      "last_update": "2026-12-15T00:29:23Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:46Z",
+        "last_update": "2026-12-15T00:29:23Z",
         "outcomes": [
          {
           "name": "Abel Ramos",
@@ -2233,11 +2661,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Abel Ramos",
@@ -2254,11 +2682,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:24Z",
         "outcomes": [
          {
           "name": "Abel Ramos",
@@ -2275,11 +2703,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Abel Ramos",
@@ -2296,11 +2724,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Abel Ramos",
@@ -2317,11 +2745,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:21Z",
         "outcomes": [
          {
           "name": "Abel Ramos",
@@ -2348,11 +2776,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:26:47Z",
+      "last_update": "2026-12-15T00:29:23Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:47Z",
+        "last_update": "2026-12-15T00:29:23Z",
         "outcomes": [
          {
           "name": "Devin Haney",
@@ -2369,11 +2797,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Devin Haney",
@@ -2390,11 +2818,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Devin Haney",
@@ -2411,11 +2839,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:24Z",
         "outcomes": [
          {
           "name": "Devin Haney",
@@ -2432,11 +2860,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Devin Haney",
@@ -2453,11 +2881,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:21Z",
         "outcomes": [
          {
           "name": "Devin Haney",
@@ -2484,11 +2912,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "Jarrell Miller",
@@ -2505,11 +2933,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Jarrell Miller",
@@ -2526,11 +2954,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:21Z",
         "outcomes": [
          {
           "name": "Jarrell Miller",
@@ -2557,11 +2985,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Charlie Edwards",
@@ -2578,11 +3006,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "Charlie Edwards",
@@ -2599,11 +3027,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Charlie Edwards",
@@ -2620,11 +3048,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:21Z",
         "outcomes": [
          {
           "name": "Charlie Edwards",
@@ -2651,11 +3079,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Elvis Ahorgah",
@@ -2672,11 +3100,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "Elvis Ahorgah",
@@ -2693,11 +3121,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Elvis Ahorgah",
@@ -2714,11 +3142,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:21Z",
         "outcomes": [
          {
           "name": "Elvis Ahorgah",
@@ -2745,11 +3173,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "Reece Bellotti",
@@ -2766,11 +3194,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Reece Bellotti",
@@ -2787,11 +3215,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:21Z",
         "outcomes": [
          {
           "name": "Reece Bellotti",
@@ -2818,11 +3246,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "C\u00e9dric Doumb\u00e9",
@@ -2839,11 +3267,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "C\u00e9dric Doumb\u00e9",
@@ -2860,11 +3288,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "C\u00e9dric Doumb\u00e9",
@@ -2881,11 +3309,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:21Z",
         "outcomes": [
          {
           "name": "C\u00e9dric Doumb\u00e9",
@@ -2902,11 +3330,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "C\u00e9dric Doumb\u00e9",
@@ -2923,11 +3351,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:26:47Z",
+      "last_update": "2026-12-15T00:29:23Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:47Z",
+        "last_update": "2026-12-15T00:29:23Z",
         "outcomes": [
          {
           "name": "C\u00e9dric Doumb\u00e9",
@@ -2954,11 +3382,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Alistair Overeem",
@@ -2975,11 +3403,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Alistair Overeem",
@@ -2996,11 +3424,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "Alistair Overeem",
@@ -3017,11 +3445,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Alistair Overeem",
@@ -3048,11 +3476,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:26:47Z",
+      "last_update": "2026-12-15T00:29:23Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:47Z",
+        "last_update": "2026-12-15T00:29:23Z",
         "outcomes": [
          {
           "name": "Chantelle Cameron",
@@ -3069,11 +3497,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Chantelle Cameron",
@@ -3090,11 +3518,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "Chantelle Cameron",
@@ -3111,11 +3539,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Chantelle Cameron",
@@ -3132,11 +3560,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Chantelle Cameron",
@@ -3153,11 +3581,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:21Z",
         "outcomes": [
          {
           "name": "Chantelle Cameron",
@@ -3184,11 +3612,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Craig Morgan",
@@ -3205,11 +3633,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Craig Morgan",
@@ -3226,11 +3654,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "Craig Morgan",
@@ -3247,11 +3675,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Craig Morgan",
@@ -3268,11 +3696,11 @@
      {
       "key": "bovada",
       "title": "Bovada",
-      "last_update": "2026-12-14T18:29:27Z",
+      "last_update": "2026-12-15T00:28:21Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:27Z",
+        "last_update": "2026-12-15T00:28:21Z",
         "outcomes": [
          {
           "name": "Craig Morgan",
@@ -3299,11 +3727,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:26:47Z",
+      "last_update": "2026-12-15T00:29:23Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:47Z",
+        "last_update": "2026-12-15T00:29:23Z",
         "outcomes": [
          {
           "name": "Amanda Serrano",
@@ -3320,11 +3748,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Amanda Serrano",
@@ -3341,11 +3769,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Amanda Serrano",
@@ -3362,11 +3790,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "Amanda Serrano",
@@ -3383,11 +3811,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Amanda Serrano",
@@ -3414,11 +3842,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Jacob Bank",
@@ -3435,11 +3863,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Jacob Bank",
@@ -3456,11 +3884,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:26:47Z",
+      "last_update": "2026-12-15T00:29:23Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:47Z",
+        "last_update": "2026-12-15T00:29:23Z",
         "outcomes": [
          {
           "name": "Jacob Bank",
@@ -3477,11 +3905,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "Jacob Bank",
@@ -3498,11 +3926,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Jacob Bank",
@@ -3529,11 +3957,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "Daniel Dubois",
@@ -3550,11 +3978,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Daniel Dubois",
@@ -3571,11 +3999,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Daniel Dubois",
@@ -3592,11 +4020,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:26:47Z",
+      "last_update": "2026-12-15T00:29:23Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:47Z",
+        "last_update": "2026-12-15T00:29:23Z",
         "outcomes": [
          {
           "name": "Daniel Dubois",
@@ -3613,11 +4041,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Daniel Dubois",
@@ -3644,11 +4072,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Caroline Dubois",
@@ -3665,11 +4093,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:26:47Z",
+      "last_update": "2026-12-15T00:29:23Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:47Z",
+        "last_update": "2026-12-15T00:29:23Z",
         "outcomes": [
          {
           "name": "Caroline Dubois",
@@ -3696,11 +4124,11 @@
      {
       "key": "draftkings",
       "title": "DraftKings",
-      "last_update": "2026-12-14T18:26:47Z",
+      "last_update": "2026-12-15T00:29:23Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:26:47Z",
+        "last_update": "2026-12-15T00:29:23Z",
         "outcomes": [
          {
           "name": "Jaron Ennis",
@@ -3717,11 +4145,11 @@
      {
       "key": "fanduel",
       "title": "FanDuel",
-      "last_update": "2026-12-14T18:28:52Z",
+      "last_update": "2026-12-15T00:29:36Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:28:52Z",
+        "last_update": "2026-12-15T00:29:36Z",
         "outcomes": [
          {
           "name": "Jaron Ennis",
@@ -3738,11 +4166,11 @@
      {
       "key": "betonlineag",
       "title": "BetOnline.ag",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:29:25Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:29:25Z",
         "outcomes": [
          {
           "name": "Jaron Ennis",
@@ -3759,11 +4187,11 @@
      {
       "key": "lowvig",
       "title": "LowVig.ag",
-      "last_update": "2026-12-14T18:29:59Z",
+      "last_update": "2026-12-15T00:30:06Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:29:59Z",
+        "last_update": "2026-12-15T00:30:06Z",
         "outcomes": [
          {
           "name": "Jaron Ennis",
@@ -3780,11 +4208,11 @@
      {
       "key": "betus",
       "title": "BetUS",
-      "last_update": "2026-12-14T18:30:00Z",
+      "last_update": "2026-12-15T00:30:05Z",
       "markets": [
        {
         "key": "h2h",
-        "last_update": "2026-12-14T18:30:00Z",
+        "last_update": "2026-12-15T00:30:04Z",
         "outcomes": [
          {
           "name": "Jaron Ennis",
