@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:55:51.081Z",
+ "generated_at": "2026-12-15T10:00:55.161Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,6 +95,15 @@
   ],
   "football/nfl": [
    {
+    "headline": "Prisco's NFL Week 15 Power Rankings: Broncos keep winning, control destiny for top seed in AFC",
+    "link": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/",
+    "published": "2026-12-15T09:00:52.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F12d86fef-41cd-456f-ac0b-ae05669299dd%2Fbonixbronc.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Pete Prisco shares his Week 15 Power Rankings for the 2026 NFL season, including the Chiefs dropping four spots",
+    "source": "CBS",
+    "league": "NFL"
+   },
+   {
     "headline": "Three reasons the Jaguars beat the Steelers",
     "link": "https://sports.yahoo.com/nfl/articles/three-reasons-jaguars-beat-steelers-085008401.html",
     "published": "2026-12-15T08:50:08.000Z",
@@ -173,15 +182,6 @@
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F14%2F54a3e989-7f59-4437-abea-c82db6a774d1%2Fbrowns-o.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
     "source": "CBS",
-    "league": "NFL"
-   },
-   {
-    "headline": "DK Metcalf \u2018talking mad s\u2013t\u2019 to Travis Hunter after violent \u2018MNF\u2019 tussle in Jaguars-Steelers clash",
-    "link": "https://sports.yahoo.com/nfl/articles/dk-metcalf-talking-mad-t-062414224.html",
-    "published": "2026-12-15T06:24:14.000Z",
-    "image": "",
-    "blurb": "Travis Hunter appeared to get under the skin of DK Metcalf enough that the two got chippy with each other late in the fourth quarter and exchanged some words after the final whistle.",
-    "source": "YAHOO",
     "league": "NFL"
    }
   ],
@@ -1168,6 +1168,15 @@
    "league": "NHL"
   },
   {
+   "headline": "Prisco's NFL Week 15 Power Rankings: Broncos keep winning, control destiny for top seed in AFC",
+   "link": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/",
+   "published": "2026-12-15T09:00:52.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F12d86fef-41cd-456f-ac0b-ae05669299dd%2Fbonixbronc.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Pete Prisco shares his Week 15 Power Rankings for the 2026 NFL season, including the Chiefs dropping four spots",
+   "source": "CBS",
+   "league": "NFL"
+  },
+  {
    "headline": "Three reasons the Jaguars beat the Steelers",
    "link": "https://sports.yahoo.com/nfl/articles/three-reasons-jaguars-beat-steelers-085008401.html",
    "published": "2026-12-15T08:50:08.000Z",
@@ -1348,15 +1357,6 @@
    "league": "MLB"
   },
   {
-   "headline": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
-   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes/",
-   "published": "2026-12-15T04:45:59.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F14%2Fc64c071a-bf94-4921-b759-b4b6cfc6367f%2Ffins.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12",
-   "source": "CBS",
-   "league": "NFL"
-  },
-  {
    "headline": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
    "link": "https://www.espn.com/college-football/story/_/id/50786137/sourcesohio-state-working-deal-lsu-dc-baker",
    "published": "2026-12-15T04:40:21Z",
@@ -1467,8 +1467,8 @@
  ],
  "source_mix": {
   "ESPN": 58,
-  "YAHOO": 68,
-  "CBS": 33
+  "YAHOO": 67,
+  "CBS": 34
  },
  "degraded_sources": []
 }
