@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:30:53.123Z",
+ "generated_at": "2026-12-15T23:35:45.257Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -97,7 +97,7 @@
    {
     "headline": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
     "link": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
-    "published": "2026-12-15T23:26:34Z",
+    "published": "2026-12-15T23:30:04Z",
     "source": "ESPN",
     "image": "",
     "blurb": "Steelers coach Mike McCarthy downplayed DK Metcalf's confrontations with Mason Rudolph and Travis Hunter, saying the receiver was competing.",
@@ -187,6 +187,15 @@
   ],
   "football/college-football": [
    {
+    "headline": "Georgia Tech hires Toledo's Reisert as offensive coordinator",
+    "link": "https://www.espn.com/college-football/story/_/id/50792906/georgia-tech-hires-toledo-cris-reisert-new-oc",
+    "published": "2026-12-15T23:26:12Z",
+    "source": "ESPN",
+    "image": "",
+    "blurb": "Cris Reisert, who served as Toledo's offensive coordinator after head coaching stops at Division II Tiffin and in the FCS with Gardner-Webb, is the new OC at Georgia Tech.",
+    "league": "CFB"
+   },
+   {
     "headline": "One reason why each College Football Playoff team can win the national championship",
     "link": "https://www.cbssports.com/college-football/news/how-college-football-playoff-teams-can-win-cfp-national-championship-2026-27/",
     "published": "2026-12-15T23:20:51.000Z",
@@ -232,12 +241,12 @@
     "league": "CFB"
    },
    {
-    "headline": "Georgia Tech hires Toledo's Reisert as offensive coordinator",
-    "link": "https://www.espn.com/college-football/story/_/id/50792906/georgia-tech-hires-toledo-cris-reisert-new-oc",
-    "published": "2026-12-15T23:12:11Z",
-    "source": "ESPN",
+    "headline": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
+    "link": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
+    "published": "2026-12-15T23:07:06.000Z",
     "image": "",
-    "blurb": "Cris Reisert, who served as Toledo's offensive coordinator after head coaching stops at Division II Tiffin and in the FCS with Gardner-Webb, is the new OC at Georgia Tech.",
+    "blurb": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 college athletes to be eligible.",
+    "source": "ESPN",
     "league": "CFB"
    },
    {
@@ -259,21 +268,12 @@
     "league": "CFB"
    },
    {
-    "headline": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
-    "link": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
+    "headline": "Shiver suit claims U-M indifference led to coerced sex, abuse by ex-coach Moore",
+    "link": "https://www.espn.com/college-football/story/_/id/50791274/shivers-suit-u-m-indifference-led-abuse-ex-coach-moore",
     "published": "2026-12-15T23:07:06.000Z",
     "image": "",
-    "blurb": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 college athletes to be eligible.",
+    "blurb": "Paige Shiver has filed a federal lawsuit vs. Michigan claiming the school knowingly enabled years of sexual harassment and abuse by ex-football coach Sherrone Moore.",
     "source": "ESPN",
-    "league": "CFB"
-   },
-   {
-    "headline": "Sherrone Moore's former assistant sues Michigan, claiming ex-coach's abuse was an 'open secret'",
-    "link": "https://www.cbssports.com/college-football/news/sherrone-moores-lawsuit-assistant-michigan-abuse/",
-    "published": "2026-12-15T21:42:00.000Z",
-    "image": "",
-    "blurb": "Paige Shiver's 31-page court filing accuses university school officials of knowingly permitting a pattern of sexual harassment and abuse from the former coach",
-    "source": "CBS",
     "league": "CFB"
    }
   ],
@@ -1116,11 +1116,20 @@
   {
    "headline": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
    "link": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
-   "published": "2026-12-15T23:26:34Z",
+   "published": "2026-12-15T23:30:04Z",
    "source": "ESPN",
    "image": "",
    "blurb": "Steelers coach Mike McCarthy downplayed DK Metcalf's confrontations with Mason Rudolph and Travis Hunter, saying the receiver was competing.",
    "league": "NFL"
+  },
+  {
+   "headline": "Georgia Tech hires Toledo's Reisert as offensive coordinator",
+   "link": "https://www.espn.com/college-football/story/_/id/50792906/georgia-tech-hires-toledo-cris-reisert-new-oc",
+   "published": "2026-12-15T23:26:12Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "Cris Reisert, who served as Toledo's offensive coordinator after head coaching stops at Division II Tiffin and in the FCS with Gardner-Webb, is the new OC at Georgia Tech.",
+   "league": "CFB"
   },
   {
    "headline": "One reason why each College Football Playoff team can win the national championship",
@@ -1193,15 +1202,6 @@
    "image": "",
    "blurb": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
    "league": "NBA"
-  },
-  {
-   "headline": "Georgia Tech hires Toledo's Reisert as offensive coordinator",
-   "link": "https://www.espn.com/college-football/story/_/id/50792906/georgia-tech-hires-toledo-cris-reisert-new-oc",
-   "published": "2026-12-15T23:12:11Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "Cris Reisert, who served as Toledo's offensive coordinator after head coaching stops at Division II Tiffin and in the FCS with Gardner-Webb, is the new OC at Georgia Tech.",
-   "league": "CFB"
   },
   {
    "headline": "Louisville's Seth Trimble among players declared ineligible by appeals court",
@@ -1475,8 +1475,8 @@
   }
  ],
  "source_mix": {
-  "ESPN": 55,
-  "CBS": 40,
+  "ESPN": 56,
+  "CBS": 39,
   "YAHOO": 65
  },
  "degraded_sources": []
