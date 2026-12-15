@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:31:04.392Z",
+ "generated_at": "2026-12-15T17:35:49.850Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -15,7 +15,7 @@
     "headline": "What rules would you institute as MLB commissioner? Full ABS, roster expansion and more changes we want to see",
     "link": "https://www.cbssports.com/mlb/news/playing-mlb-commissioner-new-rules-we-want-to-see/",
     "published": "2026-12-15T13:45:30.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F13%2Fca1c0f82-74c3-4196-961e-5d441d03c2fd%2Fabs-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "CBA negotiations continue during the lockout, so let's pretend we get a say in the new state of baseball",
     "source": "CBS",
     "league": "MLB"
@@ -42,7 +42,7 @@
     "headline": "Baseball Hall of Fame: Spotlighting first-year one-and-done candidates, from Brett Gardner to Jake Arrieta",
     "link": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-first-year-one-and-done-candidates-2027/",
     "published": "2026-12-14T15:28:18.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F09%2Ff328c088-b963-4ef4-9642-a24bbb409c9f%2Fgardner-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "These players won't even make it past the first ballot, but we can still highlight their admirable careers",
     "source": "CBS",
     "league": "MLB"
@@ -69,7 +69,7 @@
     "headline": "Grading every MLB team's pre-lockout offseason: Mets get an easy A; Yankees, Cubs haven't done enough (yet)",
     "link": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/",
     "published": "2026-12-13T19:49:51.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F03%2Fe06967e9-f33e-4934-a5b1-74af2c7e4470%2Fmlboffseasongrades.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Meanwhile, the Phillies get an F for a series of half-measures and most of the west coast is still sleeping",
     "source": "CBS",
     "league": "MLB"
@@ -79,7 +79,7 @@
     "link": "https://www.espn.com/mlb/story/_/id/50781430/nl-central-state-brewers-cubs-pirates-cardinals-reds",
     "published": "2026-12-15T12:57:02Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1214%2Fr1759967_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Our weeklong state-of-the-division series continues with a division full of up-and-coming stars -- including the reigning champions.",
     "league": "MLB"
    },
@@ -95,6 +95,33 @@
   ],
   "football/nfl": [
    {
+    "headline": "Tommy DeVito will not practice on Tuesday",
+    "link": "https://sports.yahoo.com/nfl/articles/tommy-devito-not-practice-tuesday-171954314.html",
+    "published": "2026-12-15T17:19:54.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/ef66df8a31d61f73c30db85ad3bd71a7b7c0f2194891759d9c2555e13dac7fb7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F6416cd8a09fe3085920c7491aebc60e4.jpg",
+    "blurb": "Coming off last Thursday's loss to the Vikings, the Patriots will be back on the practice field on Tuesday in advance of next Monday's matchup against the Chiefs.",
+    "source": "YAHOO",
+    "league": "NFL"
+   },
+   {
+    "headline": "Sirianni rejects notion losing better for Eagles: 'We're fighting for our lives'",
+    "link": "https://www.espn.com/nfl/story/_/id/50790146/nick-sirianni-rejects-notion-losing-eagles-best-interest",
+    "published": "2026-12-15T17:11:57Z",
+    "source": "ESPN",
+    "image": "",
+    "blurb": "Nick Sirianni gave a passionate response during a radio interview when asked about the sentiment that losing at this point would be better for the Eagles.",
+    "league": "NFL"
+   },
+   {
+    "headline": "DK Metcalf confronts Travis Hunter after Steelers' loss to Jaguars, gets blunt response",
+    "link": "https://www.cbssports.com/nfl/news/dk-metcalf-travis-hunter-confrontation-steelers-jaguars-2026/",
+    "published": "2026-12-15T16:49:59.000Z",
+    "image": "",
+    "blurb": "Metcalf confronted Hunter following Pittsburgh's 27-9 loss to Jacksonville, but the Jaguars rookie wasn't particularly bothered by the veteran receiver's warning",
+    "source": "CBS",
+    "league": "NFL"
+   },
+   {
     "headline": "Bills put CB Dee Alford on injured reserve",
     "link": "https://sports.yahoo.com/nfl/articles/bills-put-cb-dee-alford-171325280.html",
     "published": "2026-12-15T17:13:25.000Z",
@@ -104,38 +131,11 @@
     "league": "NFL"
    },
    {
-    "headline": "Sirianni rejects notion losing better for Eagles: 'We're fighting for our lives'",
-    "link": "https://www.espn.com/nfl/story/_/id/50790146/nick-sirianni-rejects-notion-losing-eagles-best-interest",
-    "published": "2026-12-15T17:11:57Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760338_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Nick Sirianni gave a passionate response during a radio interview when asked about the sentiment that losing at this point would be better for the Eagles.",
-    "league": "NFL"
-   },
-   {
-    "headline": "DK Metcalf confronts Travis Hunter after Steelers' loss to Jaguars, gets blunt response",
-    "link": "https://www.cbssports.com/nfl/news/dk-metcalf-travis-hunter-confrontation-steelers-jaguars-2026/",
-    "published": "2026-12-15T16:49:59.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2Fbbfb59fe-a459-45a1-a27e-969850688ae5%2Fhunter.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Metcalf confronted Hunter following Pittsburgh's 27-9 loss to Jacksonville, but the Jaguars rookie wasn't particularly bothered by the veteran receiver's warning",
-    "source": "CBS",
-    "league": "NFL"
-   },
-   {
-    "headline": "Jon Gruden\u2019s praise for Justin Herbert came with a warning to his wife",
-    "link": "https://sports.yahoo.com/nfl/articles/jon-gruden-praise-justin-herbert-171001736.html",
-    "published": "2026-12-15T17:10:01.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/ba07f6121e9cd92ab26054571fc8850ea6a71179b125dbd1ac0dc4fa8158c8af/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2Fb393ba7d1f25ae298a2c7c5bbf96e262.jpg",
-    "blurb": "Justin Herbert impressed a lot of people with his season-best performance for the Los Angeles Chargers on Sunday. Among them was former Las Vegas Raiders head coach Jon Gruden. \u201cI...",
-    "source": "YAHOO",
-    "league": "NFL"
-   },
-   {
     "headline": "Field Yates: I'm not playing Bo Nix this week",
     "link": "https://www.espn.com/video/clip/_/id/50789822/not-playing-bo-nix-week",
     "published": "2026-12-15T17:11:40Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1215%2Fss_20261215_110122823_3791740%2Fss_20261215_110122823_3791740.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Field Yates: I'm not playing Bo Nix this week",
     "league": "NFL"
    },
@@ -143,17 +143,17 @@
     "headline": "Week 14 lessons: Josh Allen can still be Superman, and he might have to be, plus Seahawks rounding into form",
     "link": "https://www.cbssports.com/nfl/news/week-14-lessons-josh-allen-still-superman-might-have-be-seahawks-rounding-form/",
     "published": "2026-12-15T15:37:58.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F279ebb39-f3c1-4b5a-9bdf-f996a20f36b6%2Fjosh-superman.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Also, another mid-round rookie wide receiver is impressing",
     "source": "CBS",
     "league": "NFL"
    },
    {
-    "headline": "What do Bucky Irving\u2019s cryptic Instagram posts mean?",
-    "link": "https://sports.yahoo.com/nfl/articles/bucky-irving-cryptic-instagram-posts-170703517.html",
-    "published": "2026-12-15T17:07:03.000Z",
+    "headline": "Jon Gruden\u2019s praise for Justin Herbert came with a warning to his wife",
+    "link": "https://sports.yahoo.com/nfl/articles/jon-gruden-praise-justin-herbert-171001736.html",
+    "published": "2026-12-15T17:10:01.000Z",
     "image": "",
-    "blurb": "This is Bucky Irving\u2019s third season in the NFL, but he\u2019s talking about his potential retirement on Instagram.",
+    "blurb": "Justin Herbert impressed a lot of people with his season-best performance for the Los Angeles Chargers on Sunday. Among them was former Las Vegas Raiders head coach Jon Gruden. \u201cI...",
     "source": "YAHOO",
     "league": "NFL"
    },
@@ -170,27 +170,54 @@
     "headline": "J.K. Dobbins says he was 'done dirty' by the Broncos after scoring in Jaguars debut",
     "link": "https://www.cbssports.com/nfl/news/j-k-dobbins-done-dirty-broncos-jaguars-debut/",
     "published": "2026-12-15T15:15:28.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F05530032-f5b3-4671-a51c-4c540ceb349c%2Fdobbins.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Dobbins says he wanted more of an opportunity in Denver",
     "source": "CBS",
     "league": "NFL"
    },
    {
-    "headline": "Jaguars Winners & Losers From Week 14: Jacksonville Wins Again On Monday Night Football",
-    "link": "https://sports.yahoo.com/nfl/articles/jaguars-winners-losers-week-14-170000662.html",
-    "published": "2026-12-15T17:00:00.000Z",
+    "headline": "What do Bucky Irving\u2019s cryptic Instagram posts mean?",
+    "link": "https://sports.yahoo.com/nfl/articles/bucky-irving-cryptic-instagram-posts-170703517.html",
+    "published": "2026-12-15T17:07:03.000Z",
     "image": "",
-    "blurb": "It was all smiles in the rain as the Jaguars bulldozed the Steelers in front of the world.",
+    "blurb": "This is Bucky Irving\u2019s third season in the NFL, but he\u2019s talking about his potential retirement on Instagram.",
     "source": "YAHOO",
     "league": "NFL"
    }
   ],
   "football/college-football": [
    {
+    "headline": "Utah's Morgan Scalley named AP college football coach of the year",
+    "link": "https://www.espn.com/college-football/story/_/id/50790473/utah-coach-morgan-scalley-wins-ap-college-football-honor",
+    "published": "2026-12-15T17:30:04Z",
+    "source": "ESPN",
+    "image": "",
+    "blurb": "Morgan Scalley, who has led undefeated No. 2 Utah to its first CFP, became just the fifth first-year coach to be named AP college football coach of the year.",
+    "league": "CFB"
+   },
+   {
+    "headline": "Fire the coach, fight the buyout: Inside college sports\u2019 increasingly ugly divorce business",
+    "link": "https://sports.yahoo.com/college-sports/article/fire-the-coach-fight-the-buyout-inside-college-sports-increasingly-ugly-divorce-business-172906597.html",
+    "published": "2026-12-15T17:29:06.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/f563dbf52f6c962232710df1e7b77cc19b203be68cf245161210f61b40346008/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb958f715-f1f5-4a27-b62d-4b8e61070d52",
+    "blurb": "As college coaching salaries soar, universities have more incentive than ever to build cases for firing coaches with cause. The result is an increasingly contentious battle over what constitutes misconduct and how much guaranteed money coaches are actually owed.",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
+   {
+    "headline": "College football transfer portal 2027: Top 10 available players as January window approaches",
+    "link": "https://www.cbssports.com/college-football/news/college-football-transfer-portal-rankings-2027-top-10-players/",
+    "published": "2026-12-15T16:28:49.000Z",
+    "image": "",
+    "blurb": "The transfer portal does not technically open until Jan. 4, but already, a number of high-profile quarterbacks and defenders have announced their intentions to enter",
+    "source": "CBS",
+    "league": "CFB"
+   },
+   {
     "headline": "Sources: Ohio State working toward deal to make LSU's Baker new DC",
     "link": "https://www.espn.com/college-football/story/_/id/50786137/sourcesohio-state-working-deal-lsu-dc-baker",
-    "published": "2026-12-15T17:20:02.000Z",
-    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1215%252Fr1760194_1024x576_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "published": "2026-12-15T17:29:17.000Z",
+    "image": "",
     "blurb": "Ohio State is working toward a three-year deal with LSU assistant coach Blake Baker to become the Buckeyes' next defensive coordinator.",
     "source": "ESPN",
     "league": "CFB"
@@ -205,20 +232,20 @@
     "league": "CFB"
    },
    {
-    "headline": "College football transfer portal 2027: Top 10 available players as January window approaches",
-    "link": "https://www.cbssports.com/college-football/news/college-football-transfer-portal-rankings-2027-top-10-players/",
-    "published": "2026-12-15T16:28:49.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F4f672e73-3d91-4b1c-ad4d-eb35bebca633%2Fcrawford.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The transfer portal does not technically open until Jan. 4, but already, a number of high-profile quarterbacks and defenders have announced their intentions to enter",
+    "headline": "Lane Kiffin tasked with staff overhaul with Ohio State expected to poach defensive coordinator Blake Baker",
+    "link": "https://www.cbssports.com/college-football/news/ohio-state-hire-lsu-defensive-coordinator-blake-baker-lane-kiffins/",
+    "published": "2026-12-15T15:53:24.000Z",
+    "image": "",
+    "blurb": "Baker's expected departure would leave Kiffin tasked with replacing both coordinators after a disappointing Year 1 with the Tigers",
     "source": "CBS",
     "league": "CFB"
    },
    {
-    "headline": "Clemson DB Hampton, a potential top-10 pick, declares for NFL draft",
-    "link": "https://www.espn.com/college-football/story/_/id/50789493/clemson-db-ashton-hampton-declares-nfl-draft",
-    "published": "2026-12-15T17:20:02.000Z",
-    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1203%252Fr1754792_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Clemson defensive back Ashton Hampton is declaring for the NFL draft, where he projects to be a top-10 pick.",
+    "headline": "Scalley wins AP coaching honor after leading Utes to first CFP berth",
+    "link": "https://www.espn.com/college-football/story/_/id/50790473/utah-coach-morgan-scalley-wins-ap-college-football-honor",
+    "published": "2026-12-15T17:29:17.000Z",
+    "image": "",
+    "blurb": "Morgan Scalley, who has led undefeated No. 2 Utah to its first CFP, became just the fifth first-year coach to be named AP college football coach of the year.",
     "source": "ESPN",
     "league": "CFB"
    },
@@ -226,35 +253,8 @@
     "headline": "Paul Finebaum questions Kalen DeBoer\u2019s commitment to Alabama",
     "link": "https://sports.yahoo.com/college-football/articles/paul-finebaum-questions-kalen-deboer-170947828.html",
     "published": "2026-12-15T17:09:47.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/061c88345049c607d4644d8145b46eb8bb1752f1395342ab928b0241083b0855/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F03fb7074f40dd131ec62bf26fe69a782.jpg",
+    "image": "",
     "blurb": "ESPN's Paul Finebaum doesn't buy that Kalen DeBoer is committed to Alabama.",
-    "source": "YAHOO",
-    "league": "CFB"
-   },
-   {
-    "headline": "Lane Kiffin tasked with staff overhaul with Ohio State expected to poach defensive coordinator Blake Baker",
-    "link": "https://www.cbssports.com/college-football/news/ohio-state-hire-lsu-defensive-coordinator-blake-baker-lane-kiffins/",
-    "published": "2026-12-15T15:53:24.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F2c9fe7c3-5281-4964-ab0d-89995efd83b0%2Fbakerkiffin.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Baker's expected departure would leave Kiffin tasked with replacing both coordinators after a disappointing Year 1 with the Tigers",
-    "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "QB Moore to again forgo NFL draft, return to Oregon for 2027",
-    "link": "https://www.espn.com/college-football/story/_/id/50784427/qb-dante-moore-returning-oregon-ducks-2027-season",
-    "published": "2026-12-15T17:20:02.000Z",
-    "image": "",
-    "blurb": "For the second straight year, quarterback Dante Moore will opt against declaring for the NFL draft and return to Oregon, where he will reunite with his former UCLA coach Chip Kelly, now the Ducks' offensive coordinator.",
-    "source": "ESPN",
-    "league": "CFB"
-   },
-   {
-    "headline": "Brian Kelly Western Michigan contract buyout details revealed",
-    "link": "https://sports.yahoo.com/college-football/articles/brian-kelly-western-michigan-contract-170904588.html",
-    "published": "2026-12-15T17:09:04.000Z",
-    "image": "",
-    "blurb": "Brian Kelly, who signed a five-year deal with Western Michigan as their new head coach, had his buyout language revealed, per On3\u2019s Wilson Alexander. Kelly will be paid $850,000 per year over the next five years with a base salary of $200,000 and $650,000 in \u201cmedia payments.\u201d Kel",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -262,17 +262,17 @@
     "headline": "Avery Johnson transfer destinations: Why Miami, two SEC powers could be ideal fits",
     "link": "https://www.cbssports.com/college-football/news/avery-johnson-transfer-portal-destinations-oregon-miami/",
     "published": "2026-12-15T15:40:05.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F14%2F366873a3-099b-4a3b-a5d8-58900ec5b674%2Favery.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "A three-year starter at Kansas State, Johnson will be one of the transfer market's most coveted quarterbacks",
     "source": "CBS",
     "league": "CFB"
    },
    {
-    "headline": "Children's hospitals' CFP bet: Iowans sing 'Rocky Top,' Vols fans to do 'Wave'",
-    "link": "https://www.espn.com/college-football/story/_/id/50789152/iowa-tennessee-children-hospitals-make-bet-cfp-game",
-    "published": "2026-12-15T17:20:02.000Z",
+    "headline": "Clemson DB Hampton, a potential top-10 pick, declares for NFL draft",
+    "link": "https://www.espn.com/college-football/story/_/id/50789493/clemson-db-ashton-hampton-declares-nfl-draft",
+    "published": "2026-12-15T17:29:17.000Z",
     "image": "",
-    "blurb": "Leaders at area children's hospitals made a bet on the Iowa-Tennessee CFP first-round game on Saturday, involving \"Rocky Top\" and the \"Wave.\"",
+    "blurb": "Clemson defensive back Ashton Hampton is declaring for the NFL draft, where he projects to be a top-10 pick.",
     "source": "ESPN",
     "league": "CFB"
    }
@@ -291,7 +291,7 @@
     "headline": "Trevor Lawrence injury clouds Jaguars' big win; Dante Moore staying at Oregon; ranking CFP upset potential",
     "link": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-jaguars-win-steelers-nfl-mnf-dante-moore-oregon-cfp-upset/",
     "published": "2026-12-15T13:54:24.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F74094fc3-2739-4221-b3cf-c836ace1fef3%2Funtitled-design-2026-12-15t023040-179.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Plus, NBA trade season is about to heat up in a big way",
     "source": "CBS",
     "league": "WNBA"
@@ -318,7 +318,7 @@
     "headline": "Fever coaching search: Five candidates who could lead Caitlin Clark, Indiana after Stephanie White ousted",
     "link": "https://www.cbssports.com/wnba/news/fever-coaching-candidates-caitlin-clark/",
     "published": "2026-12-14T23:32:36.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F14%2Fe735d6e1-93d2-4eb3-912b-456903ef5d55%2Fboucek-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "New general manager Becky Bonner has a big decision to make and a short time period in which to make it",
     "source": "CBS",
     "league": "WNBA"
@@ -328,7 +328,7 @@
     "link": "https://www.espn.com/wnba/story/_/id/50782574/indiana-fever-fire-stephanie-white-new-coach-candidates",
     "published": "2026-12-15T05:50:26Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F0626%2Fr1680064_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The Fever, a 6-seed in the playoffs for three straight years, will look for a coach who can make them a title contender.",
     "league": "WNBA"
    },
@@ -345,7 +345,7 @@
     "headline": "Fever part ways with head coach Stephanie White after two seasons: What went wrong and what's next?",
     "link": "https://www.cbssports.com/wnba/news/fever-part-ways-with-head-coach-stephanie-white-after-two-seasons/",
     "published": "2026-12-14T23:22:02.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F14%2Fe52e9844-ab33-4463-b3c0-4033aa111469%2Fstephanie-white-fever-part-ways.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The move comes just days after Becky Bonner was hired as the organization's new general manager",
     "source": "CBS",
     "league": "WNBA"
@@ -355,7 +355,7 @@
     "link": "https://www.espn.com/wnba/story/_/id/50782194/fever-fire-coach-stephanie-white-pivot-franchise",
     "published": "2026-12-14T23:28:59Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1007%2Fr1727468_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The Indiana Fever have fired head coach Stephanie White, the team announced Monday.",
     "league": "WNBA"
    },
@@ -374,7 +374,7 @@
     "headline": "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
     "link": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year",
     "published": "2026-12-15T17:25:03.000Z",
-    "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1122%252Fr1749349_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Jalen Brunson became just the sixth NBA player to be voted the Associated Press Male Athlete of the Year after his outstanding play led the Knicks to their first championship since 1973.",
     "source": "ESPN",
     "league": "NBA"
@@ -389,11 +389,11 @@
     "league": "NBA"
    },
    {
-    "headline": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks, December 15",
-    "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-december-15/",
-    "published": "2026-12-15T15:56:49.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F04%2F22%2Fbeec7ba2-bc12-4d1f-9091-4d6d367d7144%2Fnikola-jokic-nuggets.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+    "headline": "NBA rumors: Knicks, Nuggets ready to move while Pacers bide their time, plus what's going on in Cleveland?",
+    "link": "https://www.cbssports.com/nba/news/nba-rumors-knicks-nuggets-pacers-cavaliers/",
+    "published": "2026-12-15T16:56:36.000Z",
+    "image": "",
+    "blurb": "Here's what's going on around the league on Tuesday, Dec. 15, as trade season unofficially opens",
     "source": "CBS",
     "league": "NBA"
    },
@@ -401,7 +401,7 @@
     "headline": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
     "link": "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
     "published": "2026-12-15T17:25:03.000Z",
-    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1215%252Fr1760319_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "After a successful debut last season, the NBA is bringing back its U.S. vs. The World format for the 2027 All Star Game in Phoenix, the league announced Tuesday.",
     "source": "ESPN",
     "league": "NBA"
@@ -416,11 +416,11 @@
     "league": "NBA"
    },
    {
-    "headline": "2027 NBA All-Star Game format, rules: USA vs. World returns for second year with three-team round-robin",
-    "link": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-format-rules/",
-    "published": "2026-12-15T15:44:21.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F787dc935-b2a1-45c9-aef3-b5da39d702e6%2Fnba-all-star.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The 2027 NBA All-Star Game will keep the same format from last year with the round-robin tournament",
+    "headline": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks, December 15",
+    "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-december-15/",
+    "published": "2026-12-15T15:56:49.000Z",
+    "image": "",
+    "blurb": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
     "source": "CBS",
     "league": "NBA"
    },
@@ -443,11 +443,11 @@
     "league": "NBA"
    },
    {
-    "headline": "Top 50 NBA trade candidates of the 2027 deadline: Anthony Davis, Joel Embiid, Paul George and more",
-    "link": "https://www.cbssports.com/nba/news/2027-top-50-nba-trade-deadline-candidates/",
-    "published": "2026-12-15T15:21:49.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F14%2F037adbe0-2de3-48c8-bb42-39b01ff67ed2%2Fnbatradecandidates-editorial.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "NBA trade season is unofficially open, so let's take a look at who could be on the move before mid-February",
+    "headline": "2027 NBA All-Star Game format, rules: USA vs. World returns for second year with three-team round-robin",
+    "link": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-format-rules/",
+    "published": "2026-12-15T15:44:21.000Z",
+    "image": "",
+    "blurb": "The 2027 NBA All-Star Game will keep the same format from last year with the round-robin tournament",
     "source": "CBS",
     "league": "NBA"
    },
@@ -463,6 +463,33 @@
   ],
   "hockey/nhl": [
    {
+    "headline": "On This Day: Jets Rookie Ties NHL Record, Scoring Two Goals in Four Seconds",
+    "link": "https://sports.yahoo.com/nhl/articles/day-jets-rookie-ties-nhl-170454715.html",
+    "published": "2026-12-15T17:04:54.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/b1f4ceed252fb77d0614a31a22d213e74f4d6b423ebce95b08c9f3e550f38d2b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_winnipeg_jets_articles_459%2F2f5026b799ca0872e0aa208753809be0.jpg",
+    "blurb": "Relive the lightning-fast sequence that etched one Jets rookie into hockey history, sparking a two-decade long pro career.",
+    "source": "YAHOO",
+    "league": "NHL"
+   },
+   {
+    "headline": "NHL Awards Watch: Cole Hutson-mania has arrived",
+    "link": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke",
+    "published": "2026-12-15T15:45:01Z",
+    "source": "ESPN",
+    "image": "",
+    "blurb": "Our panel of PHWA voters identify their finalists for all the awards, with some tight races in a few spots.",
+    "league": "NHL"
+   },
+   {
+    "headline": "Today's top games to watch, best bets, odds: Steelers vs. Jaguars on MNF, Nets vs. Pistons and more",
+    "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-steelers-vs-jaguars-on-mnf-nets-vs-pistons-and-more/",
+    "published": "2026-12-14T20:30:47.000Z",
+    "image": "",
+    "blurb": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+    "source": "CBS",
+    "league": "NHL"
+   },
+   {
     "headline": "Former Vegas Blueliner Hits Waivers After Struggling to Find NHL Role",
     "link": "https://sports.yahoo.com/nhl/articles/former-vegas-blueliner-hits-waivers-163611768.html",
     "published": "2026-12-15T16:36:11.000Z",
@@ -472,37 +499,10 @@
     "league": "NHL"
    },
    {
-    "headline": "NHL Awards Watch: Cole Hutson-mania has arrived",
-    "link": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke",
-    "published": "2026-12-15T15:45:01Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760244_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Our panel of PHWA voters identify their finalists for all the awards, with some tight races in a few spots.",
-    "league": "NHL"
-   },
-   {
-    "headline": "Today's top games to watch, best bets, odds: Steelers vs. Jaguars on MNF, Nets vs. Pistons and more",
-    "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-steelers-vs-jaguars-on-mnf-nets-vs-pistons-and-more/",
-    "published": "2026-12-14T20:30:47.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F01%2F616512a3-ed60-42f2-9799-bcd8e8284892%2Fmason-rudolph-cbs.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
-    "source": "CBS",
-    "league": "NHL"
-   },
-   {
-    "headline": "Canadiens\u2019 St-Louis Reaches Impressive Milestone",
-    "link": "https://sports.yahoo.com/nhl/articles/canadiens-st-louis-reaches-impressive-163022105.html",
-    "published": "2026-12-15T16:30:22.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/f5738234dd873238450b6040b4a9db15b1350ce2d78e7bcee72cd8ff328aaee1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_montreal_canadiens_articles_443%2F05a80ca83ac92a3cfc89722eb4a8370f.jpg",
-    "blurb": "Martin St-Louis reached an impressive milestone in his coaching career on Monday night; he has now spent 400 games behind the Montreal Canadiens' bench, which is no small feat.",
-    "source": "YAHOO",
-    "league": "NHL"
-   },
-   {
     "headline": "Board of governors meetings: Expansion, succession, playoff format, more",
     "link": "https://www.espn.com/nhl/story/_/id/50771655/nhl-2026-27-board-governors-expansion-playoffs-rules-gary-bettman-succession",
     "published": "2026-12-15T14:24:42.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1213%252Fr1759529_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "You've read the headlines, now dive even deeper into the latest big news.",
     "source": "ESPN",
     "league": "NHL"
@@ -511,17 +511,17 @@
     "headline": "Can Connor McDavid catch Wayne Gretzky? Oilers superstar pacing for NHL's best points season in 40 years",
     "link": "https://www.cbssports.com/nhl/news/connor-mcdavid-wayne-gretzky-oilers-superstar-nhl/",
     "published": "2026-12-11T21:33:48.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F1c0f2f85-7cf6-4562-8649-a7ee8ee8d227%2Fgettyimages-2306304904-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "McDavid is posting prime Gretzky numbers this season and has the Oilers atop the Pacific Division",
     "source": "CBS",
     "league": "NHL"
    },
    {
-    "headline": "Gavin Hayes Is Proving That He Is Worth An NHL Look Sooner Than Later",
-    "link": "https://sports.yahoo.com/nhl/articles/gavin-hayes-proving-worth-nhl-162613115.html",
-    "published": "2026-12-15T16:26:13.000Z",
+    "headline": "Canadiens\u2019 St-Louis Reaches Impressive Milestone",
+    "link": "https://sports.yahoo.com/nhl/articles/canadiens-st-louis-reaches-impressive-163022105.html",
+    "published": "2026-12-15T16:30:22.000Z",
     "image": "",
-    "blurb": "The Chicago Blackhawks may give Gavin Hayes a look at some point during the 2026-27 season.",
+    "blurb": "Martin St-Louis reached an impressive milestone in his coaching career on Monday night; he has now spent 400 games behind the Montreal Canadiens' bench, which is no small feat.",
     "source": "YAHOO",
     "league": "NHL"
    },
@@ -538,17 +538,17 @@
     "headline": "Today's top games to watch, best bets, odds: Utah State vs. BYU, Sharks vs. Kings and more",
     "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-utah-state-vs-byu-sharks-vs-kings-and-more/",
     "published": "2026-12-09T20:30:48.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F24%2F58a6fe2b-f5d1-4c7b-b4b2-5c4578f773fa%2Fbyu.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
     "source": "CBS",
     "league": "NHL"
    },
    {
-    "headline": "Panthers' Bill Zito Reaches 500 Games As NHL General Manager",
-    "link": "https://sports.yahoo.com/nhl/articles/panthers-bill-zito-reaches-500-153755526.html",
-    "published": "2026-12-15T15:37:55.000Z",
+    "headline": "Gavin Hayes Is Proving That He Is Worth An NHL Look Sooner Than Later",
+    "link": "https://sports.yahoo.com/nhl/articles/gavin-hayes-proving-worth-nhl-162613115.html",
+    "published": "2026-12-15T16:26:13.000Z",
     "image": "",
-    "blurb": "From bold trades to consecutive championships, Bill Zito has been the architect of Florida\u2019s hockey success that transformed a franchise and cemented his legacy over five hundred NHL games.",
+    "blurb": "The Chicago Blackhawks may give Gavin Hayes a look at some point during the 2026-27 season.",
     "source": "YAHOO",
     "league": "NHL"
    }
@@ -558,7 +558,7 @@
     "headline": "Trotter's Trends: Illinois, Arizona, St. John's headline college basketball's Top 10 And 1 backcourts",
     "link": "https://www.cbssports.com/college-basketball/news/ranking-college-basketball-best-backcourts-illinois-quentin-coleman-caleb-holt-jeremy-fears/",
     "published": "2026-12-15T17:23:27.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2Ff25f8202-cf1e-47a5-8ca9-2be6f89c01fc%2Fcbb-splice-12-15.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Big men control your floor, but guards hold the keys to the ceiling in college basketball. A deep dive into the best backcourts in America, so far.",
     "source": "CBS",
     "league": "NCAAB"
@@ -577,7 +577,7 @@
     "link": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
     "published": "2026-12-15T14:42:52Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760293_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Illinois finally gets its due as the best team in America -- and in the bracket.",
     "league": "NCAAB"
    },
@@ -585,7 +585,7 @@
     "headline": "College basketball rankings: UConn's Dan Hurley rips neutral-site games, favors more home-and-homes",
     "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-uconn-dan-hurley-rips-neutral-site-games/",
     "published": "2026-12-15T16:15:27.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F117ba654-7eff-422e-9772-8aca5655eb0a%2Fdan-hurley-rankings.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Texas remains No. 1 in Tuesday morning's updated CBS Sports Top 25 And 1 daily college basketball rankings, while Hurley's UConn Huskies claim the No. 10 spot",
     "source": "CBS",
     "league": "NCAAB"
@@ -603,7 +603,7 @@
     "headline": "\ud83d\udcc8 No. 5 recruit moves Georgia into top 5 of 2027 class rankings",
     "link": "https://www.espn.com/mens-college-basketball/story/_/id/50242145/2027-mens-basketball-recruiting-class-rankings",
     "published": "2026-12-15T14:19:09.000Z",
-    "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1208%252Fr1757448_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Georgia gives the SEC a third top-6 recruiting class for 2027. Utah also rises, and UCF enters the top 25.",
     "source": "ESPN",
     "league": "NCAAB"
@@ -612,7 +612,7 @@
     "headline": "Ranking college basketball's top newcomers: Arizona's Caleb Holt earns Freshman of the Week honors",
     "link": "https://www.cbssports.com/college-basketball/news/caleb-holt-arizona-earns-freshman-of-the-week-honors/",
     "published": "2026-12-15T14:48:14.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F428b22c4-f891-4651-bdff-7925f6f5f8f5%2Fcaleb-holt-fotw-1024.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "A look at the top-performing freshmen in college basketball last week and for the 2026-27 season",
     "source": "CBS",
     "league": "NCAAB"
@@ -639,7 +639,7 @@
     "headline": "Today's top games to watch, best bets, odds: Steelers vs. Jaguars on MNF, Nets vs. Pistons and more",
     "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-steelers-vs-jaguars-on-mnf-nets-vs-pistons-and-more/",
     "published": "2026-12-14T20:30:47.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F01%2F616512a3-ed60-42f2-9799-bcd8e8284892%2Fmason-rudolph-cbs.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
     "source": "CBS",
     "league": "NCAAB"
@@ -651,7 +651,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50787463/toronto-fc-brian-priske-mls",
     "published": "2026-12-15T15:49:46Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760227_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Toronto FC has hired Brian Priske as the club's next manager.",
     "league": "MLS"
    },
@@ -660,7 +660,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027",
     "published": "2026-12-13T12:39:44Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1207%2Fr1756895_2_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "After every team in MLS is eliminated from postseason contention, ESPN details the best and worst of their seasons, and their priorities for 2027.",
     "league": "MLS"
    }
@@ -671,7 +671,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50744030/atlanta-city-fc-bev-yanez-nwsl-head-coach-racing-louisville",
     "published": "2026-12-10T21:45:34Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1210%2Fr1758302_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Atlanta City FC has hired Bev Yanez as the team's first head coach, the NWSL expansion side confirmed Thursday.",
     "league": "NWSL"
    },
@@ -680,7 +680,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50706232/nwsl-expansion-team-columbus-franchise-name",
     "published": "2026-12-07T13:41:06Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1206%2Fr1756495_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Columbus Flight is the name of the NWSL expansion team that will play in Columbus, Ohio, beginning in 2028.",
     "league": "NWSL"
    },
@@ -689,7 +689,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50685853/current-spirit-gotham-nwsl-club-world-cup-qualifier",
     "published": "2026-12-04T18:42:14Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1120%2Fr1748383_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Concacaf has confirmed that the Kansas City Current, Gotham FC and the Washington Spirit will represent the NWSL in the 2027 Concacaf W Champions Cup.",
     "league": "NWSL"
    }
@@ -708,7 +708,7 @@
     "headline": "PGA Tour cards, Masters invites earned; LeBron James nabs first hole-in-one; notable hosts going away in 2028?",
     "link": "https://www.cbssports.com/golf/news/pga-tour-cards-masters-invites-lebron-james-hole-in-one/",
     "published": "2026-12-14T19:38:54.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F14%2F1a71a25b-64cd-4590-a48e-a6e72b1de8d8%2Flebron-james-golf-g.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The Monday Tee Sheet dives into this weekend across the golf landscape from Q-School to an NBA superstar's huge achievement",
     "source": "CBS",
     "league": "PGA"
@@ -723,11 +723,11 @@
     "league": "PGA"
    },
    {
-    "headline": "3M Open to join PGA Tour Championship Series starting in 2028",
-    "link": "https://sports.yahoo.com/golf/breaking-news/article/3m-open-to-join-pga-tour-championship-series-starting-in-2028-165857410.html",
-    "published": "2026-12-15T16:58:57.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/d7847095e95b59171d51db78bdff9b1e219884dfcf195c3bb2b408de7e518a11/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2026-07%2F5d82c390-89db-11f1-9a9e-a7e4d6f18a87",
-    "blurb": "The 3M Open was named the PGA Tour's Event of the Year last week.",
+    "headline": "PGA Tour makes surprise addition to 2028 Championship Series slate",
+    "link": "https://sports.yahoo.com/golf/articles/pga-tour-makes-surprise-addition-170308568.html",
+    "published": "2026-12-15T17:03:08.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/6e65439fb1ced2c779256f405be732d21842dda28f97b75f4b72bf4b2f90e99d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2F3acce0fb3d431d14d5cb3c11fcc57bcc",
+    "blurb": "A wild card has been selected for the PGA Tour's new Championship Series come 2028 - Minnesota's 3M tournament.",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -735,7 +735,7 @@
     "headline": "LPGA commissioner Craig Kessler expands on mission to grow women's golf and what remains ahead",
     "link": "https://www.cbssports.com/golf/news/lpga-commissioner-craig-kessler-growing-womens-golf/",
     "published": "2026-12-09T18:33:43.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F09%2Ff83d217d-0502-4444-a347-253d82b8c433%2Fcraig-kessler-lpga-miami-g.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Kessler sat down with CBS Sports following his first full season leading the LPGA",
     "source": "CBS",
     "league": "PGA"
@@ -750,11 +750,11 @@
     "league": "PGA"
    },
    {
-    "headline": "2026 Optum Golf Channel Games: How to watch, teams, competition lineup",
-    "link": "https://sports.yahoo.com/articles/2026-optum-golf-channel-games-171551268.html",
-    "published": "2026-12-15T16:46:00.000Z",
+    "headline": "3M Open to join PGA Tour Championship Series starting in 2028",
+    "link": "https://sports.yahoo.com/golf/breaking-news/article/3m-open-to-join-pga-tour-championship-series-starting-in-2028-165857410.html",
+    "published": "2026-12-15T16:58:57.000Z",
     "image": "",
-    "blurb": "The Optum Golf Channel Games return Wednesday to Trump National Golf Club Jupiter. Here's all of the information you'll need on how to watch, the teams and the competition lineup.",
+    "blurb": "The 3M Open was named the PGA Tour's Event of the Year last week.",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -762,7 +762,7 @@
     "headline": "Hero World Challenge PGA golf odds, trends, tee times: Tiger Woods returns, taking big action as longest shot",
     "link": "https://www.cbssports.com/betting/news/hero-world-challenge-pga-golf-odds-trends-tee-times-tiger-woods-returns-taking-big-action-as-longest-shot/",
     "published": "2026-12-02T19:13:30.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F01%2Fd06351ee-6a69-4a3a-9999-6eeea944e099%2Ftiger-woods.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Tiger Woods will tee it up at his Hero World Challenge starting Thursday in the Bahamas",
     "source": "CBS",
     "league": "PGA"
@@ -777,11 +777,11 @@
     "league": "PGA"
    },
    {
-    "headline": "PGA Tour\u2019s Jay Monahan Faces Different Legacy Assessment After LIV Golf Battle",
-    "link": "https://sports.yahoo.com/golf/articles/pga-tour-jay-monahan-faces-163034986.html",
-    "published": "2026-12-15T16:30:34.000Z",
+    "headline": "2026 Optum Golf Channel Games: How to watch, teams, competition lineup",
+    "link": "https://sports.yahoo.com/articles/2026-optum-golf-channel-games-171551268.html",
+    "published": "2026-12-15T16:46:00.000Z",
     "image": "",
-    "blurb": "Jay Monahan will leave his position as PGA Tour commissioner at the end of December after nearly a decade in charge. His time with the Tour was marked by the arrival of LIV Golf and the battle to stop the Saudi-backed league from taking more of its players. Monahan faced criticis",
+    "blurb": "The Optum Golf Channel Games return Wednesday to Trump National Golf Club Jupiter. Here's all of the information you'll need on how to watch, the teams and the competition lineup.",
     "source": "YAHOO",
     "league": "PGA"
    }
@@ -792,7 +792,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50734863/atp-tour-cuts-doubles-prize-money-reduces-field-sizes-masters-1000-events",
     "published": "2026-12-09T21:38:25Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757873_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Long-feared cuts in prize money and tournament sizes for doubles players were made official by the men's tennis tour on Wednesday.",
     "league": "ATP"
    },
@@ -801,7 +801,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles",
     "published": "2026-12-09T01:41:10Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757531_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Tennis Australia said Wednesday that 99 of the world's top 100 men and 97 of the top 100 women are set to compete at the Australian Open at Melbourne Park in January.",
     "league": "ATP"
    }
@@ -812,7 +812,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles",
     "published": "2026-12-09T01:41:10Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757531_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Tennis Australia said Wednesday that 99 of the world's top 100 men and 97 of the top 100 women are set to compete at the Australian Open at Melbourne Park in January.",
     "league": "WTA"
    },
@@ -821,7 +821,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50574609/zverev-rybakina-alcaraz-andreeva-top-tennis-players-2026",
     "published": "2026-11-23T22:53:18Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1123%2Fr1750268_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "As the 2026 tennis season comes to a close, we name the top players and moments of the year.",
     "league": "WTA"
    }
@@ -933,7 +933,7 @@
     "link": "https://www.espn.com/mma/ufc/story/_/id/50784413/ufc-returning-japan",
     "published": "2026-12-15T00:36:05Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760112_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The UFC is returning to Japan for the first time since 2017, with a Fight Night event in Nagoya in March 2027.",
     "league": "UFC"
    },
@@ -941,7 +941,7 @@
     "headline": "How, where to bet on UFC 335 Oliveira vs Lopes: Top betting apps, almost $4,000 in sportsbook promos",
     "link": "https://www.cbssports.com/betting/news/how-where-to-bet-on-ufc-335-oliveira-vs-lopes-top-betting-apps-almost-4000-in-sportsbook-promos/",
     "published": "2026-12-12T22:43:03.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F345d265c-80b6-47c4-9e68-570fd1a77f26%2Fcharles-oliveira-copy.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "We'll go over the best sportsbook promos available for UFC 335: Oliveira vs Lopes on Saturday",
     "source": "CBS",
     "league": "UFC"
@@ -968,7 +968,7 @@
     "headline": "UFC Fight Night odds, lines, predictions, time: Song Yadong vs. Deiveson Figueiredo picks by elite MMA expert",
     "link": "https://www.cbssports.com/mma/news/ufc-fight-night-odds-lines-predictions-time-song-yadong-deiveson-figueiredo-picks-saturday/",
     "published": "2026-08-12T12:47:25.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F05%2F30%2F85388ae7-f394-487d-9f18-a80b375ccbe6%2Fsong-yadong.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "SportsLine's Kyle Marley reveals his picks for the UFC Fight Night: Song vs. Figueiredo card on Saturday on Paramount+",
     "source": "CBS",
     "league": "UFC"
@@ -995,7 +995,7 @@
     "headline": "UFC Fight Night odds, lines, predictions, time: Belal Muhammad vs. Gabriel Bonfim picks by elite MMA expert",
     "link": "https://www.cbssports.com/mma/news/ufc-fight-night-odds-lines-predictions-time-belal-muhammad-gabriel-bonfim-picks-best-bets/",
     "published": "2026-08-12T12:45:39.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F06%2F05%2F35e7c191-acf1-48b9-98a9-d9609fdcb272%2Fgabriel-bonfim-ufc-mma-imagn-images.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "SportsLine's Kyle Marley reveals his picks for the UFC Fight Night: Muhammad vs. Bonfim card on Saturday on Paramount+",
     "source": "CBS",
     "league": "UFC"
@@ -1033,7 +1033,7 @@
     "headline": "Zuffa Boxing 14 results: Aaron McKenna dominates Jevgenijs Aleksejevs to retain the IBF middleweight title",
     "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-14-results-highlights-aaron-mckenna-winner/",
     "published": "2026-12-04T20:52:57.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F04%2F74eaa164-9bcf-41a2-97dc-a85b7d9b7949%2Faaron-mckenna-winner-zuffa-13.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The Irishman handled business on Friday to close out a successful year under the Zuffa Boxing banner",
     "source": "CBS",
     "league": "Boxing"
@@ -1060,7 +1060,7 @@
     "headline": "Zuffa Boxing 14 start time, fight card, predictions and where to watch Aaron McKenna vs. Jevgenijs Aleksejevs",
     "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-14-start-time-fight-card-date-predictions/",
     "published": "2026-12-04T15:58:49.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F04%2F2651c1e8-b423-4e88-b47b-6a85157ebe2c%2Faaron-mckenna-jevgenijs-aleksejevs.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The IBF middleweight title is on the line on Friday in Saudi Arabia",
     "source": "CBS",
     "league": "Boxing"
@@ -1087,7 +1087,7 @@
     "headline": "Zuffa Boxing 13 results, highlights: Carlos Adames picks up win over Gerome Warburton in promotional debut",
     "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-13-results-highlights-carlos-adames-winner/",
     "published": "2026-11-14T22:37:29.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F14%2F959cbbb8-f27a-4639-ae78-7f121d62fbc2%2Fcarlos-adames-winner.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Adames took the decision in his first super middleweight fight under the Zuffa Boxing banner",
     "source": "CBS",
     "league": "Boxing"
@@ -1105,10 +1105,37 @@
  },
  "latest": [
   {
+   "headline": "Utah's Morgan Scalley named AP college football coach of the year",
+   "link": "https://www.espn.com/college-football/story/_/id/50790473/utah-coach-morgan-scalley-wins-ap-college-football-honor",
+   "published": "2026-12-15T17:30:04Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "Morgan Scalley, who has led undefeated No. 2 Utah to its first CFP, became just the fifth first-year coach to be named AP college football coach of the year.",
+   "league": "CFB"
+  },
+  {
+   "headline": "Sources: Ohio State working toward deal to make LSU's Baker new DC",
+   "link": "https://www.espn.com/college-football/story/_/id/50786137/sourcesohio-state-working-deal-lsu-dc-baker",
+   "published": "2026-12-15T17:29:17.000Z",
+   "image": "",
+   "blurb": "Ohio State is working toward a three-year deal with LSU assistant coach Blake Baker to become the Buckeyes' next defensive coordinator.",
+   "source": "ESPN",
+   "league": "CFB"
+  },
+  {
+   "headline": "Fire the coach, fight the buyout: Inside college sports\u2019 increasingly ugly divorce business",
+   "link": "https://sports.yahoo.com/college-sports/article/fire-the-coach-fight-the-buyout-inside-college-sports-increasingly-ugly-divorce-business-172906597.html",
+   "published": "2026-12-15T17:29:06.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/f563dbf52f6c962232710df1e7b77cc19b203be68cf245161210f61b40346008/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb958f715-f1f5-4a27-b62d-4b8e61070d52",
+   "blurb": "As college coaching salaries soar, universities have more incentive than ever to build cases for firing coaches with cause. The result is an increasingly contentious battle over what constitutes misconduct and how much guaranteed money coaches are actually owed.",
+   "source": "YAHOO",
+   "league": "CFB"
+  },
+  {
    "headline": "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
    "link": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year",
    "published": "2026-12-15T17:25:03.000Z",
-   "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1122%252Fr1749349_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Jalen Brunson became just the sixth NBA player to be voted the Associated Press Male Athlete of the Year after his outstanding play led the Knicks to their first championship since 1973.",
    "source": "ESPN",
    "league": "NBA"
@@ -1117,7 +1144,7 @@
    "headline": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
    "link": "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
    "published": "2026-12-15T17:25:03.000Z",
-   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1215%252Fr1760319_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "After a successful debut last season, the NBA is bringing back its U.S. vs. The World format for the 2027 All Star Game in Phoenix, the league announced Tuesday.",
    "source": "ESPN",
    "league": "NBA"
@@ -1126,7 +1153,7 @@
    "headline": "Trotter's Trends: Illinois, Arizona, St. John's headline college basketball's Top 10 And 1 backcourts",
    "link": "https://www.cbssports.com/college-basketball/news/ranking-college-basketball-best-backcourts-illinois-quentin-coleman-caleb-holt-jeremy-fears/",
    "published": "2026-12-15T17:23:27.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2Ff25f8202-cf1e-47a5-8ca9-2be6f89c01fc%2Fcbb-splice-12-15.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Big men control your floor, but guards hold the keys to the ceiling in college basketball. A deep dive into the best backcourts in America, so far.",
    "source": "CBS",
    "league": "NCAAB"
@@ -1150,22 +1177,13 @@
    "league": "NBA"
   },
   {
-   "headline": "Sources: Ohio State working toward deal to make LSU's Baker new DC",
-   "link": "https://www.espn.com/college-football/story/_/id/50786137/sourcesohio-state-working-deal-lsu-dc-baker",
-   "published": "2026-12-15T17:20:02.000Z",
-   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1215%252Fr1760194_1024x576_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Ohio State is working toward a three-year deal with LSU assistant coach Blake Baker to become the Buckeyes' next defensive coordinator.",
-   "source": "ESPN",
-   "league": "CFB"
-  },
-  {
-   "headline": "Clemson DB Hampton, a potential top-10 pick, declares for NFL draft",
-   "link": "https://www.espn.com/college-football/story/_/id/50789493/clemson-db-ashton-hampton-declares-nfl-draft",
-   "published": "2026-12-15T17:20:02.000Z",
-   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1203%252Fr1754792_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Clemson defensive back Ashton Hampton is declaring for the NFL draft, where he projects to be a top-10 pick.",
-   "source": "ESPN",
-   "league": "CFB"
+   "headline": "Tommy DeVito will not practice on Tuesday",
+   "link": "https://sports.yahoo.com/nfl/articles/tommy-devito-not-practice-tuesday-171954314.html",
+   "published": "2026-12-15T17:19:54.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/ef66df8a31d61f73c30db85ad3bd71a7b7c0f2194891759d9c2555e13dac7fb7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F6416cd8a09fe3085920c7491aebc60e4.jpg",
+   "blurb": "Coming off last Thursday's loss to the Vikings, the Patriots will be back on the practice field on Tuesday in advance of next Monday's matchup against the Chiefs.",
+   "source": "YAHOO",
+   "league": "NFL"
   },
   {
    "headline": "Bills put CB Dee Alford on injured reserve",
@@ -1199,7 +1217,7 @@
    "link": "https://www.espn.com/nfl/story/_/id/50790146/nick-sirianni-rejects-notion-losing-eagles-best-interest",
    "published": "2026-12-15T17:11:57Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760338_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Nick Sirianni gave a passionate response during a radio interview when asked about the sentiment that losing at this point would be better for the Eagles.",
    "league": "NFL"
   },
@@ -1208,27 +1226,9 @@
    "link": "https://www.espn.com/video/clip/_/id/50789822/not-playing-bo-nix-week",
    "published": "2026-12-15T17:11:40Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1215%2Fss_20261215_110122823_3791740%2Fss_20261215_110122823_3791740.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Field Yates: I'm not playing Bo Nix this week",
    "league": "NFL"
-  },
-  {
-   "headline": "Jon Gruden\u2019s praise for Justin Herbert came with a warning to his wife",
-   "link": "https://sports.yahoo.com/nfl/articles/jon-gruden-praise-justin-herbert-171001736.html",
-   "published": "2026-12-15T17:10:01.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/ba07f6121e9cd92ab26054571fc8850ea6a71179b125dbd1ac0dc4fa8158c8af/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2Fb393ba7d1f25ae298a2c7c5bbf96e262.jpg",
-   "blurb": "Justin Herbert impressed a lot of people with his season-best performance for the Los Angeles Chargers on Sunday. Among them was former Las Vegas Raiders head coach Jon Gruden. \u201cI...",
-   "source": "YAHOO",
-   "league": "NFL"
-  },
-  {
-   "headline": "Paul Finebaum questions Kalen DeBoer\u2019s commitment to Alabama",
-   "link": "https://sports.yahoo.com/college-football/articles/paul-finebaum-questions-kalen-deboer-170947828.html",
-   "published": "2026-12-15T17:09:47.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/061c88345049c607d4644d8145b46eb8bb1752f1395342ab928b0241083b0855/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F03fb7074f40dd131ec62bf26fe69a782.jpg",
-   "blurb": "ESPN's Paul Finebaum doesn't buy that Kalen DeBoer is committed to Alabama.",
-   "source": "YAHOO",
-   "league": "CFB"
   },
   {
    "headline": "Former UFC fighter breaks from the pack, will plead guilty to alleged fight-fixing charges on Feb. 1",
@@ -1238,6 +1238,24 @@
    "blurb": "Former UFC fighters James Krause, Jeff Molina, and Darrick Minner have pleaded not guilty to alleged fight-fixing charges in federal court on Monday. All three fighters were released on $100,000 bond and will return to court at some point in early 2027. As for Isaac Dulgarian, wh",
    "source": "YAHOO",
    "league": "UFC"
+  },
+  {
+   "headline": "On This Day: Jets Rookie Ties NHL Record, Scoring Two Goals in Four Seconds",
+   "link": "https://sports.yahoo.com/nhl/articles/day-jets-rookie-ties-nhl-170454715.html",
+   "published": "2026-12-15T17:04:54.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/b1f4ceed252fb77d0614a31a22d213e74f4d6b423ebce95b08c9f3e550f38d2b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_winnipeg_jets_articles_459%2F2f5026b799ca0872e0aa208753809be0.jpg",
+   "blurb": "Relive the lightning-fast sequence that etched one Jets rookie into hockey history, sparking a two-decade long pro career.",
+   "source": "YAHOO",
+   "league": "NHL"
+  },
+  {
+   "headline": "PGA Tour makes surprise addition to 2028 Championship Series slate",
+   "link": "https://sports.yahoo.com/golf/articles/pga-tour-makes-surprise-addition-170308568.html",
+   "published": "2026-12-15T17:03:08.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6e65439fb1ced2c779256f405be732d21842dda28f97b75f4b72bf4b2f90e99d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2F3acce0fb3d431d14d5cb3c11fcc57bcc",
+   "blurb": "A wild card has been selected for the PGA Tour's new Championship Series come 2028 - Minnesota's 3M tournament.",
+   "source": "YAHOO",
+   "league": "PGA"
   },
   {
    "headline": "2026 Atlanta Braves Player Review: Didier Fuentes",
@@ -1267,19 +1285,19 @@
    "league": "NBA"
   },
   {
-   "headline": "3M Open to join PGA Tour Championship Series starting in 2028",
-   "link": "https://sports.yahoo.com/golf/breaking-news/article/3m-open-to-join-pga-tour-championship-series-starting-in-2028-165857410.html",
-   "published": "2026-12-15T16:58:57.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/d7847095e95b59171d51db78bdff9b1e219884dfcf195c3bb2b408de7e518a11/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2026-07%2F5d82c390-89db-11f1-9a9e-a7e4d6f18a87",
-   "blurb": "The 3M Open was named the PGA Tour's Event of the Year last week.",
-   "source": "YAHOO",
-   "league": "PGA"
+   "headline": "NBA rumors: Knicks, Nuggets ready to move while Pacers bide their time, plus what's going on in Cleveland?",
+   "link": "https://www.cbssports.com/nba/news/nba-rumors-knicks-nuggets-pacers-cavaliers/",
+   "published": "2026-12-15T16:56:36.000Z",
+   "image": "",
+   "blurb": "Here's what's going on around the league on Tuesday, Dec. 15, as trade season unofficially opens",
+   "source": "CBS",
+   "league": "NBA"
   },
   {
    "headline": "DK Metcalf confronts Travis Hunter after Steelers' loss to Jaguars, gets blunt response",
    "link": "https://www.cbssports.com/nfl/news/dk-metcalf-travis-hunter-confrontation-steelers-jaguars-2026/",
    "published": "2026-12-15T16:49:59.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2Fbbfb59fe-a459-45a1-a27e-969850688ae5%2Fhunter.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Metcalf confronted Hunter following Pittsburgh's 27-9 loss to Jacksonville, but the Jaguars rookie wasn't particularly bothered by the veteran receiver's warning",
    "source": "CBS",
    "league": "NFL"
@@ -1303,19 +1321,10 @@
    "league": "NHL"
   },
   {
-   "headline": "Canadiens\u2019 St-Louis Reaches Impressive Milestone",
-   "link": "https://sports.yahoo.com/nhl/articles/canadiens-st-louis-reaches-impressive-163022105.html",
-   "published": "2026-12-15T16:30:22.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f5738234dd873238450b6040b4a9db15b1350ce2d78e7bcee72cd8ff328aaee1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_montreal_canadiens_articles_443%2F05a80ca83ac92a3cfc89722eb4a8370f.jpg",
-   "blurb": "Martin St-Louis reached an impressive milestone in his coaching career on Monday night; he has now spent 400 games behind the Montreal Canadiens' bench, which is no small feat.",
-   "source": "YAHOO",
-   "league": "NHL"
-  },
-  {
    "headline": "College football transfer portal 2027: Top 10 available players as January window approaches",
    "link": "https://www.cbssports.com/college-football/news/college-football-transfer-portal-rankings-2027-top-10-players/",
    "published": "2026-12-15T16:28:49.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F4f672e73-3d91-4b1c-ad4d-eb35bebca633%2Fcrawford.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "The transfer portal does not technically open until Jan. 4, but already, a number of high-profile quarterbacks and defenders have announced their intentions to enter",
    "source": "CBS",
    "league": "CFB"
@@ -1351,7 +1360,7 @@
    "headline": "College basketball rankings: UConn's Dan Hurley rips neutral-site games, favors more home-and-homes",
    "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-uconn-dan-hurley-rips-neutral-site-games/",
    "published": "2026-12-15T16:15:27.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F117ba654-7eff-422e-9772-8aca5655eb0a%2Fdan-hurley-rankings.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Texas remains No. 1 in Tuesday morning's updated CBS Sports Top 25 And 1 daily college basketball rankings, while Hurley's UConn Huskies claim the No. 10 spot",
    "source": "CBS",
    "league": "NCAAB"
@@ -1369,7 +1378,7 @@
    "headline": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks, December 15",
    "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-december-15/",
    "published": "2026-12-15T15:56:49.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F04%2F22%2Fbeec7ba2-bc12-4d1f-9091-4d6d367d7144%2Fnikola-jokic-nuggets.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
    "source": "CBS",
    "league": "NBA"
@@ -1378,7 +1387,7 @@
    "headline": "Lane Kiffin tasked with staff overhaul with Ohio State expected to poach defensive coordinator Blake Baker",
    "link": "https://www.cbssports.com/college-football/news/ohio-state-hire-lsu-defensive-coordinator-blake-baker-lane-kiffins/",
    "published": "2026-12-15T15:53:24.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F2c9fe7c3-5281-4964-ab0d-89995efd83b0%2Fbakerkiffin.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Baker's expected departure would leave Kiffin tasked with replacing both coordinators after a disappointing Year 1 with the Tigers",
    "source": "CBS",
    "league": "CFB"
@@ -1388,7 +1397,7 @@
    "link": "https://www.espn.com/soccer/story/_/id/50787463/toronto-fc-brian-priske-mls",
    "published": "2026-12-15T15:49:46Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760227_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Toronto FC has hired Brian Priske as the club's next manager.",
    "league": "MLS"
   },
@@ -1397,24 +1406,15 @@
    "link": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke",
    "published": "2026-12-15T15:45:01Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760244_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Our panel of PHWA voters identify their finalists for all the awards, with some tight races in a few spots.",
    "league": "NHL"
-  },
-  {
-   "headline": "2027 NBA All-Star Game format, rules: USA vs. World returns for second year with three-team round-robin",
-   "link": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-format-rules/",
-   "published": "2026-12-15T15:44:21.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F787dc935-b2a1-45c9-aef3-b5da39d702e6%2Fnba-all-star.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The 2027 NBA All-Star Game will keep the same format from last year with the round-robin tournament",
-   "source": "CBS",
-   "league": "NBA"
   },
   {
    "headline": "Week 14 lessons: Josh Allen can still be Superman, and he might have to be, plus Seahawks rounding into form",
    "link": "https://www.cbssports.com/nfl/news/week-14-lessons-josh-allen-still-superman-might-have-be-seahawks-rounding-form/",
    "published": "2026-12-15T15:37:58.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F279ebb39-f3c1-4b5a-9bdf-f996a20f36b6%2Fjosh-superman.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Also, another mid-round rookie wide receiver is impressing",
    "source": "CBS",
    "league": "NFL"
@@ -1433,7 +1433,7 @@
    "link": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
    "published": "2026-12-15T14:42:52Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760293_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Illinois finally gets its due as the best team in America -- and in the bracket.",
    "league": "NCAAB"
   },
@@ -1450,7 +1450,7 @@
    "headline": "Board of governors meetings: Expansion, succession, playoff format, more",
    "link": "https://www.espn.com/nhl/story/_/id/50771655/nhl-2026-27-board-governors-expansion-playoffs-rules-gary-bettman-succession",
    "published": "2026-12-15T14:24:42.000Z",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1213%252Fr1759529_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "You've read the headlines, now dive even deeper into the latest big news.",
    "source": "ESPN",
    "league": "NHL"
@@ -1459,7 +1459,7 @@
    "headline": "\ud83d\udcc8 No. 5 recruit moves Georgia into top 5 of 2027 class rankings",
    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50242145/2027-mens-basketball-recruiting-class-rankings",
    "published": "2026-12-15T14:19:09.000Z",
-   "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1208%252Fr1757448_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "image": "",
    "blurb": "Georgia gives the SEC a third top-6 recruiting class for 2027. Utah also rises, and UCF enters the top 25.",
    "source": "ESPN",
    "league": "NCAAB"
@@ -1467,8 +1467,8 @@
  ],
  "source_mix": {
   "ESPN": 54,
-  "CBS": 39,
-  "YAHOO": 66
+  "YAHOO": 66,
+  "CBS": 39
  },
  "degraded_sources": []
 }
