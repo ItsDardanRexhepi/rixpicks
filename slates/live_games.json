@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-15T22:45:50.352000+00:00",
+ "generated_at": "2026-12-15T23:00:46.960999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,10 +10,23 @@
      "matchup": "KENN @ TLSA",
      "commence": "2026-12-15T22:30Z",
      "status": "in",
-     "detail": "10:00 - 1st",
-     "score": "KENN 0 - TLSA 7",
+     "detail": "4:56 - 1st",
+     "score": "KENN 7 - TLSA 7",
      "away_to": null,
      "home_to": null
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
+    {
+     "espn_event_id": "401910115",
+     "matchup": "SA @ CLE",
+     "commence": "2026-12-16T01:00Z",
+     "status": "pre",
+     "detail": "12/15 - 5:00 PM PT",
+     "score": "SA 0 - CLE 0"
     }
    ]
   },
@@ -67,6 +80,30 @@
      "status": "pre",
      "detail": "12/15 - 4:30 PM PT",
      "score": "LA 0 - DET 0"
+    },
+    {
+     "espn_event_id": "401892937",
+     "matchup": "WPG @ STL",
+     "commence": "2026-12-16T01:00Z",
+     "status": "pre",
+     "detail": "12/15 - 5:00 PM PT",
+     "score": "WPG 0 - STL 0"
+    },
+    {
+     "espn_event_id": "401892938",
+     "matchup": "SEA @ NSH",
+     "commence": "2026-12-16T01:00Z",
+     "status": "pre",
+     "detail": "12/15 - 5:00 PM PT",
+     "score": "SEA 0 - NSH 0"
+    },
+    {
+     "espn_event_id": "401892939",
+     "matchup": "TOR @ MIN",
+     "commence": "2026-12-16T01:00Z",
+     "status": "pre",
+     "detail": "12/15 - 5:00 PM PT",
+     "score": "TOR 0 - MIN 0"
     }
    ]
   },
