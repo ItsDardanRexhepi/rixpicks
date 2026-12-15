@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:55:51.289Z",
+ "generated_at": "2026-12-15T06:00:52.409Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -97,10 +97,19 @@
    {
     "headline": "Jags dominate Steelers, move to brink of AFC South title",
     "link": "https://www.espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars",
-    "published": "2026-12-15T05:51:37Z",
+    "published": "2026-12-15T05:55:30Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760189_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Jacksonville can clinch the division next week after its defense shut down Pittsburgh.",
+    "league": "NFL"
+   },
+   {
+    "headline": "Trevor Lawrence enters the concussion protocol after Monday night's win",
+    "link": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-enters-concussion-protocol-054911865.html",
+    "published": "2026-12-15T05:49:11.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/34488ed9004beb0ace417da99f54aab39186b45fdf7004305dfdcf82d2858b69/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fd6e138ea840e3bbf4ee6274909cc1b94.jpg",
+    "blurb": "Team announced the development following the game.",
+    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -113,21 +122,21 @@
     "league": "NFL"
    },
    {
-    "headline": "Mike McCarthy after 27-9 loss to Jaguars: We need to \"clean our own house\"",
-    "link": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-27-9-loss-053830520.html",
-    "published": "2026-12-15T05:38:30.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/68155151a5a0de50918a9f316e211842c26bb3b121f49352405f28f3f8ea78d4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Ff05e1b034173f32dd908f53158de570c.jpg",
-    "blurb": "The Steelers had won two games in a row since the very public implosion of quarterback Aaron Rodgers's relationship with the team.",
-    "source": "YAHOO",
-    "league": "NFL"
-   },
-   {
     "headline": "Jaguars place Trevor Lawrence in concussion protocol after win",
     "link": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
     "published": "2026-12-15T05:39:35Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760083_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Jaguars QB Trevor Lawrence suffered a concussion in Monday night's win over the Steelers, and he has been placed in the concussion protocol.",
+    "league": "NFL"
+   },
+   {
+    "headline": "Mike McCarthy after 27-9 loss to Jaguars: We need to \"clean our own house\"",
+    "link": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-27-9-loss-053830520.html",
+    "published": "2026-12-15T05:38:30.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/68155151a5a0de50918a9f316e211842c26bb3b121f49352405f28f3f8ea78d4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Ff05e1b034173f32dd908f53158de570c.jpg",
+    "blurb": "The Steelers had won two games in a row since the very public implosion of quarterback Aaron Rodgers's relationship with the team.",
+    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -140,15 +149,6 @@
     "league": "NFL"
    },
    {
-    "headline": "Trevor Lawrence lands in concussion protocol after Jaguars' win over Steelers",
-    "link": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-lands-concussion-protocol-053504200.html",
-    "published": "2026-12-15T05:35:04.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/f03c5a8b31a75def6a2c101ddd5e4d76c7a3884b501aa50dfb40c9225974e7f5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F6e1767ece1613e6155a73aa088b5230d.jpg",
-    "blurb": "Despite finishing out Monday's win over the Steelers, Jaguars QB Trevor Lawrence landed in concussion protocol after the game, the team announced.",
-    "source": "YAHOO",
-    "league": "NFL"
-   },
-   {
     "headline": "Jags place QB Lawrence in concussion protocol after win",
     "link": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
     "published": "2026-12-15T05:35:13.000Z",
@@ -158,21 +158,21 @@
     "league": "NFL"
    },
    {
+    "headline": "Trevor Lawrence lands in concussion protocol after Jaguars' win over Steelers",
+    "link": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-lands-concussion-protocol-053504200.html",
+    "published": "2026-12-15T05:35:04.000Z",
+    "image": "",
+    "blurb": "Despite finishing out Monday's win over the Steelers, Jaguars QB Trevor Lawrence landed in concussion protocol after the game, the team announced.",
+    "source": "YAHOO",
+    "league": "NFL"
+   },
+   {
     "headline": "NFL Week 14 grades for every team: Steelers get 'D' in blowout Monday night loss, Browns earn 'A-' for big win",
     "link": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
     "published": "2026-12-15T04:20:17.000Z",
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F14%2F54a3e989-7f59-4437-abea-c82db6a774d1%2Fbrowns-o.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
     "source": "CBS",
-    "league": "NFL"
-   },
-   {
-    "headline": "Travis Hunter gets into physical, heated exchange with DK Metcalf in win over Steelers: \u2018I\u2019m just out here having fun\u2019",
-    "link": "https://sports.yahoo.com/nfl/breaking-news/article/travis-hunter-gets-into-physical-heated-exchange-with-dk-metcalf-in-win-over-steelers-im-just-out-here-having-fun-053416035.html",
-    "published": "2026-12-15T05:34:16.000Z",
-    "image": "",
-    "blurb": "Travis Hunter and DK Metcalf met at midfield after the Jaguars\u2019 win on Monday night and kept talking after their fourth quarter exchange.",
-    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -371,12 +371,12 @@
   ],
   "basketball/nba": [
    {
-    "headline": "Austin Reaves scores 31, Lakers hold off Pelicans 111-103 without Luka Doncic",
-    "link": "http://www.espn.com/nba/recap?gameId=401910114",
-    "published": "2026-12-15T05:44:32Z",
+    "headline": "Ryan Rollins, P.J. Washington ejected after altercation in Bucks-Mavs",
+    "link": "https://www.espn.com/nba/story/_/id/50786748/rollins-washington-ejected-altercation-bucks-mavs",
+    "published": "2026-12-15T05:58:16Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fnba%2Fevents%2F401910114.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "\u2014 Austin Reaves had 31 points and 10 assists, Quentin Grimes added 19 points and the Los Angeles Lakers overcame Luka Doncic's latest injury absence for a 111-103 victory over the New Orleans Pelicans on Monday night.",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760210_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Milwaukee guard Ryan Rollins and Dallas forward P.J. Washington were ejected after an altercation that started under the basket and spilled across the sideline.",
     "league": "NBA"
    },
    {
@@ -398,12 +398,12 @@
     "league": "NBA"
    },
    {
-    "headline": "New Orleans Pelicans vs. Los Angeles Lakers: Game Highlights",
-    "link": "https://www.espn.com/video/clip/_/id/50786711/game-highlights",
-    "published": "2026-12-15T05:43:56Z",
+    "headline": "Austin Reaves scores 31, Lakers hold off Pelicans 111-103 without Luka Doncic",
+    "link": "http://www.espn.com/nba/recap?gameId=401910114",
+    "published": "2026-12-15T05:44:32Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2Fwsc%2F2026%2F1215%2Fe3da5e0a-afd8-42a8-8556-215e876a73a3%2Fe3da5e0a-afd8-42a8-8556-215e876a73a3.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "New Orleans Pelicans vs. Los Angeles Lakers: Game Highlights",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fnba%2Fevents%2F401910114.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Austin Reaves had 31 points and 10 assists, Quentin Grimes added 19 points and the Los Angeles Lakers overcame Luka Doncic's latest injury absence for a 111-103 victory over the New Orleans Pelicans on Monday night.",
     "league": "NBA"
    },
    {
@@ -425,12 +425,12 @@
     "league": "NBA"
    },
    {
-    "headline": "Spectrum SportsNet plans to shut down, cut ties with Lakers as RSN provider",
-    "link": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season",
-    "published": "2026-12-15T05:32:13.000Z",
-    "image": "",
-    "blurb": "Spectrum SportsNet, the Lakers' regional sports television network provider contracted to carry the team's games through 2031-32, informed the franchise Monday it will shutter its operation after this season, a network spokesperson confirmed to ESPN.",
+    "headline": "New Orleans Pelicans vs. Los Angeles Lakers: Game Highlights",
+    "link": "https://www.espn.com/video/clip/_/id/50786711/game-highlights",
+    "published": "2026-12-15T05:43:56Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2Fwsc%2F2026%2F1215%2Fe3da5e0a-afd8-42a8-8556-215e876a73a3%2Fe3da5e0a-afd8-42a8-8556-215e876a73a3.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "New Orleans Pelicans vs. Los Angeles Lakers: Game Highlights",
     "league": "NBA"
    },
    {
@@ -452,12 +452,12 @@
     "league": "NBA"
    },
    {
-    "headline": "Boston native AJ Dybantsa makes return to TD Garden as pro",
-    "link": "https://www.espn.com/nba/story/_/id/50786276/boston-native-aj-dybantsa-makes-return-td-garden",
-    "published": "2026-12-15T05:21:35Z",
+    "headline": "Spectrum SportsNet plans to shut down, cut ties with Lakers as RSN provider",
+    "link": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season",
+    "published": "2026-12-15T05:32:13.000Z",
+    "image": "",
+    "blurb": "Spectrum SportsNet, the Lakers' regional sports television network provider contracted to carry the team's games through 2031-32, informed the franchise Monday it will shutter its operation after this season, a network spokesperson confirmed to ESPN.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760206_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The Wizards rookie and No. 1 draft pick returned to his birth city to play in the Garden for the first time as a professional.",
     "league": "NBA"
    }
   ],
@@ -472,11 +472,11 @@
     "league": "NHL"
    },
    {
-    "headline": "Larkin has three points, Canadiens top Oilers 4-1 to snap Edmonton\u2019s win streak",
-    "link": "https://sports.yahoo.com/nhl/articles/larkin-three-points-canadiens-top-045404857.html",
-    "published": "2026-12-15T04:54:04.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/9816e6bf9ca6ce750efdf6624b47d133ce255661b3facf7b84a6cb1f8326552b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Fb6737e10bb2364252f06850c867b5f61.jpg",
-    "blurb": "Dylan Larkin's goal and two assists fueled the Canadiens' win over the Oilers to end their seven-game winning streak.",
+    "headline": "Canadiens End Oilers\u2019 Win Streak at Seven With 4-1 Victory: Oilers Just Didn't Have It",
+    "link": "https://sports.yahoo.com/nhl/articles/canadiens-end-oilers-win-streak-052629047.html",
+    "published": "2026-12-15T05:26:29.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/6a83ac7bca4760d3f0d8580334410582dc9675f8acf907f899f6497cc766e685/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_edmonton_oilers_articles_905%2F3d7e54229035b932b48c2c995253b8ff.jpg",
+    "blurb": "The Oilers didn't have it on Monday night as Montreal\u2019s three-goal opening barrage stunned a sluggish Edmonton squad, snapping their dominant road win streak.",
     "source": "YAHOO",
     "league": "NHL"
    },
@@ -499,11 +499,11 @@
     "league": "NHL"
    },
    {
-    "headline": "Penguins Place Veteran Defenseman Back On Injured Reserve, Recall Blueliner From WBS",
-    "link": "https://sports.yahoo.com/nhl/articles/penguins-place-veteran-defenseman-back-035339205.html",
-    "published": "2026-12-15T03:53:39.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/f7a2676be11cf5d40d3ed4bb36e0fdc69154abe085e5301d10c905a90bad3044/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_pittsburgh_penguins_articles_513%2F2789c0ffeeb4aaad2c0c298aca4835d4.jpg",
-    "blurb": "The Penguins' injury curse struck again Monday as another player heads to IR.",
+    "headline": "Larkin has three points, Canadiens top Oilers 4-1 to snap Edmonton\u2019s win streak",
+    "link": "https://sports.yahoo.com/nhl/articles/larkin-three-points-canadiens-top-045404857.html",
+    "published": "2026-12-15T04:54:04.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/9816e6bf9ca6ce750efdf6624b47d133ce255661b3facf7b84a6cb1f8326552b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Fb6737e10bb2364252f06850c867b5f61.jpg",
+    "blurb": "Dylan Larkin's goal and two assists fueled the Canadiens' win over the Oilers to end their seven-game winning streak.",
     "source": "YAHOO",
     "league": "NHL"
    },
@@ -526,11 +526,11 @@
     "league": "NHL"
    },
    {
-    "headline": "Panthers Erase 3-Goal Deficit In Philadelphia Before Losing In Shootout",
-    "link": "https://sports.yahoo.com/nhl/articles/panthers-erase-3-goal-deficit-035213230.html",
-    "published": "2026-12-15T03:52:13.000Z",
+    "headline": "Penguins Place Veteran Defenseman Back On Injured Reserve, Recall Blueliner From WBS",
+    "link": "https://sports.yahoo.com/nhl/articles/penguins-place-veteran-defenseman-back-035339205.html",
+    "published": "2026-12-15T03:53:39.000Z",
     "image": "",
-    "blurb": "Florida roared back from a three-goal hole behind Seth Jones\u2019 power-play blast, but Joseph Woll\u2019s stubborn goaltending thwarted the comeback in a marathon eight-round skills competition.",
+    "blurb": "The Penguins' injury curse struck again Monday as another player heads to IR.",
     "source": "YAHOO",
     "league": "NHL"
    },
@@ -1105,9 +1105,18 @@
  },
  "latest": [
   {
+   "headline": "Ryan Rollins, P.J. Washington ejected after altercation in Bucks-Mavs",
+   "link": "https://www.espn.com/nba/story/_/id/50786748/rollins-washington-ejected-altercation-bucks-mavs",
+   "published": "2026-12-15T05:58:16Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760210_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Milwaukee guard Ryan Rollins and Dallas forward P.J. Washington were ejected after an altercation that started under the basket and spilled across the sideline.",
+   "league": "NBA"
+  },
+  {
    "headline": "Jags dominate Steelers, move to brink of AFC South title",
    "link": "https://www.espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars",
-   "published": "2026-12-15T05:51:37Z",
+   "published": "2026-12-15T05:55:30Z",
    "source": "ESPN",
    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1215%2Fr1760189_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Jacksonville can clinch the division next week after its defense shut down Pittsburgh.",
@@ -1121,6 +1130,15 @@
    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F0626%2Fr1680064_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "The Fever, a 6-seed in the playoffs for three straight years, will look for a coach who can make them a title contender.",
    "league": "WNBA"
+  },
+  {
+   "headline": "Trevor Lawrence enters the concussion protocol after Monday night's win",
+   "link": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-enters-concussion-protocol-054911865.html",
+   "published": "2026-12-15T05:49:11.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/34488ed9004beb0ace417da99f54aab39186b45fdf7004305dfdcf82d2858b69/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fd6e138ea840e3bbf4ee6274909cc1b94.jpg",
+   "blurb": "Team announced the development following the game.",
+   "source": "YAHOO",
+   "league": "NFL"
   },
   {
    "headline": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
@@ -1138,15 +1156,6 @@
    "source": "ESPN",
    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fnba%2Fevents%2F401910114.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "\u2014 Austin Reaves had 31 points and 10 assists, Quentin Grimes added 19 points and the Los Angeles Lakers overcame Luka Doncic's latest injury absence for a 111-103 victory over the New Orleans Pelicans on Monday night.",
-   "league": "NBA"
-  },
-  {
-   "headline": "New Orleans Pelicans vs. Los Angeles Lakers: Game Highlights",
-   "link": "https://www.espn.com/video/clip/_/id/50786711/game-highlights",
-   "published": "2026-12-15T05:43:56Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2Fwsc%2F2026%2F1215%2Fe3da5e0a-afd8-42a8-8556-215e876a73a3%2Fe3da5e0a-afd8-42a8-8556-215e876a73a3.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "New Orleans Pelicans vs. Los Angeles Lakers: Game Highlights",
    "league": "NBA"
   },
   {
@@ -1204,15 +1213,6 @@
    "league": "NHL"
   },
   {
-   "headline": "Trevor Lawrence lands in concussion protocol after Jaguars' win over Steelers",
-   "link": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-lands-concussion-protocol-053504200.html",
-   "published": "2026-12-15T05:35:04.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f03c5a8b31a75def6a2c101ddd5e4d76c7a3884b501aa50dfb40c9225974e7f5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F6e1767ece1613e6155a73aa088b5230d.jpg",
-   "blurb": "Despite finishing out Monday's win over the Steelers, Jaguars QB Trevor Lawrence landed in concussion protocol after the game, the team announced.",
-   "source": "YAHOO",
-   "league": "NFL"
-  },
-  {
    "headline": "How To Watch Texas A&M Vs. Tarleton State Women\u2019s Basketball On Tuesday",
    "link": "https://sports.yahoo.com/womens-college-basketball/articles/watch-texas-m-vs-tarleton-052746455.html",
    "published": "2026-12-15T05:27:46.000Z",
@@ -1238,6 +1238,15 @@
    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401921730.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "\u2014 Nick Townsend scored 22 points and Julius Price added 21 to guide Stanford to a 92-80 win over Northern Colorado on Monday night.",
    "league": "NCAAB"
+  },
+  {
+   "headline": "Canadiens End Oilers\u2019 Win Streak at Seven With 4-1 Victory: Oilers Just Didn't Have It",
+   "link": "https://sports.yahoo.com/nhl/articles/canadiens-end-oilers-win-streak-052629047.html",
+   "published": "2026-12-15T05:26:29.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6a83ac7bca4760d3f0d8580334410582dc9675f8acf907f899f6497cc766e685/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_edmonton_oilers_articles_905%2F3d7e54229035b932b48c2c995253b8ff.jpg",
+   "blurb": "The Oilers didn't have it on Monday night as Montreal\u2019s three-goal opening barrage stunned a sluggish Edmonton squad, snapping their dominant road win streak.",
+   "source": "YAHOO",
+   "league": "NHL"
   },
   {
    "headline": "BYU vs Weber State Preview: BYU Massive Favorite in In-State Battle",
@@ -1328,15 +1337,6 @@
    "blurb": "The Indiana Fever decided that Stephanie White will no longer be part of their future. On Monday, new Fever GM Becky Bonner announced that White would not be returning as their coach next season.",
    "source": "YAHOO",
    "league": "WNBA"
-  },
-  {
-   "headline": "Penguins Place Veteran Defenseman Back On Injured Reserve, Recall Blueliner From WBS",
-   "link": "https://sports.yahoo.com/nhl/articles/penguins-place-veteran-defenseman-back-035339205.html",
-   "published": "2026-12-15T03:53:39.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f7a2676be11cf5d40d3ed4bb36e0fdc69154abe085e5301d10c905a90bad3044/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_pittsburgh_penguins_articles_513%2F2789c0ffeeb4aaad2c0c298aca4835d4.jpg",
-   "blurb": "The Penguins' injury curse struck again Monday as another player heads to IR.",
-   "source": "YAHOO",
-   "league": "NHL"
   },
   {
    "headline": "Diego Lopes' UFC 335 hand wraps confuse fans as fighters explain unusual technique",
