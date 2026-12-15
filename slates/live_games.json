@@ -1,19 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-14T21:45:49.016000+00:00",
+ "generated_at": "2026-12-15T20:31:08.903000+00:00",
  "leagues": [
   {
-   "league": "NHL",
+   "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401892926",
-     "matchup": "BUF @ OTT",
-     "commence": "2026-12-14T19:00Z",
-     "status": "in",
-     "detail": "2:58 - OT",
-     "score": "BUF 4 - OTT 3",
-     "away_to": null,
-     "home_to": null
+     "espn_event_id": "401874403",
+     "matchup": "KENN @ TLSA",
+     "commence": "2026-12-15T22:30Z",
+     "status": "pre",
+     "detail": "12/15 - 2:30 PM PT",
+     "score": "KENN 0 - TLSA 0"
     }
    ]
   }
