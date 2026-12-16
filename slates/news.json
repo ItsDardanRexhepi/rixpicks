@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:45:50.164Z",
+ "generated_at": "2026-12-16T05:50:54.821Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -187,12 +187,12 @@
   ],
   "football/college-football": [
    {
-    "headline": "Inside the trick plays and proposal: Boise State's immortal Fiesta Bowl 20 years later",
-    "link": "https://www.espn.com/college-football/story/_/id/50000136/college-football-boise-state-trick-plays-proposal",
-    "published": "2026-12-16T05:25:11.000Z",
-    "image": "",
-    "blurb": "Two decades after stunning Oklahoma and captivating the country, we asked the Broncos how they did it.",
+    "headline": "2026 College Football Playoff and bowl game schedule: When and where to watch",
+    "link": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
+    "published": "2026-12-16T05:44:10Z",
     "source": "ESPN",
+    "image": "",
+    "blurb": "The official bowl schedule is here! Over the course of six weeks, 37 bowl games and 11 CFP games will be played.",
     "league": "CFB"
    },
    {
@@ -214,12 +214,12 @@
     "league": "CFB"
    },
    {
-    "headline": "2020 Alabama, 2019 LSU and every CFP team ever, ranked",
-    "link": "https://www.espn.com/college-football/story/_/id/42874905/ranking-every-team-college-football-playoff-history",
-    "published": "2026-12-16T05:25:11.000Z",
-    "image": "",
-    "blurb": "How do Georgia, unbeaten Utah and the rest of this season's CFP participants measure up?",
+    "headline": "2026 CFP, bowl game picks: We predicted the score of every game",
+    "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+    "published": "2026-12-16T05:42:43Z",
     "source": "ESPN",
+    "image": "",
+    "blurb": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
     "league": "CFB"
    },
    {
@@ -241,11 +241,11 @@
     "league": "CFB"
    },
    {
-    "headline": "Tulsa wins Veterans Bowl on Williams' 31-yard TD pass with 14 seconds left",
-    "link": "https://www.espn.com/college-football/story/_/id/50795338/tulsa-beats-kennesaw-state-win-veterans-bowl",
-    "published": "2026-12-16T04:49:57.000Z",
+    "headline": "Inside the trick plays and proposal: Boise State's immortal Fiesta Bowl 20 years later",
+    "link": "https://www.espn.com/college-football/story/_/id/50000136/college-football-boise-state-trick-plays-proposal",
+    "published": "2026-12-16T05:25:11.000Z",
     "image": "",
-    "blurb": "Dexter Williams II threw a 31-yard touchdown pass to Oran Singleton with 14 seconds left and Tulsa beat Kennesaw State 29-23 on Tuesday night to win the Veterans Bowl.",
+    "blurb": "Two decades after stunning Oklahoma and captivating the country, we asked the Broncos how they did it.",
     "source": "ESPN",
     "league": "CFB"
    },
@@ -268,11 +268,11 @@
     "league": "CFB"
    },
    {
-    "headline": "Bowl season is here! We predicted the score of every game, including the CFP",
-    "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-    "published": "2026-12-16T04:48:39.000Z",
+    "headline": "2020 Alabama, 2019 LSU and every CFP team ever, ranked",
+    "link": "https://www.espn.com/college-football/story/_/id/42874905/ranking-every-team-college-football-playoff-history",
+    "published": "2026-12-16T05:25:11.000Z",
     "image": "",
-    "blurb": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
+    "blurb": "How do Georgia, unbeaten Utah and the rest of this season's CFP participants measure up?",
     "source": "ESPN",
     "league": "CFB"
    }
@@ -1114,6 +1114,24 @@
  },
  "latest": [
   {
+   "headline": "2026 College Football Playoff and bowl game schedule: When and where to watch",
+   "link": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
+   "published": "2026-12-16T05:44:10Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "The official bowl schedule is here! Over the course of six weeks, 37 bowl games and 11 CFP games will be played.",
+   "league": "CFB"
+  },
+  {
+   "headline": "2026 CFP, bowl game picks: We predicted the score of every game",
+   "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+   "published": "2026-12-16T05:42:43Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
+   "league": "CFB"
+  },
+  {
    "headline": "Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers",
    "link": "http://www.espn.com/nba/recap?gameId=401910115",
    "published": "2026-12-16T05:41:57Z",
@@ -1166,24 +1184,6 @@
    "image": "",
    "blurb": "Washington Capitals vs. Dallas Stars: Game Highlights",
    "league": "NHL"
-  },
-  {
-   "headline": "Inside the trick plays and proposal: Boise State's immortal Fiesta Bowl 20 years later",
-   "link": "https://www.espn.com/college-football/story/_/id/50000136/college-football-boise-state-trick-plays-proposal",
-   "published": "2026-12-16T05:25:11.000Z",
-   "image": "",
-   "blurb": "Two decades after stunning Oklahoma and captivating the country, we asked the Broncos how they did it.",
-   "source": "ESPN",
-   "league": "CFB"
-  },
-  {
-   "headline": "2020 Alabama, 2019 LSU and every CFP team ever, ranked",
-   "link": "https://www.espn.com/college-football/story/_/id/42874905/ranking-every-team-college-football-playoff-history",
-   "published": "2026-12-16T05:25:11.000Z",
-   "image": "",
-   "blurb": "How do Georgia, unbeaten Utah and the rest of this season's CFP participants measure up?",
-   "source": "ESPN",
-   "league": "CFB"
   },
   {
    "headline": "Patrick Ngongba II injury: Duke star's high ankle sprain in victory vs. Campbell concerns coach Jon Scheyer",
