@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:51:00.338Z",
+ "generated_at": "2026-12-17T17:55:58.197Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,6 +95,24 @@
   ],
   "football/nfl": [
    {
+    "headline": "Panthers to face one of biggest challenges yet: Joe Burrow, Bengals",
+    "link": "https://www.espn.com/nfl/story/_/id/50808236/carolina-panthers-defense-challenge-bengals-week-15",
+    "published": "2026-12-17T17:53:48Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1217%2Fr1761104_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Carolina's coverage issues on pass defense could spell trouble against Cincinnati's explosive playmakers.",
+    "league": "NFL"
+   },
+   {
+    "headline": "Pick Six: Full NFL Week 15 picks, plus playoff clinch scenarios and 49ers-Chargers predictions for TNF",
+    "link": "https://www.cbssports.com/nfl/news/pick-six-full-nfl-week-15-picks-playoff-clinch-scenarios-49ers-chargers-predictions-tnf/",
+    "published": "2026-12-17T17:29:32.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F13%2Fb3b2b905-6942-4723-9b01-d047bab4e8ad%2Fgetty-caleb-williams-bears.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Here's everything you need to know about the NFL for Dec. 17",
+    "source": "CBS",
+    "league": "NFL"
+   },
+   {
     "headline": "Packers vs. Dolphins Week 15 Local TV Broadcast Map",
     "link": "https://sports.yahoo.com/nfl/articles/packers-vs-dolphins-week-15-172000215.html",
     "published": "2026-12-17T17:20:00.000Z",
@@ -134,7 +152,7 @@
     "headline": "Four keys for the Broncos' stretch run as Denver makes its push for the AFC's No. 1 seed",
     "link": "https://www.espn.com/nfl/story/_/id/50801003/broncos-four-things-playoffs-bo-nix-run-defense-road-games",
     "published": "2026-12-17T16:36:27.000Z",
-    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1216%252Fr1760886_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "The Broncos control their own destiny for the No. 1 seed, but there's plenty up in the air on that quest. Here are four things to watch over the final month.",
     "source": "ESPN",
     "league": "NFL"
@@ -165,27 +183,18 @@
     "blurb": "There are nine teams with legitimate shots at picking in the top five at the NFL draft next April. How could the final four weeks of the season shake things up?",
     "source": "ESPN",
     "league": "NFL"
-   },
-   {
-    "headline": "Chargers vs. 49ers prediction: Can Justin Herbert, offense build off best performance of the season?",
-    "link": "https://www.cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season/",
-    "published": "2026-12-17T14:46:35.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F14%2F3f0503a3-b971-4012-b808-deba0a4a2224%2Fjustin-herbert-chargers-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Justin Herbert looks to stay hot against the best team in the NFC.",
-    "source": "CBS",
-    "league": "NFL"
-   },
-   {
-    "headline": "Saints Rookie Report: Week 14 review vs. the Panthers",
-    "link": "https://sports.yahoo.com/nfl/articles/saints-rookie-report-week-14-170000127.html",
-    "published": "2026-12-17T17:00:00.000Z",
-    "image": "",
-    "blurb": "Only two rookies played this week.",
-    "source": "YAHOO",
-    "league": "NFL"
    }
   ],
   "football/college-football": [
+   {
+    "headline": "Jake Dickert emphasizing importance of rivalry wins as he attempts to lead Michigan turnaround",
+    "link": "https://sports.yahoo.com/college-football/articles/jake-dickert-emphasizing-importance-rivalry-174951957.html",
+    "published": "2026-12-17T17:49:51.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/8186e6d45d815e4375ac95ea2e88ee6c2ca92bf1316c58b63369abaa7833ae8a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fon3_football_473%2Fa87e534f4bd475a6c4b015b4c06d4bfc.png_up.jpg",
+    "blurb": "The best coaches often find special ways to motivate their teams, from coaches making up bulletin board material quotes from opponents to replacing the locker room\u2019s urinal cakes with the logo of a bitter rival. Expect Michigan coach Jake Dickert to lean heavily into that kind of",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
    {
     "headline": "Cal hires local community college coach Tulloch as DC",
     "link": "https://www.espn.com/college-football/story/_/id/50810498/cal-hires-local-community-college-coach-tulloch-dc",
@@ -193,15 +202,6 @@
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1205%2Fr1755767_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Cal has hired Tim Tulloch, a successful community college coach in the Bay Area, to be its defensive coordinator and safeties coach under coach Ron Rivera.",
-    "league": "CFB"
-   },
-   {
-    "headline": "Joe Burrow Rips Ohio State Coaches as Embarrassing Urban Meyer Story Surfaces",
-    "link": "https://sports.yahoo.com/college-football/articles/joe-burrow-rips-ohio-state-174311450.html",
-    "published": "2026-12-17T17:43:11.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/6cb2af849a8aa6942433e9f35fcd24380f233f63335b485a757b9e19ce1cd846/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_sports_nation_articles_492%2Fcb29e37db86835979d18e7df3236f42b.jpg",
-    "blurb": "Joe Burrow has revealed how poorly he was treated at Ohio State, while his father shared something Michigan football fans will absolutely love.",
-    "source": "YAHOO",
     "league": "CFB"
    },
    {
@@ -214,21 +214,21 @@
     "league": "CFB"
    },
    {
+    "headline": "Paul Finebaum thinks Thomas Castellanos will play on Saturday",
+    "link": "https://sports.yahoo.com/college-football/articles/paul-finebaum-thinks-thomas-castellanos-174559716.html",
+    "published": "2026-12-17T17:45:59.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/061c88345049c607d4644d8145b46eb8bb1752f1395342ab928b0241083b0855/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F03fb7074f40dd131ec62bf26fe69a782.jpg",
+    "blurb": "ESPN's Paul Finebaum believes Thomas Castellanos will suit up on Saturday.",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
+   {
     "headline": "Sources: Kansas State finalizing deal to hire DC Blake Seiler",
     "link": "https://www.espn.com/college-football/story/_/id/50810552/sources-kansas-state-finalizing-deal-dc-blake-seiler",
     "published": "2026-12-17T17:44:11Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2016%2F0504%2Fr79968_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Kansas State is finalizing a deal to bring back Old Dominion defensive coordinator Blake Seiler in the same role, sources told ESPN.",
-    "league": "CFB"
-   },
-   {
-    "headline": "Badgers defensive lineman, former four star, to enter the transfer portal",
-    "link": "https://sports.yahoo.com/college-football/articles/badgers-defensive-lineman-former-four-173250107.html",
-    "published": "2026-12-17T17:32:50.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/8e3d520e96a8eea00ede360adc7966cc1fbe44bfd929678eb2be01381851ad8f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F0377100d9f58635e9494b1b10fb6dba7.jpg",
-    "blurb": "The Badgers have their third entry in the transfer portal.",
-    "source": "YAHOO",
     "league": "CFB"
    },
    {
@@ -241,21 +241,21 @@
     "league": "CFB"
    },
    {
+    "headline": "Comedian Leanne Morgan is guest picker for 'College GameDay' at Tennessee-Iowa CFP game",
+    "link": "https://sports.yahoo.com/college-football/articles/comedian-leanne-morgan-guest-picker-174335912.html",
+    "published": "2026-12-17T17:43:35.000Z",
+    "image": "",
+    "blurb": "Comedian and Tennessee graduate Leanne Morgan was selected as the 'College GameDay' guest picker ahead of the Tennessee-Iowa CFP game on Dec. 19.",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
+   {
     "headline": "Sources: Freeze tells UL Monroe he won't take coaching job",
     "link": "https://www.espn.com/college-football/story/_/id/50810375/sources-hugh-freeze-passes-possible-return-ul-monroe",
     "published": "2026-12-17T17:41:55.000Z",
     "image": "",
     "blurb": "Former Auburn coach Hugh Freeze has informed UL Monroe officials that he will not be taking the Warhawks' head coaching job, sources told ESPN.",
     "source": "ESPN",
-    "league": "CFB"
-   },
-   {
-    "headline": "Tracking potential Texas transfer portal targets: Pitt S Cruce Brookins to enter portal",
-    "link": "https://sports.yahoo.com/college-football/articles/tracking-potential-transfer-portal-targets-171058900.html",
-    "published": "2026-12-17T17:31:28.000Z",
-    "image": "",
-    "blurb": "Portal players the Longhorns could have interest in.",
-    "source": "YAHOO",
     "league": "CFB"
    },
    {
@@ -268,12 +268,12 @@
     "league": "CFB"
    },
    {
-    "headline": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
-    "link": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
-    "published": "2026-12-17T17:41:55.000Z",
+    "headline": "Joe Burrow Rips Ohio State Coaches as Embarrassing Urban Meyer Story Surfaces",
+    "link": "https://sports.yahoo.com/college-football/articles/joe-burrow-rips-ohio-state-174311450.html",
+    "published": "2026-12-17T17:43:11.000Z",
     "image": "",
-    "blurb": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while he is ruled ineligible by the NCAA, per sources.",
-    "source": "ESPN",
+    "blurb": "Joe Burrow has revealed how poorly he was treated at Ohio State, while his father shared something Michigan football fans will absolutely love.",
+    "source": "YAHOO",
     "league": "CFB"
    }
   ],
@@ -555,6 +555,15 @@
   ],
   "basketball/mens-college-basketball": [
    {
+    "headline": "What's at stake for teams and players in eligibility limbo?",
+    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50802467/teams-most-stake-eligibility-limbo",
+    "published": "2026-12-17T17:51:46Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1216%2Fr1760917_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "A new ruling in favor of the NCAA places teams with fifth-year players in the spotlight again.",
+    "league": "NCAAB"
+   },
+   {
     "headline": "College Basketball Rankings: Big man Matas Vokietaitis leads Texas to 12-0 mark, top spot in Top 25 & 1",
     "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-matas-vokietaitis-texas-12-0-top-25-1/",
     "published": "2026-12-17T17:40:57.000Z",
@@ -600,12 +609,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "What's at stake for teams and players in eligibility limbo?",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50802467/teams-most-stake-eligibility-limbo",
-    "published": "2026-12-17T16:59:33Z",
+    "headline": "Josh Pate: Dan Hurley isn't wrong on ineligible players, but neither is the other side",
+    "link": "https://www.espn.com/video/clip/_/id/50809030/dan-hurley-wrong-ineligible-players-the-other-side",
+    "published": "2026-12-17T16:01:48Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1216%2Fr1760917_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "A new ruling in favor of the NCAA places teams with fifth-year players in the spotlight again.",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1217%2Fss_20261217_090012459_3794820549%2Fss_20261217_090012459_3794820549.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Josh Pate: Dan Hurley isn't wrong on ineligible players, but neither is the other side",
     "league": "NCAAB"
    },
    {
@@ -627,21 +636,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Josh Pate: Dan Hurley isn't wrong on ineligible players, but neither is the other side",
-    "link": "https://www.espn.com/video/clip/_/id/50809030/dan-hurley-wrong-ineligible-players-the-other-side",
-    "published": "2026-12-17T16:01:48Z",
+    "headline": "Are LSU, Andrej Stojakovic, Illinois, Utah State the real deal? Coaches weigh in",
+    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50790986/real-not-nonconference-trends",
+    "published": "2026-12-17T14:56:55.000Z",
+    "image": "",
+    "blurb": "From LSU's rise to the continuation of eligibility uncertainty, experts discuss these trends' staying power.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1217%2Fss_20261217_090012459_3794820549%2Fss_20261217_090012459_3794820549.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Josh Pate: Dan Hurley isn't wrong on ineligible players, but neither is the other side",
-    "league": "NCAAB"
-   },
-   {
-    "headline": "College basketball rankings: Duke star center Patrick Ngongba suffers ankle injury, could miss extended time",
-    "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-top-25-and-1-duke-patrick-ngongba-ankle-injury/",
-    "published": "2026-12-16T19:22:21.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F16%2Ff82ba48e-9127-49c2-b5a4-7985494cee16%2Fduke-top-25.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The 9-2 Blue Devils are No. 6 in Wednesday's Top 25 And 1, but could be without Ngongba, the team's leading scorer, rebounder and shot blocker",
-    "source": "CBS",
     "league": "NCAAB"
    }
   ],
@@ -696,11 +696,11 @@
   ],
   "golf/pga": [
    {
-    "headline": "Rory McIlroy tapped to design Ryder Cup course with celebrated architects",
-    "link": "https://sports.yahoo.com/golf/articles/rory-mcilroy-tapped-design-ryder-170329472.html",
-    "published": "2026-12-17T17:03:29.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/54423e222e0d04234aa90dbacbe59ed11d3fe6fe2731aa6721e5ecdcd2c1e011/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2F3e13a13d1cc7c5043e3e95063d3b9abe",
-    "blurb": "On Wednesday we learned that Rory McIlroy has been chosen to design a new course in Spain that will host the 2031 Ryder Cup.",
+    "headline": "Alex Fitzpatrick Admits LIV Golf Offer Was Almost Too Tempting to Turn Down",
+    "link": "https://sports.yahoo.com/golf/articles/alex-fitzpatrick-admits-liv-golf-173948043.html",
+    "published": "2026-12-17T17:39:48.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/a8ba0c49d704b87202f414ae13a172295eeb8a7207d3b937e86972ecc4b636e3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flast_word_on_sports_293%2Fbf3acf7378e89b71b2d6b9bbe944c47f.jpg",
+    "blurb": "Alex Fitzpatrick had a major career decision to make before turning professional in 2022. While completing his final year at Wake Forest University, the Englishman received an approach from LIV Golf that promised financial rewards far beyond what he could expect to earn during hi",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -723,11 +723,11 @@
     "league": "PGA"
    },
    {
-    "headline": "Multiple Golfers Abruptly Withdraw From PNC Championship",
-    "link": "https://sports.yahoo.com/golf/articles/multiple-golfers-abruptly-withdraw-pnc-164718607.html",
-    "published": "2026-12-17T16:47:18.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/2427cdc125d7d61c5dabf5f6fca8febeb35739df46b92e5060b2c458ff2e0abb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F48baf4212f4ce703443f9eb8ffeaed0e.jpg",
-    "blurb": "The 2026 PNC Championship is approaching its opening round in Orlando, with several major champions preparing to compete alongside their family members. The annual event brings together some of golf\u2019s biggest names for a 36-hole team competition at the Ritz-Carlton Golf Club.The ",
+    "headline": "Rory McIlroy tapped to design Ryder Cup course with celebrated architects",
+    "link": "https://sports.yahoo.com/golf/articles/rory-mcilroy-tapped-design-ryder-170329472.html",
+    "published": "2026-12-17T17:03:29.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/54423e222e0d04234aa90dbacbe59ed11d3fe6fe2731aa6721e5ecdcd2c1e011/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2F3e13a13d1cc7c5043e3e95063d3b9abe",
+    "blurb": "On Wednesday we learned that Rory McIlroy has been chosen to design a new course in Spain that will host the 2031 Ryder Cup.",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -750,11 +750,11 @@
     "league": "PGA"
    },
    {
-    "headline": "Patrick Reed\u2019s PGA Tour Comeback Confirmed After Successful 2026 Season",
-    "link": "https://sports.yahoo.com/golf/articles/patrick-reed-pga-tour-comeback-162053639.html",
-    "published": "2026-12-17T16:20:53.000Z",
+    "headline": "Multiple Golfers Abruptly Withdraw From PNC Championship",
+    "link": "https://sports.yahoo.com/golf/articles/multiple-golfers-abruptly-withdraw-pnc-164718607.html",
+    "published": "2026-12-17T16:47:18.000Z",
     "image": "",
-    "blurb": "Patrick Reed is set to return to the PGA Tour in 2027 after securing his playing rights through an impressive campaign on the DP World Tour. The former Masters champion will make his comeback at the American Express, scheduled for January 21\u201324, marking his first regular PGA Tour",
+    "blurb": "The 2026 PNC Championship is approaching its opening round in Orlando, with several major champions preparing to compete alongside their family members. The annual event brings together some of golf\u2019s biggest names for a 36-hole team competition at the Ritz-Carlton Golf Club.The ",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -777,11 +777,11 @@
     "league": "PGA"
    },
    {
-    "headline": "Who are golf\u2019s \u2018five-tool\u2019 players? Here\u2019s what the 2026 stats say",
-    "link": "https://sports.yahoo.com/golf/articles/golf-five-tool-players-2026-152403598.html",
-    "published": "2026-12-17T15:24:03.000Z",
+    "headline": "Patrick Reed\u2019s PGA Tour Comeback Confirmed After Successful 2026 Season",
+    "link": "https://sports.yahoo.com/golf/articles/patrick-reed-pga-tour-comeback-162053639.html",
+    "published": "2026-12-17T16:20:53.000Z",
     "image": "",
-    "blurb": "Our annual deep dive into the PGA Tour's strokes-gained stats reveals some the year's most underrated and overrated players",
+    "blurb": "Patrick Reed is set to return to the PGA Tour in 2027 after securing his playing rights through an impressive campaign on the DP World Tour. The former Masters champion will make his comeback at the American Express, scheduled for January 21\u201324, marking his first regular PGA Tour",
     "source": "YAHOO",
     "league": "PGA"
    }
@@ -1105,6 +1105,42 @@
  },
  "latest": [
   {
+   "headline": "Panthers to face one of biggest challenges yet: Joe Burrow, Bengals",
+   "link": "https://www.espn.com/nfl/story/_/id/50808236/carolina-panthers-defense-challenge-bengals-week-15",
+   "published": "2026-12-17T17:53:48Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1217%2Fr1761104_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Carolina's coverage issues on pass defense could spell trouble against Cincinnati's explosive playmakers.",
+   "league": "NFL"
+  },
+  {
+   "headline": "What's at stake for teams and players in eligibility limbo?",
+   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50802467/teams-most-stake-eligibility-limbo",
+   "published": "2026-12-17T17:51:46Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1216%2Fr1760917_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "A new ruling in favor of the NCAA places teams with fifth-year players in the spotlight again.",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "Jake Dickert emphasizing importance of rivalry wins as he attempts to lead Michigan turnaround",
+   "link": "https://sports.yahoo.com/college-football/articles/jake-dickert-emphasizing-importance-rivalry-174951957.html",
+   "published": "2026-12-17T17:49:51.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/8186e6d45d815e4375ac95ea2e88ee6c2ca92bf1316c58b63369abaa7833ae8a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fon3_football_473%2Fa87e534f4bd475a6c4b015b4c06d4bfc.png_up.jpg",
+   "blurb": "The best coaches often find special ways to motivate their teams, from coaches making up bulletin board material quotes from opponents to replacing the locker room\u2019s urinal cakes with the logo of a bitter rival. Expect Michigan coach Jake Dickert to lean heavily into that kind of",
+   "source": "YAHOO",
+   "league": "CFB"
+  },
+  {
+   "headline": "Paul Finebaum thinks Thomas Castellanos will play on Saturday",
+   "link": "https://sports.yahoo.com/college-football/articles/paul-finebaum-thinks-thomas-castellanos-174559716.html",
+   "published": "2026-12-17T17:45:59.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/061c88345049c607d4644d8145b46eb8bb1752f1395342ab928b0241083b0855/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F03fb7074f40dd131ec62bf26fe69a782.jpg",
+   "blurb": "ESPN's Paul Finebaum believes Thomas Castellanos will suit up on Saturday.",
+   "source": "YAHOO",
+   "league": "CFB"
+  },
+  {
    "headline": "Cal hires local community college coach Tulloch as DC",
    "link": "https://www.espn.com/college-football/story/_/id/50810498/cal-hires-local-community-college-coach-tulloch-dc",
    "published": "2026-12-17T17:45:54Z",
@@ -1123,15 +1159,6 @@
    "league": "CFB"
   },
   {
-   "headline": "Joe Burrow Rips Ohio State Coaches as Embarrassing Urban Meyer Story Surfaces",
-   "link": "https://sports.yahoo.com/college-football/articles/joe-burrow-rips-ohio-state-174311450.html",
-   "published": "2026-12-17T17:43:11.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/6cb2af849a8aa6942433e9f35fcd24380f233f63335b485a757b9e19ce1cd846/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_sports_nation_articles_492%2Fcb29e37db86835979d18e7df3236f42b.jpg",
-   "blurb": "Joe Burrow has revealed how poorly he was treated at Ohio State, while his father shared something Michigan football fans will absolutely love.",
-   "source": "YAHOO",
-   "league": "CFB"
-  },
-  {
    "headline": "College Basketball Rankings: Big man Matas Vokietaitis leads Texas to 12-0 mark, top spot in Top 25 & 1",
    "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-matas-vokietaitis-texas-12-0-top-25-1/",
    "published": "2026-12-17T17:40:57.000Z",
@@ -1139,6 +1166,15 @@
    "blurb": "The Longhorns are building quite the resume with a nation-best four Quad 1 victories, setting up a massive New Year's weekend showdown with Florida",
    "source": "CBS",
    "league": "NCAAB"
+  },
+  {
+   "headline": "Alex Fitzpatrick Admits LIV Golf Offer Was Almost Too Tempting to Turn Down",
+   "link": "https://sports.yahoo.com/golf/articles/alex-fitzpatrick-admits-liv-golf-173948043.html",
+   "published": "2026-12-17T17:39:48.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/a8ba0c49d704b87202f414ae13a172295eeb8a7207d3b937e86972ecc4b636e3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flast_word_on_sports_293%2Fbf3acf7378e89b71b2d6b9bbe944c47f.jpg",
+   "blurb": "Alex Fitzpatrick had a major career decision to make before turning professional in 2022. While completing his final year at Wake Forest University, the Englishman received an approach from LIV Golf that promised financial rewards far beyond what he could expect to earn during hi",
+   "source": "YAHOO",
+   "league": "PGA"
   },
   {
    "headline": "Poll: Should Jon Lester be in the Hall of Fame?",
@@ -1150,15 +1186,6 @@
    "league": "MLB"
   },
   {
-   "headline": "Badgers defensive lineman, former four star, to enter the transfer portal",
-   "link": "https://sports.yahoo.com/college-football/articles/badgers-defensive-lineman-former-four-173250107.html",
-   "published": "2026-12-17T17:32:50.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/8e3d520e96a8eea00ede360adc7966cc1fbe44bfd929678eb2be01381851ad8f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F0377100d9f58635e9494b1b10fb6dba7.jpg",
-   "blurb": "The Badgers have their third entry in the transfer portal.",
-   "source": "YAHOO",
-   "league": "CFB"
-  },
-  {
    "headline": "Aaron Gordon's Nuggets tenure should be remembered as one of the all-time great player transformations",
    "link": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-all-time-great-player-transformations-nikola-jokic/",
    "published": "2026-12-17T17:30:42.000Z",
@@ -1166,6 +1193,15 @@
    "blurb": "Gordon completely changed his play style in Denver, and they don't win a title without him doing so",
    "source": "CBS",
    "league": "NBA"
+  },
+  {
+   "headline": "Pick Six: Full NFL Week 15 picks, plus playoff clinch scenarios and 49ers-Chargers predictions for TNF",
+   "link": "https://www.cbssports.com/nfl/news/pick-six-full-nfl-week-15-picks-playoff-clinch-scenarios-49ers-chargers-predictions-tnf/",
+   "published": "2026-12-17T17:29:32.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F13%2Fb3b2b905-6942-4723-9b01-d047bab4e8ad%2Fgetty-caleb-williams-bears.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Here's everything you need to know about the NFL for Dec. 17",
+   "source": "CBS",
+   "league": "NFL"
   },
   {
    "headline": "Boxing schedule for 2027: Ryan Garcia vs. Teofimo Lopez, Daniel Dubois vs. Joseph Parker slated to begin year",
@@ -1285,15 +1321,6 @@
    "league": "MLB"
   },
   {
-   "headline": "What's at stake for teams and players in eligibility limbo?",
-   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50802467/teams-most-stake-eligibility-limbo",
-   "published": "2026-12-17T16:59:33Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1216%2Fr1760917_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "A new ruling in favor of the NCAA places teams with fifth-year players in the spotlight again.",
-   "league": "NCAAB"
-  },
-  {
    "headline": "Fantasy adds, NBA bets to make for Thursday: Flemings, Nesmith poised for bigger roles",
    "link": "https://www.espn.com/fantasy/basketball/story/_/id/50800784/fantasy-basketball-tips-nba-betting-picks-today",
    "published": "2026-12-17T16:56:16Z",
@@ -1321,15 +1348,6 @@
    "league": "NASCAR"
   },
   {
-   "headline": "Multiple Golfers Abruptly Withdraw From PNC Championship",
-   "link": "https://sports.yahoo.com/golf/articles/multiple-golfers-abruptly-withdraw-pnc-164718607.html",
-   "published": "2026-12-17T16:47:18.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/2427cdc125d7d61c5dabf5f6fca8febeb35739df46b92e5060b2c458ff2e0abb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F48baf4212f4ce703443f9eb8ffeaed0e.jpg",
-   "blurb": "The 2026 PNC Championship is approaching its opening round in Orlando, with several major champions preparing to compete alongside their family members. The annual event brings together some of golf\u2019s biggest names for a 36-hole team competition at the Ritz-Carlton Golf Club.The ",
-   "source": "YAHOO",
-   "league": "PGA"
-  },
-  {
    "headline": "NHL Tonight: Keys to Devils-Maple Leafs, Thursday's seven other games",
    "link": "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
    "published": "2026-12-17T16:43:34Z",
@@ -1345,15 +1363,6 @@
    "source": "ESPN",
    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1217%2Fss_20261217_105804158_3794875%2Fss_20261217_105804158_3794875.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Field Yates: Khalil Shakir is trending up in a notable way",
-   "league": "NFL"
-  },
-  {
-   "headline": "Four keys for the Broncos' stretch run as Denver makes its push for the AFC's No. 1 seed",
-   "link": "https://www.espn.com/nfl/story/_/id/50801003/broncos-four-things-playoffs-bo-nix-run-defense-road-games",
-   "published": "2026-12-17T16:36:27.000Z",
-   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1216%252Fr1760886_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The Broncos control their own destiny for the No. 1 seed, but there's plenty up in the air on that quest. Here are four things to watch over the final month.",
-   "source": "ESPN",
    "league": "NFL"
   },
   {
@@ -1420,15 +1429,6 @@
    "league": "MLB"
   },
   {
-   "headline": "49ers vs. Chargers odds, picks, prediction: NFL Week 15 best bets, player props for Thursday Night Football",
-   "link": "https://www.cbssports.com/betting/news/49ers-vs-chargers-odds-picks-prediction-nfl-week-15-best-bets-player-props-for-thursday-night-football/",
-   "published": "2026-12-17T15:26:18.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F17%2F82349caa-c5b9-4eac-a2ad-7aa4fea65b2e%2Fchargers.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 15",
-   "source": "CBS",
-   "league": "NFL"
-  },
-  {
    "headline": "MLS Cup predictions: Will Vancouver's revenge tour extend Revs' winless run?",
    "link": "https://www.espn.com/soccer/story/_/id/50789828/mls-cup-predictions-vancouver-new-england",
    "published": "2026-12-17T15:11:04Z",
@@ -1466,9 +1466,9 @@
   }
  ],
  "source_mix": {
-  "ESPN": 57,
+  "ESPN": 58,
   "YAHOO": 58,
-  "CBS": 44
+  "CBS": 43
  },
  "degraded_sources": []
 }
