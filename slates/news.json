@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:50:47.888Z",
+ "generated_at": "2026-12-17T14:55:49.236Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,6 +95,15 @@
   ],
   "football/nfl": [
    {
+    "headline": "Chargers vs. 49ers prediction: Can Justin Herbert, offense build off best performance of the season?",
+    "link": "https://www.cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season/",
+    "published": "2026-12-17T14:46:35.000Z",
+    "image": "",
+    "blurb": "Justin Herbert looks to stay hot against the best team in the NFC.",
+    "source": "CBS",
+    "league": "NFL"
+   },
+   {
     "headline": "Fantasy playbook: Week 15's lineup locks and projected scores for each game",
     "link": "https://www.espn.com/fantasy/football/story/_/id/50789151/fantasy-playbook-projections-lineup-locks-week-15-shadow",
     "published": "2026-12-17T14:42:48Z",
@@ -174,15 +183,6 @@
     "blurb": "Our five bold calls for Week 15 include both the Rams and Broncos getting caught looking toward Week 16",
     "source": "CBS",
     "league": "NFL"
-   },
-   {
-    "headline": "Inside Anthony Richardson's 'terrifying' eye injury, and his poignant return",
-    "link": "https://www.espn.com/nfl/story/_/id/50803041/colts-anthony-richardson-sr-eye-injury",
-    "published": "2026-12-17T14:32:12.000Z",
-    "image": "",
-    "blurb": "Just over a year ago, Colts QB Anthony Richardson wasn't sure he'd play again, and now he's looking for his second straight win.",
-    "source": "ESPN",
-    "league": "NFL"
    }
   ],
   "football/college-football": [
@@ -250,11 +250,11 @@
     "league": "CFB"
    },
    {
-    "headline": "Cotton Bowl Official Denies Dallas Cowboys Ticket Priority Rumor as Notre Dame Season Ticket Holders Miss Out in Lottery",
-    "link": "https://sports.yahoo.com/college-football/articles/cotton-bowl-official-denies-dallas-141223237.html",
-    "published": "2026-12-17T14:12:23.000Z",
+    "headline": "Brian Kelly Wants a Crack at One Former Team but Doubts It Wants Western Michigan Challenge: \u201cThey May Not Want To\u201d",
+    "link": "https://sports.yahoo.com/college-football/articles/brian-kelly-wants-crack-one-141845998.html",
+    "published": "2026-12-17T14:18:45.000Z",
     "image": "",
-    "blurb": "Notre Dame fans are being left empty-handed despite holding season tickets, raising one big question: where are all those Cotton Bowl tickets going? With rumors pointing toward Dallas Cowboys season ticket holders getting priority, the bowl\u2019s chief marketing officer has now stepp",
+    "blurb": "Brian Kelly has barely settled into his new office at Western Michigan, yet he is already talking like a coach ready to test his program against college football\u2019s biggest teams. Sitting down for an interview this week, the longtime head coach offered a confident response when as",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -1105,6 +1105,15 @@
  },
  "latest": [
   {
+   "headline": "Chargers vs. 49ers prediction: Can Justin Herbert, offense build off best performance of the season?",
+   "link": "https://www.cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season/",
+   "published": "2026-12-17T14:46:35.000Z",
+   "image": "",
+   "blurb": "Justin Herbert looks to stay hot against the best team in the NFC.",
+   "source": "CBS",
+   "league": "NFL"
+  },
+  {
    "headline": "Fantasy playbook: Week 15's lineup locks and projected scores for each game",
    "link": "https://www.espn.com/fantasy/football/story/_/id/50789151/fantasy-playbook-projections-lineup-locks-week-15-shadow",
    "published": "2026-12-17T14:42:48Z",
@@ -1303,15 +1312,6 @@
    "league": "MLB"
   },
   {
-   "headline": "Chargers vs. 49ers odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
-   "link": "https://www.cbssports.com/betting/news/chargers-vs-49ers-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
-   "published": "2026-12-17T14:03:20.000Z",
-   "image": "",
-   "blurb": "Best bets and betting preview for Los Angeles Chargers vs. San Francisco 49ers on Thursday Night Football",
-   "source": "CBS",
-   "league": "NFL"
-  },
-  {
    "headline": "Matt Stinchcomb discusses passing game opportunities for Texas in CFP",
    "link": "https://www.espn.com/video/clip/_/id/50806123/matt-stinchcomb-discusses-passing-game-opportunities-texas-cfp",
    "published": "2026-12-17T14:01:38Z",
@@ -1466,8 +1466,8 @@
   }
  ],
  "source_mix": {
-  "ESPN": 65,
-  "CBS": 38,
+  "CBS": 39,
+  "ESPN": 64,
   "YAHOO": 56
  },
  "degraded_sources": []
