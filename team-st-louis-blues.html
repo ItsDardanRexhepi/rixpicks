@@ -124,7 +124,7 @@ h1 .tick{color:#3BEBF5}
 <div class="pick" data-espn="hockey/nhl" data-team="St. Louis Blues" data-abbr="STL" data-eid="401892946" data-game-day="2026-12-17">
   <div class="pick-head"><img src="https://a.espncdn.com/i/teamlogos/nhl/500/stl.png" alt="" style="width:26px;height:26px;object-fit:contain;margin-right:8px" onerror="this.remove()"><span class="name">St. Louis Blues</span><span class="odds">17-14</span></div>
   <div class="sub">Record 17-14 · Streak L4</div>
-  <div class="score" id="rpScore">Next up: @ Boston Bruins · Thu, Dec 17, 4:00 PM PT</div>
+  <div class="score" id="rpScore">Today: @ Boston Bruins · 4:00 PM PT</div>
 </div>
 
 <div class="sect">Form - last 5</div>
@@ -138,7 +138,7 @@ h1 .tick{color:#3BEBF5}
 <div class="foot">Stats refresh with each page rebuild; today&rsquo;s score ticks live during the game.</div>
 </div>
 <script>
-const RP_BUILD='1797454854';
+const RP_BUILD='1797519651';
 function rpPTDay(iso){const d=new Date(iso);if(!isFinite(d.getTime()))return '';
  const z=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(d);
  const y=z.find(x=>x.type==='year'),m=z.find(x=>x.type==='month'),day=z.find(x=>x.type==='day');return y&&m&&day?y.value+'-'+m.value+'-'+day.value:'';}
