@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:40:50.391Z",
+ "generated_at": "2026-12-17T06:45:52.223Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -1012,15 +1012,6 @@
     "league": "Boxing"
    },
    {
-    "headline": "Khelif wins pro boxing debut 2 years after Olympic sex eligibility dispute",
-    "link": "https://www.espn.com/boxing/story/_/id/50793372/imane-khelif-wins-pro-debut-olympic-sex-eligibility-dispute",
-    "published": "2026-12-16T00:10:17.000Z",
-    "image": "",
-    "blurb": "Imane Khelif, who had been away from competitive boxing for more than two years after claims about her biological sex at the 2024 Paris Games, won her professional debut by TKO Tuesday.",
-    "source": "ESPN",
-    "league": "Boxing"
-   },
-   {
     "headline": "Boxing schedule for 2026: Jake Paul vs. Cedric Doumbe, Devin Haney vs. Liam Paro on tap to close the year",
     "link": "https://www.cbssports.com/boxing/news/boxing-schedule-for-2026-dates-tyson-fury-vs-anthony-joshua-david-benavidez-dmitry-bivol/",
     "published": "2026-12-15T17:59:29.000Z",
@@ -1036,15 +1027,6 @@
     "image": "",
     "blurb": "LONDON (AP) \u2014 Young British heavyweight Moses Itauma will begin his comeback from a first career defeat when he fights Arslanbek Makhmudov in London in February.Itauma's rapid rise up the heavyweight division stalled in August when he was stopped by Filip Hrgovic in the ninth rou",
     "source": "YAHOO",
-    "league": "Boxing"
-   },
-   {
-    "headline": "Boxing divisional rankings: Joshua outpoints Fury to rise at heavyweight",
-    "link": "https://www.espn.com/boxing/story/_/id/21675272/divisional-rankings-best-top-10-fighters-per-division",
-    "published": "2026-12-15T13:13:47.000Z",
-    "image": "",
-    "blurb": "Anthony Joshua climbs the heavyweight rankings after his decision victory over Tyson Fury . Here are the latest ESPN divisional rankings.",
-    "source": "ESPN",
     "league": "Boxing"
    },
    {
@@ -1066,15 +1048,6 @@
     "league": "Boxing"
    },
    {
-    "headline": "Shields enters USA Boxing event in possible step toward Olympic return",
-    "link": "https://www.espn.com/boxing/story/_/id/50771630/claressa-shields-enters-usa-boxing-tournament",
-    "published": "2026-12-13T20:33:27.000Z",
-    "image": "",
-    "blurb": "Claressa Shields has taken a formal step toward a potential return to the Olympic Games, registering for USA Boxing's inaugural Professional Pathway Tournament.",
-    "source": "ESPN",
-    "league": "Boxing"
-   },
-   {
     "headline": "Zuffa Boxing 14 start time, fight card, predictions and where to watch Aaron McKenna vs. Jevgenijs Aleksejevs",
     "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-14-start-time-fight-card-date-predictions/",
     "published": "2026-12-04T15:58:49.000Z",
@@ -1090,6 +1063,33 @@
     "image": "",
     "blurb": "Schedule and results for the biggest boxing fights in 2026.",
     "source": "YAHOO",
+    "league": "Boxing"
+   },
+   {
+    "headline": "Zuffa Boxing 13 results, highlights: Carlos Adames picks up win over Gerome Warburton in promotional debut",
+    "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-13-results-highlights-carlos-adames-winner/",
+    "published": "2026-11-14T22:37:29.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F14%2F959cbbb8-f27a-4639-ae78-7f121d62fbc2%2Fcarlos-adames-winner.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Adames took the decision in his first super middleweight fight under the Zuffa Boxing banner",
+    "source": "CBS",
+    "league": "Boxing"
+   },
+   {
+    "headline": "Zuffa Boxing 13 start time, fight card, predictions and where to watch Carlos Adames vs. Gerome Warburton",
+    "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-13-start-time-fight-card-date-predictions/",
+    "published": "2026-11-14T16:10:09.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F13%2F284d956c-76ce-4e7a-ada9-30ffde914240%2Fcarlos-adames-gerome-warburton-weighins.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "The middleweight champion makes his debut at 168 pounds on Saturday in Saudi Arabia",
+    "source": "CBS",
+    "league": "Boxing"
+   },
+   {
+    "headline": "Zuffa Boxing 12 results, highlights: Cheavon Clarke stops Chris Billam-Smith, Da'Mazion Vanhouter shines again",
+    "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-12-results-highlights-cheavon-clarke-chris-billam-smith-knockout-winner/",
+    "published": "2026-11-07T23:29:57.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F07%2F1c851edd-8ea1-47a6-8d86-a72ffe5c4171%2Fcheavon-clarke-celebrate.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Clarke continued to have Billam-Smith's number in the pros on Saturday night in London",
+    "source": "CBS",
     "league": "Boxing"
    }
   ]
@@ -1457,9 +1457,9 @@
   }
  ],
  "source_mix": {
-  "ESPN": 63,
+  "ESPN": 60,
   "YAHOO": 61,
-  "CBS": 34
+  "CBS": 37
  },
  "degraded_sources": []
 }
