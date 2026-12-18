@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:25:50.868Z",
+ "generated_at": "2026-12-18T05:30:56.269Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,11 +95,20 @@
   ],
   "football/nfl": [
    {
-    "headline": "2027 NFL Draft: Top 50 Big Board features 6 QBs, including a pair in the top 10",
-    "link": "https://sports.yahoo.com/nfl/article/2027-nfl-draft-top-50-big-board-features-6-qbs-including-a-pair-in-the-top-10-050911091.html",
-    "published": "2026-12-18T05:09:11.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/934071014694e1cfd3867500c6146ebc9fdf3f2252aa599d1ac8ffbefd1316e9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fed-110426-nfl-draft-eric-edholm-s-big-board-30_2647.jpg",
-    "blurb": "Oklahoma State's Drew Mestemaker and Missouri's Austin Simmons headline the list as the two most likely recipients of QB1 honors.",
+    "headline": "MVP leader Brock Purdy, 49ers deliver jolt to Chargers",
+    "link": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf",
+    "published": "2026-12-18T05:29:20Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1218%2Fr1761480_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
+    "league": "NFL"
+   },
+   {
+    "headline": "49ers fans take over SoFi Stadium, watch Niners roll Chargers: TNF winners, losers",
+    "link": "https://sports.yahoo.com/nfl/articles/49ers-fans-over-sofi-stadium-051902835.html",
+    "published": "2026-12-18T05:19:02.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/c8940c4f357b812f7a53bb9cbfa40e14f3e41a1b8b2bc3f08bf14b70a9a9cd38/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F6416a067282240eaa2a25231584538b3.jpg",
+    "blurb": "The winners and losers of the \"Thursday Night Football\" game between the 49ers and Chargers.",
     "source": "YAHOO",
     "league": "NFL"
    },
@@ -113,20 +122,20 @@
     "league": "NFL"
    },
    {
-    "headline": "MVP leader Brock Purdy, 49ers deliver jolt to Chargers",
+    "headline": "49ers ride hot start to a win over Chargers, inch closer to NFC No. 1 seed",
     "link": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf",
-    "published": "2026-12-18T04:47:47Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1218%2Fr1761480_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "published": "2026-12-18T04:46:08.000Z",
+    "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1218%252Fr1761480_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
+    "source": "ESPN",
     "league": "NFL"
    },
    {
-    "headline": "49ers were brilliant yet maddening in win over Chargers",
-    "link": "https://sports.yahoo.com/nfl/articles/49ers-were-brilliant-yet-maddening-044636402.html",
-    "published": "2026-12-18T04:46:36.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/3b24f4a24241855eb7843dcb375737f82edec2a9d24f6a3ca5c66cfc6e7ba03b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F6bf2c07892fe909dfb643126993d69b6.jpg",
-    "blurb": "The 49ers improved to 13-1 with a lopsided road win against the Chargers on Thursday night, but it wasn\u2019t quite as impressive as the score would indicate. The NFC West...",
+    "headline": "2027 NFL Draft: Top 50 Big Board features 6 QBs, including a pair in the top 10",
+    "link": "https://sports.yahoo.com/nfl/article/2027-nfl-draft-top-50-big-board-features-6-qbs-including-a-pair-in-the-top-10-050911091.html",
+    "published": "2026-12-18T05:09:11.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/934071014694e1cfd3867500c6146ebc9fdf3f2252aa599d1ac8ffbefd1316e9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fed-110426-nfl-draft-eric-edholm-s-big-board-30_2647.jpg",
+    "blurb": "Oklahoma State's Drew Mestemaker and Missouri's Austin Simmons headline the list as the two most likely recipients of QB1 honors.",
     "source": "YAHOO",
     "league": "NFL"
    },
@@ -140,20 +149,20 @@
     "league": "NFL"
    },
    {
-    "headline": "49ers ride hot start to a win over Chargers, inch closer to NFC No. 1 seed",
-    "link": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf",
-    "published": "2026-12-18T04:46:08.000Z",
-    "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1218%252Fr1761480_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
+    "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+    "link": "http://www.espn.com/nfl/recap?gameId=401873124",
+    "published": "2026-12-18T04:38:33Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Ffootball%2Fnfl%2Fevents%2F401873124.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
     "league": "NFL"
    },
    {
-    "headline": "The 49ers are in first in the NFC playoff picture, but how big is their lead now?",
-    "link": "https://sports.yahoo.com/nfl/articles/49ers-first-nfc-playoff-picture-043328696.html",
-    "published": "2026-12-18T04:46:28.000Z",
+    "headline": "49ers were brilliant yet maddening in win over Chargers",
+    "link": "https://sports.yahoo.com/nfl/articles/49ers-were-brilliant-yet-maddening-044636402.html",
+    "published": "2026-12-18T04:46:36.000Z",
     "image": "",
-    "blurb": "We know the 49ers are in first place, but what does the rest of the NFC playoff picture look like?",
+    "blurb": "The 49ers improved to 13-1 with a lopsided road win against the Chargers on Thursday night, but it wasn\u2019t quite as impressive as the score would indicate. The NFC West...",
     "source": "YAHOO",
     "league": "NFL"
    },
@@ -167,21 +176,12 @@
     "league": "NFL"
    },
    {
-    "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
-    "link": "http://www.espn.com/nfl/recap?gameId=401873124",
-    "published": "2026-12-18T04:38:33Z",
+    "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+    "link": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert",
+    "published": "2026-12-18T04:36:06Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Ffootball%2Fnfl%2Fevents%2F401873124.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "\u2014 Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
-    "league": "NFL"
-   },
-   {
-    "headline": "Keenan Allen's reunion game vs. Chargers brings mixed feelings, big dreams",
-    "link": "https://sports.yahoo.com/nfl/articles/keenan-allens-reunion-game-vs-044423158.html",
-    "published": "2026-12-18T04:44:23.000Z",
-    "image": "",
-    "blurb": "San Francisco 49ers receiver Keenan Allen returned to SoFi Stadium in a new uniform. He has big dreams for this season.",
-    "source": "YAHOO",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1218%2Fr1761436_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
     "league": "NFL"
    }
   ],
@@ -189,7 +189,7 @@
    {
     "headline": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
     "link": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
-    "published": "2026-12-18T05:20:03Z",
+    "published": "2026-12-18T05:27:10Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1102%2Fr1739903_600x600_1-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
@@ -214,12 +214,12 @@
     "league": "CFB"
    },
    {
-    "headline": "McElroy reacts to judge clearing Castellanos to play in CFP",
-    "link": "https://www.espn.com/video/clip/_/id/50815692/mcelroy-reacts-judge-clearing-castellanos-play-cfp",
-    "published": "2026-12-18T05:18:08Z",
+    "headline": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
+    "link": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+    "published": "2026-12-18T05:26:45.000Z",
+    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1102%252Fr1739903_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1217%2Fss_20261217_235546438_3795876%2Fss_20261217_235546438_3795876.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "McElroy reacts to judge clearing Castellanos to play in CFP",
     "league": "CFB"
    },
    {
@@ -241,12 +241,12 @@
     "league": "CFB"
    },
    {
-    "headline": "Merry Stinchmas! What gifts does Matt Stinchcomb have for the SEC?",
-    "link": "https://www.espn.com/video/clip/_/id/50815768/merry-stinchmas-gifts-does-matt-stinchcomb-sec",
-    "published": "2026-12-18T05:15:46Z",
+    "headline": "Transfers, court orders and flashes of QB brilliance: A Thomas Castellanos timeline",
+    "link": "https://www.espn.com/college-football/story/_/id/50799731/thomas-castellanos-texas-tech-red-raiders-line-cfp",
+    "published": "2026-12-18T05:26:45.000Z",
+    "image": "",
+    "blurb": "Four schools, big upsets and a run to the CFP with Texas Tech before being ruled ineligible.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1218%2Fdm_261218_SEC_NCF_Analysis_Stinchmas_261218%2Fdm_261218_SEC_NCF_Analysis_Stinchmas_261218.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Stinchcomb puts on his santa hat and discusses what he'd pull out of his gift sack for different conference teams, starting with the conference champions, the Georgia Bulldogs.",
     "league": "CFB"
    },
    {
@@ -268,12 +268,12 @@
     "league": "CFB"
    },
    {
-    "headline": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
-    "link": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
-    "published": "2026-12-18T05:01:27.000Z",
-    "image": "",
-    "blurb": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
+    "headline": "McElroy reacts to judge clearing Castellanos to play in CFP",
+    "link": "https://www.espn.com/video/clip/_/id/50815692/mcelroy-reacts-judge-clearing-castellanos-play-cfp",
+    "published": "2026-12-18T05:18:08Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1217%2Fss_20261217_235546438_3795876%2Fss_20261217_235546438_3795876.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "McElroy reacts to judge clearing Castellanos to play in CFP",
     "league": "CFB"
    }
   ],
@@ -463,12 +463,12 @@
   ],
   "hockey/nhl": [
    {
-    "headline": "Connor McDavid scores pair of goals in win",
-    "link": "https://www.espn.com/video/clip/_/id/50815773/connor-mcdavid-scores-pair-goals-win",
-    "published": "2026-12-18T05:14:32Z",
+    "headline": "\ud83c\udfc6 NHL Awards Watch: Cole Hutson-mania has arrived",
+    "link": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke",
+    "published": "2026-12-18T05:25:41.000Z",
+    "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1215%252Fr1760244_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Our panel of PHWA voters identify their finalists for all the awards, with some tight races in a few spots.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1218%2Fdm_261218_1217NHL_Recap%2Fdm_261218_1217NHL_Recap.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Check out the best of Connor McDavid's performance in the Oilers' win.",
     "league": "NHL"
    },
    {
@@ -490,12 +490,12 @@
     "league": "NHL"
    },
    {
-    "headline": "Nico Hischier and Connor Brown score as Devils beat Maple Leafs 2-1",
-    "link": "http://www.espn.com/nhl/recap?gameId=401892948",
-    "published": "2026-12-18T05:10:32Z",
+    "headline": "Bowness watches Jackets' OT win from press box due to ongoing health issue",
+    "link": "https://www.espn.com/nhl/story/_/id/50815800/ongoing-health-issue-keeps-blue-jackets-rick-bowness-away",
+    "published": "2026-12-18T05:25:40.000Z",
+    "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F0113%252Fr1600214_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Blue Jackets coach Rick Bowness wasn't behind the bench for Thursday night's 4-3 OT win over Seattle as he continues to deal with an undisclosed health issue.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fhockey%2Fnhl%2Fevents%2F401892948.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "\u2014 Nico Hischier and Connor Brown scored, Connor Hellebuyck made 20 saves and the New Jersey Devils beat the Toronto Maple Leafs 2-1 on Thursday night.",
     "league": "NHL"
    },
    {
@@ -517,12 +517,12 @@
     "league": "NHL"
    },
    {
-    "headline": "Vejmelka makes 28 saves for his 4th shutout of the season, Mammoth top Hurricanes 1-0",
-    "link": "http://www.espn.com/nhl/recap?gameId=401892953",
-    "published": "2026-12-18T04:55:32Z",
+    "headline": "Ovechkin asked to be left off All-Star ballot: Wouldn't be 'fair' to take spot",
+    "link": "https://www.espn.com/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot",
+    "published": "2026-12-18T05:25:40.000Z",
+    "image": "",
+    "blurb": "Alex Ovechkin confirmed he asked the NHL to leave him off the All-Star ballot, saying it \"would be not fair to take that spot\" from a more deserving candidate.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fhockey%2Fnhl%2Fevents%2F401892953.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "\u2014 Karel Vejmelka made 29 saves for his career-high fourth shutout of the season and 12th in the NHL, leading the Utah Mammoth to a 1-0 victory over the Carolina Hurricanes on Thursday night.",
     "league": "NHL"
    },
    {
@@ -544,23 +544,23 @@
     "league": "NHL"
    },
    {
-    "headline": "Carolina Hurricanes vs. Utah Mammoth: Game Highlights",
-    "link": "https://www.espn.com/video/clip/_/id/50815651/game-highlights",
-    "published": "2026-12-18T04:53:22Z",
+    "headline": "Leafs associate coach Alfredsson takes leave of absence for personal reasons",
+    "link": "https://www.espn.com/nhl/story/_/id/50813652/maple-leafs-daniel-alfredsson-takes-leave-personal-reasons",
+    "published": "2026-12-18T05:25:40.000Z",
+    "image": "",
+    "blurb": "Leafs associate coach Daniel Alfredsson is stepping back from his role for personal reasons, the team announced Thursday.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2Fwsc%2F2026%2F1218%2F5ed3d66e-0a05-4ab9-a4c8-065cc5093002%2F5ed3d66e-0a05-4ab9-a4c8-065cc5093002.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Carolina Hurricanes vs. Utah Mammoth: Game Highlights",
     "league": "NHL"
    }
   ],
   "basketball/mens-college-basketball": [
    {
-    "headline": "Ylan Esso-Essis scores 19 points, UC Davis takes down Idaho State 83-58",
-    "link": "http://www.espn.com/ncb/recap?gameId=401911528",
-    "published": "2026-12-18T05:18:32Z",
+    "headline": "A dive into Texas A&M basketball's identity search and upside",
+    "link": "https://www.espn.com/video/clip/_/id/50815795/a-dive-texas-basketball-identity-search-upside",
+    "published": "2026-12-18T05:21:41Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401911528.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "\u2014 Ylan Esso-Essis\u2019 19 points helped UC Davis defeat Idaho State 83-58 on Thursday.",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1218%2Fdm_261218_SEC_NCW_NCB_Analysis_TAMU_Analysis_261218%2Fdm_261218_SEC_NCW_NCB_Analysis_TAMU_Analysis_261218.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "The SEC Now crew analyzes the Aggies' women's basketball journey to find their rhythm and highlights the men's basketball upside after a strong performance against Holy Cross.",
     "league": "NCAAB"
    },
    {
@@ -582,12 +582,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Arizona's Tommy Lloyd takes aim at two amendments to Protect College Sports Act",
-    "link": "https://www.espn.com/college-football/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
-    "published": "2026-12-18T05:16:54Z",
+    "headline": "Ylan Esso-Essis scores 19 points, UC Davis takes down Idaho State 83-58",
+    "link": "http://www.espn.com/ncb/recap?gameId=401911528",
+    "published": "2026-12-18T05:18:32Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F0402%2Fr1637742_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Arizona basketball coach Tommy Lloyd said he \"vehemently\" opposed the revised PCSA's proposed cap on international student-athletes, calling the provision \"an act of discrimination.\"",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401911528.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Ylan Esso-Essis\u2019 19 points helped UC Davis defeat Idaho State 83-58 on Thursday.",
     "league": "NCAAB"
    },
    {
@@ -609,12 +609,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "A dive into Texas A&M basketball's identity search and upside",
-    "link": "https://www.espn.com/video/clip/_/id/50815795/a-dive-texas-basketball-identity-search-upside",
-    "published": "2026-12-18T05:16:24Z",
+    "headline": "Arizona's Tommy Lloyd takes aim at two amendments to Protect College Sports Act",
+    "link": "https://www.espn.com/college-football/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
+    "published": "2026-12-18T05:16:54Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1218%2Fdm_261218_SEC_NCW_NCB_Analysis_TAMU_Analysis_261218%2Fdm_261218_SEC_NCW_NCB_Analysis_TAMU_Analysis_261218.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The SEC Now crew analyzes the Aggies' women's basketball journey to find their rhythm and highlights the men's basketball upside after a strong performance against Holy Cross.",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F0402%2Fr1637742_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Arizona basketball coach Tommy Lloyd said he \"vehemently\" opposed the revised PCSA's proposed cap on international student-athletes, calling the provision \"an act of discrimination.\"",
     "league": "NCAAB"
    },
    {
@@ -1096,13 +1096,67 @@
  },
  "latest": [
   {
+   "headline": "MVP leader Brock Purdy, 49ers deliver jolt to Chargers",
+   "link": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf",
+   "published": "2026-12-18T05:29:20Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1218%2Fr1761480_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
+   "league": "NFL"
+  },
+  {
    "headline": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
    "link": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
-   "published": "2026-12-18T05:20:03Z",
+   "published": "2026-12-18T05:27:10Z",
    "source": "ESPN",
    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1102%2Fr1739903_600x600_1-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
    "league": "CFB"
+  },
+  {
+   "headline": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
+   "link": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+   "published": "2026-12-18T05:26:45.000Z",
+   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1102%252Fr1739903_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
+   "source": "ESPN",
+   "league": "CFB"
+  },
+  {
+   "headline": "\ud83c\udfc6 NHL Awards Watch: Cole Hutson-mania has arrived",
+   "link": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke",
+   "published": "2026-12-18T05:25:41.000Z",
+   "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1215%252Fr1760244_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Our panel of PHWA voters identify their finalists for all the awards, with some tight races in a few spots.",
+   "source": "ESPN",
+   "league": "NHL"
+  },
+  {
+   "headline": "Bowness watches Jackets' OT win from press box due to ongoing health issue",
+   "link": "https://www.espn.com/nhl/story/_/id/50815800/ongoing-health-issue-keeps-blue-jackets-rick-bowness-away",
+   "published": "2026-12-18T05:25:40.000Z",
+   "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F0113%252Fr1600214_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Blue Jackets coach Rick Bowness wasn't behind the bench for Thursday night's 4-3 OT win over Seattle as he continues to deal with an undisclosed health issue.",
+   "source": "ESPN",
+   "league": "NHL"
+  },
+  {
+   "headline": "A dive into Texas A&M basketball's identity search and upside",
+   "link": "https://www.espn.com/video/clip/_/id/50815795/a-dive-texas-basketball-identity-search-upside",
+   "published": "2026-12-18T05:21:41Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1218%2Fdm_261218_SEC_NCW_NCB_Analysis_TAMU_Analysis_261218%2Fdm_261218_SEC_NCW_NCB_Analysis_TAMU_Analysis_261218.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "The SEC Now crew analyzes the Aggies' women's basketball journey to find their rhythm and highlights the men's basketball upside after a strong performance against Holy Cross.",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "49ers fans take over SoFi Stadium, watch Niners roll Chargers: TNF winners, losers",
+   "link": "https://sports.yahoo.com/nfl/articles/49ers-fans-over-sofi-stadium-051902835.html",
+   "published": "2026-12-18T05:19:02.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/c8940c4f357b812f7a53bb9cbfa40e14f3e41a1b8b2bc3f08bf14b70a9a9cd38/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F6416a067282240eaa2a25231584538b3.jpg",
+   "blurb": "The winners and losers of the \"Thursday Night Football\" game between the 49ers and Chargers.",
+   "source": "YAHOO",
+   "league": "NFL"
   },
   {
    "headline": "Ylan Esso-Essis scores 19 points, UC Davis takes down Idaho State 83-58",
@@ -1112,42 +1166,6 @@
    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401911528.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "\u2014 Ylan Esso-Essis\u2019 19 points helped UC Davis defeat Idaho State 83-58 on Thursday.",
    "league": "NCAAB"
-  },
-  {
-   "headline": "McElroy reacts to judge clearing Castellanos to play in CFP",
-   "link": "https://www.espn.com/video/clip/_/id/50815692/mcelroy-reacts-judge-clearing-castellanos-play-cfp",
-   "published": "2026-12-18T05:18:08Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1217%2Fss_20261217_235546438_3795876%2Fss_20261217_235546438_3795876.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "McElroy reacts to judge clearing Castellanos to play in CFP",
-   "league": "CFB"
-  },
-  {
-   "headline": "Arizona's Tommy Lloyd takes aim at two amendments to Protect College Sports Act",
-   "link": "https://www.espn.com/college-football/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
-   "published": "2026-12-18T05:16:54Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F0402%2Fr1637742_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Arizona basketball coach Tommy Lloyd said he \"vehemently\" opposed the revised PCSA's proposed cap on international student-athletes, calling the provision \"an act of discrimination.\"",
-   "league": "NCAAB"
-  },
-  {
-   "headline": "Connor McDavid scores pair of goals in win",
-   "link": "https://www.espn.com/video/clip/_/id/50815773/connor-mcdavid-scores-pair-goals-win",
-   "published": "2026-12-18T05:14:32Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1218%2Fdm_261218_1217NHL_Recap%2Fdm_261218_1217NHL_Recap.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Check out the best of Connor McDavid's performance in the Oilers' win.",
-   "league": "NHL"
-  },
-  {
-   "headline": "Nico Hischier and Connor Brown score as Devils beat Maple Leafs 2-1",
-   "link": "http://www.espn.com/nhl/recap?gameId=401892948",
-   "published": "2026-12-18T05:10:32Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fhockey%2Fnhl%2Fevents%2F401892948.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "\u2014 Nico Hischier and Connor Brown scored, Connor Hellebuyck made 20 saves and the New Jersey Devils beat the Toronto Maple Leafs 2-1 on Thursday night.",
-   "league": "NHL"
   },
   {
    "headline": "2027 NFL Draft: Top 50 Big Board features 6 QBs, including a pair in the top 10",
@@ -1228,24 +1246,6 @@
    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F18%2F6ff6d0a3-03c8-4984-b4b1-d230df89a82e%2Fmike-evans-49ers.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Evans dealt with Achilles tendinitis in his other leg earlier in the season",
    "source": "CBS",
-   "league": "NFL"
-  },
-  {
-   "headline": "MVP leader Brock Purdy, 49ers deliver jolt to Chargers",
-   "link": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf",
-   "published": "2026-12-18T04:47:47Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1218%2Fr1761480_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
-   "league": "NFL"
-  },
-  {
-   "headline": "49ers were brilliant yet maddening in win over Chargers",
-   "link": "https://sports.yahoo.com/nfl/articles/49ers-were-brilliant-yet-maddening-044636402.html",
-   "published": "2026-12-18T04:46:36.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/3b24f4a24241855eb7843dcb375737f82edec2a9d24f6a3ca5c66cfc6e7ba03b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F6bf2c07892fe909dfb643126993d69b6.jpg",
-   "blurb": "The 49ers improved to 13-1 with a lopsided road win against the Chargers on Thursday night, but it wasn\u2019t quite as impressive as the score would indicate. The NFC West...",
-   "source": "YAHOO",
    "league": "NFL"
   },
   {
@@ -1457,8 +1457,8 @@
   }
  ],
  "source_mix": {
-  "ESPN": 60,
-  "YAHOO": 60,
+  "ESPN": 61,
+  "YAHOO": 59,
   "CBS": 38
  },
  "degraded_sources": []
