@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T15:46:03.544999+00:00",
+ "generated_at": "2026-12-18T16:15:59.750000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -9,9 +9,24 @@
      "espn_event_id": "401874405",
      "matchup": "CONN @ FAU",
      "commence": "2026-12-18T16:00Z",
+     "status": "in",
+     "detail": "9:44 - 1st",
+     "score": "CONN 0 - FAU 0",
+     "away_to": null,
+     "home_to": null
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "games": [
+    {
+     "espn_event_id": "401891810",
+     "matchup": "CHI @ OTT",
+     "commence": "2026-12-18T18:00Z",
      "status": "pre",
-     "detail": "12/18 - 8:00 AM PT",
-     "score": "CONN 0 - FAU 0"
+     "detail": "12/18 - 10:00 AM PT",
+     "score": "CHI 0 - OTT 0"
     }
    ]
   }
