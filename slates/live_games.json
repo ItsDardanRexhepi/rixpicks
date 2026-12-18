@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T22:30:49.975000+00:00",
+ "generated_at": "2026-12-18T22:46:03.708999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "CIN @ ALA",
      "commence": "2026-12-18T19:30Z",
      "status": "in",
-     "detail": "9:58 - 4th",
-     "score": "CIN 17 - ALA 34",
+     "detail": "4:41 - 4th",
+     "score": "CIN 20 - ALA 34",
      "away_to": null,
      "home_to": null
     }
@@ -115,8 +115,18 @@
      "matchup": "USI @ VAN",
      "commence": "2026-12-18T22:00Z",
      "status": "in",
-     "detail": "8:10 - 1st",
-     "score": "USI 14 - VAN 29",
+     "detail": "0:38 - 1st",
+     "score": "USI 20 - VAN 43",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401916294",
+     "matchup": "MIZ @ IU",
+     "commence": "2026-12-18T22:30Z",
+     "status": "in",
+     "detail": "12:53 - 1st",
+     "score": "MIZ 7 - IU 19",
      "away_to": null,
      "home_to": null
     },
