@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T20:45:52.380999+00:00",
+ "generated_at": "2026-12-18T21:00:52.104000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "CIN @ ALA",
      "commence": "2026-12-18T19:30Z",
      "status": "in",
-     "detail": "2:10 - 2nd",
-     "score": "CIN 0 - ALA 12",
+     "detail": "0:33 - 2nd",
+     "score": "CIN 0 - ALA 13",
      "away_to": null,
      "home_to": null
     }
@@ -25,8 +25,8 @@
      "matchup": "CHI @ OTT",
      "commence": "2026-12-18T18:00Z",
      "status": "in",
-     "detail": "5:33 - 3rd",
-     "score": "CHI 3 - OTT 1",
+     "detail": "End of 3rd",
+     "score": "CHI 5 - OTT 1",
      "away_to": null,
      "home_to": null
     }
@@ -50,6 +50,14 @@
      "status": "pre",
      "detail": "12/18 - 2:30 PM PT",
      "score": "MIZ 0 - IU 0"
+    },
+    {
+     "espn_event_id": "401911353",
+     "matchup": "GCU @ FLA",
+     "commence": "2026-12-18T23:00Z",
+     "status": "pre",
+     "detail": "12/18 - 3:00 PM PT",
+     "score": "GCU 0 - FLA 0"
     }
    ]
   }
