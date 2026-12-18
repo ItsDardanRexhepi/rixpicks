@@ -1,146 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-15T23:45:46.636000+00:00",
+ "generated_at": "2026-12-18T15:00:58.600000+00:00",
  "leagues": [
   {
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874403",
-     "matchup": "KENN @ TLSA",
-     "commence": "2026-12-15T22:30Z",
-     "status": "in",
-     "detail": "2:29 - 2nd",
-     "score": "KENN 17 - TLSA 14",
-     "away_to": null,
-     "home_to": null
-    }
-   ]
-  },
-  {
-   "league": "NBA",
-   "games": [
-    {
-     "espn_event_id": "401910115",
-     "matchup": "SA @ CLE",
-     "commence": "2026-12-16T01:00Z",
+     "espn_event_id": "401874405",
+     "matchup": "CONN @ FAU",
+     "commence": "2026-12-18T16:00Z",
      "status": "pre",
-     "detail": "12/15 - 5:00 PM PT",
-     "score": "SA 0 - CLE 0"
-    }
-   ]
-  },
-  {
-   "league": "NHL",
-   "games": [
-    {
-     "espn_event_id": "401892931",
-     "matchup": "FLA @ BOS",
-     "commence": "2026-12-16T00:00Z",
-     "status": "pre",
-     "detail": "12/15 - 4:00 PM PT",
-     "score": "FLA 0 - BOS 0"
-    },
-    {
-     "espn_event_id": "401892932",
-     "matchup": "CGY @ BUF",
-     "commence": "2026-12-16T00:00Z",
-     "status": "pre",
-     "detail": "12/15 - 4:00 PM PT",
-     "score": "CGY 0 - BUF 0"
-    },
-    {
-     "espn_event_id": "401892934",
-     "matchup": "NYR @ NJ",
-     "commence": "2026-12-16T00:00Z",
-     "status": "pre",
-     "detail": "12/15 - 4:00 PM PT",
-     "score": "NYR 0 - NJ 0"
-    },
-    {
-     "espn_event_id": "401892935",
-     "matchup": "TB @ PIT",
-     "commence": "2026-12-16T00:00Z",
-     "status": "pre",
-     "detail": "12/15 - 4:00 PM PT",
-     "score": "TB 0 - PIT 0"
-    },
-    {
-     "espn_event_id": "401892936",
-     "matchup": "CAR @ CBJ",
-     "commence": "2026-12-16T00:00Z",
-     "status": "pre",
-     "detail": "12/15 - 4:00 PM PT",
-     "score": "CAR 0 - CBJ 0"
-    },
-    {
-     "espn_event_id": "401892933",
-     "matchup": "LA @ DET",
-     "commence": "2026-12-16T00:30Z",
-     "status": "pre",
-     "detail": "12/15 - 4:30 PM PT",
-     "score": "LA 0 - DET 0"
-    },
-    {
-     "espn_event_id": "401892937",
-     "matchup": "WPG @ STL",
-     "commence": "2026-12-16T01:00Z",
-     "status": "pre",
-     "detail": "12/15 - 5:00 PM PT",
-     "score": "WPG 0 - STL 0"
-    },
-    {
-     "espn_event_id": "401892938",
-     "matchup": "SEA @ NSH",
-     "commence": "2026-12-16T01:00Z",
-     "status": "pre",
-     "detail": "12/15 - 5:00 PM PT",
-     "score": "SEA 0 - NSH 0"
-    },
-    {
-     "espn_event_id": "401892939",
-     "matchup": "TOR @ MIN",
-     "commence": "2026-12-16T01:00Z",
-     "status": "pre",
-     "detail": "12/15 - 5:00 PM PT",
-     "score": "TOR 0 - MIN 0"
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "games": [
-    {
-     "espn_event_id": "401909570",
-     "matchup": "CAM @ DUKE",
-     "commence": "2026-12-16T00:00Z",
-     "status": "pre",
-     "detail": "12/15 - 4:00 PM PT",
-     "score": "CAM 0 - DUKE 0"
-    },
-    {
-     "espn_event_id": "401920689",
-     "matchup": "DSU @ CONN",
-     "commence": "2026-12-16T00:00Z",
-     "status": "pre",
-     "detail": "12/15 - 4:00 PM PT",
-     "score": "DSU 0 - CONN 0"
-    },
-    {
-     "espn_event_id": "401920754",
-     "matchup": "YSU @ MISS",
-     "commence": "2026-12-16T00:00Z",
-     "status": "pre",
-     "detail": "12/15 - 4:00 PM PT",
-     "score": "YSU 0 - MISS 0"
-    },
-    {
-     "espn_event_id": "401921137",
-     "matchup": "UIW @ TTU",
-     "commence": "2026-12-16T00:30Z",
-     "status": "pre",
-     "detail": "12/15 - 4:30 PM PT",
-     "score": "UIW 0 - TTU 0"
+     "detail": "12/18 - 8:00 AM PT",
+     "score": "CONN 0 - FAU 0"
     }
    ]
   }
