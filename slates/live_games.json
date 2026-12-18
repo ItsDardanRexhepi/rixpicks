@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T19:45:56.160999+00:00",
+ "generated_at": "2026-12-18T20:00:50.400999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,18 +10,10 @@
      "matchup": "CIN @ ALA",
      "commence": "2026-12-18T19:30Z",
      "status": "in",
-     "detail": "9:23 - 1st",
-     "score": "CIN 0 - ALA 0",
+     "detail": "4:08 - 1st",
+     "score": "CIN 0 - ALA 3",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401874405",
-     "matchup": "CONN @ FAU",
-     "commence": "2026-12-18T16:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "CONN 42 - FAU 17"
     }
    ]
   },
@@ -33,10 +25,23 @@
      "matchup": "CHI @ OTT",
      "commence": "2026-12-18T18:00Z",
      "status": "in",
-     "detail": "5:40 - 2nd",
+     "detail": "End of 2nd",
      "score": "CHI 1 - OTT 0",
      "away_to": null,
      "home_to": null
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "games": [
+    {
+     "espn_event_id": "401921828",
+     "matchup": "USI @ VAN",
+     "commence": "2026-12-18T22:00Z",
+     "status": "pre",
+     "detail": "12/18 - 2:00 PM PT",
+     "score": "USI 0 - VAN 0"
     }
    ]
   }
