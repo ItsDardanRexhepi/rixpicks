@@ -1,19 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T22:46:03.708999+00:00",
+ "generated_at": "2026-12-18T23:30:47.960000+00:00",
  "leagues": [
   {
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874406",
-     "matchup": "CIN @ ALA",
-     "commence": "2026-12-18T19:30Z",
-     "status": "in",
-     "detail": "4:41 - 4th",
-     "score": "CIN 20 - ALA 34",
-     "away_to": null,
-     "home_to": null
+     "espn_event_id": "401874295",
+     "matchup": "IU @ BYU",
+     "commence": "2026-12-19T01:00Z",
+     "status": "pre",
+     "detail": "12/18 - 5:00 PM PT",
+     "score": "IU 0 - BYU 0"
     }
    ]
   },
@@ -67,6 +65,54 @@
      "status": "pre",
      "detail": "12/18 - 4:30 PM PT",
      "score": "CLE 0 - DET 0"
+    },
+    {
+     "espn_event_id": "401910134",
+     "matchup": "LAC @ MIA",
+     "commence": "2026-12-19T01:00Z",
+     "status": "pre",
+     "detail": "12/18 - 5:00 PM PT",
+     "score": "LAC 0 - MIA 0"
+    },
+    {
+     "espn_event_id": "401910140",
+     "matchup": "HOU @ MEM",
+     "commence": "2026-12-19T01:00Z",
+     "status": "pre",
+     "detail": "12/18 - 5:00 PM PT",
+     "score": "HOU 0 - MEM 0"
+    },
+    {
+     "espn_event_id": "401910141",
+     "matchup": "PHX @ MIL",
+     "commence": "2026-12-19T01:00Z",
+     "status": "pre",
+     "detail": "12/18 - 5:00 PM PT",
+     "score": "PHX 0 - MIL 0"
+    },
+    {
+     "espn_event_id": "401910142",
+     "matchup": "LAL @ MIN",
+     "commence": "2026-12-19T01:00Z",
+     "status": "pre",
+     "detail": "12/18 - 5:00 PM PT",
+     "score": "LAL 0 - MIN 0"
+    },
+    {
+     "espn_event_id": "401910143",
+     "matchup": "SAC @ NO",
+     "commence": "2026-12-19T01:00Z",
+     "status": "pre",
+     "detail": "12/18 - 5:00 PM PT",
+     "score": "SAC 0 - NO 0"
+    },
+    {
+     "espn_event_id": "401910144",
+     "matchup": "CHI @ SA",
+     "commence": "2026-12-19T01:00Z",
+     "status": "pre",
+     "detail": "12/18 - 5:00 PM PT",
+     "score": "CHI 0 - SA 0"
     }
    ]
   },
@@ -104,6 +150,14 @@
      "status": "pre",
      "detail": "12/18 - 4:30 PM PT",
      "score": "MTL 0 - BUF 0"
+    },
+    {
+     "espn_event_id": "401892958",
+     "matchup": "ANA @ MIN",
+     "commence": "2026-12-19T01:00Z",
+     "status": "pre",
+     "detail": "12/18 - 5:00 PM PT",
+     "score": "ANA 0 - MIN 0"
     }
    ]
   },
@@ -111,12 +165,22 @@
    "league": "NCAAB",
    "games": [
     {
+     "espn_event_id": "401911353",
+     "matchup": "GCU @ FLA",
+     "commence": "2026-12-18T23:00Z",
+     "status": "in",
+     "detail": "8:20 - 1st",
+     "score": "GCU 18 - FLA 18",
+     "away_to": null,
+     "home_to": null
+    },
+    {
      "espn_event_id": "401921828",
      "matchup": "USI @ VAN",
      "commence": "2026-12-18T22:00Z",
      "status": "in",
-     "detail": "0:38 - 1st",
-     "score": "USI 20 - VAN 43",
+     "detail": "8:14 - 2nd",
+     "score": "USI 43 - VAN 78",
      "away_to": null,
      "home_to": null
     },
@@ -125,18 +189,18 @@
      "matchup": "MIZ @ IU",
      "commence": "2026-12-18T22:30Z",
      "status": "in",
-     "detail": "12:53 - 1st",
-     "score": "MIZ 7 - IU 19",
+     "detail": "Halftime",
+     "score": "MIZ 20 - IU 46",
      "away_to": null,
      "home_to": null
     },
     {
-     "espn_event_id": "401911353",
-     "matchup": "GCU @ FLA",
-     "commence": "2026-12-18T23:00Z",
+     "espn_event_id": "401920419",
+     "matchup": "HPU @ LSU",
+     "commence": "2026-12-19T01:00Z",
      "status": "pre",
-     "detail": "12/18 - 3:00 PM PT",
-     "score": "GCU 0 - FLA 0"
+     "detail": "12/18 - 5:00 PM PT",
+     "score": "HPU 0 - LSU 0"
     }
    ]
   }
