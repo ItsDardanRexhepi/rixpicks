@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T21:46:27.769999+00:00",
+ "generated_at": "2026-12-18T22:00:47.411000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,10 +10,39 @@
      "matchup": "CIN @ ALA",
      "commence": "2026-12-18T19:30Z",
      "status": "in",
-     "detail": "9:06 - 3rd",
-     "score": "CIN 3 - ALA 13",
+     "detail": "5:48 - 3rd",
+     "score": "CIN 10 - ALA 20",
      "away_to": null,
      "home_to": null
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
+    {
+     "espn_event_id": "401910133",
+     "matchup": "OKC @ CHA",
+     "commence": "2026-12-19T00:00Z",
+     "status": "pre",
+     "detail": "12/18 - 4:00 PM PT",
+     "score": "OKC 0 - CHA 0"
+    },
+    {
+     "espn_event_id": "401910135",
+     "matchup": "NY @ WAS",
+     "commence": "2026-12-19T00:00Z",
+     "status": "pre",
+     "detail": "12/18 - 4:00 PM PT",
+     "score": "NY 0 - WAS 0"
+    },
+    {
+     "espn_event_id": "401910139",
+     "matchup": "GS @ TOR",
+     "commence": "2026-12-19T00:00Z",
+     "status": "pre",
+     "detail": "12/18 - 4:00 PM PT",
+     "score": "GS 0 - TOR 0"
     }
    ]
   },
@@ -21,26 +50,34 @@
    "league": "NHL",
    "games": [
     {
-     "espn_event_id": "401891810",
-     "matchup": "CHI @ OTT",
-     "commence": "2026-12-18T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "CHI 5 - OTT 1"
+     "espn_event_id": "401892955",
+     "matchup": "NSH @ NYR",
+     "commence": "2026-12-19T00:00Z",
+     "status": "pre",
+     "detail": "12/18 - 4:00 PM PT",
+     "score": "NSH 0 - NYR 0"
+    },
+    {
+     "espn_event_id": "401892956",
+     "matchup": "DET @ PHI",
+     "commence": "2026-12-19T00:00Z",
+     "status": "pre",
+     "detail": "12/18 - 4:00 PM PT",
+     "score": "DET 0 - PHI 0"
+    },
+    {
+     "espn_event_id": "401892957",
+     "matchup": "SEA @ PIT",
+     "commence": "2026-12-19T00:00Z",
+     "status": "pre",
+     "detail": "12/18 - 4:00 PM PT",
+     "score": "SEA 0 - PIT 0"
     }
    ]
   },
   {
    "league": "NCAAB",
    "games": [
-    {
-     "espn_event_id": "401921828",
-     "matchup": "USI @ VAN",
-     "commence": "2026-12-18T22:00Z",
-     "status": "pre",
-     "detail": "12/18 - 2:00 PM PT",
-     "score": "USI 0 - VAN 0"
-    },
     {
      "espn_event_id": "401916294",
      "matchup": "MIZ @ IU",
