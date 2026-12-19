@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T20:15:55.403000+00:00",
+ "generated_at": "2026-12-19T20:30:47.324000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -23,18 +23,10 @@
      "matchup": "IOWA @ TENN",
      "commence": "2026-12-19T17:00Z",
      "status": "in",
-     "detail": "8:12 - 4th",
-     "score": "IOWA 19 - TENN 17",
+     "detail": "2:15 - 4th",
+     "score": "IOWA 25 - TENN 24",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401874297",
-     "matchup": "BOIS @ TEX",
-     "commence": "2026-12-19T20:30Z",
-     "status": "pre",
-     "detail": "12/19 - 12:30 PM PT",
-     "score": "BOIS 0 - TEX 0"
     }
    ]
   },
@@ -54,18 +46,10 @@
      "matchup": "CGY @ FLA",
      "commence": "2026-12-19T18:00Z",
      "status": "in",
-     "detail": "12:04 - 3rd",
+     "detail": "4:43 - 3rd",
      "score": "CGY 1 - FLA 4",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401892963",
-     "matchup": "UTA @ EDM",
-     "commence": "2026-12-19T20:30Z",
-     "status": "pre",
-     "detail": "12/19 - 12:30 PM PT",
-     "score": "UTA 0 - EDM 0"
     }
    ]
   },
