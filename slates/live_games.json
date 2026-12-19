@@ -1,118 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T23:45:55.548000+00:00",
+ "generated_at": "2026-12-19T15:00:45.304999+00:00",
  "leagues": [
   {
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874295",
-     "matchup": "IU @ BYU",
-     "commence": "2026-12-19T01:00Z",
+     "espn_event_id": "401874296",
+     "matchup": "IOWA @ TENN",
+     "commence": "2026-12-19T17:00Z",
      "status": "pre",
-     "detail": "12/18 - 5:00 PM PT",
-     "score": "IU 0 - BYU 0"
-    }
-   ]
-  },
-  {
-   "league": "NBA",
-   "games": [
-    {
-     "espn_event_id": "401910133",
-     "matchup": "OKC @ CHA",
-     "commence": "2026-12-19T00:00Z",
-     "status": "pre",
-     "detail": "12/18 - 4:00 PM PT",
-     "score": "OKC 0 - CHA 0"
-    },
-    {
-     "espn_event_id": "401910135",
-     "matchup": "NY @ WAS",
-     "commence": "2026-12-19T00:00Z",
-     "status": "pre",
-     "detail": "12/18 - 4:00 PM PT",
-     "score": "NY 0 - WAS 0"
-    },
-    {
-     "espn_event_id": "401910139",
-     "matchup": "GS @ TOR",
-     "commence": "2026-12-19T00:00Z",
-     "status": "pre",
-     "detail": "12/18 - 4:00 PM PT",
-     "score": "GS 0 - TOR 0"
-    },
-    {
-     "espn_event_id": "401910136",
-     "matchup": "UTAH @ BOS",
-     "commence": "2026-12-19T00:30Z",
-     "status": "pre",
-     "detail": "12/18 - 4:30 PM PT",
-     "score": "UTAH 0 - BOS 0"
-    },
-    {
-     "espn_event_id": "401910137",
-     "matchup": "ORL @ BKN",
-     "commence": "2026-12-19T00:30Z",
-     "status": "pre",
-     "detail": "12/18 - 4:30 PM PT",
-     "score": "ORL 0 - BKN 0"
-    },
-    {
-     "espn_event_id": "401910138",
-     "matchup": "CLE @ DET",
-     "commence": "2026-12-19T00:30Z",
-     "status": "pre",
-     "detail": "12/18 - 4:30 PM PT",
-     "score": "CLE 0 - DET 0"
-    },
-    {
-     "espn_event_id": "401910134",
-     "matchup": "LAC @ MIA",
-     "commence": "2026-12-19T01:00Z",
-     "status": "pre",
-     "detail": "12/18 - 5:00 PM PT",
-     "score": "LAC 0 - MIA 0"
-    },
-    {
-     "espn_event_id": "401910140",
-     "matchup": "HOU @ MEM",
-     "commence": "2026-12-19T01:00Z",
-     "status": "pre",
-     "detail": "12/18 - 5:00 PM PT",
-     "score": "HOU 0 - MEM 0"
-    },
-    {
-     "espn_event_id": "401910141",
-     "matchup": "PHX @ MIL",
-     "commence": "2026-12-19T01:00Z",
-     "status": "pre",
-     "detail": "12/18 - 5:00 PM PT",
-     "score": "PHX 0 - MIL 0"
-    },
-    {
-     "espn_event_id": "401910142",
-     "matchup": "LAL @ MIN",
-     "commence": "2026-12-19T01:00Z",
-     "status": "pre",
-     "detail": "12/18 - 5:00 PM PT",
-     "score": "LAL 0 - MIN 0"
-    },
-    {
-     "espn_event_id": "401910143",
-     "matchup": "SAC @ NO",
-     "commence": "2026-12-19T01:00Z",
-     "status": "pre",
-     "detail": "12/18 - 5:00 PM PT",
-     "score": "SAC 0 - NO 0"
-    },
-    {
-     "espn_event_id": "401910144",
-     "matchup": "CHI @ SA",
-     "commence": "2026-12-19T01:00Z",
-     "status": "pre",
-     "detail": "12/18 - 5:00 PM PT",
-     "score": "CHI 0 - SA 0"
+     "detail": "12/19 - 9:00 AM PT",
+     "score": "IOWA 0 - TENN 0"
     }
    ]
   },
@@ -120,44 +19,12 @@
    "league": "NHL",
    "games": [
     {
-     "espn_event_id": "401892955",
-     "matchup": "NSH @ NYR",
-     "commence": "2026-12-19T00:00Z",
+     "espn_event_id": "401892961",
+     "matchup": "BOS @ NJ",
+     "commence": "2026-12-19T17:00Z",
      "status": "pre",
-     "detail": "12/18 - 4:00 PM PT",
-     "score": "NSH 0 - NYR 0"
-    },
-    {
-     "espn_event_id": "401892956",
-     "matchup": "DET @ PHI",
-     "commence": "2026-12-19T00:00Z",
-     "status": "pre",
-     "detail": "12/18 - 4:00 PM PT",
-     "score": "DET 0 - PHI 0"
-    },
-    {
-     "espn_event_id": "401892957",
-     "matchup": "SEA @ PIT",
-     "commence": "2026-12-19T00:00Z",
-     "status": "pre",
-     "detail": "12/18 - 4:00 PM PT",
-     "score": "SEA 0 - PIT 0"
-    },
-    {
-     "espn_event_id": "401892954",
-     "matchup": "MTL @ BUF",
-     "commence": "2026-12-19T00:30Z",
-     "status": "pre",
-     "detail": "12/18 - 4:30 PM PT",
-     "score": "MTL 0 - BUF 0"
-    },
-    {
-     "espn_event_id": "401892958",
-     "matchup": "ANA @ MIN",
-     "commence": "2026-12-19T01:00Z",
-     "status": "pre",
-     "detail": "12/18 - 5:00 PM PT",
-     "score": "ANA 0 - MIN 0"
+     "detail": "12/19 - 9:00 AM PT",
+     "score": "BOS 0 - NJ 0"
     }
    ]
   },
@@ -165,42 +32,12 @@
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401911353",
-     "matchup": "GCU @ FLA",
-     "commence": "2026-12-18T23:00Z",
-     "status": "in",
-     "detail": "3:17 - 1st",
-     "score": "GCU 29 - FLA 27",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401921828",
-     "matchup": "USI @ VAN",
-     "commence": "2026-12-18T22:00Z",
-     "status": "in",
-     "detail": "3:26 - 2nd",
-     "score": "USI 57 - VAN 88",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401916294",
-     "matchup": "MIZ @ IU",
-     "commence": "2026-12-18T22:30Z",
-     "status": "in",
-     "detail": "15:13 - 2nd",
-     "score": "MIZ 27 - IU 61",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401920419",
-     "matchup": "HPU @ LSU",
-     "commence": "2026-12-19T01:00Z",
+     "espn_event_id": "401909793",
+     "matchup": "KU @ OSU",
+     "commence": "2026-12-19T17:00Z",
      "status": "pre",
-     "detail": "12/18 - 5:00 PM PT",
-     "score": "HPU 0 - LSU 0"
+     "detail": "12/19 - 9:00 AM PT",
+     "score": "KU 0 - OSU 0"
     }
    ]
   }
