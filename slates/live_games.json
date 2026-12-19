@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T23:00:47.990000+00:00",
+ "generated_at": "2026-12-19T23:15:52.052999+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,7 +10,7 @@
      "matchup": "SEA @ PHI",
      "commence": "2026-12-19T22:00Z",
      "status": "in",
-     "detail": "1:07 - 2nd",
+     "detail": "Halftime",
      "score": "SEA 6 - PHI 10",
      "away_to": null,
      "home_to": null
@@ -25,8 +25,8 @@
      "matchup": "BOIS @ TEX",
      "commence": "2026-12-19T20:30Z",
      "status": "in",
-     "detail": "8:12 - 3rd",
-     "score": "BOIS 6 - TEX 27",
+     "detail": "6:03 - 3rd",
+     "score": "BOIS 12 - TEX 27",
      "away_to": null,
      "home_to": null
     },
@@ -43,6 +43,16 @@
   {
    "league": "NBA",
    "games": [
+    {
+     "espn_event_id": "401910145",
+     "matchup": "POR @ CHA",
+     "commence": "2026-12-19T23:00Z",
+     "status": "in",
+     "detail": "8:40 - 1st",
+     "score": "POR 7 - CHA 4",
+     "away_to": null,
+     "home_to": null
+    },
     {
      "espn_event_id": "401910146",
      "matchup": "ORL @ ATL",
@@ -69,7 +79,7 @@
      "matchup": "UTA @ EDM",
      "commence": "2026-12-19T20:30Z",
      "status": "in",
-     "detail": "6:34 - 3rd",
+     "detail": "4:14 - OT",
      "score": "UTA 2 - EDM 2",
      "away_to": null,
      "home_to": null
@@ -124,8 +134,8 @@
      "matchup": "GONZ @ MSU",
      "commence": "2026-12-19T22:00Z",
      "status": "in",
-     "detail": "1:01 - 1st",
-     "score": "GONZ 31 - MSU 30",
+     "detail": "Halftime",
+     "score": "GONZ 32 - MSU 32",
      "away_to": null,
      "home_to": null
     },
@@ -134,8 +144,8 @@
      "matchup": "QUIN @ UCLA",
      "commence": "2026-12-19T21:30Z",
      "status": "in",
-     "detail": "10:56 - 2nd",
-     "score": "QUIN 31 - UCLA 84",
+     "detail": "6:36 - 2nd",
+     "score": "QUIN 39 - UCLA 94",
      "away_to": null,
      "home_to": null
     },
@@ -144,8 +154,8 @@
      "matchup": "JAX @ USC",
      "commence": "2026-12-19T21:30Z",
      "status": "in",
-     "detail": "11:25 - 2nd",
-     "score": "JAX 36 - USC 66",
+     "detail": "5:42 - 2nd",
+     "score": "JAX 44 - USC 80",
      "away_to": null,
      "home_to": null
     },
