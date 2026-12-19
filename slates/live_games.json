@@ -1,7 +1,20 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T19:45:54.160000+00:00",
+ "generated_at": "2026-12-19T20:15:55.403000+00:00",
  "leagues": [
+  {
+   "league": "NFL",
+   "games": [
+    {
+     "espn_event_id": "401873125",
+     "matchup": "SEA @ PHI",
+     "commence": "2026-12-19T22:00Z",
+     "status": "pre",
+     "detail": "12/19 - 2:00 PM PT",
+     "score": "SEA 0 - PHI 0"
+    }
+   ]
+  },
   {
    "league": "CFB",
    "games": [
@@ -10,8 +23,8 @@
      "matchup": "IOWA @ TENN",
      "commence": "2026-12-19T17:00Z",
      "status": "in",
-     "detail": "2:16 - 3rd",
-     "score": "IOWA 16 - TENN 17",
+     "detail": "8:12 - 4th",
+     "score": "IOWA 19 - TENN 17",
      "away_to": null,
      "home_to": null
     },
@@ -41,7 +54,7 @@
      "matchup": "CGY @ FLA",
      "commence": "2026-12-19T18:00Z",
      "status": "in",
-     "detail": "End of 2nd",
+     "detail": "12:04 - 3rd",
      "score": "CGY 1 - FLA 4",
      "away_to": null,
      "home_to": null
@@ -90,6 +103,14 @@
      "status": "pre",
      "detail": "12/19 - 1:30 PM PT",
      "score": "JAX 0 - USC 0"
+    },
+    {
+     "espn_event_id": "401921675",
+     "matchup": "GONZ @ MSU",
+     "commence": "2026-12-19T22:00Z",
+     "status": "pre",
+     "detail": "12/19 - 2:00 PM PT",
+     "score": "GONZ 0 - MSU 0"
     }
    ]
   }
