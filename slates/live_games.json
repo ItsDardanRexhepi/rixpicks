@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T21:30:48.625999+00:00",
+ "generated_at": "2026-12-19T21:45:53.100999+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -23,8 +23,8 @@
      "matchup": "BOIS @ TEX",
      "commence": "2026-12-19T20:30Z",
      "status": "in",
-     "detail": "14:14 - 2nd",
-     "score": "BOIS 0 - TEX 7",
+     "detail": "7:46 - 2nd",
+     "score": "BOIS 0 - TEX 14",
      "away_to": null,
      "home_to": null
     }
@@ -59,7 +59,7 @@
      "matchup": "UTA @ EDM",
      "commence": "2026-12-19T20:30Z",
      "status": "in",
-     "detail": "End of 1st",
+     "detail": "16:57 - 2nd",
      "score": "UTA 0 - EDM 1",
      "away_to": null,
      "home_to": null
@@ -70,12 +70,32 @@
    "league": "NCAAB",
    "games": [
     {
+     "espn_event_id": "401924862",
+     "matchup": "QUIN @ UCLA",
+     "commence": "2026-12-19T21:30Z",
+     "status": "in",
+     "detail": "15:28 - 1st",
+     "score": "QUIN 3 - UCLA 9",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401920883",
+     "matchup": "JAX @ USC",
+     "commence": "2026-12-19T21:30Z",
+     "status": "in",
+     "detail": "13:55 - 1st",
+     "score": "JAX 7 - USC 7",
+     "away_to": null,
+     "home_to": null
+    },
+    {
      "espn_event_id": "401909735",
      "matchup": "WVU @ WAKE",
      "commence": "2026-12-19T20:45Z",
      "status": "in",
-     "detail": "2:33 - 1st",
-     "score": "WVU 34 - WAKE 34",
+     "detail": "Halftime",
+     "score": "WVU 40 - WAKE 38",
      "away_to": null,
      "home_to": null
     },
