@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T20:30:47.324000+00:00",
+ "generated_at": "2026-12-19T20:45:47.902000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -22,9 +22,17 @@
      "espn_event_id": "401874296",
      "matchup": "IOWA @ TENN",
      "commence": "2026-12-19T17:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "IOWA 25 - TENN 24"
+    },
+    {
+     "espn_event_id": "401874297",
+     "matchup": "BOIS @ TEX",
+     "commence": "2026-12-19T20:30Z",
      "status": "in",
-     "detail": "2:15 - 4th",
-     "score": "IOWA 25 - TENN 24",
+     "detail": "12:41 - 1st",
+     "score": "BOIS 0 - TEX 0",
      "away_to": null,
      "home_to": null
     }
@@ -45,9 +53,17 @@
      "espn_event_id": "401892962",
      "matchup": "CGY @ FLA",
      "commence": "2026-12-19T18:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "CGY 1 - FLA 4"
+    },
+    {
+     "espn_event_id": "401892963",
+     "matchup": "UTA @ EDM",
+     "commence": "2026-12-19T20:30Z",
      "status": "in",
-     "detail": "4:43 - 3rd",
-     "score": "CGY 1 - FLA 4",
+     "detail": "20:00 - 1st",
+     "score": "UTA 0 - EDM 0",
      "away_to": null,
      "home_to": null
     }
@@ -63,14 +79,6 @@
      "status": "post",
      "detail": "Final",
      "score": "KU 90 - OSU 82"
-    },
-    {
-     "espn_event_id": "401909735",
-     "matchup": "WVU @ WAKE",
-     "commence": "2026-12-19T20:45Z",
-     "status": "pre",
-     "detail": "12/19 - 12:45 PM PT",
-     "score": "WVU 0 - WAKE 0"
     },
     {
      "espn_event_id": "401924862",
