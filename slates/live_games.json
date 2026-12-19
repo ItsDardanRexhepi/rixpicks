@@ -1,31 +1,10 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T16:45:47.902000+00:00",
+ "generated_at": "2026-12-19T17:00:44.388000+00:00",
  "leagues": [
-  {
-   "league": "CFB",
-   "games": [
-    {
-     "espn_event_id": "401874296",
-     "matchup": "IOWA @ TENN",
-     "commence": "2026-12-19T17:00Z",
-     "status": "pre",
-     "detail": "12/19 - 9:00 AM PT",
-     "score": "IOWA 0 - TENN 0"
-    }
-   ]
-  },
   {
    "league": "NHL",
    "games": [
-    {
-     "espn_event_id": "401892961",
-     "matchup": "BOS @ NJ",
-     "commence": "2026-12-19T17:00Z",
-     "status": "pre",
-     "detail": "12/19 - 9:00 AM PT",
-     "score": "BOS 0 - NJ 0"
-    },
     {
      "espn_event_id": "401892962",
      "matchup": "CGY @ FLA",
@@ -33,19 +12,6 @@
      "status": "pre",
      "detail": "12/19 - 10:00 AM PT",
      "score": "CGY 0 - FLA 0"
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "games": [
-    {
-     "espn_event_id": "401909793",
-     "matchup": "KU @ OSU",
-     "commence": "2026-12-19T17:00Z",
-     "status": "pre",
-     "detail": "12/19 - 9:00 AM PT",
-     "score": "KU 0 - OSU 0"
     }
    ]
   }
