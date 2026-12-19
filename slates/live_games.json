@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T18:30:51.652999+00:00",
+ "generated_at": "2026-12-19T18:46:03.071000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "IOWA @ TENN",
      "commence": "2026-12-19T17:00Z",
      "status": "in",
-     "detail": "3:46 - 2nd",
+     "detail": "0:20 - 2nd",
      "score": "IOWA 16 - TENN 7",
      "away_to": null,
      "home_to": null
@@ -33,8 +33,8 @@
      "matchup": "BOS @ NJ",
      "commence": "2026-12-19T17:00Z",
      "status": "in",
-     "detail": "8:39 - 2nd",
-     "score": "BOS 1 - NJ 3",
+     "detail": "1:07 - 2nd",
+     "score": "BOS 1 - NJ 4",
      "away_to": null,
      "home_to": null
     },
@@ -43,8 +43,8 @@
      "matchup": "CGY @ FLA",
      "commence": "2026-12-19T18:00Z",
      "status": "in",
-     "detail": "7:44 - 1st",
-     "score": "CGY 0 - FLA 1",
+     "detail": "End of 1st",
+     "score": "CGY 0 - FLA 3",
      "away_to": null,
      "home_to": null
     },
@@ -66,10 +66,18 @@
      "matchup": "KU @ OSU",
      "commence": "2026-12-19T17:00Z",
      "status": "in",
-     "detail": "14:43 - 2nd",
-     "score": "KU 56 - OSU 41",
+     "detail": "10:07 - 2nd",
+     "score": "KU 65 - OSU 45",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401909735",
+     "matchup": "WVU @ WAKE",
+     "commence": "2026-12-19T20:45Z",
+     "status": "pre",
+     "detail": "12/19 - 12:45 PM PT",
+     "score": "WVU 0 - WAKE 0"
     }
    ]
   }
