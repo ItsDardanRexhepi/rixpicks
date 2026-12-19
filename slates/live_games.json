@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T15:30:48.590000+00:00",
+ "generated_at": "2026-12-19T16:00:57.491000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -25,6 +25,14 @@
      "status": "pre",
      "detail": "12/19 - 9:00 AM PT",
      "score": "BOS 0 - NJ 0"
+    },
+    {
+     "espn_event_id": "401892962",
+     "matchup": "CGY @ FLA",
+     "commence": "2026-12-19T18:00Z",
+     "status": "pre",
+     "detail": "12/19 - 10:00 AM PT",
+     "score": "CGY 0 - FLA 0"
     }
    ]
   },
