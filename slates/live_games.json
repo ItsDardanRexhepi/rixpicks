@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T19:30:55.238000+00:00",
+ "generated_at": "2026-12-19T19:45:54.160000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "IOWA @ TENN",
      "commence": "2026-12-19T17:00Z",
      "status": "in",
-     "detail": "4:49 - 3rd",
-     "score": "IOWA 16 - TENN 10",
+     "detail": "2:16 - 3rd",
+     "score": "IOWA 16 - TENN 17",
      "away_to": null,
      "home_to": null
     },
@@ -32,18 +32,16 @@
      "espn_event_id": "401892961",
      "matchup": "BOS @ NJ",
      "commence": "2026-12-19T17:00Z",
-     "status": "in",
-     "detail": "5:53 - 3rd",
-     "score": "BOS 1 - NJ 4",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "BOS 2 - NJ 5"
     },
     {
      "espn_event_id": "401892962",
      "matchup": "CGY @ FLA",
      "commence": "2026-12-19T18:00Z",
      "status": "in",
-     "detail": "6:13 - 2nd",
+     "detail": "End of 2nd",
      "score": "CGY 1 - FLA 4",
      "away_to": null,
      "home_to": null
