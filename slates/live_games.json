@@ -1,20 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T21:45:53.100999+00:00",
+ "generated_at": "2026-12-19T22:00:51.398000+00:00",
  "leagues": [
-  {
-   "league": "NFL",
-   "games": [
-    {
-     "espn_event_id": "401873125",
-     "matchup": "SEA @ PHI",
-     "commence": "2026-12-19T22:00Z",
-     "status": "pre",
-     "detail": "12/19 - 2:00 PM PT",
-     "score": "SEA 0 - PHI 0"
-    }
-   ]
-  },
   {
    "league": "CFB",
    "games": [
@@ -23,7 +10,7 @@
      "matchup": "BOIS @ TEX",
      "commence": "2026-12-19T20:30Z",
      "status": "in",
-     "detail": "7:46 - 2nd",
+     "detail": "2:00 - 2nd",
      "score": "BOIS 0 - TEX 14",
      "away_to": null,
      "home_to": null
@@ -40,6 +27,14 @@
      "status": "pre",
      "detail": "12/19 - 3:00 PM PT",
      "score": "POR 0 - CHA 0"
+    },
+    {
+     "espn_event_id": "401910146",
+     "matchup": "ORL @ ATL",
+     "commence": "2026-12-20T00:00Z",
+     "status": "pre",
+     "detail": "12/19 - 4:00 PM PT",
+     "score": "ORL 0 - ATL 0"
     }
    ]
   },
@@ -47,22 +42,54 @@
    "league": "NHL",
    "games": [
     {
-     "espn_event_id": "401892962",
-     "matchup": "CGY @ FLA",
-     "commence": "2026-12-19T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "CGY 1 - FLA 4"
-    },
-    {
      "espn_event_id": "401892963",
      "matchup": "UTA @ EDM",
      "commence": "2026-12-19T20:30Z",
      "status": "in",
-     "detail": "16:57 - 2nd",
+     "detail": "9:53 - 2nd",
      "score": "UTA 0 - EDM 1",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401892964",
+     "matchup": "TB @ TOR",
+     "commence": "2026-12-20T00:00Z",
+     "status": "pre",
+     "detail": "12/19 - 4:00 PM PT",
+     "score": "TB 0 - TOR 0"
+    },
+    {
+     "espn_event_id": "401892965",
+     "matchup": "STL @ WAS",
+     "commence": "2026-12-20T00:00Z",
+     "status": "pre",
+     "detail": "12/19 - 4:00 PM PT",
+     "score": "STL 0 - WAS 0"
+    },
+    {
+     "espn_event_id": "401892966",
+     "matchup": "LA @ CBJ",
+     "commence": "2026-12-20T00:00Z",
+     "status": "pre",
+     "detail": "12/19 - 4:00 PM PT",
+     "score": "LA 0 - CBJ 0"
+    },
+    {
+     "espn_event_id": "401892967",
+     "matchup": "MTL @ MIN",
+     "commence": "2026-12-20T00:00Z",
+     "status": "pre",
+     "detail": "12/19 - 4:00 PM PT",
+     "score": "MTL 0 - MIN 0"
+    },
+    {
+     "espn_event_id": "401892968",
+     "matchup": "DAL @ WPG",
+     "commence": "2026-12-20T00:00Z",
+     "status": "pre",
+     "detail": "12/19 - 4:00 PM PT",
+     "score": "DAL 0 - WPG 0"
     }
    ]
   },
@@ -74,8 +101,8 @@
      "matchup": "QUIN @ UCLA",
      "commence": "2026-12-19T21:30Z",
      "status": "in",
-     "detail": "15:28 - 1st",
-     "score": "QUIN 3 - UCLA 9",
+     "detail": "9:03 - 1st",
+     "score": "QUIN 12 - UCLA 29",
      "away_to": null,
      "home_to": null
     },
@@ -84,8 +111,8 @@
      "matchup": "JAX @ USC",
      "commence": "2026-12-19T21:30Z",
      "status": "in",
-     "detail": "13:55 - 1st",
-     "score": "JAX 7 - USC 7",
+     "detail": "8:18 - 1st",
+     "score": "JAX 18 - USC 20",
      "away_to": null,
      "home_to": null
     },
@@ -94,18 +121,10 @@
      "matchup": "WVU @ WAKE",
      "commence": "2026-12-19T20:45Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "WVU 40 - WAKE 38",
+     "detail": "18:06 - 2nd",
+     "score": "WVU 46 - WAKE 38",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401921675",
-     "matchup": "GONZ @ MSU",
-     "commence": "2026-12-19T22:00Z",
-     "status": "pre",
-     "detail": "12/19 - 2:00 PM PT",
-     "score": "GONZ 0 - MSU 0"
     },
     {
      "espn_event_id": "401909747",
@@ -114,6 +133,14 @@
      "status": "pre",
      "detail": "12/19 - 3:30 PM PT",
      "score": "ARK 0 - ARIZ 0"
+    },
+    {
+     "espn_event_id": "401918964",
+     "matchup": "NCSU @ MISS",
+     "commence": "2026-12-20T00:00Z",
+     "status": "pre",
+     "detail": "12/19 - 4:00 PM PT",
+     "score": "NCSU 0 - MISS 0"
     }
    ]
   }
