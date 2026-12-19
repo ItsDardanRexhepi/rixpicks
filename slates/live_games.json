@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T23:15:52.052999+00:00",
+ "generated_at": "2026-12-19T23:45:57.568000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,10 +10,18 @@
      "matchup": "SEA @ PHI",
      "commence": "2026-12-19T22:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "SEA 6 - PHI 10",
+     "detail": "7:14 - 3rd",
+     "score": "SEA 9 - PHI 17",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401873126",
+     "matchup": "CHI @ BUF",
+     "commence": "2026-12-20T01:20Z",
+     "status": "pre",
+     "detail": "12/19 - 5:20 PM PT",
+     "score": "CHI 0 - BUF 0"
     }
    ]
   },
@@ -25,8 +33,8 @@
      "matchup": "BOIS @ TEX",
      "commence": "2026-12-19T20:30Z",
      "status": "in",
-     "detail": "6:03 - 3rd",
-     "score": "BOIS 12 - TEX 27",
+     "detail": "12:03 - 4th",
+     "score": "BOIS 12 - TEX 41",
      "away_to": null,
      "home_to": null
     },
@@ -48,8 +56,8 @@
      "matchup": "POR @ CHA",
      "commence": "2026-12-19T23:00Z",
      "status": "in",
-     "detail": "8:40 - 1st",
-     "score": "POR 7 - CHA 4",
+     "detail": "8:45 - 2nd",
+     "score": "POR 31 - CHA 28",
      "away_to": null,
      "home_to": null
     },
@@ -78,11 +86,9 @@
      "espn_event_id": "401892963",
      "matchup": "UTA @ EDM",
      "commence": "2026-12-19T20:30Z",
-     "status": "in",
-     "detail": "4:14 - OT",
-     "score": "UTA 2 - EDM 2",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final/OT",
+     "score": "UTA 2 - EDM 3"
     },
     {
      "espn_event_id": "401892964",
@@ -134,8 +140,18 @@
      "matchup": "GONZ @ MSU",
      "commence": "2026-12-19T22:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "GONZ 32 - MSU 32",
+     "detail": "9:08 - 2nd",
+     "score": "GONZ 54 - MSU 57",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401909747",
+     "matchup": "ARK @ ARIZ",
+     "commence": "2026-12-19T23:30Z",
+     "status": "in",
+     "detail": "13:33 - 1st",
+     "score": "ARK 15 - ARIZ 14",
      "away_to": null,
      "home_to": null
     },
@@ -143,21 +159,17 @@
      "espn_event_id": "401924862",
      "matchup": "QUIN @ UCLA",
      "commence": "2026-12-19T21:30Z",
-     "status": "in",
-     "detail": "6:36 - 2nd",
-     "score": "QUIN 39 - UCLA 94",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "QUIN 46 - UCLA 114"
     },
     {
      "espn_event_id": "401920883",
      "matchup": "JAX @ USC",
      "commence": "2026-12-19T21:30Z",
-     "status": "in",
-     "detail": "5:42 - 2nd",
-     "score": "JAX 44 - USC 80",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "JAX 52 - USC 97"
     },
     {
      "espn_event_id": "401909735",
@@ -168,20 +180,28 @@
      "score": "WVU 83 - WAKE 69"
     },
     {
-     "espn_event_id": "401909747",
-     "matchup": "ARK @ ARIZ",
-     "commence": "2026-12-19T23:30Z",
-     "status": "pre",
-     "detail": "12/19 - 3:30 PM PT",
-     "score": "ARK 0 - ARIZ 0"
-    },
-    {
      "espn_event_id": "401918964",
      "matchup": "NCSU @ MISS",
      "commence": "2026-12-20T00:00Z",
      "status": "pre",
      "detail": "12/19 - 4:00 PM PT",
      "score": "NCSU 0 - MISS 0"
+    },
+    {
+     "espn_event_id": "401920466",
+     "matchup": "DEP @ SJU",
+     "commence": "2026-12-20T01:30Z",
+     "status": "pre",
+     "detail": "12/19 - 5:30 PM PT",
+     "score": "DEP 0 - SJU 0"
+    },
+    {
+     "espn_event_id": "401925870",
+     "matchup": "USU @ TLSA",
+     "commence": "2026-12-20T01:30Z",
+     "status": "pre",
+     "detail": "12/19 - 5:30 PM PT",
+     "score": "USU 0 - TLSA 0"
     }
    ]
   }
