@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T20:45:47.902000+00:00",
+ "generated_at": "2026-12-19T21:00:51.937999+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -19,19 +19,11 @@
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874296",
-     "matchup": "IOWA @ TENN",
-     "commence": "2026-12-19T17:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "IOWA 25 - TENN 24"
-    },
-    {
      "espn_event_id": "401874297",
      "matchup": "BOIS @ TEX",
      "commence": "2026-12-19T20:30Z",
      "status": "in",
-     "detail": "12:41 - 1st",
+     "detail": "7:23 - 1st",
      "score": "BOIS 0 - TEX 0",
      "away_to": null,
      "home_to": null
@@ -39,16 +31,21 @@
    ]
   },
   {
-   "league": "NHL",
+   "league": "NBA",
    "games": [
     {
-     "espn_event_id": "401892961",
-     "matchup": "BOS @ NJ",
-     "commence": "2026-12-19T17:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "BOS 2 - NJ 5"
-    },
+     "espn_event_id": "401910145",
+     "matchup": "POR @ CHA",
+     "commence": "2026-12-19T23:00Z",
+     "status": "pre",
+     "detail": "12/19 - 3:00 PM PT",
+     "score": "POR 0 - CHA 0"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "games": [
     {
      "espn_event_id": "401892962",
      "matchup": "CGY @ FLA",
@@ -62,7 +59,7 @@
      "matchup": "UTA @ EDM",
      "commence": "2026-12-19T20:30Z",
      "status": "in",
-     "detail": "20:00 - 1st",
+     "detail": "11:38 - 1st",
      "score": "UTA 0 - EDM 0",
      "away_to": null,
      "home_to": null
@@ -73,12 +70,14 @@
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401909793",
-     "matchup": "KU @ OSU",
-     "commence": "2026-12-19T17:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "KU 90 - OSU 82"
+     "espn_event_id": "401909735",
+     "matchup": "WVU @ WAKE",
+     "commence": "2026-12-19T20:45Z",
+     "status": "in",
+     "detail": "13:05 - 1st",
+     "score": "WVU 10 - WAKE 12",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401924862",
