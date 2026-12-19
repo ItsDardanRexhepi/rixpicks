@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T18:00:59.847000+00:00",
+ "generated_at": "2026-12-19T18:30:51.652999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,10 +10,18 @@
      "matchup": "IOWA @ TENN",
      "commence": "2026-12-19T17:00Z",
      "status": "in",
-     "detail": "14:50 - 2nd",
-     "score": "IOWA 9 - TENN 0",
+     "detail": "3:46 - 2nd",
+     "score": "IOWA 16 - TENN 7",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401874297",
+     "matchup": "BOIS @ TEX",
+     "commence": "2026-12-19T20:30Z",
+     "status": "pre",
+     "detail": "12/19 - 12:30 PM PT",
+     "score": "BOIS 0 - TEX 0"
     }
    ]
   },
@@ -25,10 +33,28 @@
      "matchup": "BOS @ NJ",
      "commence": "2026-12-19T17:00Z",
      "status": "in",
-     "detail": "End of 1st",
-     "score": "BOS 1 - NJ 2",
+     "detail": "8:39 - 2nd",
+     "score": "BOS 1 - NJ 3",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401892962",
+     "matchup": "CGY @ FLA",
+     "commence": "2026-12-19T18:00Z",
+     "status": "in",
+     "detail": "7:44 - 1st",
+     "score": "CGY 0 - FLA 1",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401892963",
+     "matchup": "UTA @ EDM",
+     "commence": "2026-12-19T20:30Z",
+     "status": "pre",
+     "detail": "12/19 - 12:30 PM PT",
+     "score": "UTA 0 - EDM 0"
     }
    ]
   },
@@ -40,8 +66,8 @@
      "matchup": "KU @ OSU",
      "commence": "2026-12-19T17:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "KU 40 - OSU 34",
+     "detail": "14:43 - 2nd",
+     "score": "KU 56 - OSU 41",
      "away_to": null,
      "home_to": null
     }
