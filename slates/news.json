@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:35:46.005Z",
+ "generated_at": "2026-12-19T19:40:56.786Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -187,6 +187,15 @@
   ],
   "football/college-football": [
    {
+    "headline": "Live: Top moments and takeaways from the CFP first round",
+    "link": "https://www.espn.com/college-football/story/_/id/50819169/cfp-live-highlights-takeaways",
+    "published": "2026-12-19T19:32:45Z",
+    "source": "ESPN",
+    "image": "",
+    "blurb": "All the action and analysis from the first four games of the 2026 CFP.",
+    "league": "CFB"
+   },
+   {
     "headline": "Iowa vs. Tennessee: Live updates, score for CFP first round",
     "link": "https://sports.yahoo.com/college-football/articles/iowa-vs-tennessee-live-updates-163024537.html",
     "published": "2026-12-19T19:19:21.000Z",
@@ -259,21 +268,12 @@
     "league": "CFB"
    },
    {
-    "headline": "Live: Top moments and takeaways from the CFP first round",
-    "link": "https://www.espn.com/college-football/story/_/id/50819169/cfp-live-highlights-takeaways",
-    "published": "2026-12-19T18:42:38Z",
+    "headline": "The heart and soul behind Tennessee's fight: William Inge",
+    "link": "https://www.espn.com/video/clip/_/id/50827875/william-inge",
+    "published": "2026-12-19T16:56:46Z",
     "source": "ESPN",
     "image": "",
-    "blurb": "All the action and analysis from the first four games of the 2026 CFP.",
-    "league": "CFB"
-   },
-   {
-    "headline": "College football fans react to Iowa pooch punt in CFP vs. Tennessee",
-    "link": "https://sports.yahoo.com/college-football/articles/college-football-fans-react-iowa-191008757.html",
-    "published": "2026-12-19T19:10:08.000Z",
-    "image": "",
-    "blurb": "College football fans had reactions to Iowa's decision to pooch punt with Hank Brown against Tennessee in the CFP.",
-    "source": "YAHOO",
+    "blurb": "When a crisis alters the season for Inge, SEC Network's Marty Smith examines how Tennessee rallies for \"the heart and soul\" of the Volunteers' defense.",
     "league": "CFB"
    }
   ],
@@ -373,7 +373,7 @@
    {
     "headline": "Rui Hachimura, Derrick Jones Jr., Kris Dunn to make Nuggets debut Sun.",
     "link": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
-    "published": "2026-12-19T19:33:45Z",
+    "published": "2026-12-19T19:37:20Z",
     "source": "ESPN",
     "image": "",
     "blurb": "Denver's newly-acquired veteran trio are set to make their Nuggets debut Saturday night against the Lakers.",
@@ -1088,7 +1088,7 @@
   {
    "headline": "Rui Hachimura, Derrick Jones Jr., Kris Dunn to make Nuggets debut Sun.",
    "link": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
-   "published": "2026-12-19T19:33:45Z",
+   "published": "2026-12-19T19:37:20Z",
    "source": "ESPN",
    "image": "",
    "blurb": "Denver's newly-acquired veteran trio are set to make their Nuggets debut Saturday night against the Lakers.",
@@ -1102,6 +1102,15 @@
    "image": "",
    "blurb": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
    "league": "NBA"
+  },
+  {
+   "headline": "Live: Top moments and takeaways from the CFP first round",
+   "link": "https://www.espn.com/college-football/story/_/id/50819169/cfp-live-highlights-takeaways",
+   "published": "2026-12-19T19:32:45Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "All the action and analysis from the first four games of the 2026 CFP.",
+   "league": "CFB"
   },
   {
    "headline": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
@@ -1264,15 +1273,6 @@
    "blurb": "This looks to be another serious injury to a critical player for Oklahoma City.",
    "source": "YAHOO",
    "league": "NBA"
-  },
-  {
-   "headline": "Sights and sounds from the first round of the College Football Playoff",
-   "link": "https://www.espn.com/college-football/story/_/id/50819139/college-football-playoff-first-round-sights-sounds",
-   "published": "2026-12-19T18:48:23Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "The four first-round venues share at least one crucial commonality -- the energy is going to be off the charts.",
-   "league": "CFB"
   },
   {
    "headline": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
@@ -1447,8 +1447,8 @@
   }
  ],
  "source_mix": {
-  "ESPN": 60,
-  "YAHOO": 60,
+  "ESPN": 61,
+  "YAHOO": 59,
   "CBS": 37
  },
  "degraded_sources": []
