@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T20:30:59.216000+00:00",
+ "generated_at": "2026-12-20T20:46:04.526000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "MIA @ GB",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "11:20 - 4th",
-     "score": "MIA 7 - GB 21",
+     "detail": "2:00 - 4th",
+     "score": "MIA 7 - GB 28",
      "away_to": null,
      "home_to": null
     },
@@ -20,7 +20,7 @@
      "matchup": "IND @ TEN",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "15:00 - 4th",
+     "detail": "9:47 - 4th",
      "score": "IND 14 - TEN 20",
      "away_to": null,
      "home_to": null
@@ -30,8 +30,8 @@
      "matchup": "CLE @ NYG",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "8:56 - 4th",
-     "score": "CLE 10 - NYG 14",
+     "detail": "3:34 - 4th",
+     "score": "CLE 10 - NYG 21",
      "away_to": null,
      "home_to": null
     },
@@ -40,8 +40,8 @@
      "matchup": "BAL @ PIT",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "12:54 - 4th",
-     "score": "BAL 7 - PIT 10",
+     "detail": "7:15 - 4th",
+     "score": "BAL 10 - PIT 10",
      "away_to": null,
      "home_to": null
     },
@@ -50,8 +50,8 @@
      "matchup": "NO @ TB",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "0:06 - 3rd",
-     "score": "NO 25 - TB 17",
+     "detail": "11:42 - 4th",
+     "score": "NO 25 - TB 20",
      "away_to": null,
      "home_to": null
     },
@@ -60,7 +60,7 @@
      "matchup": "ATL @ WAS",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "8:44 - 4th",
+     "detail": "2:33 - 4th",
      "score": "ATL 14 - WAS 21",
      "away_to": null,
      "home_to": null
@@ -70,8 +70,8 @@
      "matchup": "CIN @ CAR",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "0:35 - 3rd",
-     "score": "CIN 13 - CAR 38",
+     "detail": "8:52 - 4th",
+     "score": "CIN 13 - CAR 45",
      "away_to": null,
      "home_to": null
     },
@@ -80,7 +80,7 @@
      "matchup": "JAX @ HOU",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "1:13 - 3rd",
+     "detail": "11:30 - 4th",
      "score": "JAX 16 - HOU 10",
      "away_to": null,
      "home_to": null
@@ -119,8 +119,18 @@
      "matchup": "WAS @ BKN",
      "commence": "2026-12-20T20:00Z",
      "status": "in",
-     "detail": "2:54 - 1st",
-     "score": "WAS 21 - BKN 17",
+     "detail": "10:12 - 2nd",
+     "score": "WAS 33 - BKN 31",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401910150",
+     "matchup": "HOU @ TOR",
+     "commence": "2026-12-20T20:30Z",
+     "status": "in",
+     "detail": "9:42 - 1st",
+     "score": "HOU 2 - TOR 6",
      "away_to": null,
      "home_to": null
     },
@@ -141,11 +151,9 @@
      "espn_event_id": "401892970",
      "matchup": "PHI @ BOS",
      "commence": "2026-12-20T18:00Z",
-     "status": "in",
-     "detail": "4:15 - 3rd",
-     "score": "PHI 3 - BOS 1",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "PHI 4 - BOS 1"
     },
     {
      "espn_event_id": "401892971",
@@ -173,8 +181,8 @@
      "matchup": "CONN @ UVA",
      "commence": "2026-12-20T20:00Z",
      "status": "in",
-     "detail": "8:27 - 1st",
-     "score": "CONN 16 - UVA 20",
+     "detail": "3:39 - 1st",
+     "score": "CONN 21 - UVA 26",
      "away_to": null,
      "home_to": null
     },
