@@ -1,5 +1,5 @@
 {
- "pulled_at_utc": "2026-12-20T23:16:16Z",
+ "pulled_at_utc": "2026-12-20T23:45:21Z",
  "source": "the-odds-api v4 nfl scores (daysFrom=1)",
  "games": [
   {
@@ -20,7 +20,7 @@
      "score": "28"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "29211b6e78461220a2833184233f70e5",
@@ -40,7 +40,7 @@
      "score": "16"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "3b696c07ff6a1ef461d023a73db17584",
@@ -60,7 +60,7 @@
      "score": "14"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "1cb23c83ae4af84cffcdae6b31d06e83",
@@ -80,7 +80,7 @@
      "score": "13"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "e15a91cebf3480ff0b93b4fbacb09797",
@@ -100,7 +100,7 @@
      "score": "32"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "000fc688beb4fc004ecdad115d9adb1c",
@@ -120,7 +120,7 @@
      "score": "20"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "2f4b1899c1c278947920e0254b682d90",
@@ -140,7 +140,7 @@
      "score": "13"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "99719df35bc2efdcc72096f865ed8841",
@@ -160,7 +160,7 @@
      "score": "7"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "5931eee49f5f2656a5344e1388a68816",
@@ -180,7 +180,7 @@
      "score": "22"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
@@ -193,14 +193,14 @@
    "scores": [
     {
      "name": "Arizona Cardinals",
-     "score": "0"
+     "score": "7"
     },
     {
      "name": "New York Jets",
-     "score": "20"
+     "score": "35"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "9f507007b9c0a7082c1471a5fa841336",
@@ -213,14 +213,14 @@
    "scores": [
     {
      "name": "Las Vegas Raiders",
-     "score": "20"
+     "score": "27"
     },
     {
      "name": "Denver Broncos",
-     "score": "17"
+     "score": "24"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "77396e9d565860fbfd05779028223a8a",
@@ -233,14 +233,14 @@
    "scores": [
     {
      "name": "Los Angeles Rams",
-     "score": "10"
+     "score": "23"
     },
     {
      "name": "Dallas Cowboys",
      "score": "13"
     }
    ],
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "b34897a0368d570291d44e176c0c2331",
@@ -251,7 +251,7 @@
    "home_team": "Minnesota Vikings",
    "away_team": "Detroit Lions",
    "scores": null,
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "b2759105c27a25289ea1938f290c50fd",
@@ -262,7 +262,7 @@
    "home_team": "Kansas City Chiefs",
    "away_team": "New England Patriots",
    "scores": null,
-   "last_update": "2026-12-20T23:16:05Z"
+   "last_update": "2026-12-20T23:45:20Z"
   },
   {
    "id": "3f226ec5402c6ec4d84a59be80c2fa67",
@@ -298,6 +298,61 @@
    "last_update": null
   },
   {
+   "id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-26T01:15:00Z",
+   "completed": false,
+   "home_team": "Seattle Seahawks",
+   "away_team": "Los Angeles Rams",
+   "scores": null,
+   "last_update": null
+  },
+  {
+   "id": "ca8982dccb6c3ae01525800317287f02",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-26T21:30:00Z",
+   "completed": false,
+   "home_team": "Indianapolis Colts",
+   "away_team": "Cincinnati Bengals",
+   "scores": null,
+   "last_update": null
+  },
+  {
+   "id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-27T01:00:00Z",
+   "completed": false,
+   "home_team": "Minnesota Vikings",
+   "away_team": "Washington Commanders",
+   "scores": null,
+   "last_update": null
+  },
+  {
+   "id": "8fd00347b6d77ce384d83cba814430d7",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-27T18:00:00Z",
+   "completed": false,
+   "home_team": "New Orleans Saints",
+   "away_team": "Arizona Cardinals",
+   "scores": null,
+   "last_update": null
+  },
+  {
+   "id": "bd13d00f06ad222b0a1b6ea4d0add763",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-27T18:00:00Z",
+   "completed": false,
+   "home_team": "Atlanta Falcons",
+   "away_team": "Tampa Bay Buccaneers",
+   "scores": null,
+   "last_update": null
+  },
+  {
    "id": "0f23afce92c2f0af28973c0a7533763e",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
@@ -320,6 +375,39 @@
    "last_update": null
   },
   {
+   "id": "29425f5c68826d615277cf9be2b82e00",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-27T18:00:00Z",
+   "completed": false,
+   "home_team": "Las Vegas Raiders",
+   "away_team": "Tennessee Titans",
+   "scores": null,
+   "last_update": null
+  },
+  {
+   "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-27T18:00:00Z",
+   "completed": false,
+   "home_team": "Miami Dolphins",
+   "away_team": "Los Angeles Chargers",
+   "scores": null,
+   "last_update": null
+  },
+  {
+   "id": "669a7b568c2a64f9a136dadb0eda1da8",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-27T18:00:00Z",
+   "completed": false,
+   "home_team": "New York Jets",
+   "away_team": "New England Patriots",
+   "scores": null,
+   "last_update": null
+  },
+  {
    "id": "fc7cce3ae7c73cc7151357829e11b6d5",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
@@ -327,6 +415,28 @@
    "completed": false,
    "home_team": "Kansas City Chiefs",
    "away_team": "San Francisco 49ers",
+   "scores": null,
+   "last_update": null
+  },
+  {
+   "id": "b1c4ec04c3398a9efa25492000858384",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-28T01:20:00Z",
+   "completed": false,
+   "home_team": "Dallas Cowboys",
+   "away_team": "Jacksonville Jaguars",
+   "scores": null,
+   "last_update": null
+  },
+  {
+   "id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-29T01:15:00Z",
+   "completed": false,
+   "home_team": "Detroit Lions",
+   "away_team": "New York Giants",
    "scores": null,
    "last_update": null
   }
