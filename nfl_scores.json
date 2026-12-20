@@ -1,5 +1,5 @@
 {
- "pulled_at_utc": "2026-12-20T19:46:22Z",
+ "pulled_at_utc": "2026-12-20T20:00:25Z",
  "source": "the-odds-api v4 nfl scores (daysFrom=1)",
  "games": [
   {
@@ -20,7 +20,7 @@
      "score": "25"
     }
    ],
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "784568b1df055bf7eb8780c110d5e910",
@@ -40,7 +40,7 @@
      "score": "28"
     }
    ],
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "29211b6e78461220a2833184233f70e5",
@@ -60,7 +60,7 @@
      "score": "13"
     }
    ],
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "3b696c07ff6a1ef461d023a73db17584",
@@ -80,7 +80,7 @@
      "score": "7"
     }
    ],
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "1cb23c83ae4af84cffcdae6b31d06e83",
@@ -93,14 +93,14 @@
    "scores": [
     {
      "name": "New York Giants",
-     "score": "0"
+     "score": "7"
     },
     {
      "name": "Cleveland Browns",
      "score": "10"
     }
    ],
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "e15a91cebf3480ff0b93b4fbacb09797",
@@ -113,14 +113,14 @@
    "scores": [
     {
      "name": "Tampa Bay Buccaneers",
-     "score": "10"
+     "score": "16"
     },
     {
      "name": "New Orleans Saints",
-     "score": "3"
+     "score": "6"
     }
    ],
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "000fc688beb4fc004ecdad115d9adb1c",
@@ -140,7 +140,7 @@
      "score": "13"
     }
    ],
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "2f4b1899c1c278947920e0254b682d90",
@@ -160,7 +160,7 @@
      "score": "7"
     }
    ],
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "99719df35bc2efdcc72096f865ed8841",
@@ -180,7 +180,7 @@
      "score": "7"
     }
    ],
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "5931eee49f5f2656a5344e1388a68816",
@@ -193,14 +193,14 @@
    "scores": [
     {
      "name": "Washington Commanders",
-     "score": "7"
+     "score": "14"
     },
     {
      "name": "Atlanta Falcons",
-     "score": "0"
+     "score": "7"
     }
    ],
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
@@ -211,7 +211,7 @@
    "home_team": "Arizona Cardinals",
    "away_team": "New York Jets",
    "scores": null,
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "77396e9d565860fbfd05779028223a8a",
@@ -222,7 +222,7 @@
    "home_team": "Los Angeles Rams",
    "away_team": "Dallas Cowboys",
    "scores": null,
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "9f507007b9c0a7082c1471a5fa841336",
@@ -233,7 +233,7 @@
    "home_team": "Las Vegas Raiders",
    "away_team": "Denver Broncos",
    "scores": null,
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "b34897a0368d570291d44e176c0c2331",
@@ -244,7 +244,7 @@
    "home_team": "Minnesota Vikings",
    "away_team": "Detroit Lions",
    "scores": null,
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   },
   {
    "id": "b2759105c27a25289ea1938f290c50fd",
@@ -255,7 +255,7 @@
    "home_team": "Kansas City Chiefs",
    "away_team": "New England Patriots",
    "scores": null,
-   "last_update": "2026-12-20T19:46:19Z"
+   "last_update": "2026-12-20T20:00:11Z"
   }
  ]
 }
