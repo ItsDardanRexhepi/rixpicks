@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T23:15:50.168000+00:00",
+ "generated_at": "2026-12-20T23:30:54.427000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "NYJ @ ARI",
      "commence": "2026-12-20T21:05Z",
      "status": "in",
-     "detail": "5:28 - 3rd",
-     "score": "NYJ 20 - ARI 0",
+     "detail": "15:00 - 4th",
+     "score": "NYJ 27 - ARI 7",
      "away_to": null,
      "home_to": null
     },
@@ -20,8 +20,8 @@
      "matchup": "DEN @ LV",
      "commence": "2026-12-20T21:25Z",
      "status": "in",
-     "detail": "9:53 - 3rd",
-     "score": "DEN 17 - LV 20",
+     "detail": "6:55 - 3rd",
+     "score": "DEN 24 - LV 27",
      "away_to": null,
      "home_to": null
     },
@@ -30,10 +30,18 @@
      "matchup": "DAL @ LAR",
      "commence": "2026-12-20T21:25Z",
      "status": "in",
-     "detail": "7:01 - 3rd",
-     "score": "DAL 13 - LAR 10",
+     "detail": "3:25 - 3rd",
+     "score": "DAL 13 - LAR 16",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401873138",
+     "matchup": "DET @ MIN",
+     "commence": "2026-12-21T01:20Z",
+     "status": "pre",
+     "detail": "12/20 - 5:20 PM PT",
+     "score": "DET 0 - MIN 0"
     }
    ]
   },
@@ -60,19 +68,17 @@
      "espn_event_id": "401910151",
      "matchup": "PHX @ MEM",
      "commence": "2026-12-20T21:00Z",
-     "status": "in",
-     "detail": "58.1 - 4th",
-     "score": "PHX 103 - MEM 91",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "PHX 105 - MEM 96"
     },
     {
      "espn_event_id": "401910152",
      "matchup": "UTAH @ CLE",
      "commence": "2026-12-20T23:00Z",
      "status": "in",
-     "detail": "10:05 - 1st",
-     "score": "UTAH 8 - CLE 2",
+     "detail": "4:20 - 1st",
+     "score": "UTAH 20 - CLE 17",
      "away_to": null,
      "home_to": null
     },
@@ -81,8 +87,8 @@
      "matchup": "SAC @ MIA",
      "commence": "2026-12-20T23:00Z",
      "status": "in",
-     "detail": "9:08 - 1st",
-     "score": "SAC 4 - MIA 5",
+     "detail": "2:50 - 1st",
+     "score": "SAC 19 - MIA 30",
      "away_to": null,
      "home_to": null
     },
@@ -128,8 +134,8 @@
      "matchup": "TB @ DET",
      "commence": "2026-12-20T22:00Z",
      "status": "in",
-     "detail": "13:14 - 2nd",
-     "score": "TB 0 - DET 0",
+     "detail": "6:36 - 2nd",
+     "score": "TB 1 - DET 1",
      "away_to": null,
      "home_to": null
     },
@@ -138,7 +144,7 @@
      "matchup": "DAL @ WPG",
      "commence": "2026-12-20T22:00Z",
      "status": "in",
-     "detail": "14:31 - 2nd",
+     "detail": "7:26 - 2nd",
      "score": "DAL 2 - WPG 0",
      "away_to": null,
      "home_to": null
@@ -148,8 +154,8 @@
      "matchup": "LA @ BUF",
      "commence": "2026-12-20T23:00Z",
      "status": "in",
-     "detail": "15:52 - 1st",
-     "score": "LA 0 - BUF 1",
+     "detail": "8:59 - 1st",
+     "score": "LA 1 - BUF 1",
      "away_to": null,
      "home_to": null
     },
