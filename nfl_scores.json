@@ -1,5 +1,5 @@
 {
- "pulled_at_utc": "2026-12-20T21:00:24Z",
+ "pulled_at_utc": "2026-12-20T21:31:19Z",
  "source": "the-odds-api v4 nfl scores (daysFrom=1)",
  "games": [
   {
@@ -20,7 +20,7 @@
      "score": "25"
     }
    ],
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "784568b1df055bf7eb8780c110d5e910",
@@ -40,14 +40,14 @@
      "score": "28"
     }
    ],
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "29211b6e78461220a2833184233f70e5",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
    "commence_time": "2026-12-20T18:02:21Z",
-   "completed": false,
+   "completed": true,
    "home_team": "Houston Texans",
    "away_team": "Jacksonville Jaguars",
    "scores": [
@@ -60,14 +60,14 @@
      "score": "16"
     }
    ],
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "3b696c07ff6a1ef461d023a73db17584",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
    "commence_time": "2026-12-20T18:02:35Z",
-   "completed": false,
+   "completed": true,
    "home_team": "Tennessee Titans",
    "away_team": "Indianapolis Colts",
    "scores": [
@@ -80,14 +80,14 @@
      "score": "14"
     }
    ],
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "1cb23c83ae4af84cffcdae6b31d06e83",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
    "commence_time": "2026-12-20T18:02:43Z",
-   "completed": false,
+   "completed": true,
    "home_team": "New York Giants",
    "away_team": "Cleveland Browns",
    "scores": [
@@ -100,14 +100,14 @@
      "score": "13"
     }
    ],
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "e15a91cebf3480ff0b93b4fbacb09797",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
    "commence_time": "2026-12-20T18:02:56Z",
-   "completed": false,
+   "completed": true,
    "home_team": "Tampa Bay Buccaneers",
    "away_team": "New Orleans Saints",
    "scores": [
@@ -117,17 +117,17 @@
     },
     {
      "name": "New Orleans Saints",
-     "score": "25"
+     "score": "32"
     }
    ],
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "000fc688beb4fc004ecdad115d9adb1c",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
    "commence_time": "2026-12-20T18:02:58Z",
-   "completed": false,
+   "completed": true,
    "home_team": "Carolina Panthers",
    "away_team": "Cincinnati Bengals",
    "scores": [
@@ -140,7 +140,7 @@
      "score": "20"
     }
    ],
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "2f4b1899c1c278947920e0254b682d90",
@@ -157,10 +157,10 @@
     },
     {
      "name": "Baltimore Ravens",
-     "score": "10"
+     "score": "13"
     }
    ],
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "99719df35bc2efdcc72096f865ed8841",
@@ -180,14 +180,14 @@
      "score": "7"
     }
    ],
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "5931eee49f5f2656a5344e1388a68816",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
    "commence_time": "2026-12-20T18:03:38Z",
-   "completed": false,
+   "completed": true,
    "home_team": "Washington Commanders",
    "away_team": "Atlanta Falcons",
    "scores": [
@@ -200,40 +200,67 @@
      "score": "22"
     }
    ],
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
-   "commence_time": "2026-12-20T21:08:00Z",
+   "commence_time": "2026-12-20T21:05:23Z",
    "completed": false,
    "home_team": "Arizona Cardinals",
    "away_team": "New York Jets",
-   "scores": null,
-   "last_update": "2026-12-20T21:00:12Z"
-  },
-  {
-   "id": "77396e9d565860fbfd05779028223a8a",
-   "sport_key": "americanfootball_nfl",
-   "sport_title": "NFL",
-   "commence_time": "2026-12-20T21:25:00Z",
-   "completed": false,
-   "home_team": "Los Angeles Rams",
-   "away_team": "Dallas Cowboys",
-   "scores": null,
-   "last_update": "2026-12-20T21:00:12Z"
+   "scores": [
+    {
+     "name": "Arizona Cardinals",
+     "score": "0"
+    },
+    {
+     "name": "New York Jets",
+     "score": "7"
+    }
+   ],
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "9f507007b9c0a7082c1471a5fa841336",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
-   "commence_time": "2026-12-20T21:25:00Z",
+   "commence_time": "2026-12-20T21:25:23Z",
    "completed": false,
    "home_team": "Las Vegas Raiders",
    "away_team": "Denver Broncos",
-   "scores": null,
-   "last_update": "2026-12-20T21:00:12Z"
+   "scores": [
+    {
+     "name": "Las Vegas Raiders",
+     "score": "0"
+    },
+    {
+     "name": "Denver Broncos",
+     "score": "0"
+    }
+   ],
+   "last_update": "2026-12-20T21:31:07Z"
+  },
+  {
+   "id": "77396e9d565860fbfd05779028223a8a",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-20T21:25:36Z",
+   "completed": false,
+   "home_team": "Los Angeles Rams",
+   "away_team": "Dallas Cowboys",
+   "scores": [
+    {
+     "name": "Los Angeles Rams",
+     "score": "0"
+    },
+    {
+     "name": "Dallas Cowboys",
+     "score": "0"
+    }
+   ],
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "b34897a0368d570291d44e176c0c2331",
@@ -244,7 +271,7 @@
    "home_team": "Minnesota Vikings",
    "away_team": "Detroit Lions",
    "scores": null,
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   },
   {
    "id": "b2759105c27a25289ea1938f290c50fd",
@@ -255,7 +282,7 @@
    "home_team": "Kansas City Chiefs",
    "away_team": "New England Patriots",
    "scores": null,
-   "last_update": "2026-12-20T21:00:12Z"
+   "last_update": "2026-12-20T21:31:07Z"
   }
  ]
 }
