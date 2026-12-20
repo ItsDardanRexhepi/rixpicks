@@ -1,25 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T21:45:58.657999+00:00",
+ "generated_at": "2026-12-20T22:00:56.641999+00:00",
  "leagues": [
   {
    "league": "NFL",
    "games": [
     {
-     "espn_event_id": "401873128",
-     "matchup": "BAL @ PIT",
-     "commence": "2026-12-20T18:00Z",
-     "status": "post",
-     "detail": "Final/OT",
-     "score": "BAL 13 - PIT 13"
-    },
-    {
      "espn_event_id": "401873135",
      "matchup": "NYJ @ ARI",
      "commence": "2026-12-20T21:05Z",
      "status": "in",
-     "detail": "14:14 - 2nd",
-     "score": "NYJ 7 - ARI 0",
+     "detail": "10:01 - 2nd",
+     "score": "NYJ 10 - ARI 0",
      "away_to": null,
      "home_to": null
     },
@@ -28,8 +20,8 @@
      "matchup": "DEN @ LV",
      "commence": "2026-12-20T21:25Z",
      "status": "in",
-     "detail": "3:01 - 1st",
-     "score": "DEN 3 - LV 3",
+     "detail": "14:56 - 2nd",
+     "score": "DEN 10 - LV 3",
      "away_to": null,
      "home_to": null
     },
@@ -38,66 +30,10 @@
      "matchup": "DAL @ LAR",
      "commence": "2026-12-20T21:25Z",
      "status": "in",
-     "detail": "4:49 - 1st",
+     "detail": "13:51 - 2nd",
      "score": "DAL 0 - LAR 0",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401873133",
-     "matchup": "MIA @ GB",
-     "commence": "2026-12-20T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "MIA 7 - GB 28"
-    },
-    {
-     "espn_event_id": "401873131",
-     "matchup": "IND @ TEN",
-     "commence": "2026-12-20T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "IND 14 - TEN 20"
-    },
-    {
-     "espn_event_id": "401873130",
-     "matchup": "CLE @ NYG",
-     "commence": "2026-12-20T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "CLE 13 - NYG 21"
-    },
-    {
-     "espn_event_id": "401873134",
-     "matchup": "NO @ TB",
-     "commence": "2026-12-20T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "NO 32 - TB 20"
-    },
-    {
-     "espn_event_id": "401873127",
-     "matchup": "ATL @ WAS",
-     "commence": "2026-12-20T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "ATL 22 - WAS 21"
-    },
-    {
-     "espn_event_id": "401873129",
-     "matchup": "CIN @ CAR",
-     "commence": "2026-12-20T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "CIN 20 - CAR 45"
-    },
-    {
-     "espn_event_id": "401873132",
-     "matchup": "JAX @ HOU",
-     "commence": "2026-12-20T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "JAX 16 - HOU 10"
     }
    ]
   },
@@ -109,8 +45,8 @@
      "matchup": "WAS @ BKN",
      "commence": "2026-12-20T20:00Z",
      "status": "in",
-     "detail": "4:12 - 3rd",
-     "score": "WAS 61 - BKN 68",
+     "detail": "10:41 - 4th",
+     "score": "WAS 78 - BKN 79",
      "away_to": null,
      "home_to": null
     },
@@ -119,8 +55,8 @@
      "matchup": "HOU @ TOR",
      "commence": "2026-12-20T20:30Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "HOU 59 - TOR 51",
+     "detail": "10:05 - 3rd",
+     "score": "HOU 66 - TOR 54",
      "away_to": null,
      "home_to": null
     },
@@ -129,8 +65,8 @@
      "matchup": "PHX @ MEM",
      "commence": "2026-12-20T21:00Z",
      "status": "in",
-     "detail": "9:43 - 2nd",
-     "score": "PHX 24 - MEM 29",
+     "detail": "3:29 - 2nd",
+     "score": "PHX 38 - MEM 44",
      "away_to": null,
      "home_to": null
     },
@@ -149,6 +85,22 @@
      "status": "pre",
      "detail": "12/20 - 3:00 PM PT",
      "score": "SAC 0 - MIA 0"
+    },
+    {
+     "espn_event_id": "401910154",
+     "matchup": "OKC @ ATL",
+     "commence": "2026-12-21T00:00Z",
+     "status": "pre",
+     "detail": "12/20 - 4:00 PM PT",
+     "score": "OKC 0 - ATL 0"
+    },
+    {
+     "espn_event_id": "401910155",
+     "matchup": "SA @ NO",
+     "commence": "2026-12-21T00:00Z",
+     "status": "pre",
+     "detail": "12/20 - 4:00 PM PT",
+     "score": "SA 0 - NO 0"
     }
    ]
   },
@@ -156,36 +108,36 @@
    "league": "NHL",
    "games": [
     {
-     "espn_event_id": "401892970",
-     "matchup": "PHI @ BOS",
-     "commence": "2026-12-20T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "PHI 4 - BOS 1"
-    },
-    {
-     "espn_event_id": "401892971",
-     "matchup": "TB @ DET",
-     "commence": "2026-12-20T22:00Z",
-     "status": "pre",
-     "detail": "12/20 - 2:00 PM PT",
-     "score": "TB 0 - DET 0"
-    },
-    {
-     "espn_event_id": "401892973",
-     "matchup": "DAL @ WPG",
-     "commence": "2026-12-20T22:00Z",
-     "status": "pre",
-     "detail": "12/20 - 2:00 PM PT",
-     "score": "DAL 0 - WPG 0"
-    },
-    {
      "espn_event_id": "401892972",
      "matchup": "LA @ BUF",
      "commence": "2026-12-20T23:00Z",
      "status": "pre",
      "detail": "12/20 - 3:00 PM PT",
      "score": "LA 0 - BUF 0"
+    },
+    {
+     "espn_event_id": "401892974",
+     "matchup": "NSH @ NJ",
+     "commence": "2026-12-21T00:00Z",
+     "status": "pre",
+     "detail": "12/20 - 4:00 PM PT",
+     "score": "NSH 0 - NJ 0"
+    },
+    {
+     "espn_event_id": "401892975",
+     "matchup": "NYR @ NYI",
+     "commence": "2026-12-21T00:00Z",
+     "status": "pre",
+     "detail": "12/20 - 4:00 PM PT",
+     "score": "NYR 0 - NYI 0"
+    },
+    {
+     "espn_event_id": "401892976",
+     "matchup": "ANA @ EDM",
+     "commence": "2026-12-21T00:00Z",
+     "status": "pre",
+     "detail": "12/20 - 4:00 PM PT",
+     "score": "ANA 0 - EDM 0"
     }
    ]
   },
@@ -197,8 +149,8 @@
      "matchup": "CONN @ UVA",
      "commence": "2026-12-20T20:00Z",
      "status": "in",
-     "detail": "9:30 - 2nd",
-     "score": "CONN 42 - UVA 54",
+     "detail": "4:37 - 2nd",
+     "score": "CONN 49 - UVA 60",
      "away_to": null,
      "home_to": null
     },
@@ -207,8 +159,8 @@
      "matchup": "FDU @ NEB",
      "commence": "2026-12-20T21:00Z",
      "status": "in",
-     "detail": "3:11 - 1st",
-     "score": "FDU 22 - NEB 41",
+     "detail": "Halftime",
+     "score": "FDU 31 - NEB 50",
      "away_to": null,
      "home_to": null
     },
@@ -217,18 +169,10 @@
      "matchup": "MRST @ TENN",
      "commence": "2026-12-20T21:00Z",
      "status": "in",
-     "detail": "4:46 - 1st",
-     "score": "MRST 15 - TENN 20",
+     "detail": "Halftime",
+     "score": "MRST 18 - TENN 25",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401909703",
-     "matchup": "HOU @ FSU",
-     "commence": "2026-12-20T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "HOU 81 - FSU 70"
     }
    ]
   }
