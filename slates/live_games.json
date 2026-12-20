@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T16:45:46.942000+00:00",
+ "generated_at": "2026-12-20T17:00:44.599000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -74,14 +74,6 @@
   {
    "league": "NHL",
    "games": [
-    {
-     "espn_event_id": "401891811",
-     "matchup": "OTT @ CHI",
-     "commence": "2026-12-20T13:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "OTT 5 - CHI 2"
-    },
     {
      "espn_event_id": "401892970",
      "matchup": "PHI @ BOS",
