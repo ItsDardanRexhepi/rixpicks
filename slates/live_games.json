@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T19:30:51.231000+00:00",
+ "generated_at": "2026-12-20T19:45:55.345999+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,7 +10,7 @@
      "matchup": "MIA @ GB",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "12:23 - 3rd",
      "score": "MIA 7 - GB 14",
      "away_to": null,
      "home_to": null
@@ -20,8 +20,8 @@
      "matchup": "IND @ TEN",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "1:11 - 2nd",
-     "score": "IND 0 - TEN 20",
+     "detail": "Halftime",
+     "score": "IND 7 - TEN 20",
      "away_to": null,
      "home_to": null
     },
@@ -30,7 +30,7 @@
      "matchup": "CLE @ NYG",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "14:13 - 3rd",
      "score": "CLE 10 - NYG 0",
      "away_to": null,
      "home_to": null
@@ -40,7 +40,7 @@
      "matchup": "BAL @ PIT",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "0:05 - 2nd",
+     "detail": "15:00 - 3rd",
      "score": "BAL 7 - PIT 10",
      "away_to": null,
      "home_to": null
@@ -50,7 +50,7 @@
      "matchup": "NO @ TB",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "12:14 - 3rd",
      "score": "NO 3 - TB 10",
      "away_to": null,
      "home_to": null
@@ -60,7 +60,7 @@
      "matchup": "ATL @ WAS",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "9:43 - 3rd",
      "score": "ATL 0 - WAS 7",
      "away_to": null,
      "home_to": null
@@ -70,8 +70,8 @@
      "matchup": "CIN @ CAR",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "1:06 - 2nd",
-     "score": "CIN 10 - CAR 24",
+     "detail": "Halftime",
+     "score": "CIN 13 - CAR 31",
      "away_to": null,
      "home_to": null
     },
@@ -80,8 +80,8 @@
      "matchup": "JAX @ HOU",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "2:00 - 2nd",
-     "score": "JAX 6 - HOU 0",
+     "detail": "Halftime",
+     "score": "JAX 13 - HOU 3",
      "away_to": null,
      "home_to": null
     },
@@ -148,8 +148,8 @@
      "matchup": "PHI @ BOS",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "6:04 - 2nd",
-     "score": "PHI 2 - BOS 1",
+     "detail": "End of 2nd",
+     "score": "PHI 3 - BOS 1",
      "away_to": null,
      "home_to": null
     }
@@ -163,8 +163,8 @@
      "matchup": "HOU @ FSU",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "12:05 - 2nd",
-     "score": "HOU 60 - FSU 41",
+     "detail": "6:39 - 2nd",
+     "score": "HOU 66 - FSU 52",
      "away_to": null,
      "home_to": null
     },
