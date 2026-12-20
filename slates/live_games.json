@@ -1,7 +1,92 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T18:01:00.990000+00:00",
+ "generated_at": "2026-12-20T18:15:56.534000+00:00",
  "leagues": [
+  {
+   "league": "NFL",
+   "games": [
+    {
+     "espn_event_id": "401873131",
+     "matchup": "IND @ TEN",
+     "commence": "2026-12-20T18:00Z",
+     "status": "in",
+     "detail": "10:25 - 1st",
+     "score": "IND 0 - TEN 7",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401873132",
+     "matchup": "JAX @ HOU",
+     "commence": "2026-12-20T18:00Z",
+     "status": "in",
+     "detail": "11:35 - 1st",
+     "score": "JAX 0 - HOU 0",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401873133",
+     "matchup": "MIA @ GB",
+     "commence": "2026-12-20T18:00Z",
+     "status": "in",
+     "detail": "8:35 - 1st",
+     "score": "MIA 0 - GB 0",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401873130",
+     "matchup": "CLE @ NYG",
+     "commence": "2026-12-20T18:00Z",
+     "status": "in",
+     "detail": "9:36 - 1st",
+     "score": "CLE 3 - NYG 0",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401873128",
+     "matchup": "BAL @ PIT",
+     "commence": "2026-12-20T18:00Z",
+     "status": "in",
+     "detail": "12:16 - 1st",
+     "score": "BAL 0 - PIT 0",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401873134",
+     "matchup": "NO @ TB",
+     "commence": "2026-12-20T18:00Z",
+     "status": "in",
+     "detail": "10:09 - 1st",
+     "score": "NO 0 - TB 0",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401873127",
+     "matchup": "ATL @ WAS",
+     "commence": "2026-12-20T18:00Z",
+     "status": "in",
+     "detail": "11:01 - 1st",
+     "score": "ATL 0 - WAS 0",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401873129",
+     "matchup": "CIN @ CAR",
+     "commence": "2026-12-20T18:00Z",
+     "status": "in",
+     "detail": "10:32 - 1st",
+     "score": "CIN 0 - CAR 7",
+     "away_to": null,
+     "home_to": null
+    }
+   ]
+  },
   {
    "league": "NBA",
    "games": [
@@ -16,8 +101,33 @@
    ]
   },
   {
+   "league": "NHL",
+   "games": [
+    {
+     "espn_event_id": "401892970",
+     "matchup": "PHI @ BOS",
+     "commence": "2026-12-20T18:00Z",
+     "status": "in",
+     "detail": "16:17 - 1st",
+     "score": "PHI 0 - BOS 0",
+     "away_to": null,
+     "home_to": null
+    }
+   ]
+  },
+  {
    "league": "NCAAB",
    "games": [
+    {
+     "espn_event_id": "401909703",
+     "matchup": "HOU @ FSU",
+     "commence": "2026-12-20T18:00Z",
+     "status": "in",
+     "detail": "13:33 - 1st",
+     "score": "HOU 17 - FSU 14",
+     "away_to": null,
+     "home_to": null
+    },
     {
      "espn_event_id": "401920433",
      "matchup": "CONN @ UVA",
