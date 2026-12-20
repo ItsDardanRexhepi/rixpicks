@@ -1,161 +1,19 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T03:46:04.947000+00:00",
+ "generated_at": "2026-12-20T15:00:45.953999+00:00",
  "leagues": [
-  {
-   "league": "NFL",
-   "games": [
-    {
-     "espn_event_id": "401873126",
-     "matchup": "CHI @ BUF",
-     "commence": "2026-12-20T01:20Z",
-     "status": "in",
-     "detail": "12:31 - 4th",
-     "score": "CHI 14 - BUF 17",
-     "away_to": null,
-     "home_to": null
-    }
-   ]
-  },
-  {
-   "league": "CFB",
-   "games": [
-    {
-     "espn_event_id": "401874298",
-     "matchup": "TTU @ MIA",
-     "commence": "2026-12-20T00:30Z",
-     "status": "in",
-     "detail": "9:41 - 4th",
-     "score": "TTU 17 - MIA 14",
-     "away_to": null,
-     "home_to": null
-    }
-   ]
-  },
-  {
-   "league": "NBA",
-   "games": [
-    {
-     "espn_event_id": "401910146",
-     "matchup": "ORL @ ATL",
-     "commence": "2026-12-20T00:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "ORL 91 - ATL 99"
-    },
-    {
-     "espn_event_id": "401910147",
-     "matchup": "CHI @ DAL",
-     "commence": "2026-12-20T01:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "CHI 107 - DAL 128"
-    },
-    {
-     "espn_event_id": "401910148",
-     "matchup": "LAL @ DEN",
-     "commence": "2026-12-20T02:00Z",
-     "status": "in",
-     "detail": "4:05 - 3rd",
-     "score": "LAL 80 - DEN 81",
-     "away_to": null,
-     "home_to": null
-    }
-   ]
-  },
   {
    "league": "NHL",
    "games": [
     {
-     "espn_event_id": "401892964",
-     "matchup": "TB @ TOR",
-     "commence": "2026-12-20T00:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "TB 5 - TOR 1"
-    },
-    {
-     "espn_event_id": "401892965",
-     "matchup": "STL @ WAS",
-     "commence": "2026-12-20T00:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "STL 5 - WAS 2"
-    },
-    {
-     "espn_event_id": "401892966",
-     "matchup": "LA @ CBJ",
-     "commence": "2026-12-20T00:00Z",
-     "status": "post",
-     "detail": "Final/SO",
-     "score": "LA 5 - CBJ 6"
-    },
-    {
-     "espn_event_id": "401892967",
-     "matchup": "MTL @ MIN",
-     "commence": "2026-12-20T00:00Z",
-     "status": "post",
-     "detail": "Final/OT",
-     "score": "MTL 4 - MIN 3"
-    },
-    {
-     "espn_event_id": "401892968",
-     "matchup": "DAL @ WPG",
-     "commence": "2026-12-20T00:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "DAL 2 - WPG 4"
-    },
-    {
-     "espn_event_id": "401892969",
-     "matchup": "SJ @ VAN",
-     "commence": "2026-12-20T03:00Z",
+     "espn_event_id": "401891811",
+     "matchup": "OTT @ CHI",
+     "commence": "2026-12-20T13:00Z",
      "status": "in",
-     "detail": "3:19 - 1st",
-     "score": "SJ 1 - VAN 0",
+     "detail": "End of 2nd",
+     "score": "OTT 3 - CHI 0",
      "away_to": null,
      "home_to": null
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "games": [
-    {
-     "espn_event_id": "401920466",
-     "matchup": "DEP @ SJU",
-     "commence": "2026-12-20T01:30Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "DEP 61 - SJU 72"
-    },
-    {
-     "espn_event_id": "401925870",
-     "matchup": "USU @ TLSA",
-     "commence": "2026-12-20T02:00Z",
-     "status": "in",
-     "detail": "5:19 - 2nd",
-     "score": "USU 69 - TLSA 56",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401921677",
-     "matchup": "BYU @ SDSU",
-     "commence": "2026-12-20T03:00Z",
-     "status": "in",
-     "detail": "4:52 - 1st",
-     "score": "BYU 24 - SDSU 31",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401918964",
-     "matchup": "NCSU @ MISS",
-     "commence": "2026-12-20T00:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "NCSU 66 - MISS 84"
     }
    ]
   }
