@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T22:45:52.208999+00:00",
+ "generated_at": "2026-12-20T23:00:50.800999+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,7 +10,7 @@
      "matchup": "NYJ @ ARI",
      "commence": "2026-12-20T21:05Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "12:16 - 3rd",
      "score": "NYJ 17 - ARI 0",
      "away_to": null,
      "home_to": null
@@ -20,8 +20,8 @@
      "matchup": "DEN @ LV",
      "commence": "2026-12-20T21:25Z",
      "status": "in",
-     "detail": "1:18 - 2nd",
-     "score": "DEN 17 - LV 13",
+     "detail": "Halftime",
+     "score": "DEN 17 - LV 20",
      "away_to": null,
      "home_to": null
     },
@@ -30,7 +30,7 @@
      "matchup": "DAL @ LAR",
      "commence": "2026-12-20T21:25Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "11:49 - 3rd",
      "score": "DAL 13 - LAR 7",
      "away_to": null,
      "home_to": null
@@ -53,8 +53,8 @@
      "matchup": "HOU @ TOR",
      "commence": "2026-12-20T20:30Z",
      "status": "in",
-     "detail": "5:46 - 4th",
-     "score": "HOU 92 - TOR 89",
+     "detail": "3.8 - 4th",
+     "score": "HOU 103 - TOR 106",
      "away_to": null,
      "home_to": null
     },
@@ -63,26 +63,10 @@
      "matchup": "PHX @ MEM",
      "commence": "2026-12-20T21:00Z",
      "status": "in",
-     "detail": "1:06 - 3rd",
-     "score": "PHX 82 - MEM 74",
+     "detail": "7:32 - 4th",
+     "score": "PHX 91 - MEM 84",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401910152",
-     "matchup": "UTAH @ CLE",
-     "commence": "2026-12-20T23:00Z",
-     "status": "pre",
-     "detail": "12/20 - 3:00 PM PT",
-     "score": "UTAH 0 - CLE 0"
-    },
-    {
-     "espn_event_id": "401910153",
-     "matchup": "SAC @ MIA",
-     "commence": "2026-12-20T23:00Z",
-     "status": "pre",
-     "detail": "12/20 - 3:00 PM PT",
-     "score": "SAC 0 - MIA 0"
     },
     {
      "espn_event_id": "401910154",
@@ -99,6 +83,22 @@
      "status": "pre",
      "detail": "12/20 - 4:00 PM PT",
      "score": "SA 0 - NO 0"
+    },
+    {
+     "espn_event_id": "401910156",
+     "matchup": "DET @ BOS",
+     "commence": "2026-12-21T01:00Z",
+     "status": "pre",
+     "detail": "12/20 - 5:00 PM PT",
+     "score": "DET 0 - BOS 0"
+    },
+    {
+     "espn_event_id": "401910157",
+     "matchup": "GS @ MIL",
+     "commence": "2026-12-21T01:00Z",
+     "status": "pre",
+     "detail": "12/20 - 5:00 PM PT",
+     "score": "GS 0 - MIL 0"
     }
    ]
   },
@@ -110,7 +110,7 @@
      "matchup": "TB @ DET",
      "commence": "2026-12-20T22:00Z",
      "status": "in",
-     "detail": "1:06 - 1st",
+     "detail": "End of 1st",
      "score": "TB 0 - DET 0",
      "away_to": null,
      "home_to": null
@@ -120,18 +120,10 @@
      "matchup": "DAL @ WPG",
      "commence": "2026-12-20T22:00Z",
      "status": "in",
-     "detail": "1:43 - 1st",
+     "detail": "End of 1st",
      "score": "DAL 2 - WPG 0",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401892972",
-     "matchup": "LA @ BUF",
-     "commence": "2026-12-20T23:00Z",
-     "status": "pre",
-     "detail": "12/20 - 3:00 PM PT",
-     "score": "LA 0 - BUF 0"
     },
     {
      "espn_event_id": "401892974",
@@ -156,6 +148,14 @@
      "status": "pre",
      "detail": "12/20 - 4:00 PM PT",
      "score": "ANA 0 - EDM 0"
+    },
+    {
+     "espn_event_id": "401892977",
+     "matchup": "SEA @ COL",
+     "commence": "2026-12-21T01:00Z",
+     "status": "pre",
+     "detail": "12/20 - 5:00 PM PT",
+     "score": "SEA 0 - COL 0"
     }
    ]
   },
@@ -167,8 +167,8 @@
      "matchup": "FDU @ NEB",
      "commence": "2026-12-20T21:00Z",
      "status": "in",
-     "detail": "7:42 - 2nd",
-     "score": "FDU 47 - NEB 87",
+     "detail": "1:03 - 2nd",
+     "score": "FDU 57 - NEB 99",
      "away_to": null,
      "home_to": null
     },
@@ -177,8 +177,8 @@
      "matchup": "MRST @ TENN",
      "commence": "2026-12-20T21:00Z",
      "status": "in",
-     "detail": "7:41 - 2nd",
-     "score": "MRST 24 - TENN 52",
+     "detail": "3:29 - 2nd",
+     "score": "MRST 30 - TENN 57",
      "away_to": null,
      "home_to": null
     },
