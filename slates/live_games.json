@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T23:00:50.800999+00:00",
+ "generated_at": "2026-12-20T23:15:50.168000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "NYJ @ ARI",
      "commence": "2026-12-20T21:05Z",
      "status": "in",
-     "detail": "12:16 - 3rd",
-     "score": "NYJ 17 - ARI 0",
+     "detail": "5:28 - 3rd",
+     "score": "NYJ 20 - ARI 0",
      "away_to": null,
      "home_to": null
     },
@@ -20,7 +20,7 @@
      "matchup": "DEN @ LV",
      "commence": "2026-12-20T21:25Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "9:53 - 3rd",
      "score": "DEN 17 - LV 20",
      "away_to": null,
      "home_to": null
@@ -30,8 +30,8 @@
      "matchup": "DAL @ LAR",
      "commence": "2026-12-20T21:25Z",
      "status": "in",
-     "detail": "11:49 - 3rd",
-     "score": "DAL 13 - LAR 7",
+     "detail": "7:01 - 3rd",
+     "score": "DAL 13 - LAR 10",
      "away_to": null,
      "home_to": null
     }
@@ -52,19 +52,37 @@
      "espn_event_id": "401910150",
      "matchup": "HOU @ TOR",
      "commence": "2026-12-20T20:30Z",
-     "status": "in",
-     "detail": "3.8 - 4th",
-     "score": "HOU 103 - TOR 106",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "HOU 106 - TOR 108"
     },
     {
      "espn_event_id": "401910151",
      "matchup": "PHX @ MEM",
      "commence": "2026-12-20T21:00Z",
      "status": "in",
-     "detail": "7:32 - 4th",
-     "score": "PHX 91 - MEM 84",
+     "detail": "58.1 - 4th",
+     "score": "PHX 103 - MEM 91",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401910152",
+     "matchup": "UTAH @ CLE",
+     "commence": "2026-12-20T23:00Z",
+     "status": "in",
+     "detail": "10:05 - 1st",
+     "score": "UTAH 8 - CLE 2",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401910153",
+     "matchup": "SAC @ MIA",
+     "commence": "2026-12-20T23:00Z",
+     "status": "in",
+     "detail": "9:08 - 1st",
+     "score": "SAC 4 - MIA 5",
      "away_to": null,
      "home_to": null
     },
@@ -110,7 +128,7 @@
      "matchup": "TB @ DET",
      "commence": "2026-12-20T22:00Z",
      "status": "in",
-     "detail": "End of 1st",
+     "detail": "13:14 - 2nd",
      "score": "TB 0 - DET 0",
      "away_to": null,
      "home_to": null
@@ -120,8 +138,18 @@
      "matchup": "DAL @ WPG",
      "commence": "2026-12-20T22:00Z",
      "status": "in",
-     "detail": "End of 1st",
+     "detail": "14:31 - 2nd",
      "score": "DAL 2 - WPG 0",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401892972",
+     "matchup": "LA @ BUF",
+     "commence": "2026-12-20T23:00Z",
+     "status": "in",
+     "detail": "15:52 - 1st",
+     "score": "LA 0 - BUF 1",
      "away_to": null,
      "home_to": null
     },
@@ -163,32 +191,28 @@
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401919766",
-     "matchup": "FDU @ NEB",
-     "commence": "2026-12-20T21:00Z",
-     "status": "in",
-     "detail": "1:03 - 2nd",
-     "score": "FDU 57 - NEB 99",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401906858",
-     "matchup": "MRST @ TENN",
-     "commence": "2026-12-20T21:00Z",
-     "status": "in",
-     "detail": "3:29 - 2nd",
-     "score": "MRST 30 - TENN 57",
-     "away_to": null,
-     "home_to": null
-    },
-    {
      "espn_event_id": "401920433",
      "matchup": "CONN @ UVA",
      "commence": "2026-12-20T20:00Z",
      "status": "post",
      "detail": "Final",
      "score": "CONN 59 - UVA 70"
+    },
+    {
+     "espn_event_id": "401919766",
+     "matchup": "FDU @ NEB",
+     "commence": "2026-12-20T21:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "FDU 57 - NEB 99"
+    },
+    {
+     "espn_event_id": "401906858",
+     "matchup": "MRST @ TENN",
+     "commence": "2026-12-20T21:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "MRST 33 - TENN 62"
     },
     {
      "espn_event_id": "401913533",
