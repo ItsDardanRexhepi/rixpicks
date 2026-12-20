@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T19:45:55.345999+00:00",
+ "generated_at": "2026-12-20T20:15:54.695000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,7 +10,7 @@
      "matchup": "MIA @ GB",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "12:23 - 3rd",
+     "detail": "15:00 - 4th",
      "score": "MIA 7 - GB 14",
      "away_to": null,
      "home_to": null
@@ -20,7 +20,7 @@
      "matchup": "IND @ TEN",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "3:49 - 3rd",
      "score": "IND 7 - TEN 20",
      "away_to": null,
      "home_to": null
@@ -30,8 +30,8 @@
      "matchup": "CLE @ NYG",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "14:13 - 3rd",
-     "score": "CLE 10 - NYG 0",
+     "detail": "15:00 - 4th",
+     "score": "CLE 10 - NYG 7",
      "away_to": null,
      "home_to": null
     },
@@ -40,7 +40,7 @@
      "matchup": "BAL @ PIT",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "15:00 - 3rd",
+     "detail": "1:56 - 3rd",
      "score": "BAL 7 - PIT 10",
      "away_to": null,
      "home_to": null
@@ -50,8 +50,8 @@
      "matchup": "NO @ TB",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "12:14 - 3rd",
-     "score": "NO 3 - TB 10",
+     "detail": "2:10 - 3rd",
+     "score": "NO 12 - TB 17",
      "away_to": null,
      "home_to": null
     },
@@ -60,8 +60,8 @@
      "matchup": "ATL @ WAS",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "9:43 - 3rd",
-     "score": "ATL 0 - WAS 7",
+     "detail": "15:00 - 4th",
+     "score": "ATL 14 - WAS 14",
      "away_to": null,
      "home_to": null
     },
@@ -70,8 +70,8 @@
      "matchup": "CIN @ CAR",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "CIN 13 - CAR 31",
+     "detail": "6:49 - 3rd",
+     "score": "CIN 13 - CAR 38",
      "away_to": null,
      "home_to": null
     },
@@ -80,7 +80,7 @@
      "matchup": "JAX @ HOU",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "6:48 - 3rd",
      "score": "JAX 13 - HOU 3",
      "away_to": null,
      "home_to": null
@@ -118,9 +118,11 @@
      "espn_event_id": "401910149",
      "matchup": "WAS @ BKN",
      "commence": "2026-12-20T20:00Z",
-     "status": "pre",
-     "detail": "12/20 - 12:00 PM PT",
-     "score": "WAS 0 - BKN 0"
+     "status": "in",
+     "detail": "9:01 - 1st",
+     "score": "WAS 9 - BKN 8",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401910150",
@@ -148,10 +150,26 @@
      "matchup": "PHI @ BOS",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "End of 2nd",
+     "detail": "12:28 - 3rd",
      "score": "PHI 3 - BOS 1",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401892971",
+     "matchup": "TB @ DET",
+     "commence": "2026-12-20T22:00Z",
+     "status": "pre",
+     "detail": "12/20 - 2:00 PM PT",
+     "score": "TB 0 - DET 0"
+    },
+    {
+     "espn_event_id": "401892973",
+     "matchup": "DAL @ WPG",
+     "commence": "2026-12-20T22:00Z",
+     "status": "pre",
+     "detail": "12/20 - 2:00 PM PT",
+     "score": "DAL 0 - WPG 0"
     }
    ]
   },
@@ -163,8 +181,8 @@
      "matchup": "HOU @ FSU",
      "commence": "2026-12-20T18:00Z",
      "status": "in",
-     "detail": "6:39 - 2nd",
-     "score": "HOU 66 - FSU 52",
+     "detail": "0:24 - 2nd",
+     "score": "HOU 81 - FSU 70",
      "away_to": null,
      "home_to": null
     },
@@ -172,9 +190,11 @@
      "espn_event_id": "401920433",
      "matchup": "CONN @ UVA",
      "commence": "2026-12-20T20:00Z",
-     "status": "pre",
-     "detail": "12/20 - 12:00 PM PT",
-     "score": "CONN 0 - UVA 0"
+     "status": "in",
+     "detail": "14:30 - 1st",
+     "score": "CONN 7 - UVA 10",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401919766",
