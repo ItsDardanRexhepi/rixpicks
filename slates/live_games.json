@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T22:00:49.470000+00:00",
+ "generated_at": "2026-12-21T22:16:10.836999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "WMU @ TXST",
      "commence": "2026-12-21T19:30Z",
      "status": "in",
-     "detail": "7:56 - 3rd",
-     "score": "WMU 10 - TXST 37",
+     "detail": "3:42 - 3rd",
+     "score": "WMU 17 - TXST 44",
      "away_to": null,
      "home_to": null
     }
@@ -78,6 +78,16 @@
   {
    "league": "NCAAB",
    "games": [
+    {
+     "espn_event_id": "401921829",
+     "matchup": "MILW @ VAN",
+     "commence": "2026-12-21T22:00Z",
+     "status": "in",
+     "detail": "15:04 - 1st",
+     "score": "MILW 7 - VAN 5",
+     "away_to": null,
+     "home_to": null
+    },
     {
      "espn_event_id": "401920814",
      "matchup": "UNF @ TA&M",
