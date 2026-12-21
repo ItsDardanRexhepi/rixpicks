@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:55:45.652Z",
+ "generated_at": "2026-12-21T11:00:50.221Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -187,11 +187,11 @@
   ],
   "football/college-football": [
    {
-    "headline": "Bowl game schedule today: Breaking down the college football bowl matchups on Dec. 21",
-    "link": "https://sports.yahoo.com/college-football/articles/bowl-game-schedule-today-breaking-104623556.html",
-    "published": "2026-12-21T10:46:23.000Z",
-    "image": "",
-    "blurb": "Two bowl games are on tap Monday when the college football postseason resumes. Both games will have non-traditional turf colors.",
+    "headline": "Elite SMU transfer WR could be a great fit at Texas A&M",
+    "link": "https://sports.yahoo.com/college-football/articles/elite-smu-transfer-wr-could-105040442.html",
+    "published": "2026-12-21T10:50:40.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/09807bde7b03f7cb7df09fc1ead075f1fd6065fc7d2bfc27d10f4929a05c2008/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F84dd95d5eef53825b404144ee2617a2b.jpg",
+    "blurb": "SMU transfer wide receiver Yannick Smith could be",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -214,11 +214,11 @@
     "league": "CFB"
    },
    {
-    "headline": "Rising Texas A&M freshman is one of PFN's highest-rated IOLs",
-    "link": "https://sports.yahoo.com/college-football/articles/rising-texas-m-freshman-one-101610081.html",
-    "published": "2026-12-21T10:16:10.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/425436efc817e6745dcaa53480315510b3afc62ffc49345939b2f2a3c6b1616e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F7f382e997c2a24305d008b0afafaebcc.jpg",
-    "blurb": "Incoming Texas A&M sophomore offensive lineman Zaden Krempin finished Year 1 as PFN's 8th-ranked freshman interior offensive lineman.",
+    "headline": "Bowl game schedule today: Breaking down the college football bowl matchups on Dec. 21",
+    "link": "https://sports.yahoo.com/college-football/articles/bowl-game-schedule-today-breaking-104623556.html",
+    "published": "2026-12-21T10:46:23.000Z",
+    "image": "",
+    "blurb": "Two bowl games are on tap Monday when the college football postseason resumes. Both games will have non-traditional turf colors.",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -241,11 +241,11 @@
     "league": "CFB"
    },
    {
-    "headline": "SEC foe named potential landing spot for Texas A&M senior QB",
-    "link": "https://sports.yahoo.com/college-football/articles/sec-foe-named-potential-landing-100849484.html",
-    "published": "2026-12-21T10:08:49.000Z",
+    "headline": "Rising Texas A&M freshman is one of PFN's highest-rated IOLs",
+    "link": "https://sports.yahoo.com/college-football/articles/rising-texas-m-freshman-one-101610081.html",
+    "published": "2026-12-21T10:16:10.000Z",
     "image": "",
-    "blurb": "Oklahoma was named as a potential landing spot for Texas A&M QB Marcel Reed, if he chooses to enter the transfer portal.",
+    "blurb": "Incoming Texas A&M sophomore offensive lineman Zaden Krempin finished Year 1 as PFN's 8th-ranked freshman interior offensive lineman.",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -268,11 +268,11 @@
     "league": "CFB"
    },
    {
-    "headline": "College Football Rankings: CFN Top 25 After the CFP First Round",
-    "link": "https://sports.yahoo.com/college-football/articles/college-football-rankings-cfn-top-100814329.html",
-    "published": "2026-12-21T10:08:14.000Z",
+    "headline": "SEC foe named potential landing spot for Texas A&M senior QB",
+    "link": "https://sports.yahoo.com/college-football/articles/sec-foe-named-potential-landing-100849484.html",
+    "published": "2026-12-21T10:08:49.000Z",
     "image": "",
-    "blurb": "There were only a few big games this weekend, but they mattered - the College Football Playoff first round shook things up. Here's the latest CFN top 25.",
+    "blurb": "Oklahoma was named as a potential landing spot for Texas A&M QB Marcel Reed, if he chooses to enter the transfer portal.",
     "source": "YAHOO",
     "league": "CFB"
    }
@@ -1095,6 +1095,15 @@
  },
  "latest": [
   {
+   "headline": "Elite SMU transfer WR could be a great fit at Texas A&M",
+   "link": "https://sports.yahoo.com/college-football/articles/elite-smu-transfer-wr-could-105040442.html",
+   "published": "2026-12-21T10:50:40.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/09807bde7b03f7cb7df09fc1ead075f1fd6065fc7d2bfc27d10f4929a05c2008/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F84dd95d5eef53825b404144ee2617a2b.jpg",
+   "blurb": "SMU transfer wide receiver Yannick Smith could be",
+   "source": "YAHOO",
+   "league": "CFB"
+  },
+  {
    "headline": "Bowl game schedule today: Breaking down the college football bowl matchups on Dec. 21",
    "link": "https://sports.yahoo.com/college-football/articles/bowl-game-schedule-today-breaking-104623556.html",
    "published": "2026-12-21T10:46:23.000Z",
@@ -1111,15 +1120,6 @@
    "blurb": "The Skyhook is the most elegant offensive weapon in basketball history. It\u2019s also the most unstoppable.",
    "source": "YAHOO",
    "league": "NBA"
-  },
-  {
-   "headline": "Rising Texas A&M freshman is one of PFN's highest-rated IOLs",
-   "link": "https://sports.yahoo.com/college-football/articles/rising-texas-m-freshman-one-101610081.html",
-   "published": "2026-12-21T10:16:10.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/425436efc817e6745dcaa53480315510b3afc62ffc49345939b2f2a3c6b1616e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F7f382e997c2a24305d008b0afafaebcc.jpg",
-   "blurb": "Incoming Texas A&M sophomore offensive lineman Zaden Krempin finished Year 1 as PFN's 8th-ranked freshman interior offensive lineman.",
-   "source": "YAHOO",
-   "league": "CFB"
   },
   {
    "headline": "Who is in the NFL playoffs so far? Who\u2019s clinched, division winners, bracket matchups",
