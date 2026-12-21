@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T23:15:46.640000+00:00",
+ "generated_at": "2026-12-21T23:30:47.519000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -12,19 +12,6 @@
      "status": "pre",
      "detail": "12/21 - 5:15 PM PT",
      "score": "NE 0 - KC 0"
-    }
-   ]
-  },
-  {
-   "league": "CFB",
-   "games": [
-    {
-     "espn_event_id": "401874408",
-     "matchup": "WMU @ TXST",
-     "commence": "2026-12-21T19:30Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "WMU 17 - TXST 65"
     }
    ]
   },
@@ -126,18 +113,10 @@
      "matchup": "MILW @ VAN",
      "commence": "2026-12-21T22:00Z",
      "status": "in",
-     "detail": "17:58 - 2nd",
-     "score": "MILW 36 - VAN 44",
+     "detail": "12:07 - 2nd",
+     "score": "MILW 46 - VAN 59",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401911216",
-     "matchup": "GW @ USU",
-     "commence": "2026-12-21T23:30Z",
-     "status": "pre",
-     "detail": "12/21 - 3:30 PM PT",
-     "score": "GW 0 - USU 0"
     },
     {
      "espn_event_id": "401909692",
