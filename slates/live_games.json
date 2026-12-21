@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T21:30:57.318000+00:00",
+ "generated_at": "2026-12-21T21:45:55.532000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "WMU @ TXST",
      "commence": "2026-12-21T19:30Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "WMU 7 - TXST 37",
+     "detail": "13:32 - 3rd",
+     "score": "WMU 10 - TXST 37",
      "away_to": null,
      "home_to": null
     }
@@ -24,11 +24,9 @@
      "espn_event_id": "401892978",
      "matchup": "WAS @ TOR",
      "commence": "2026-12-21T19:00Z",
-     "status": "in",
-     "detail": "0:16 - 3rd",
-     "score": "WAS 3 - TOR 0",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "WAS 3 - TOR 0"
     }
    ]
   },
