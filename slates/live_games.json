@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T21:15:58.713999+00:00",
+ "generated_at": "2026-12-21T21:30:57.318000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -25,8 +25,8 @@
      "matchup": "WAS @ TOR",
      "commence": "2026-12-21T19:00Z",
      "status": "in",
-     "detail": "8:39 - 3rd",
-     "score": "WAS 2 - TOR 0",
+     "detail": "0:16 - 3rd",
+     "score": "WAS 3 - TOR 0",
      "away_to": null,
      "home_to": null
     }
@@ -58,6 +58,14 @@
      "status": "pre",
      "detail": "12/21 - 2:00 PM PT",
      "score": "MILW 0 - VAN 0"
+    },
+    {
+     "espn_event_id": "401911216",
+     "matchup": "USU @ GW",
+     "commence": "2026-12-21T23:30Z",
+     "status": "pre",
+     "detail": "12/21 - 3:30 PM PT",
+     "score": "USU 0 - GW 0"
     }
    ]
   }
