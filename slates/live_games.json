@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T22:45:50.988000+00:00",
+ "generated_at": "2026-12-21T23:00:46.332999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "WMU @ TXST",
      "commence": "2026-12-21T19:30Z",
      "status": "in",
-     "detail": "7:01 - 4th",
-     "score": "WMU 17 - TXST 58",
+     "detail": "1:55 - 4th",
+     "score": "WMU 17 - TXST 65",
      "away_to": null,
      "home_to": null
     }
@@ -59,20 +59,36 @@
      "status": "pre",
      "detail": "12/21 - 4:30 PM PT",
      "score": "CHI 0 - MIA 0"
+    },
+    {
+     "espn_event_id": "401910164",
+     "matchup": "PHX @ MIN",
+     "commence": "2026-12-22T01:00Z",
+     "status": "pre",
+     "detail": "12/21 - 5:00 PM PT",
+     "score": "PHX 0 - MIN 0"
+    },
+    {
+     "espn_event_id": "401910165",
+     "matchup": "MEM @ NO",
+     "commence": "2026-12-22T01:00Z",
+     "status": "pre",
+     "detail": "12/21 - 5:00 PM PT",
+     "score": "MEM 0 - NO 0"
+    },
+    {
+     "espn_event_id": "401910166",
+     "matchup": "MIL @ SA",
+     "commence": "2026-12-22T01:00Z",
+     "status": "pre",
+     "detail": "12/21 - 5:00 PM PT",
+     "score": "MIL 0 - SA 0"
     }
    ]
   },
   {
    "league": "NHL",
    "games": [
-    {
-     "espn_event_id": "401892978",
-     "matchup": "WAS @ TOR",
-     "commence": "2026-12-21T19:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "WAS 3 - TOR 0"
-    },
     {
      "espn_event_id": "401892979",
      "matchup": "STL @ FLA",
@@ -99,18 +115,10 @@
      "matchup": "MILW @ VAN",
      "commence": "2026-12-21T22:00Z",
      "status": "in",
-     "detail": "4:45 - 1st",
-     "score": "MILW 22 - VAN 34",
+     "detail": "Halftime",
+     "score": "MILW 32 - VAN 42",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401920814",
-     "matchup": "UNF @ TA&M",
-     "commence": "2026-12-21T19:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "UNF 73 - TA&M 95"
     },
     {
      "espn_event_id": "401911216",
@@ -143,6 +151,14 @@
      "status": "pre",
      "detail": "12/21 - 4:00 PM PT",
      "score": "SCST 0 - WVU 0"
+    },
+    {
+     "espn_event_id": "401906874",
+     "matchup": "PV @ TEX",
+     "commence": "2026-12-22T01:00Z",
+     "status": "pre",
+     "detail": "12/21 - 5:00 PM PT",
+     "score": "PV 0 - TEX 0"
     }
    ]
   }
