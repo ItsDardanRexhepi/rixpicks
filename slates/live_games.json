@@ -1,10 +1,20 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T19:30:48.203000+00:00",
+ "generated_at": "2026-12-21T19:46:02.598000+00:00",
  "leagues": [
   {
    "league": "CFB",
    "games": [
+    {
+     "espn_event_id": "401874408",
+     "matchup": "WMU @ TXST",
+     "commence": "2026-12-21T19:30Z",
+     "status": "in",
+     "detail": "9:16 - 1st",
+     "score": "WMU 0 - TXST 0",
+     "away_to": null,
+     "home_to": null
+    },
     {
      "espn_event_id": "401874407",
      "matchup": "APP @ MTSU",
@@ -23,7 +33,7 @@
      "matchup": "WAS @ TOR",
      "commence": "2026-12-21T19:00Z",
      "status": "in",
-     "detail": "6:42 - 1st",
+     "detail": "End of 1st",
      "score": "WAS 0 - TOR 0",
      "away_to": null,
      "home_to": null
@@ -38,8 +48,8 @@
      "matchup": "UPST @ MIA",
      "commence": "2026-12-21T18:00Z",
      "status": "in",
-     "detail": "11:30 - 2nd",
-     "score": "UPST 49 - MIA 73",
+     "detail": "4:58 - 2nd",
+     "score": "UPST 60 - MIA 87",
      "away_to": null,
      "home_to": null
     },
@@ -48,8 +58,8 @@
      "matchup": "UNF @ TA&M",
      "commence": "2026-12-21T19:00Z",
      "status": "in",
-     "detail": "7:48 - 1st",
-     "score": "UNF 22 - TA&M 19",
+     "detail": "1:01 - 1st",
+     "score": "UNF 30 - TA&M 31",
      "away_to": null,
      "home_to": null
     }
