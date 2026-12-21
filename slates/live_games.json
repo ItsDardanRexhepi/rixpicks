@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T18:00:58.248000+00:00",
+ "generated_at": "2026-12-21T19:00:58.407000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "APP @ MTSU",
      "commence": "2026-12-21T16:00Z",
      "status": "in",
-     "detail": "11:03 - 3rd",
-     "score": "APP 31 - MTSU 7",
+     "detail": "3:52 - 4th",
+     "score": "APP 45 - MTSU 10",
      "away_to": null,
      "home_to": null
     },
@@ -26,28 +26,17 @@
    ]
   },
   {
-   "league": "NHL",
-   "games": [
-    {
-     "espn_event_id": "401892978",
-     "matchup": "WAS @ TOR",
-     "commence": "2026-12-21T19:00Z",
-     "status": "pre",
-     "detail": "12/21 - 11:00 AM PT",
-     "score": "WAS 0 - TOR 0"
-    }
-   ]
-  },
-  {
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401920814",
-     "matchup": "UNF @ TA&M",
-     "commence": "2026-12-21T19:00Z",
-     "status": "pre",
-     "detail": "12/21 - 11:00 AM PT",
-     "score": "UNF 0 - TA&M 0"
+     "espn_event_id": "401921726",
+     "matchup": "UPST @ MIA",
+     "commence": "2026-12-21T18:00Z",
+     "status": "in",
+     "detail": "Halftime",
+     "score": "UPST 34 - MIA 54",
+     "away_to": null,
+     "home_to": null
     }
    ]
   }
