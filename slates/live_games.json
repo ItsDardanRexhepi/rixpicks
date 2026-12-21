@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T21:45:55.532000+00:00",
+ "generated_at": "2026-12-21T22:00:49.470000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,10 +10,39 @@
      "matchup": "WMU @ TXST",
      "commence": "2026-12-21T19:30Z",
      "status": "in",
-     "detail": "13:32 - 3rd",
+     "detail": "7:56 - 3rd",
      "score": "WMU 10 - TXST 37",
      "away_to": null,
      "home_to": null
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
+    {
+     "espn_event_id": "401910159",
+     "matchup": "PHI @ CHA",
+     "commence": "2026-12-22T00:00Z",
+     "status": "pre",
+     "detail": "12/21 - 4:00 PM PT",
+     "score": "PHI 0 - CHA 0"
+    },
+    {
+     "espn_event_id": "401910160",
+     "matchup": "NY @ CLE",
+     "commence": "2026-12-22T00:00Z",
+     "status": "pre",
+     "detail": "12/21 - 4:00 PM PT",
+     "score": "NY 0 - CLE 0"
+    },
+    {
+     "espn_event_id": "401910161",
+     "matchup": "SAC @ ORL",
+     "commence": "2026-12-22T00:00Z",
+     "status": "pre",
+     "detail": "12/21 - 4:00 PM PT",
+     "score": "SAC 0 - ORL 0"
     }
    ]
   },
@@ -27,20 +56,28 @@
      "status": "post",
      "detail": "Final",
      "score": "WAS 3 - TOR 0"
+    },
+    {
+     "espn_event_id": "401892979",
+     "matchup": "STL @ FLA",
+     "commence": "2026-12-22T00:00Z",
+     "status": "pre",
+     "detail": "12/21 - 4:00 PM PT",
+     "score": "STL 0 - FLA 0"
+    },
+    {
+     "espn_event_id": "401892980",
+     "matchup": "CBJ @ PHI",
+     "commence": "2026-12-22T00:00Z",
+     "status": "pre",
+     "detail": "12/21 - 4:00 PM PT",
+     "score": "CBJ 0 - PHI 0"
     }
    ]
   },
   {
    "league": "NCAAB",
    "games": [
-    {
-     "espn_event_id": "401921726",
-     "matchup": "UPST @ MIA",
-     "commence": "2026-12-21T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "UPST 69 - MIA 97"
-    },
     {
      "espn_event_id": "401920814",
      "matchup": "UNF @ TA&M",
@@ -50,20 +87,36 @@
      "score": "UNF 73 - TA&M 95"
     },
     {
-     "espn_event_id": "401921829",
-     "matchup": "MILW @ VAN",
-     "commence": "2026-12-21T22:00Z",
-     "status": "pre",
-     "detail": "12/21 - 2:00 PM PT",
-     "score": "MILW 0 - VAN 0"
-    },
-    {
      "espn_event_id": "401911216",
      "matchup": "USU @ GW",
      "commence": "2026-12-21T23:30Z",
      "status": "pre",
      "detail": "12/21 - 3:30 PM PT",
      "score": "USU 0 - GW 0"
+    },
+    {
+     "espn_event_id": "401909692",
+     "matchup": "TTU @ DUKE",
+     "commence": "2026-12-22T00:00Z",
+     "status": "pre",
+     "detail": "12/21 - 4:00 PM PT",
+     "score": "TTU 0 - DUKE 0"
+    },
+    {
+     "espn_event_id": "401906777",
+     "matchup": "FAMU @ FLA",
+     "commence": "2026-12-22T00:00Z",
+     "status": "pre",
+     "detail": "12/21 - 4:00 PM PT",
+     "score": "FAMU 0 - FLA 0"
+    },
+    {
+     "espn_event_id": "401921771",
+     "matchup": "SCST @ WVU",
+     "commence": "2026-12-22T00:00Z",
+     "status": "pre",
+     "detail": "12/21 - 4:00 PM PT",
+     "score": "SCST 0 - WVU 0"
     }
    ]
   }
