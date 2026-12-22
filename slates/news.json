@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:50:49.114Z",
+ "generated_at": "2026-12-22T09:56:01.475Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -555,12 +555,12 @@
   ],
   "basketball/mens-college-basketball": [
    {
-    "headline": "Joseph and Dayton host SE Louisiana",
-    "link": "http://www.espn.com/ncb/preview?gameId=401911194",
-    "published": "2026-12-22T09:45:34Z",
+    "headline": "Wagner and NJIT meet for out-of-conference matchup",
+    "link": "http://www.espn.com/ncb/preview?gameId=401920874",
+    "published": "2026-12-22T09:43:59Z",
     "source": "ESPN",
     "image": "",
-    "blurb": "SE Louisiana Lions (6-8, 3-1 Southland) at Dayton Flyers (6-7)",
+    "blurb": "NJIT Highlanders (3-11) at Wagner Seahawks (3-9)",
     "league": "NCAAB"
    },
    {
@@ -582,12 +582,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Marquette faces Butler after Stevens' 20-point performance",
-    "link": "http://www.espn.com/ncb/preview?gameId=401920576",
-    "published": "2026-12-22T09:44:43Z",
+    "headline": "Oregon State Beavers and the Santa Clara Broncos square off in San Juan Capistrano, California",
+    "link": "http://www.espn.com/ncb/preview?gameId=401917589",
+    "published": "2026-12-22T09:43:58Z",
     "source": "ESPN",
     "image": "",
-    "blurb": "Marquette Golden Eagles (9-4, 1-0 Big East) at Butler Bulldogs (8-5, 0-1 Big East)",
+    "blurb": "Santa Clara Broncos (9-5) vs. Oregon State Beavers (13-1)",
     "league": "NCAAB"
    },
    {
@@ -609,12 +609,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "New Mexico Lobos square off against the Boise State Broncos",
-    "link": "http://www.espn.com/ncb/preview?gameId=401929173",
-    "published": "2026-12-22T09:44:04Z",
+    "headline": "Arizona State hosts Idaho following Kennison's 20-point showing",
+    "link": "http://www.espn.com/ncb/preview?gameId=401921738",
+    "published": "2026-12-22T09:43:51Z",
     "source": "ESPN",
     "image": "",
-    "blurb": "Boise State Broncos (9-4) vs. New Mexico Lobos (9-3)",
+    "blurb": "Idaho Vandals (6-7, 0-2 Big Sky) at Arizona State Sun Devils (9-3)",
     "league": "NCAAB"
    },
    {
@@ -636,12 +636,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Wagner and NJIT meet for out-of-conference matchup",
-    "link": "http://www.espn.com/ncb/preview?gameId=401920874",
-    "published": "2026-12-22T09:43:59Z",
+    "headline": "Seton Hall hosts No. 14 St. John's following Prey's 20-point outing",
+    "link": "http://www.espn.com/ncb/preview?gameId=401920577",
+    "published": "2026-12-22T09:43:45Z",
     "source": "ESPN",
     "image": "",
-    "blurb": "NJIT Highlanders (3-11) at Wagner Seahawks (3-9)",
+    "blurb": "St. John's Red Storm (11-2, 1-0 Big East) at Seton Hall Pirates (12-1, 1-0 Big East)",
     "league": "NCAAB"
    }
   ],
@@ -1095,24 +1095,6 @@
  },
  "latest": [
   {
-   "headline": "Joseph and Dayton host SE Louisiana",
-   "link": "http://www.espn.com/ncb/preview?gameId=401911194",
-   "published": "2026-12-22T09:45:34Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "SE Louisiana Lions (6-8, 3-1 Southland) at Dayton Flyers (6-7)",
-   "league": "NCAAB"
-  },
-  {
-   "headline": "Marquette faces Butler after Stevens' 20-point performance",
-   "link": "http://www.espn.com/ncb/preview?gameId=401920576",
-   "published": "2026-12-22T09:44:43Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "Marquette Golden Eagles (9-4, 1-0 Big East) at Butler Bulldogs (8-5, 0-1 Big East)",
-   "league": "NCAAB"
-  },
-  {
    "headline": "Los Angeles plays Denver, looks for 6th straight win",
    "link": "http://www.espn.com/nba/preview?gameId=401910184",
    "published": "2026-12-22T09:44:39Z",
@@ -1120,6 +1102,24 @@
    "image": "",
    "blurb": "Denver Nuggets (15-12, eighth in the Western Conference) vs. Los Angeles Lakers (23-6, second in the Western Conference)",
    "league": "NBA"
+  },
+  {
+   "headline": "Wagner and NJIT meet for out-of-conference matchup",
+   "link": "http://www.espn.com/ncb/preview?gameId=401920874",
+   "published": "2026-12-22T09:43:59Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "NJIT Highlanders (3-11) at Wagner Seahawks (3-9)",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "Oregon State Beavers and the Santa Clara Broncos square off in San Juan Capistrano, California",
+   "link": "http://www.espn.com/ncb/preview?gameId=401917589",
+   "published": "2026-12-22T09:43:58Z",
+   "source": "ESPN",
+   "image": "",
+   "blurb": "Santa Clara Broncos (9-5) vs. Oregon State Beavers (13-1)",
+   "league": "NCAAB"
   },
   {
    "headline": "Miami football has 'Playoff Marco' Cristobal energy. Look out, Utah",
