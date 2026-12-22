@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T21:45:47.752000+00:00",
+ "generated_at": "2026-12-22T22:01:11.212999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,18 +10,76 @@
      "matchup": "DEL @ M-OH",
      "commence": "2026-12-22T18:30Z",
      "status": "in",
-     "detail": "4:51 - 4th",
+     "detail": "End of 4th",
      "score": "DEL 9 - M-OH 28",
      "away_to": null,
      "home_to": null
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
+    {
+     "espn_event_id": "401910169",
+     "matchup": "TOR @ WAS",
+     "commence": "2026-12-23T00:00Z",
+     "status": "pre",
+     "detail": "12/22 - 4:00 PM PT",
+     "score": "TOR 0 - WAS 0"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "games": [
+    {
+     "espn_event_id": "401892983",
+     "matchup": "STL @ TB",
+     "commence": "2026-12-23T00:00Z",
+     "status": "pre",
+     "detail": "12/22 - 4:00 PM PT",
+     "score": "STL 0 - TB 0"
     },
     {
-     "espn_event_id": "401874410",
-     "matchup": "TOL @ GASO",
-     "commence": "2026-12-22T22:00Z",
+     "espn_event_id": "401892984",
+     "matchup": "BOS @ NYI",
+     "commence": "2026-12-23T00:00Z",
      "status": "pre",
-     "detail": "12/22 - 2:00 PM PT",
-     "score": "TOL 0 - GASO 0"
+     "detail": "12/22 - 4:00 PM PT",
+     "score": "BOS 0 - NYI 0"
+    },
+    {
+     "espn_event_id": "401892985",
+     "matchup": "NJ @ NYR",
+     "commence": "2026-12-23T00:00Z",
+     "status": "pre",
+     "detail": "12/22 - 4:00 PM PT",
+     "score": "NJ 0 - NYR 0"
+    },
+    {
+     "espn_event_id": "401892986",
+     "matchup": "BUF @ PIT",
+     "commence": "2026-12-23T00:00Z",
+     "status": "pre",
+     "detail": "12/22 - 4:00 PM PT",
+     "score": "BUF 0 - PIT 0"
+    },
+    {
+     "espn_event_id": "401892987",
+     "matchup": "MTL @ CBJ",
+     "commence": "2026-12-23T00:00Z",
+     "status": "pre",
+     "detail": "12/22 - 4:00 PM PT",
+     "score": "MTL 0 - CBJ 0"
+    },
+    {
+     "espn_event_id": "401892988",
+     "matchup": "TOR @ DET",
+     "commence": "2026-12-23T00:00Z",
+     "status": "pre",
+     "detail": "12/22 - 4:00 PM PT",
+     "score": "TOR 0 - DET 0"
     }
    ]
   },
@@ -33,8 +91,8 @@
      "matchup": "UCR @ UCLA",
      "commence": "2026-12-22T21:00Z",
      "status": "in",
-     "detail": "3:35 - 1st",
-     "score": "UCR 13 - UCLA 33",
+     "detail": "Halftime",
+     "score": "UCR 15 - UCLA 37",
      "away_to": null,
      "home_to": null
     },
@@ -43,18 +101,10 @@
      "matchup": "USM @ MISS",
      "commence": "2026-12-22T21:00Z",
      "status": "in",
-     "detail": "3:56 - 1st",
-     "score": "USM 21 - MISS 33",
+     "detail": "Halftime",
+     "score": "USM 25 - MISS 45",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401921807",
-     "matchup": "SHU @ UK",
-     "commence": "2026-12-22T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "SHU 66 - UK 91"
     },
     {
      "espn_event_id": "401921813",
@@ -79,6 +129,14 @@
      "status": "pre",
      "detail": "12/22 - 3:00 PM PT",
      "score": "INST 0 - KU 0"
+    },
+    {
+     "espn_event_id": "401916295",
+     "matchup": "FDU @ IU",
+     "commence": "2026-12-23T00:00Z",
+     "status": "pre",
+     "detail": "12/22 - 4:00 PM PT",
+     "score": "FDU 0 - IU 0"
     }
    ]
   }
