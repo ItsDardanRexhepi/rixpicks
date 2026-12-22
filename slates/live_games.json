@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T20:00:49.247000+00:00",
+ "generated_at": "2026-12-22T20:15:59.343000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "DEL @ M-OH",
      "commence": "2026-12-22T18:30Z",
      "status": "in",
-     "detail": "0:28 - 2nd",
+     "detail": "Halftime",
      "score": "DEL 3 - M-OH 7",
      "away_to": null,
      "home_to": null
@@ -32,11 +32,9 @@
      "espn_event_id": "401921807",
      "matchup": "SHU @ UK",
      "commence": "2026-12-22T18:00Z",
-     "status": "in",
-     "detail": "0:46 - 2nd",
-     "score": "SHU 64 - UK 90",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "SHU 66 - UK 91"
     },
     {
      "espn_event_id": "401926139",
