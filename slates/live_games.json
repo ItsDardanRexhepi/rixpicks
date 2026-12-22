@@ -1,17 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T22:01:11.212999+00:00",
+ "generated_at": "2026-12-22T23:16:01.871000+00:00",
  "leagues": [
   {
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874409",
-     "matchup": "DEL @ M-OH",
-     "commence": "2026-12-22T18:30Z",
+     "espn_event_id": "401874410",
+     "matchup": "TOL @ GASO",
+     "commence": "2026-12-22T22:00Z",
      "status": "in",
-     "detail": "End of 4th",
-     "score": "DEL 9 - M-OH 28",
+     "detail": "9:56 - 2nd",
+     "score": "TOL 3 - GASO 14",
      "away_to": null,
      "home_to": null
     }
@@ -27,6 +27,14 @@
      "status": "pre",
      "detail": "12/22 - 4:00 PM PT",
      "score": "TOR 0 - WAS 0"
+    },
+    {
+     "espn_event_id": "401910170",
+     "matchup": "DET @ OKC",
+     "commence": "2026-12-23T01:00Z",
+     "status": "pre",
+     "detail": "12/22 - 5:00 PM PT",
+     "score": "DET 0 - OKC 0"
     }
    ]
   },
@@ -80,6 +88,30 @@
      "status": "pre",
      "detail": "12/22 - 4:00 PM PT",
      "score": "TOR 0 - DET 0"
+    },
+    {
+     "espn_event_id": "401892989",
+     "matchup": "WPG @ NSH",
+     "commence": "2026-12-23T01:00Z",
+     "status": "pre",
+     "detail": "12/22 - 5:00 PM PT",
+     "score": "WPG 0 - NSH 0"
+    },
+    {
+     "espn_event_id": "401892990",
+     "matchup": "CGY @ DAL",
+     "commence": "2026-12-23T01:00Z",
+     "status": "pre",
+     "detail": "12/22 - 5:00 PM PT",
+     "score": "CGY 0 - DAL 0"
+    },
+    {
+     "espn_event_id": "401892991",
+     "matchup": "LA @ MIN",
+     "commence": "2026-12-23T01:00Z",
+     "status": "pre",
+     "detail": "12/22 - 5:00 PM PT",
+     "score": "LA 0 - MIN 0"
     }
    ]
   },
@@ -87,48 +119,50 @@
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401926139",
-     "matchup": "UCR @ UCLA",
-     "commence": "2026-12-22T21:00Z",
-     "status": "in",
-     "detail": "Halftime",
-     "score": "UCR 15 - UCLA 37",
-     "away_to": null,
-     "home_to": null
-    },
-    {
      "espn_event_id": "401929376",
      "matchup": "USM @ MISS",
      "commence": "2026-12-22T21:00Z",
-     "status": "in",
-     "detail": "Halftime",
-     "score": "USM 25 - MISS 45",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "USM 56 - MISS 85"
+    },
+    {
+     "espn_event_id": "401926139",
+     "matchup": "UCR @ UCLA",
+     "commence": "2026-12-22T21:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "UCR 50 - UCLA 82"
     },
     {
      "espn_event_id": "401921813",
      "matchup": "UL @ LSU",
      "commence": "2026-12-22T23:00Z",
-     "status": "pre",
-     "detail": "12/22 - 3:00 PM PT",
-     "score": "UL 0 - LSU 0"
+     "status": "in",
+     "detail": "14:25 - 1st",
+     "score": "UL 9 - LSU 8",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401925759",
      "matchup": "OAK @ MSU",
      "commence": "2026-12-22T23:00Z",
-     "status": "pre",
-     "detail": "12/22 - 3:00 PM PT",
-     "score": "OAK 0 - MSU 0"
+     "status": "in",
+     "detail": "15:39 - 1st",
+     "score": "OAK 9 - MSU 9",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401909794",
      "matchup": "INST @ KU",
      "commence": "2026-12-22T23:00Z",
-     "status": "pre",
-     "detail": "12/22 - 3:00 PM PT",
-     "score": "INST 0 - KU 0"
+     "status": "in",
+     "detail": "13:49 - 1st",
+     "score": "INST 14 - KU 18",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401916295",
