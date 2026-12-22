@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:50:45.019Z",
+ "generated_at": "2026-12-22T23:55:49.629Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -15,7 +15,7 @@
     "headline": "International leagues open pathway for MLB players if lockout drags into regular season",
     "link": "https://www.cbssports.com/mlb/news/mlb-lockout-international-leagues-mexico-venezuela/",
     "published": "2026-12-22T15:59:55.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2F5444807e-23c6-41eb-bfac-755f6939ca2f%2Fmexican-league-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The Mexican and Venezuelan leagues have introduced new avenues for MLB players to join their rosters",
     "source": "CBS",
     "league": "MLB"
@@ -42,7 +42,7 @@
     "headline": "Ranking the most successful MLB free-agent contracts of the century: Adri\u00e1n Beltr\u00e9, Jon Lester, a clear No. 1",
     "link": "https://www.cbssports.com/mlb/news/most-successful-mlb-free-agent-contracts-of-the-century/",
     "published": "2026-12-22T14:00:54.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2Fc154efb8-799e-4154-af23-d1b92ea58fcf%2Fbestmlb-print.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "From Max Scherzer to Manny Ramirez, here are the deals that got teams the best bang for their buck",
     "source": "CBS",
     "league": "MLB"
@@ -69,7 +69,7 @@
     "headline": "How Patriots stunned Chiefs to regain playoff position; Michigan QB Bryce Underwood to enter transfer portal",
     "link": "https://www.cbssports.com/nfl/news/how-patriots-stunned-chiefs-to-regain-playoff-position-michigan-qb-bryce-underwood-to-enter-transfer-portal/",
     "published": "2026-12-22T13:58:15.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2Fb6c013b5-36b3-44f2-826f-43ae1c7f6d6f%2Fgettyimages-2311136651-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Plus, we reseed the College Football Playoff field prior to the quarterfinals",
     "source": "CBS",
     "league": "MLB"
@@ -95,6 +95,15 @@
   ],
   "football/nfl": [
    {
+    "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+    "link": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
+    "published": "2026-12-22T23:51:57Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763457_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Bears tight end Colston Loveland returned to practice Tuesday for the first time since injuring his left knee early on Thanksgiving Day.",
+    "league": "NFL"
+   },
+   {
     "headline": "Broncos vs. Bills practice participation report: Tuesday",
     "link": "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-practice-participation-233617031.html",
     "published": "2026-12-22T23:36:17.000Z",
@@ -104,21 +113,21 @@
     "league": "NFL"
    },
    {
+    "headline": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
+    "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-16-2026/",
+    "published": "2026-12-22T22:15:07.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F06%2Fb95d65db-418a-46bc-85ce-220199a5f187%2Fshedeur-sanders-cleveland-browns-imagn-images.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
+    "source": "CBS",
+    "league": "NFL"
+   },
+   {
     "headline": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
     "link": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
     "published": "2026-12-22T23:25:08Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763386_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Bengals coach Zac Taylor defended his decision to leave his starters in the lopsided loss to the Panthers, during which Chase Brown sustained an ankle injury.",
-    "league": "NFL"
-   },
-   {
-    "headline": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
-    "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-16-2026/",
-    "published": "2026-12-22T22:15:07.000Z",
-    "image": "",
-    "blurb": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
-    "source": "CBS",
     "league": "NFL"
    },
    {
@@ -131,21 +140,21 @@
     "league": "NFL"
    },
    {
+    "headline": "Ravens WR Rashod Bateman placed on NFL exempt list following domestic violence indictment",
+    "link": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
+    "published": "2026-12-22T19:58:47.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2025%2F08%2F10%2Fd4cb8e2a-84d9-4b08-98ea-51d039e6f2be%2Frashod-bateman-imagn-ravens.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Bateman is barred from Ravens games and team activities after being indicted on charges stemming from an alleged incident involving the mother of his child",
+    "source": "CBS",
+    "league": "NFL"
+   },
+   {
     "headline": "Why Saints and Chargers are top Week 16 defense streaming picks",
     "link": "https://www.espn.com/video/clip/_/id/50862345/why-saints-chargers-top-week-16-defense-streaming-picks",
     "published": "2026-12-22T23:09:14Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1222%2Fdm_261222_Why_Saints_and_Chargers_are_top_Week_16_defense_streaming_picks%2Fdm_261222_Why_Saints_and_Chargers_are_top_Week_16_defense_streaming_picks.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Why Saints and Chargers are top Week 16 defense streaming picks",
-    "league": "NFL"
-   },
-   {
-    "headline": "Ravens WR Rashod Bateman placed on NFL exempt list following domestic violence indictment",
-    "link": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
-    "published": "2026-12-22T19:58:47.000Z",
-    "image": "",
-    "blurb": "Bateman is barred from Ravens games and team activities after being indicted on charges stemming from an alleged incident involving the mother of his child",
-    "source": "CBS",
     "league": "NFL"
    },
    {
@@ -158,30 +167,21 @@
     "league": "NFL"
    },
    {
-    "headline": "Mike Vrabel dismisses idea that Pats asked Tommy DeVito agent Sean Stellato to tone down persona",
-    "link": "https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato",
-    "published": "2026-12-22T23:09:07Z",
-    "source": "ESPN",
-    "image": "",
-    "blurb": "Patriots coach Mike Vrabel says the organization is happy to have Sean Stellato, the agent for QB Tommy DeVito, around the team.",
-    "league": "NFL"
-   },
-   {
     "headline": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
     "link": "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/",
     "published": "2026-12-22T19:42:51.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2F030f1c29-0817-4d92-a5db-5e46aa9fede4%2Fmalik-willis-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "History is littered with teams that won meaningless games and landed franchise-changing players.",
     "source": "CBS",
     "league": "NFL"
    },
    {
-    "headline": "Browns roster moves: Friday workouts lead to Tuesday signings",
-    "link": "https://sports.yahoo.com/nfl/articles/browns-roster-moves-friday-workouts-232731386.html",
-    "published": "2026-12-22T23:27:31.000Z",
-    "image": "",
-    "blurb": "Cleveland Browns roster has some needs, leading to Isaiah Johnson and Jay\u2019Viar Suggs to be signed to the practice squad",
-    "source": "YAHOO",
+    "headline": "Mike Vrabel dismisses idea that Pats asked Tommy DeVito agent Sean Stellato to tone down persona",
+    "link": "https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato",
+    "published": "2026-12-22T23:09:07Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763373_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Patriots coach Mike Vrabel says the organization is happy to have Sean Stellato, the agent for QB Tommy DeVito, around the team.",
     "league": "NFL"
    }
   ],
@@ -189,9 +189,9 @@
    {
     "headline": "NCAA says PCSA clears disputed athletes to play fifth year",
     "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-    "published": "2026-12-22T23:49:25Z",
+    "published": "2026-12-22T23:54:30Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2024%2F1008%2Fr1398075_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The Protect College Sports Act will allow athletes from the high school Class of 2022 to play a fifth year of college sports, the NCAA said.",
     "league": "CFB"
    },
@@ -208,7 +208,7 @@
     "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
     "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
     "published": "2026-12-22T21:57:15.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F29%2F2ec050af-5c36-4405-aa45-dc6898559fed%2Fpop-tarts-bowl.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The full schedule for the 2026-27 college football bowl season",
     "source": "CBS",
     "league": "CFB"
@@ -218,7 +218,7 @@
     "link": "https://www.espn.com/video/clip/_/id/50862483/analyzing-how-wake-forest-offense-attack-texas-defense",
     "published": "2026-12-22T23:34:27Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1222%2Fdm_261222_SEC_NCF_Analysis_Greg_on_SECN_261222%2Fdm_261222_SEC_NCF_Analysis_Greg_on_SECN_261222.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "ESPN's Greg McElroy joins SEC Now to explain how the Demon Deacons will try and shake off the rust and get into rhythm early against the nasty Longhorn's defense.",
     "league": "CFB"
    },
@@ -235,7 +235,7 @@
     "headline": "Texas A&M WR Mario Craver to enter transfer portal: Dynamic pass-catcher will be one of top players on market",
     "link": "https://www.cbssports.com/college-football/news/texas-a-m-wr-mario-craver-transfer-portal/",
     "published": "2026-12-22T20:43:56.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2F60079ab5-26ca-4fa4-814e-c0a341ead2fd%2Fmario-craver-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Craver was a breakout star in 2025, but Texas A&M struggled to get him the ball in 2026",
     "source": "CBS",
     "league": "CFB"
@@ -262,7 +262,7 @@
     "headline": "Lane Kiffin targets Jeremy Pruitt for LSU staff, potentially as DC, amid NCAA show-cause order",
     "link": "https://www.cbssports.com/college-football/news/jeremy-pruitt-lsu-staff-lane-kiffin-ncaa-show-cause/",
     "published": "2026-12-22T20:19:51.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2F0a027d0a-7fa5-41d6-9683-e55462dc75b3%2Fjermypruitt.png&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The former Tennessee coach brings a championship pedigree, but NCAA restrictions could complicate a potential return as Kiffin rebuilds his LSU staff",
     "source": "CBS",
     "league": "CFB"
@@ -292,7 +292,7 @@
     "link": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates",
     "published": "2026-12-22T22:52:48Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1221%2Fr1763027_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Former No. 1 overall picks and league MVPs Diana Taurasi and Derrick Rose headline the list of first-time candidates for the Basketball Hall of Fame.",
     "league": "WNBA"
    },
@@ -300,7 +300,7 @@
     "headline": "Aliyah Boston brought to tears by Fever's firing of coach Stephanie White: 'This is a hard one'",
     "link": "https://www.cbssports.com/wnba/news/aliyah-boston-reaction-fever-fire-coach-stephanie-white/",
     "published": "2026-12-16T21:54:16.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F16%2F9f77a388-51df-40e6-a411-8199b70b2baf%2Fboston-white-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Indiana went 52-36 over White's two seasons, but the franchise opted to go in a different direction",
     "source": "CBS",
     "league": "WNBA"
@@ -318,7 +318,7 @@
     "headline": "Taurasi, Rose among 1st-time Hall of Fame candidates; Red Panda on list, too",
     "link": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates",
     "published": "2026-12-22T22:52:48.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1221%252Fr1763027_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Former No. 1 overall picks and league MVPs Diana Taurasi and Derrick Rose headline the list of first-time candidates for the Basketball Hall of Fame.",
     "source": "ESPN",
     "league": "WNBA"
@@ -327,7 +327,7 @@
     "headline": "Texas Tech loses QB days before CFP kicks off; Buccaneers' Bucky Irving might be retiring",
     "link": "https://www.cbssports.com/college-football/news/texas-tech-loses-qb-days-before-cfp-kicks-off-buccaneers-bucky-irving-might-be-retiring/",
     "published": "2026-12-16T14:04:17.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F16%2F12a786f7-5b00-4bb7-acc2-b53bd54f003d%2Fgettyimages-2304658414-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Plus the top 50 NBA trade candidates",
     "source": "CBS",
     "league": "WNBA"
@@ -346,7 +346,7 @@
     "link": "https://www.espn.com/wnba/story/_/id/50858836/sources-hovasse-joins-tibbett-staff-mercury",
     "published": "2026-12-22T16:30:12Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763254_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Tom Hovasse, who most recently coached the men's and women's national teams in Japan, is joining the Mercury staff as an assistant, sources tell ESPN.",
     "league": "WNBA"
    },
@@ -354,7 +354,7 @@
     "headline": "Fever coaching search: Five candidates who could lead Caitlin Clark, Indiana after Stephanie White ousted",
     "link": "https://www.cbssports.com/wnba/news/fever-coaching-candidates-caitlin-clark/",
     "published": "2026-12-15T20:30:25.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F15%2F3e5e6d5c-316e-40db-86c2-825402277fb2%2Flindsey-harding-bronny-james.png&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "New general manager Becky Bonner has a big decision to make and a short time period in which to make it",
     "source": "CBS",
     "league": "WNBA"
@@ -373,9 +373,9 @@
    {
     "headline": "Bucks fire GM Jon Horst in wake of suspension over Trent deal",
     "link": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
-    "published": "2026-12-22T23:40:41Z",
+    "published": "2026-12-22T23:52:06Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2024%2F0125%2Fr1282026_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The Milwaukee Bucks fired general manager Jon Horst on Tuesday in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.",
     "league": "NBA"
    },
@@ -392,18 +392,18 @@
     "headline": "NBA approves Las Vegas expansion team: What to know about 31st team, from expansion draft to where fees go",
     "link": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/",
     "published": "2026-12-22T22:40:14.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F16%2Fd49612f9-5e15-48ae-9b99-1cce637614f9%2Fsign-getty-1.png&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Las Vegas is getting a team and Seattle is still on the clock, so what does that mean for everyone else?",
     "source": "CBS",
     "league": "NBA"
    },
    {
-    "headline": "NBA All-Value Team: Why Luka and LeBron headline our 15-player roster",
-    "link": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
-    "published": "2026-12-22T23:31:17.000Z",
-    "image": "",
-    "blurb": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers.",
+    "headline": "NBA owners unanimously approve Las Vegas expansion team",
+    "link": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
+    "published": "2026-12-22T23:51:38Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1025%2Fr1736092_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "The NBA board of governors voted unanimously to award an expansion team in Las Vegas to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, for what sources said is $10.5 billion.",
     "league": "NBA"
    },
    {
@@ -419,18 +419,18 @@
     "headline": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
     "link": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/",
     "published": "2026-12-22T22:38:35.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F20%2Fd0893521-d40c-493e-a6af-15c3aa6c8d87%2Fwolves-grizzlies-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The owners are getting rich(er), the players get more job opportunities and we may finally get an NBA Cup that makes sense",
     "source": "CBS",
     "league": "NBA"
    },
    {
-    "headline": "Dunk the Halls with the Spurs and Knicks on Christmas Day",
-    "link": "https://www.espn.com/video/clip/_/id/50862454/dunk-halls-spurs-knicks-christmas-day",
-    "published": "2026-12-22T23:26:27Z",
-    "source": "ESPN",
+    "headline": "NBA All-Value Team: Why Luka and LeBron headline our 15-player roster",
+    "link": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
+    "published": "2026-12-22T23:31:17.000Z",
     "image": "",
-    "blurb": "Dunk the Halls with the Spurs and Knicks on Christmas Day",
+    "blurb": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers.",
+    "source": "ESPN",
     "league": "NBA"
    },
    {
@@ -446,18 +446,18 @@
     "headline": "NBA Hater Report: Going full Grinch with everything I despise about the league I cover",
     "link": "https://www.cbssports.com/nba/news/nba-hater-report-full-grinch/",
     "published": "2026-12-22T20:34:06.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2Fc6265306-387f-4091-b950-0e6f70410cde%2Fcurry-getty-1.png&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Just in time for the holidays, Brad Botkin is as cuddly as a cactus",
     "source": "CBS",
     "league": "NBA"
    },
    {
-    "headline": "NBA owners unanimously approve Las Vegas expansion team",
-    "link": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
-    "published": "2026-12-22T23:24:00.000Z",
-    "image": "",
-    "blurb": "The NBA board of governors voted unanimously to award an expansion team in Las Vegas to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, for what sources said is $10.5 billion.",
+    "headline": "Dunk the Halls with the Spurs and Knicks on Christmas Day",
+    "link": "https://www.espn.com/video/clip/_/id/50862454/dunk-halls-spurs-knicks-christmas-day",
+    "published": "2026-12-22T23:26:27Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1222%2Fdm_261222_dunk_the_halls_promo%2Fdm_261222_dunk_the_halls_promo.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Dunk the Halls with the Spurs and Knicks on Christmas Day",
     "league": "NBA"
    }
   ],
@@ -466,7 +466,7 @@
     "headline": "U.S., Canada to wear generic jerseys at world junior championship",
     "link": "https://www.espn.com/olympics/story/_/id/50861583/us-canada-wear-generic-jerseys-world-juniors",
     "published": "2026-12-22T23:40:32.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1103%252Fr1740775_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The U.S. and Canada are set to wear generic jerseys at the upcoming world juniors because of an ongoing dispute with the International Ice Hockey Federation over commercial rights.",
     "source": "ESPN",
     "league": "NHL"
@@ -484,7 +484,7 @@
     "headline": "Today's top games to watch, best bets, odds: Mavericks vs. Warriors, Cure Bowl and more",
     "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-warriors-cure-bowl-and-more/",
     "published": "2026-12-22T20:05:54.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F14%2Ff034b388-9357-4abb-82c7-0f5891ef6faa%2Fcooper-flagg-dallas-mavericks-imagn-images.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
     "source": "CBS",
     "league": "NHL"
@@ -493,7 +493,7 @@
     "headline": "Rangers' Kartye agrees to 4-year extension",
     "link": "https://www.espn.com/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension",
     "published": "2026-12-22T23:40:32.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1222%252Fr1763239_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Tye Kartye, one of the Rangers' leading scorers after being claimed off waivers in February, agreed to a 4-year extension, the team announced Tuesday.",
     "source": "ESPN",
     "league": "NHL"
@@ -511,7 +511,7 @@
     "headline": "Today's top games to watch, best bets, odds: Patriots vs. Chiefs on MNF, Kings vs. Magic and more",
     "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-chiefs-on-mnf-kings-vs-magic-and-more/",
     "published": "2026-12-21T20:30:18.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F02%2F41b239f2-0ec8-4cee-a5a9-f63819af1dc7%2Fpatrick-mahomes-kansas-city-chiefs-imagn-images.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
     "source": "CBS",
     "league": "NHL"
@@ -538,7 +538,7 @@
     "headline": "Today's top games to watch, best bets, odds: Mavericks vs. Nets, San Juan Bowl and more",
     "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-nets-san-juan-bowl-and-more/",
     "published": "2026-12-16T20:30:20.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F10%2F28%2F3380f23a-5bc5-4b08-8ecb-6d09d2d4231f%2Fcooper-flagg-mavericks.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
     "source": "CBS",
     "league": "NHL"
@@ -555,12 +555,12 @@
   ],
   "basketball/mens-college-basketball": [
    {
-    "headline": "NCAA says PCSA clears disputed athletes to play fifth year",
-    "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-    "published": "2026-12-22T23:43:19Z",
+    "headline": "Sancomb scores 19 in Liberty's 97-50 win against Maryland Eastern Shore",
+    "link": "http://www.espn.com/ncb/recap?gameId=401925844",
+    "published": "2026-12-22T23:53:47Z",
     "source": "ESPN",
-    "image": "",
-    "blurb": "The Protect College Sports Act will allow athletes from the high school Class of 2022 to play a fifth year of college sports, the NCAA said.",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401925844.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Eli Sancomb's 19 points helped Liberty defeat Maryland Eastern Shore 97-50 on Tuesday.",
     "league": "NCAAB"
    },
    {
@@ -576,18 +576,18 @@
     "headline": "Trotter's Trends: How a college basketball roster budget could look under the Protect College Sports Act",
     "link": "https://www.cbssports.com/college-basketball/news/college-basketball-roster-budget-under-pcsa-protect-college-sports-act/",
     "published": "2026-12-22T21:13:15.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F04%2F21%2Fee184891-652b-4e9d-af9d-200a29e5137d%2Fpicture-exports-2.png&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The dollars and cents behind funding college hoops rosters under the PCSA and how programs could divvy up the money with new financial constraints",
     "source": "CBS",
     "league": "NCAAB"
    },
    {
-    "headline": "Corey Stephenson scores 19 points and No. 19 Mississippi shuts down Southern Miss, 85-56",
-    "link": "http://www.espn.com/ncb/recap?gameId=401929376",
-    "published": "2026-12-22T23:39:33Z",
+    "headline": "Kevair Kennedy scores 24, Gavin Placide adds double-double as Wake Forest beat Presbyterian 94-76",
+    "link": "http://www.espn.com/ncb/recap?gameId=401909736",
+    "published": "2026-12-22T23:47:32Z",
     "source": "ESPN",
-    "image": "",
-    "blurb": "\u2014 Corey Stephenson scored 19 points, Patton Pinkins added 17 and No. 19 Mississippi beat Southern Miss 85-56 on Tuesday.",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401909736.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Kevair Kennedy scored 24 points to lead Wake Forest, Gavin Placide added 16 points and 11 rebounds, and the Demon Deacons beat Presbyterian 94-76 on Tuesday night.",
     "league": "NCAAB"
    },
    {
@@ -603,18 +603,18 @@
     "headline": "Today's top games to watch, best bets, odds: Mavericks vs. Warriors, Cure Bowl and more",
     "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-warriors-cure-bowl-and-more/",
     "published": "2026-12-22T20:05:54.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F14%2Ff034b388-9357-4abb-82c7-0f5891ef6faa%2Fcooper-flagg-dallas-mavericks-imagn-images.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
     "source": "CBS",
     "league": "NCAAB"
    },
    {
-    "headline": "Bilal and Texas Southern secure 83-79 OT win over Rice",
-    "link": "http://www.espn.com/ncb/recap?gameId=401921103",
-    "published": "2026-12-22T23:34:32Z",
+    "headline": "Corey Stephenson scores 19 points and No. 19 Mississippi shuts down Southern Miss, 85-56",
+    "link": "http://www.espn.com/ncb/recap?gameId=401929376",
+    "published": "2026-12-22T23:39:33Z",
     "source": "ESPN",
-    "image": "",
-    "blurb": "\u2014 Karris Bilal scored 25 points, five in overtime, and Texas Southern took down Rice 83-79 on Tuesday.",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401929376.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Corey Stephenson scored 19 points, Patton Pinkins added 17 and No. 19 Mississippi beat Southern Miss 85-56 on Tuesday.",
     "league": "NCAAB"
    },
    {
@@ -630,18 +630,18 @@
     "headline": "College basketball rankings: Does Arizona have the most talented roster in college basketball?",
     "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-top-25-and-1-arizona-wildcats-tommy-lloyd/",
     "published": "2026-12-22T17:33:01.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2Faa7c67ef-9506-473e-b243-c4c837c577d6%2Fhoops-t25-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The Wildcats check in at No. 9 in Tuesday's Top 25 And 1",
     "source": "CBS",
     "league": "NCAAB"
    },
    {
-    "headline": "\ud83d\udc5f Natalia Bryant surprises USC men's and women's hoops with Kobe 6 shoes",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50812599/natalia-bryant-usc-mens-womens-basketball-shoes",
-    "published": "2026-12-22T23:29:33.000Z",
-    "image": "",
-    "blurb": "Bryant, who graduated from USC in 2025, handed out the new Nike Kobe 6 Protro Black and Venom Green, nicknamed \"Coals.\"",
+    "headline": "Bilal and Texas Southern secure 83-79 OT win over Rice",
+    "link": "http://www.espn.com/ncb/recap?gameId=401921103",
+    "published": "2026-12-22T23:34:32Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401921103.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Karris Bilal scored 25 points, five in overtime, and Texas Southern took down Rice 83-79 on Tuesday.",
     "league": "NCAAB"
    }
   ],
@@ -651,7 +651,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50840544/mls-cup-championship-offseason",
     "published": "2026-12-21T08:38:11Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1220%2Fr1762487_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The 2026 MLS season just ended, but there's plenty of roster building to do before teams' front offices can leave for offseason vacations.",
     "league": "MLS"
    },
@@ -660,7 +660,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50829342/thomas-muller-mls-players-work-cup-final-vancouver-whitecaps",
     "published": "2026-12-19T20:29:50Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1219%2Fr1762051_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Thomas M\u00fcller has once again criticized aspects of MLS, saying there are a number of players in the league who would be playing elsewhere if they worked harder.",
     "league": "MLS"
    },
@@ -669,7 +669,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
     "published": "2026-12-19T13:53:21Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1219%2Fr1761861_2_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The Vancouver Whitecaps won their first MLS Cup title after defeating the New England Revolution 1-0 in Friday night's final.",
     "league": "MLS"
    },
@@ -678,7 +678,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/42777641/mls-cup-all-winners-list-mvp-more-stats-know",
     "published": "2026-12-19T05:46:45Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2023%2F1208%2Fr1263820_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "MLS Cup is the league's championship game. Check out the all-time winners list, MVPs and more.",
     "league": "MLS"
    },
@@ -687,7 +687,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027",
     "published": "2026-12-19T05:04:19Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1219%2Fr1761862_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "After every team in MLS is eliminated from postseason contention, ESPN details the best and worst of their seasons, and their priorities for 2027.",
     "league": "MLS"
    }
@@ -698,7 +698,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50858174/nwsl-denver-summit-kenza-dali-sources-san-diego-wave",
     "published": "2026-12-22T22:34:18Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763219_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The Denver Summit have agreed to a deal to acquire midfielder Kenza Dali from San Diego Wave FC in a stunning NWSL transfer, multiple sources told ESPN.",
     "league": "NWSL"
    },
@@ -707,7 +707,7 @@
     "link": "https://www.espn.com/soccer/story/_/id/50857647/phil-neville-columbus-flight-nwsl",
     "published": "2026-12-22T13:51:26Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2023%2F1103%2Fr1248078_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Former England women's manager Phil Neville is on the shortlist of names in consideration to become the first head coach of 2028 NWSL expansion team Columbus Flight, multiple sources confirmed to ESPN.",
     "league": "NWSL"
    }
@@ -735,7 +735,7 @@
     "headline": "Golf gift guide, holiday season 2026: Hoodies, protection and foot care that will propel games and fandom",
     "link": "https://www.cbssports.com/golf/news/golf-gift-guide-holiday-season-2026/",
     "published": "2026-12-21T21:03:55.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2021%2F06%2F07%2Fb3de0b99-c690-458b-b14c-cf1aa499bc45%2Fgolf-ball-generic.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Winter is here, and the holiday season is around the corner; take a look at some incredible gifts for the golfer in your life",
     "source": "CBS",
     "league": "PGA"
@@ -754,7 +754,7 @@
     "link": "https://www.espn.com/golf/story/_/id/50849768/pga-tour-trims-fall-schedule-6-events-ahead-new-model",
     "published": "2026-12-21T18:27:59Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2024%2F0520%2Fr1335341_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The PGA Tour's fall schedule has been trimmed down to six tournaments in 2027 before it transitions to its new model in 2028.",
     "league": "PGA"
    },
@@ -762,7 +762,7 @@
     "headline": "PGA Tour schedule: Fall slate reduced to six tournaments in 2027 ahead of new model debuting in 2028",
     "link": "https://www.cbssports.com/golf/news/pga-tour-schedule-fall-six-tournaments-in-2027/",
     "published": "2026-12-21T18:38:39.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F01%2F09%2F0a617afd-b2a3-4ffd-b9ee-094132332ae3%2Fpga-tour-logo-blue-grass-g.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Players face a condensed race to finish inside the top 95 and secure lucrative spots in the upper-tier Championship Series before the new format arrives",
     "source": "CBS",
     "league": "PGA"
@@ -781,7 +781,7 @@
     "link": "https://www.espn.com/golf/story/_/id/50814200/patrick-reed-make-pga-tour-return-american-express",
     "published": "2026-12-18T02:20:53Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2025%2F0629%2Fr1512872_600x600_1-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Patrick Reed's PGA Tour return will come at The American Express next month.",
     "league": "PGA"
    },
@@ -789,7 +789,7 @@
     "headline": "Which golfers improved, declined most in 2026? Cameron Young's putter surprises, Wyndham Clark's irons wow",
     "link": "https://www.cbssports.com/golf/news/golfers-improved-declined-2026-cameron-young-wyndham-clark/",
     "published": "2026-12-21T16:38:30.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F21%2Fecc3293a-5c53-41c9-b7d4-22d1a4fa0bef%2Fcameron-young-putter-rocket-g.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Digging into strokes-gained data while highlighting big rebounds and troubling dips across the sport's landscape",
     "source": "CBS",
     "league": "PGA"
@@ -810,7 +810,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50734863/atp-tour-cuts-doubles-prize-money-reduces-field-sizes-masters-1000-events",
     "published": "2026-12-09T21:38:25Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757873_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Long-feared cuts in prize money and tournament sizes for doubles players were made official by the men's tennis tour on Wednesday.",
     "league": "ATP"
    },
@@ -819,7 +819,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles",
     "published": "2026-12-09T01:41:10Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757531_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Tennis Australia said Wednesday that 99 of the world's top 100 men and 97 of the top 100 women are set to compete at the Australian Open at Melbourne Park in January.",
     "league": "ATP"
    }
@@ -830,7 +830,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles",
     "published": "2026-12-09T01:41:10Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757531_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Tennis Australia said Wednesday that 99 of the world's top 100 men and 97 of the top 100 women are set to compete at the Australian Open at Melbourne Park in January.",
     "league": "WTA"
    },
@@ -839,7 +839,7 @@
     "link": "https://www.espn.com/tennis/story/_/id/50574609/zverev-rybakina-alcaraz-andreeva-top-tennis-players-2026",
     "published": "2026-11-23T22:53:18Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1123%2Fr1750268_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "As the 2026 tennis season comes to a close, we name the top players and moments of the year.",
     "league": "WTA"
    }
@@ -859,7 +859,7 @@
     "link": "https://www.espn.com/racing/nascar/story/_/id/50727009/broc-feeney-joining-nascar-cup-series-27-rfk-racing",
     "published": "2026-12-09T01:37:27Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1209%2Fr1757544_600x600_1-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Australian driver Broc Feeney will be moving to the NASCAR Cup Series in 2027 after winning the Supercars championship.",
     "league": "NASCAR"
    },
@@ -877,7 +877,7 @@
     "link": "https://www.espn.com/racing/story/_/id/50543674/nascar-increase-horsepower-intermediate-sized-tracks-27",
     "published": "2026-11-20T22:38:12Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2024%2F0218%2Fr1293045_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "NASCAR announced several rule changes for the 2027 season Friday, including increased horsepower at many tracks it hopes will improve Cup Series racing.",
     "league": "NASCAR"
    },
@@ -895,7 +895,7 @@
     "link": "https://www.espn.com/racing/nascar/story/_/id/50425235/kyle-larson-first-back-back-nascar-cup-champion-10",
     "published": "2026-11-19T15:03:41Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1108%2Fr1743229_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Kyle Larson, who entered the season finale at Homestead up 67 points, cruised to his third NASCAR championship after placing fourth in the opening stage.",
     "league": "NASCAR"
    },
@@ -913,7 +913,7 @@
     "link": "https://www.espn.com/racing/nascar/story/_/id/50531287/nascar-chase-postseason-format",
     "published": "2026-11-19T14:51:04Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1119%2Fr1748086_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "In Year 1 of the return of NASCAR's Chase postseason format's return, wins mattered more than ever and everyone can agree on the champion.",
     "league": "NASCAR"
    },
@@ -931,7 +931,7 @@
     "link": "https://www.espn.com/racing/nascar/story/_/id/50442696/after-winning-third-nascar-cup-series-title-kyle-larson-feels-celebrate",
     "published": "2026-11-10T15:32:41Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1110%2Fr1743988_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "A year ago, Kyle Larson felt like he \"stole\" the NASCAR crown. Now, having won his third title, his conscience is clear, and there's more to come.",
     "league": "NASCAR"
    }
@@ -959,7 +959,7 @@
     "headline": "How, where to bet on UFC 335 Oliveira vs Lopes: Top betting apps, almost $4,000 in sportsbook promos",
     "link": "https://www.cbssports.com/betting/news/how-where-to-bet-on-ufc-335-oliveira-vs-lopes-top-betting-apps-almost-4000-in-sportsbook-promos/",
     "published": "2026-12-12T22:43:03.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F10%2F345d265c-80b6-47c4-9e68-570fd1a77f26%2Fcharles-oliveira-copy.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "We'll go over the best sportsbook promos available for UFC 335: Oliveira vs Lopes on Saturday",
     "source": "CBS",
     "league": "UFC"
@@ -978,7 +978,7 @@
     "link": "https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf",
     "published": "2026-12-17T11:13:18Z",
     "source": "ESPN",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1115%2Fr1746325_2_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Ciryl Gane will become the first active UFC champion to compete in an RAF match when he debuts against Cain Velasquez in February.",
     "league": "UFC"
    },
@@ -986,7 +986,7 @@
     "headline": "UFC Fight Night odds, lines, predictions, time: Song Yadong vs. Deiveson Figueiredo picks by elite MMA expert",
     "link": "https://www.cbssports.com/mma/news/ufc-fight-night-odds-lines-predictions-time-song-yadong-deiveson-figueiredo-picks-saturday/",
     "published": "2026-08-12T12:47:25.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F05%2F30%2F85388ae7-f394-487d-9f18-a80b375ccbe6%2Fsong-yadong.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "SportsLine's Kyle Marley reveals his picks for the UFC Fight Night: Song vs. Figueiredo card on Saturday on Paramount+",
     "source": "CBS",
     "league": "UFC"
@@ -1013,7 +1013,7 @@
     "headline": "UFC Fight Night odds, lines, predictions, time: Belal Muhammad vs. Gabriel Bonfim picks by elite MMA expert",
     "link": "https://www.cbssports.com/mma/news/ufc-fight-night-odds-lines-predictions-time-belal-muhammad-gabriel-bonfim-picks-best-bets/",
     "published": "2026-08-12T12:45:39.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F06%2F05%2F35e7c191-acf1-48b9-98a9-d9609fdcb272%2Fgabriel-bonfim-ufc-mma-imagn-images.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "SportsLine's Kyle Marley reveals his picks for the UFC Fight Night: Muhammad vs. Bonfim card on Saturday on Paramount+",
     "source": "CBS",
     "league": "UFC"
@@ -1033,7 +1033,7 @@
     "headline": "Boxing schedule",
     "link": "https://www.espn.com/boxing/story/_/id/12508267/boxing-schedule",
     "published": "2026-12-22T21:20:01.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F0914%252Fr1716643_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Want to know what fights are on the horizon? Check out the boxing schedule.",
     "source": "ESPN",
     "league": "Boxing"
@@ -1051,7 +1051,7 @@
     "headline": "Boxing Pound-for-Pound Rankings: David Benavidez, Dmitry Bivol and Devin Haney make moves in December",
     "link": "https://www.cbssports.com/boxing/news/boxing-pound-for-pound-rankings-top-10-david-benavidez-dmitry-bivol-devin-haney/",
     "published": "2026-12-22T15:14:36.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2Feca97d4d-07f1-499c-b394-b6a498326383%2Fdavid-benavidez-boxing-p4p-december-2026.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Three of the biggest players in the sport closed out 2026 on a high note and set up some big matchups for 2027",
     "source": "CBS",
     "league": "Boxing"
@@ -1078,7 +1078,7 @@
     "headline": "Boxing schedule for 2027: Ryan Garcia vs. Teofimo Lopez, Daniel Dubois vs. Joseph Parker slated to begin year",
     "link": "https://www.cbssports.com/boxing/news/boxing-schedule-for-2027-ryan-garcia-vs-teofimo-lopez-daniel-dubois-vs-joseph-parker/",
     "published": "2026-12-17T17:28:44.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F17%2F14208ee7-4d09-4c61-b876-6b209ea90402%2Fryan-garcia-us-flag.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The 2027 boxing calendar kicks off with some intriguing fights",
     "source": "CBS",
     "league": "Boxing"
@@ -1105,7 +1105,7 @@
     "headline": "Zuffa Boxing 14 results: Aaron McKenna dominates Jevgenijs Aleksejevs to retain the IBF middleweight title",
     "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-14-results-highlights-aaron-mckenna-winner/",
     "published": "2026-12-04T20:52:57.000Z",
-    "image": "",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F04%2F74eaa164-9bcf-41a2-97dc-a85b7d9b7949%2Faaron-mckenna-winner-zuffa-13.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The Irishman handled business on Friday to close out a successful year under the Zuffa Boxing banner",
     "source": "CBS",
     "league": "Boxing"
@@ -1125,19 +1125,55 @@
   {
    "headline": "NCAA says PCSA clears disputed athletes to play fifth year",
    "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-   "published": "2026-12-22T23:49:25Z",
+   "published": "2026-12-22T23:54:30Z",
    "source": "ESPN",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2024%2F1008%2Fr1398075_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "The Protect College Sports Act will allow athletes from the high school Class of 2022 to play a fifth year of college sports, the NCAA said.",
    "league": "CFB"
   },
   {
-   "headline": "NCAA says PCSA clears disputed athletes to play fifth year",
-   "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-   "published": "2026-12-22T23:43:19Z",
+   "headline": "Sancomb scores 19 in Liberty's 97-50 win against Maryland Eastern Shore",
+   "link": "http://www.espn.com/ncb/recap?gameId=401925844",
+   "published": "2026-12-22T23:53:47Z",
    "source": "ESPN",
-   "image": "",
-   "blurb": "The Protect College Sports Act will allow athletes from the high school Class of 2022 to play a fifth year of college sports, the NCAA said.",
+   "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401925844.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "\u2014 Eli Sancomb's 19 points helped Liberty defeat Maryland Eastern Shore 97-50 on Tuesday.",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "Bucks fire GM Jon Horst in wake of suspension over Trent deal",
+   "link": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
+   "published": "2026-12-22T23:52:06Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2024%2F0125%2Fr1282026_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "The Milwaukee Bucks fired general manager Jon Horst on Tuesday in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.",
+   "league": "NBA"
+  },
+  {
+   "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+   "link": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
+   "published": "2026-12-22T23:51:57Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763457_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Bears tight end Colston Loveland returned to practice Tuesday for the first time since injuring his left knee early on Thanksgiving Day.",
+   "league": "NFL"
+  },
+  {
+   "headline": "NBA owners unanimously approve Las Vegas expansion team",
+   "link": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
+   "published": "2026-12-22T23:51:38Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1025%2Fr1736092_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "The NBA board of governors voted unanimously to award an expansion team in Las Vegas to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, for what sources said is $10.5 billion.",
+   "league": "NBA"
+  },
+  {
+   "headline": "Kevair Kennedy scores 24, Gavin Placide adds double-double as Wake Forest beat Presbyterian 94-76",
+   "link": "http://www.espn.com/ncb/recap?gameId=401909736",
+   "published": "2026-12-22T23:47:32Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401909736.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "\u2014 Kevair Kennedy scored 24 points to lead Wake Forest, Gavin Placide added 16 points and 11 rebounds, and the Demon Deacons beat Presbyterian 94-76 on Tuesday night.",
    "league": "NCAAB"
   },
   {
@@ -1150,19 +1186,10 @@
    "league": "CFB"
   },
   {
-   "headline": "Bucks fire GM Jon Horst in wake of suspension over Trent deal",
-   "link": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
-   "published": "2026-12-22T23:40:41Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "The Milwaukee Bucks fired general manager Jon Horst on Tuesday in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.",
-   "league": "NBA"
-  },
-  {
    "headline": "U.S., Canada to wear generic jerseys at world junior championship",
    "link": "https://www.espn.com/olympics/story/_/id/50861583/us-canada-wear-generic-jerseys-world-juniors",
    "published": "2026-12-22T23:40:32.000Z",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1103%252Fr1740775_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "The U.S. and Canada are set to wear generic jerseys at the upcoming world juniors because of an ongoing dispute with the International Ice Hockey Federation over commercial rights.",
    "source": "ESPN",
    "league": "NHL"
@@ -1171,19 +1198,10 @@
    "headline": "Rangers' Kartye agrees to 4-year extension",
    "link": "https://www.espn.com/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension",
    "published": "2026-12-22T23:40:32.000Z",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1222%252Fr1763239_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Tye Kartye, one of the Rangers' leading scorers after being claimed off waivers in February, agreed to a 4-year extension, the team announced Tuesday.",
    "source": "ESPN",
    "league": "NHL"
-  },
-  {
-   "headline": "Corey Stephenson scores 19 points and No. 19 Mississippi shuts down Southern Miss, 85-56",
-   "link": "http://www.espn.com/ncb/recap?gameId=401929376",
-   "published": "2026-12-22T23:39:33Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "\u2014 Corey Stephenson scored 19 points, Patton Pinkins added 17 and No. 19 Mississippi beat Southern Miss 85-56 on Tuesday.",
-   "league": "NCAAB"
   },
   {
    "headline": "Colorado OT Bo Hughley plans to enter transfer portal",
@@ -1217,18 +1235,9 @@
    "link": "https://www.espn.com/video/clip/_/id/50862483/analyzing-how-wake-forest-offense-attack-texas-defense",
    "published": "2026-12-22T23:34:27Z",
    "source": "ESPN",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1222%2Fdm_261222_SEC_NCF_Analysis_Greg_on_SECN_261222%2Fdm_261222_SEC_NCF_Analysis_Greg_on_SECN_261222.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "ESPN's Greg McElroy joins SEC Now to explain how the Demon Deacons will try and shake off the rust and get into rhythm early against the nasty Longhorn's defense.",
    "league": "CFB"
-  },
-  {
-   "headline": "NBA All-Value Team: Why Luka and LeBron headline our 15-player roster",
-   "link": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
-   "published": "2026-12-22T23:31:17.000Z",
-   "image": "",
-   "blurb": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers.",
-   "source": "ESPN",
-   "league": "NBA"
   },
   {
    "headline": "Diana Taurasi, Cheryl Reeve and the dynastic Houston Comets should breeze into the Basketball Hall of Fame",
@@ -1253,7 +1262,7 @@
    "link": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
    "published": "2026-12-22T23:25:08Z",
    "source": "ESPN",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763386_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Bengals coach Zac Taylor defended his decision to leave his starters in the lopsided loss to the Panthers, during which Chase Brown sustained an ankle injury.",
    "league": "NFL"
   },
@@ -1294,15 +1303,6 @@
    "league": "NHL"
   },
   {
-   "headline": "Why Saints and Chargers are top Week 16 defense streaming picks",
-   "link": "https://www.espn.com/video/clip/_/id/50862345/why-saints-chargers-top-week-16-defense-streaming-picks",
-   "published": "2026-12-22T23:09:14Z",
-   "source": "ESPN",
-   "image": "",
-   "blurb": "Why Saints and Chargers are top Week 16 defense streaming picks",
-   "league": "NFL"
-  },
-  {
    "headline": "What is your favorite piece of Braves memorabilia you own?",
    "link": "https://sports.yahoo.com/collectibles/articles/favorite-piece-braves-memorabilia-own-230000068.html",
    "published": "2026-12-22T23:00:00.000Z",
@@ -1316,7 +1316,7 @@
    "link": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates",
    "published": "2026-12-22T22:52:48Z",
    "source": "ESPN",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1221%2Fr1763027_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Former No. 1 overall picks and league MVPs Diana Taurasi and Derrick Rose headline the list of first-time candidates for the Basketball Hall of Fame.",
    "league": "WNBA"
   },
@@ -1324,7 +1324,7 @@
    "headline": "Taurasi, Rose among 1st-time Hall of Fame candidates; Red Panda on list, too",
    "link": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates",
    "published": "2026-12-22T22:52:48.000Z",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1221%252Fr1763027_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Former No. 1 overall picks and league MVPs Diana Taurasi and Derrick Rose headline the list of first-time candidates for the Basketball Hall of Fame.",
    "source": "ESPN",
    "league": "WNBA"
@@ -1333,7 +1333,7 @@
    "headline": "NBA approves Las Vegas expansion team: What to know about 31st team, from expansion draft to where fees go",
    "link": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/",
    "published": "2026-12-22T22:40:14.000Z",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F16%2Fd49612f9-5e15-48ae-9b99-1cce637614f9%2Fsign-getty-1.png&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Las Vegas is getting a team and Seattle is still on the clock, so what does that mean for everyone else?",
    "source": "CBS",
    "league": "NBA"
@@ -1342,7 +1342,7 @@
    "headline": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
    "link": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/",
    "published": "2026-12-22T22:38:35.000Z",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F20%2Fd0893521-d40c-493e-a6af-15c3aa6c8d87%2Fwolves-grizzlies-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "The owners are getting rich(er), the players get more job opportunities and we may finally get an NBA Cup that makes sense",
    "source": "CBS",
    "league": "NBA"
@@ -1352,7 +1352,7 @@
    "link": "https://www.espn.com/soccer/story/_/id/50858174/nwsl-denver-summit-kenza-dali-sources-san-diego-wave",
    "published": "2026-12-22T22:34:18Z",
    "source": "ESPN",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763219_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "The Denver Summit have agreed to a deal to acquire midfielder Kenza Dali from San Diego Wave FC in a stunning NWSL transfer, multiple sources told ESPN.",
    "league": "NWSL"
   },
@@ -1360,7 +1360,7 @@
    "headline": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
    "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-16-2026/",
    "published": "2026-12-22T22:15:07.000Z",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F06%2Fb95d65db-418a-46bc-85ce-220199a5f187%2Fshedeur-sanders-cleveland-browns-imagn-images.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
    "source": "CBS",
    "league": "NFL"
@@ -1414,7 +1414,7 @@
    "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
    "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
    "published": "2026-12-22T21:57:15.000Z",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F29%2F2ec050af-5c36-4405-aa45-dc6898559fed%2Fpop-tarts-bowl.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "The full schedule for the 2026-27 college football bowl season",
    "source": "CBS",
    "league": "CFB"
@@ -1441,7 +1441,7 @@
    "headline": "Boxing schedule",
    "link": "https://www.espn.com/boxing/story/_/id/12508267/boxing-schedule",
    "published": "2026-12-22T21:20:01.000Z",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F0914%252Fr1716643_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Want to know what fights are on the horizon? Check out the boxing schedule.",
    "source": "ESPN",
    "league": "Boxing"
@@ -1450,7 +1450,7 @@
    "headline": "Trotter's Trends: How a college basketball roster budget could look under the Protect College Sports Act",
    "link": "https://www.cbssports.com/college-basketball/news/college-basketball-roster-budget-under-pcsa-protect-college-sports-act/",
    "published": "2026-12-22T21:13:15.000Z",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F04%2F21%2Fee184891-652b-4e9d-af9d-200a29e5137d%2Fpicture-exports-2.png&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "The dollars and cents behind funding college hoops rosters under the PCSA and how programs could divvy up the money with new financial constraints",
    "source": "CBS",
    "league": "NCAAB"
@@ -1477,15 +1477,15 @@
    "headline": "Texas A&M WR Mario Craver to enter transfer portal: Dynamic pass-catcher will be one of top players on market",
    "link": "https://www.cbssports.com/college-football/news/texas-a-m-wr-mario-craver-transfer-portal/",
    "published": "2026-12-22T20:43:56.000Z",
-   "image": "",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2F60079ab5-26ca-4fa4-814e-c0a341ead2fd%2Fmario-craver-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Craver was a breakout star in 2025, but Texas A&M struggled to get him the ball in 2026",
    "source": "CBS",
    "league": "CFB"
   }
  ],
  "source_mix": {
-  "ESPN": 64,
-  "YAHOO": 61,
+  "ESPN": 65,
+  "YAHOO": 60,
   "CBS": 36
  },
  "degraded_sources": []
