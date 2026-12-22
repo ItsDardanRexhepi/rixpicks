@@ -1,164 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T23:45:56.926000+00:00",
+ "generated_at": "2026-12-22T16:01:03.256000+00:00",
  "leagues": [
-  {
-   "league": "NFL",
-   "games": [
-    {
-     "espn_event_id": "401873139",
-     "matchup": "NE @ KC",
-     "commence": "2026-12-22T01:15Z",
-     "status": "pre",
-     "detail": "12/21 - 5:15 PM PT",
-     "score": "NE 0 - KC 0"
-    }
-   ]
-  },
-  {
-   "league": "NBA",
-   "games": [
-    {
-     "espn_event_id": "401910159",
-     "matchup": "PHI @ CHA",
-     "commence": "2026-12-22T00:00Z",
-     "status": "pre",
-     "detail": "12/21 - 4:00 PM PT",
-     "score": "PHI 0 - CHA 0"
-    },
-    {
-     "espn_event_id": "401910160",
-     "matchup": "NY @ CLE",
-     "commence": "2026-12-22T00:00Z",
-     "status": "pre",
-     "detail": "12/21 - 4:00 PM PT",
-     "score": "NY 0 - CLE 0"
-    },
-    {
-     "espn_event_id": "401910161",
-     "matchup": "SAC @ ORL",
-     "commence": "2026-12-22T00:00Z",
-     "status": "pre",
-     "detail": "12/21 - 4:00 PM PT",
-     "score": "SAC 0 - ORL 0"
-    },
-    {
-     "espn_event_id": "401910162",
-     "matchup": "POR @ BKN",
-     "commence": "2026-12-22T00:30Z",
-     "status": "pre",
-     "detail": "12/21 - 4:30 PM PT",
-     "score": "POR 0 - BKN 0"
-    },
-    {
-     "espn_event_id": "401910163",
-     "matchup": "CHI @ MIA",
-     "commence": "2026-12-22T00:30Z",
-     "status": "pre",
-     "detail": "12/21 - 4:30 PM PT",
-     "score": "CHI 0 - MIA 0"
-    },
-    {
-     "espn_event_id": "401910164",
-     "matchup": "PHX @ MIN",
-     "commence": "2026-12-22T01:00Z",
-     "status": "pre",
-     "detail": "12/21 - 5:00 PM PT",
-     "score": "PHX 0 - MIN 0"
-    },
-    {
-     "espn_event_id": "401910165",
-     "matchup": "MEM @ NO",
-     "commence": "2026-12-22T01:00Z",
-     "status": "pre",
-     "detail": "12/21 - 5:00 PM PT",
-     "score": "MEM 0 - NO 0"
-    },
-    {
-     "espn_event_id": "401910166",
-     "matchup": "MIL @ SA",
-     "commence": "2026-12-22T01:00Z",
-     "status": "pre",
-     "detail": "12/21 - 5:00 PM PT",
-     "score": "MIL 0 - SA 0"
-    }
-   ]
-  },
-  {
-   "league": "NHL",
-   "games": [
-    {
-     "espn_event_id": "401892979",
-     "matchup": "STL @ FLA",
-     "commence": "2026-12-22T00:00Z",
-     "status": "pre",
-     "detail": "12/21 - 4:00 PM PT",
-     "score": "STL 0 - FLA 0"
-    },
-    {
-     "espn_event_id": "401892980",
-     "matchup": "CBJ @ PHI",
-     "commence": "2026-12-22T00:00Z",
-     "status": "pre",
-     "detail": "12/21 - 4:00 PM PT",
-     "score": "CBJ 0 - PHI 0"
-    }
-   ]
-  },
   {
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401921829",
-     "matchup": "MILW @ VAN",
-     "commence": "2026-12-21T22:00Z",
-     "status": "in",
-     "detail": "7:34 - 2nd",
-     "score": "MILW 50 - VAN 72",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401911216",
-     "matchup": "GW @ USU",
-     "commence": "2026-12-21T23:30Z",
-     "status": "in",
-     "detail": "15:22 - 1st",
-     "score": "GW 7 - USU 10",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401909692",
-     "matchup": "TTU @ DUKE",
-     "commence": "2026-12-22T00:00Z",
+     "espn_event_id": "401921807",
+     "matchup": "SHU @ UK",
+     "commence": "2026-12-22T18:00Z",
      "status": "pre",
-     "detail": "12/21 - 4:00 PM PT",
-     "score": "TTU 0 - DUKE 0"
-    },
-    {
-     "espn_event_id": "401906777",
-     "matchup": "FAMU @ FLA",
-     "commence": "2026-12-22T00:00Z",
-     "status": "pre",
-     "detail": "12/21 - 4:00 PM PT",
-     "score": "FAMU 0 - FLA 0"
-    },
-    {
-     "espn_event_id": "401921771",
-     "matchup": "SCST @ WVU",
-     "commence": "2026-12-22T00:00Z",
-     "status": "pre",
-     "detail": "12/21 - 4:00 PM PT",
-     "score": "SCST 0 - WVU 0"
-    },
-    {
-     "espn_event_id": "401906874",
-     "matchup": "PV @ TEX",
-     "commence": "2026-12-22T01:00Z",
-     "status": "pre",
-     "detail": "12/21 - 5:00 PM PT",
-     "score": "PV 0 - TEX 0"
+     "detail": "12/22 - 10:00 AM PT",
+     "score": "SHU 0 - UK 0"
     }
    ]
   }
