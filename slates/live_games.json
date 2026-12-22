@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T20:31:01.488999+00:00",
+ "generated_at": "2026-12-22T21:15:58.601999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "DEL @ M-OH",
      "commence": "2026-12-22T18:30Z",
      "status": "in",
-     "detail": "13:37 - 3rd",
-     "score": "DEL 3 - M-OH 7",
+     "detail": "7:05 - 4th",
+     "score": "DEL 3 - M-OH 21",
      "away_to": null,
      "home_to": null
     },
@@ -29,6 +29,26 @@
    "league": "NCAAB",
    "games": [
     {
+     "espn_event_id": "401926139",
+     "matchup": "UCR @ UCLA",
+     "commence": "2026-12-22T21:00Z",
+     "status": "in",
+     "detail": "14:02 - 1st",
+     "score": "UCR 6 - UCLA 12",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401929376",
+     "matchup": "USM @ MISS",
+     "commence": "2026-12-22T21:00Z",
+     "status": "in",
+     "detail": "14:11 - 1st",
+     "score": "USM 4 - MISS 12",
+     "away_to": null,
+     "home_to": null
+    },
+    {
      "espn_event_id": "401921807",
      "matchup": "SHU @ UK",
      "commence": "2026-12-22T18:00Z",
@@ -37,20 +57,28 @@
      "score": "SHU 66 - UK 91"
     },
     {
-     "espn_event_id": "401926139",
-     "matchup": "UCR @ UCLA",
-     "commence": "2026-12-22T21:00Z",
+     "espn_event_id": "401921813",
+     "matchup": "UL @ LSU",
+     "commence": "2026-12-22T23:00Z",
      "status": "pre",
-     "detail": "12/22 - 1:00 PM PT",
-     "score": "UCR 0 - UCLA 0"
+     "detail": "12/22 - 3:00 PM PT",
+     "score": "UL 0 - LSU 0"
     },
     {
-     "espn_event_id": "401929376",
-     "matchup": "USM @ MISS",
-     "commence": "2026-12-22T21:00Z",
+     "espn_event_id": "401925759",
+     "matchup": "OAK @ MSU",
+     "commence": "2026-12-22T23:00Z",
      "status": "pre",
-     "detail": "12/22 - 1:00 PM PT",
-     "score": "USM 0 - MISS 0"
+     "detail": "12/22 - 3:00 PM PT",
+     "score": "OAK 0 - MSU 0"
+    },
+    {
+     "espn_event_id": "401909794",
+     "matchup": "INST @ KU",
+     "commence": "2026-12-22T23:00Z",
+     "status": "pre",
+     "detail": "12/22 - 3:00 PM PT",
+     "score": "INST 0 - KU 0"
     }
    ]
   }
