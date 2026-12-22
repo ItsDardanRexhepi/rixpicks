@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T23:16:01.871000+00:00",
+ "generated_at": "2026-12-22T23:31:00.036000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,10 +10,18 @@
      "matchup": "TOL @ GASO",
      "commence": "2026-12-22T22:00Z",
      "status": "in",
-     "detail": "9:56 - 2nd",
+     "detail": "2:00 - 2nd",
      "score": "TOL 3 - GASO 14",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401874411",
+     "matchup": "ASU @ WASH",
+     "commence": "2026-12-23T01:30Z",
+     "status": "pre",
+     "detail": "12/22 - 5:30 PM PT",
+     "score": "ASU 0 - WASH 0"
     }
    ]
   },
@@ -119,12 +127,34 @@
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401929376",
-     "matchup": "USM @ MISS",
-     "commence": "2026-12-22T21:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "USM 56 - MISS 85"
+     "espn_event_id": "401921813",
+     "matchup": "UL @ LSU",
+     "commence": "2026-12-22T23:00Z",
+     "status": "in",
+     "detail": "9:44 - 1st",
+     "score": "UL 22 - LSU 15",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401925759",
+     "matchup": "OAK @ MSU",
+     "commence": "2026-12-22T23:00Z",
+     "status": "in",
+     "detail": "8:52 - 1st",
+     "score": "OAK 13 - MSU 26",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401909794",
+     "matchup": "INST @ KU",
+     "commence": "2026-12-22T23:00Z",
+     "status": "in",
+     "detail": "8:05 - 1st",
+     "score": "INST 19 - KU 31",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401926139",
@@ -135,34 +165,12 @@
      "score": "UCR 50 - UCLA 82"
     },
     {
-     "espn_event_id": "401921813",
-     "matchup": "UL @ LSU",
-     "commence": "2026-12-22T23:00Z",
-     "status": "in",
-     "detail": "14:25 - 1st",
-     "score": "UL 9 - LSU 8",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401925759",
-     "matchup": "OAK @ MSU",
-     "commence": "2026-12-22T23:00Z",
-     "status": "in",
-     "detail": "15:39 - 1st",
-     "score": "OAK 9 - MSU 9",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401909794",
-     "matchup": "INST @ KU",
-     "commence": "2026-12-22T23:00Z",
-     "status": "in",
-     "detail": "13:49 - 1st",
-     "score": "INST 14 - KU 18",
-     "away_to": null,
-     "home_to": null
+     "espn_event_id": "401929376",
+     "matchup": "USM @ MISS",
+     "commence": "2026-12-22T21:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "USM 56 - MISS 85"
     },
     {
      "espn_event_id": "401916295",
