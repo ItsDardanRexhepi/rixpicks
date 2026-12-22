@@ -1,5 +1,5 @@
 {
- "pulled_at_utc": "2026-12-22T04:15:21Z",
+ "pulled_at_utc": "2026-12-22T04:30:22Z",
  "source": "the-odds-api v4 nfl scores (daysFrom=1)",
  "games": [
   {
@@ -7,7 +7,7 @@
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
    "commence_time": "2026-12-22T01:16:16Z",
-   "completed": false,
+   "completed": true,
    "home_team": "Kansas City Chiefs",
    "away_team": "New England Patriots",
    "scores": [
@@ -17,10 +17,10 @@
     },
     {
      "name": "New England Patriots",
-     "score": "16"
+     "score": "23"
     }
    ],
-   "last_update": "2026-12-22T04:15:02Z"
+   "last_update": "2026-12-22T04:30:08Z"
   },
   {
    "id": "3f226ec5402c6ec4d84a59be80c2fa67",
