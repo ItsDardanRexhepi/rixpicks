@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T18:01:07.635000+00:00",
+ "generated_at": "2026-12-22T18:15:45.702000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -12,6 +12,21 @@
      "status": "pre",
      "detail": "12/22 - 10:30 AM PT",
      "score": "DEL 0 - M-OH 0"
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "games": [
+    {
+     "espn_event_id": "401921807",
+     "matchup": "SHU @ UK",
+     "commence": "2026-12-22T18:00Z",
+     "status": "in",
+     "detail": "13:48 - 1st",
+     "score": "SHU 15 - UK 4",
+     "away_to": null,
+     "home_to": null
     }
    ]
   }
