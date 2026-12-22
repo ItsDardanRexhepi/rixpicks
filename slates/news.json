@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:36:01.236Z",
+ "generated_at": "2026-12-22T05:41:14.453Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -373,7 +373,7 @@
    {
     "headline": "Josh Hart warns 'trades will be made' if Knicks don't improve",
     "link": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
-    "published": "2026-12-22T05:29:33Z",
+    "published": "2026-12-22T05:37:27Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763124_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Josh Hart warned that if the Knicks, now a game away from .500 after falling to Cleveland on Monday, don't turn it around, 'trades will be made.\"",
@@ -1095,6 +1095,15 @@
  },
  "latest": [
   {
+   "headline": "Josh Hart warns 'trades will be made' if Knicks don't improve",
+   "link": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
+   "published": "2026-12-22T05:37:27Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763124_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Josh Hart warned that if the Knicks, now a game away from .500 after falling to Cleveland on Monday, don't turn it around, 'trades will be made.\"",
+   "league": "NBA"
+  },
+  {
    "headline": "NFL Playoff Picture Week 16: Patriots re-enter postseason field with Monday miracle",
    "link": "https://sports.yahoo.com/nfl/article/nfl-playoff-picture-week-16-patriots-re-enter-postseason-field-with-monday-miracle-053335883.html",
    "published": "2026-12-22T05:33:35.000Z",
@@ -1120,15 +1129,6 @@
    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763121_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "The Chiefs have lost 3 of their past 4 as Tommy DeVito rallied New England.",
    "league": "NFL"
-  },
-  {
-   "headline": "Josh Hart warns 'trades will be made' if Knicks don't improve",
-   "link": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
-   "published": "2026-12-22T05:29:33Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1222%2Fr1763124_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Josh Hart warned that if the Knicks, now a game away from .500 after falling to Cleveland on Monday, don't turn it around, 'trades will be made.\"",
-   "league": "NBA"
   },
   {
    "headline": "Giannis hilariously breaks down the math he'd need to catch Klay's 3-point record",
@@ -1456,8 +1456,8 @@
   }
  ],
  "source_mix": {
-  "YAHOO": 59,
   "ESPN": 62,
+  "YAHOO": 59,
   "CBS": 37
  },
  "degraded_sources": []
