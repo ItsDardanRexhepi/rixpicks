@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:15:53.179Z",
+ "generated_at": "2026-12-23T16:21:10.585Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,6 +95,15 @@
   ],
   "football/nfl": [
    {
+    "headline": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
+    "link": "https://www.cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances/",
+    "published": "2026-12-23T16:17:51.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2F9f8228bd-d841-4be2-ab9a-6941280049a1%2Fpatrick-mahomes-chiefs-10.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Kansas City and Detroit are seemingly headed in opposite directions, but where do they land on these lists?",
+    "source": "CBS",
+    "league": "NFL"
+   },
+   {
     "headline": "Why Jaylen Warren is no longer a fantasy starter",
     "link": "https://www.espn.com/video/clip/_/id/50867130/why-jaylen-warren-no-longer-fantasy-starter",
     "published": "2026-12-23T16:12:47Z",
@@ -174,18 +183,18 @@
     "blurb": "Tyler Sullivan picks every game on the Week 16 schedule, including five locks against the spread",
     "source": "CBS",
     "league": "NFL"
-   },
-   {
-    "headline": "Why Stephen A. can't dismiss Mahomes, Chiefs when it comes to Bills",
-    "link": "https://www.espn.com/video/clip/_/id/50867119/why-stephen-dismiss-mahomes-chiefs-comes-bills",
-    "published": "2026-12-23T15:51:56Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1223%2Fss_20261223_104558984_3804531%2Fss_20261223_104558984_3804531.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Why Stephen A. can't dismiss Mahomes, Chiefs when it comes to Bills",
-    "league": "NFL"
    }
   ],
   "football/college-football": [
+   {
+    "headline": "Cincinnati Bearcats portal tracker | Which players will Jay Hill add?",
+    "link": "https://sports.yahoo.com/college-football/articles/cincinnati-bearcats-portal-tracker-players-161349166.html",
+    "published": "2026-12-23T16:13:49.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/a67f2f2eeb5e849925285c71e01ba7b90d0827aba1a1961ac0d526e927443cd9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_enquirer_natl_articles_358%2Fda54a850663e51acd5c7f5962b1b4d66.jpg",
+    "blurb": "Here's an updated Cincinnati Bearcats transfer portal tracker with the latest signings and transfers",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
    {
     "headline": "Cal QB Jaron-Keawe Sagapolutele to enter transfer portal, a major addition to thin market",
     "link": "https://www.cbssports.com/college-football/news/jaron-keawe-sagapolutele-transfer-portal-cal-qb/",
@@ -193,15 +202,6 @@
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F23%2F788a81e3-2f73-4566-8952-2142df04e17d%2Fgettyimages-2306408076-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Sagapolutele, who rose to stardom as a true freshman in 2025, will be one of the top quarterbacks available",
     "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "MC&J: The upcoming week of bowl action sees the Big Ten get more involved",
-    "link": "https://sports.yahoo.com/college-football/articles/mc-j-upcoming-week-bowl-160100629.html",
-    "published": "2026-12-23T16:01:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/aaeabce2f089425ef0f59f15e540f3f0566556a95ca9f961b50caacc920514d7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F18ad71ad8f3f1e6ab03090e4ea3cb0af.jpg",
-    "blurb": "Brett struggled with his first set of bowl picks, but he\u2019s hoping to channel some Christmas magic over the next week with his predictions for the next 16 games",
-    "source": "YAHOO",
     "league": "CFB"
    },
    {
@@ -214,21 +214,21 @@
     "league": "CFB"
    },
    {
+    "headline": "Cal QB Jaron-Keawe Sagapolutele plans transfer portal move. Is Big Ten next?",
+    "link": "https://sports.yahoo.com/college-football/articles/cal-qb-jaron-keawe-sagapolutele-160635824.html",
+    "published": "2026-12-23T16:06:35.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/3b1768096a75b75293edea3de13ee104826cdd59d64c69119f2927d7fb749998/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fcd670bcb60300f89f3345731d509a81a.jpg",
+    "blurb": "Cal QB Jaron-Keawe Sagapolutele plans to transfer, giving QB-needy Indiana an intriguing option. Could Curt Cignetti work his magic again?",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
+   {
     "headline": "College football betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for December 23",
     "link": "https://www.cbssports.com/betting/news/college-football-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-december-23/",
     "published": "2026-12-23T16:06:31.000Z",
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F23%2Fdc00fa8f-6253-426e-86c7-291d1633a6eb%2Fluke-moga-new-mexico-college-football-imagn-images.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Best college football betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics and Hard Rock Bet for 2026-27 college football bowl games",
     "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "Poinsettia Bowl: Oregon State vs. Stanford. Game time, TV schedule, odds.",
-    "link": "https://sports.yahoo.com/college-football/articles/poinsettia-bowl-oregon-state-vs-160000740.html",
-    "published": "2026-12-23T16:00:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/89c93c81033ad7fb4167cb35519063fe7268cece6cf6660cad215813be1a9f7f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fe5025ad5f2a64940290435de3e6ac114.jpg",
-    "blurb": "Bowl games are here! Below is what you need to know: Wednesday, December 23rd Oregon State vs. Stanford (5:30 PM MT) | Coverage: The CW Odds: FanDuel Line: Oregon State/Stanford: -1.5 Oregon State, O/U: 54.5 (Odds/lines subject to change. Visit FanDuel for more information.) Who ",
-    "source": "YAHOO",
     "league": "CFB"
    },
    {
@@ -241,21 +241,21 @@
     "league": "CFB"
    },
    {
+    "headline": "Elite TE is giving FSU 'another chance'",
+    "link": "https://sports.yahoo.com/college-football/articles/elite-te-giving-fsu-another-160632541.html",
+    "published": "2026-12-23T16:06:32.000Z",
+    "image": "",
+    "blurb": "The Florida State Seminoles have a new coaching staff, and that has given them another shot with four-star tight end Xevien Brinson.",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
+   {
     "headline": "College football bowl game predictions: Picks for Pop-Tarts, Holiday and Duke's Mayo Bowl among others",
     "link": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/",
     "published": "2026-12-23T14:04:39.000Z",
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F23%2F3ca0e49d-a309-42f9-8f49-9ef5eee31eb4%2Fclemson.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Brad Crawford and Chris Hummer return to deliver their picks for the next round of college football's bowl season",
     "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "Mississippi State quarterback Brodie McWhorter makes huge transfer portal decision",
-    "link": "https://sports.yahoo.com/college-football/articles/mississippi-state-quarterback-brodie-mcwhorter-155115314.html",
-    "published": "2026-12-23T15:51:15.000Z",
-    "image": "",
-    "blurb": "The College Football Transfer Portal does not open until January 4, but players are already making decisions about their future and the portal. Some players have announced they will be leaving their schools, while others, such as Mississippi State quarterback Kamario Taylor, have",
-    "source": "YAHOO",
     "league": "CFB"
    },
    {
@@ -268,12 +268,12 @@
     "league": "CFB"
    },
    {
-    "headline": "Stanford vs. Oregon State Poinsettia Bowl picks: Old Pac-12 rivals clash in projected shootout Wednesday",
-    "link": "https://www.cbssports.com/betting/news/stanford-vs-oregon-state-poinsettia-bowl-picks-old-pac-12-rivals-clash-in-projected-shootout-wednesday/",
-    "published": "2026-12-23T13:50:33.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2Ff04e5002-555d-4406-a42b-66c9e2468d58%2F2026-10-04t023053z-1989151731-mt1usatoday29993496-rtrmadp-3-ncaa-football-oregon-state-at-colorado-state-jpg.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Odds, spread, prediction and quarterback portal news as Davis Warren and Cardinal face Maalik Murphy's Beavers",
-    "source": "CBS",
+    "headline": "MC&J: The upcoming week of bowl action sees the Big Ten get more involved",
+    "link": "https://sports.yahoo.com/college-football/articles/mc-j-upcoming-week-bowl-160100629.html",
+    "published": "2026-12-23T16:01:00.000Z",
+    "image": "",
+    "blurb": "Brett struggled with his first set of bowl picks, but he\u2019s hoping to channel some Christmas magic over the next week with his predictions for the next 16 games",
+    "source": "YAHOO",
     "league": "CFB"
    }
   ],
@@ -1114,6 +1114,24 @@
  },
  "latest": [
   {
+   "headline": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
+   "link": "https://www.cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances/",
+   "published": "2026-12-23T16:17:51.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2F9f8228bd-d841-4be2-ab9a-6941280049a1%2Fpatrick-mahomes-chiefs-10.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Kansas City and Detroit are seemingly headed in opposite directions, but where do they land on these lists?",
+   "source": "CBS",
+   "league": "NFL"
+  },
+  {
+   "headline": "Cincinnati Bearcats portal tracker | Which players will Jay Hill add?",
+   "link": "https://sports.yahoo.com/college-football/articles/cincinnati-bearcats-portal-tracker-players-161349166.html",
+   "published": "2026-12-23T16:13:49.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/a67f2f2eeb5e849925285c71e01ba7b90d0827aba1a1961ac0d526e927443cd9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_enquirer_natl_articles_358%2Fda54a850663e51acd5c7f5962b1b4d66.jpg",
+   "blurb": "Here's an updated Cincinnati Bearcats transfer portal tracker with the latest signings and transfers",
+   "source": "YAHOO",
+   "league": "CFB"
+  },
+  {
    "headline": "Why Jaylen Warren is no longer a fantasy starter",
    "link": "https://www.espn.com/video/clip/_/id/50867130/why-jaylen-warren-no-longer-fantasy-starter",
    "published": "2026-12-23T16:12:47Z",
@@ -1148,6 +1166,15 @@
    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763608_2_1296x729_16-9.png&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "The McDavids shared a photo of Lauren's baby bump and an ultrasound in a joint Instagram post.",
    "league": "NHL"
+  },
+  {
+   "headline": "Cal QB Jaron-Keawe Sagapolutele plans transfer portal move. Is Big Ten next?",
+   "link": "https://sports.yahoo.com/college-football/articles/cal-qb-jaron-keawe-sagapolutele-160635824.html",
+   "published": "2026-12-23T16:06:35.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/3b1768096a75b75293edea3de13ee104826cdd59d64c69119f2927d7fb749998/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fcd670bcb60300f89f3345731d509a81a.jpg",
+   "blurb": "Cal QB Jaron-Keawe Sagapolutele plans to transfer, giving QB-needy Indiana an intriguing option. Could Curt Cignetti work his magic again?",
+   "source": "YAHOO",
+   "league": "CFB"
   },
   {
    "headline": "College football betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for December 23",
@@ -1195,15 +1222,6 @@
    "league": "NCAAB"
   },
   {
-   "headline": "MC&J: The upcoming week of bowl action sees the Big Ten get more involved",
-   "link": "https://sports.yahoo.com/college-football/articles/mc-j-upcoming-week-bowl-160100629.html",
-   "published": "2026-12-23T16:01:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/aaeabce2f089425ef0f59f15e540f3f0566556a95ca9f961b50caacc920514d7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F18ad71ad8f3f1e6ab03090e4ea3cb0af.jpg",
-   "blurb": "Brett struggled with his first set of bowl picks, but he\u2019s hoping to channel some Christmas magic over the next week with his predictions for the next 16 games",
-   "source": "YAHOO",
-   "league": "CFB"
-  },
-  {
    "headline": "2027 Phillies Draft Preview: Sebastian Castillo, SS",
    "link": "https://sports.yahoo.com/mlb/articles/2027-phillies-draft-preview-sebastian-160000893.html",
    "published": "2026-12-23T16:00:00.000Z",
@@ -1220,15 +1238,6 @@
    "blurb": "Remembering the scrappy utilityman who was the Yankees\u2019 first stolen base leader.",
    "source": "YAHOO",
    "league": "MLB"
-  },
-  {
-   "headline": "Poinsettia Bowl: Oregon State vs. Stanford. Game time, TV schedule, odds.",
-   "link": "https://sports.yahoo.com/college-football/articles/poinsettia-bowl-oregon-state-vs-160000740.html",
-   "published": "2026-12-23T16:00:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/89c93c81033ad7fb4167cb35519063fe7268cece6cf6660cad215813be1a9f7f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fe5025ad5f2a64940290435de3e6ac114.jpg",
-   "blurb": "Bowl games are here! Below is what you need to know: Wednesday, December 23rd Oregon State vs. Stanford (5:30 PM MT) | Coverage: The CW Odds: FanDuel Line: Oregon State/Stanford: -1.5 Oregon State, O/U: 54.5 (Odds/lines subject to change. Visit FanDuel for more information.) Who ",
-   "source": "YAHOO",
-   "league": "CFB"
   },
   {
    "headline": "Cavs at Wizards: Preview, how to watch, odds, and injury report",
@@ -1346,15 +1355,6 @@
    "blurb": "Clint Eastwood once found himself at the centre of an unforgettable moment when a shot by fellow actor Jack Lemmon nearly ended in disaster at the AT&T Pebble Beach Pro-Am. Eastwood passed away aged 96 on Tuesday, with tributes pouring in from the worlds of sport and entertainmen",
    "source": "YAHOO",
    "league": "PGA"
-  },
-  {
-   "headline": "Predicting full 14-team NFL playoff field heading into Week 16: Patriots sneak in, Lions win NFC North",
-   "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16/",
-   "published": "2026-12-23T14:41:31.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F23%2F96cf04c9-73b1-4ef8-884d-b52d4fecfa4a%2F2026-nflpostseasonbracket-week16.png&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "With three weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
-   "source": "CBS",
-   "league": "NFL"
   },
   {
    "headline": "Former Avalanche Defenseman Does It Again With Pittsburgh After Scoring in Toronto Debut",
@@ -1475,9 +1475,9 @@
   }
  ],
  "source_mix": {
-  "ESPN": 61,
   "CBS": 41,
-  "YAHOO": 58
+  "YAHOO": 59,
+  "ESPN": 60
  },
  "degraded_sources": []
 }
