@@ -1,25 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T22:45:46.126000+00:00",
+ "generated_at": "2026-12-23T23:30:47.371000+00:00",
  "leagues": [
   {
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874412",
-     "matchup": "UL @ JXST",
-     "commence": "2026-12-23T19:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "UL 31 - JXST 25"
-    },
-    {
      "espn_event_id": "401874413",
      "matchup": "UTSA @ AFA",
      "commence": "2026-12-23T22:30Z",
      "status": "in",
-     "detail": "10:48 - 1st",
-     "score": "UTSA 0 - AFA 7",
+     "detail": "9:12 - 2nd",
+     "score": "UTSA 0 - AFA 17",
      "away_to": null,
      "home_to": null
     },
@@ -99,6 +91,30 @@
      "status": "pre",
      "detail": "12/23 - 4:30 PM PT",
      "score": "HOU 0 - PHI 0"
+    },
+    {
+     "espn_event_id": "401910180",
+     "matchup": "TOR @ MEM",
+     "commence": "2026-12-24T01:00Z",
+     "status": "pre",
+     "detail": "12/23 - 5:00 PM PT",
+     "score": "TOR 0 - MEM 0"
+    },
+    {
+     "espn_event_id": "401910181",
+     "matchup": "MIN @ MIL",
+     "commence": "2026-12-24T01:00Z",
+     "status": "pre",
+     "detail": "12/23 - 5:00 PM PT",
+     "score": "MIN 0 - MIL 0"
+    },
+    {
+     "espn_event_id": "401910182",
+     "matchup": "OKC @ NO",
+     "commence": "2026-12-24T01:00Z",
+     "status": "pre",
+     "detail": "12/23 - 5:00 PM PT",
+     "score": "OKC 0 - NO 0"
     }
    ]
   },
@@ -112,6 +128,14 @@
      "status": "post",
      "detail": "Final",
      "score": "GTWN 63 - CONN 87"
+    },
+    {
+     "espn_event_id": "401920577",
+     "matchup": "SJU @ HALL",
+     "commence": "2026-12-24T01:00Z",
+     "status": "pre",
+     "detail": "12/23 - 5:00 PM PT",
+     "score": "SJU 0 - HALL 0"
     }
    ]
   }
