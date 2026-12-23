@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T18:45:45.388999+00:00",
+ "generated_at": "2026-12-23T19:16:03.152000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -9,9 +9,11 @@
      "espn_event_id": "401874412",
      "matchup": "UL @ JXST",
      "commence": "2026-12-23T19:00Z",
-     "status": "pre",
-     "detail": "12/23 - 11:00 AM PT",
-     "score": "UL 0 - JXST 0"
+     "status": "in",
+     "detail": "8:36 - 1st",
+     "score": "UL 7 - JXST 0",
+     "away_to": null,
+     "home_to": null
     }
    ]
   },
