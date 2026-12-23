@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T19:30:54.855000+00:00",
+ "generated_at": "2026-12-23T20:45:58.779000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,10 +10,18 @@
      "matchup": "UL @ JXST",
      "commence": "2026-12-23T19:00Z",
      "status": "in",
-     "detail": "3:06 - 1st",
-     "score": "UL 7 - JXST 0",
+     "detail": "Halftime",
+     "score": "UL 21 - JXST 10",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401874413",
+     "matchup": "UTSA @ AFA",
+     "commence": "2026-12-23T22:30Z",
+     "status": "pre",
+     "detail": "12/23 - 2:30 PM PT",
+     "score": "UTSA 0 - AFA 0"
     }
    ]
   },
@@ -24,9 +32,11 @@
      "espn_event_id": "401920578",
      "matchup": "GTWN @ CONN",
      "commence": "2026-12-23T20:00Z",
-     "status": "pre",
-     "detail": "12/23 - 12:00 PM PT",
-     "score": "GTWN 0 - CONN 0"
+     "status": "in",
+     "detail": "3:39 - 1st",
+     "score": "GTWN 16 - CONN 35",
+     "away_to": null,
+     "home_to": null
     }
    ]
   }
