@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:35:56.841Z",
+ "generated_at": "2026-12-23T02:40:52.025Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,6 +95,15 @@
   ],
   "football/nfl": [
    {
+    "headline": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
+    "link": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
+    "published": "2026-12-23T02:34:15.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2Fe1602b62-8fb1-4daf-b155-02fcf026f3f3%2Fjets.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
+    "source": "CBS",
+    "league": "NFL"
+   },
+   {
     "headline": "DeVonta Smith practices fully on Tuesday ahead of Week 16",
     "link": "https://sports.yahoo.com/nfl/articles/devonta-smith-practices-fully-tuesday-021224092.html",
     "published": "2026-12-23T02:12:24.000Z",
@@ -174,18 +183,36 @@
     "blurb": "History is littered with teams that won meaningless games and landed franchise-changing players.",
     "source": "CBS",
     "league": "NFL"
-   },
-   {
-    "headline": "24.1 million watched Lions-Vikings on Sunday night",
-    "link": "https://sports.yahoo.com/nfl/articles/24-1-million-watched-lions-005139601.html",
-    "published": "2026-12-23T00:51:39.000Z",
-    "image": "",
-    "blurb": "The Sunday night showdown between a pair of 10-3 teams delivered, as expected.",
-    "source": "YAHOO",
-    "league": "NFL"
    }
   ],
   "football/college-football": [
+   {
+    "headline": "Who are the top players from every bowl game?",
+    "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+    "published": "2026-12-23T02:36:06Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763487_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Our college football experts will pick MVPs from all 37 non-playoff bowl games.",
+    "league": "CFB"
+   },
+   {
+    "headline": "Another Iowa football star announces 2027 return",
+    "link": "https://sports.yahoo.com/college-football/articles/another-iowa-football-star-announces-023140389.html",
+    "published": "2026-12-23T02:31:40.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/1a8a8f6bc88b39ae03de97447098746491bb214eb89583ffce74d4ef701e4d85/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhawkeyes_wire_usa_today_articles_405%2Fc1596b6c46994f947b15cb7dc53929df.jpg",
+    "blurb": "Iowa football's leading receiver, Tony Diaz, announced his intentions to return to the Hawkeyes in 2027.",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
+   {
+    "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+    "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+    "published": "2026-12-23T01:52:49.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F29%2F2ec050af-5c36-4405-aa45-dc6898559fed%2Fpop-tarts-bowl.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "The full schedule for the 2026-27 college football bowl season",
+    "source": "CBS",
+    "league": "CFB"
+   },
    {
     "headline": "NCAA says PCSA clears disputed athletes to play fifth year",
     "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
@@ -205,11 +232,11 @@
     "league": "CFB"
    },
    {
-    "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-    "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-    "published": "2026-12-23T01:52:49.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F29%2F2ec050af-5c36-4405-aa45-dc6898559fed%2Fpop-tarts-bowl.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The full schedule for the 2026-27 college football bowl season",
+    "headline": "Texas A&M WR Mario Craver to enter transfer portal: Dynamic pass-catcher will be one of top players on market",
+    "link": "https://www.cbssports.com/college-football/news/texas-a-m-wr-mario-craver-transfer-portal/",
+    "published": "2026-12-22T20:43:56.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2F60079ab5-26ca-4fa4-814e-c0a341ead2fd%2Fmario-craver-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Craver was a breakout star in 2025, but Texas A&M struggled to get him the ball in 2026",
     "source": "CBS",
     "league": "CFB"
    },
@@ -226,35 +253,8 @@
     "headline": "Aggies WR Craver Could be a Portal Target for the Seminoles",
     "link": "https://sports.yahoo.com/college-football/articles/aggies-wr-craver-could-portal-015902620.html",
     "published": "2026-12-23T01:59:02.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/e0e2f0eeef0a17e2635fff531566893af869ff908071cec0bdce3579cd7c57cc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_florida_state_389%2F0c7249b9a2c0454236bce1539b554d7c.jpg",
+    "image": "",
     "blurb": "WR Mario Craver was coached by new FSU receivers coach Holmon Wiggins for two seasons at Texas A&M.",
-    "source": "YAHOO",
-    "league": "CFB"
-   },
-   {
-    "headline": "Texas A&M WR Mario Craver to enter transfer portal: Dynamic pass-catcher will be one of top players on market",
-    "link": "https://www.cbssports.com/college-football/news/texas-a-m-wr-mario-craver-transfer-portal/",
-    "published": "2026-12-22T20:43:56.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2F60079ab5-26ca-4fa4-814e-c0a341ead2fd%2Fmario-craver-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Craver was a breakout star in 2025, but Texas A&M struggled to get him the ball in 2026",
-    "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "Wetzel: Does college sports need protecting? This year's CFP says otherwise",
-    "link": "https://www.espn.com/college-football/story/_/id/50842814/protect-college-sports-playoff-fun-games",
-    "published": "2026-12-23T02:25:25.000Z",
-    "image": "",
-    "blurb": "It was hard to ignore the juxtaposition of thrilling CFP games and transient QBs with the need to \"protect\" college sports.",
-    "source": "ESPN",
-    "league": "CFB"
-   },
-   {
-    "headline": "Tennessee football draws second-most viewers of season in CFP loss to Iowa",
-    "link": "https://sports.yahoo.com/college-football/articles/tennessee-football-draws-second-most-015217207.html",
-    "published": "2026-12-23T01:52:17.000Z",
-    "image": "",
-    "blurb": "Tennessee football lost to Iowa in the first round of the CFP on Dec. 19. Here's how many people watched the game",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -268,12 +268,12 @@
     "league": "CFB"
    },
    {
-    "headline": "Who are the top players from every bowl game?",
-    "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
-    "published": "2026-12-23T02:05:16Z",
+    "headline": "Wetzel: Does college sports need protecting? This year's CFP says otherwise",
+    "link": "https://www.espn.com/college-football/story/_/id/50842814/protect-college-sports-playoff-fun-games",
+    "published": "2026-12-23T02:25:25.000Z",
+    "image": "",
+    "blurb": "It was hard to ignore the juxtaposition of thrilling CFP games and transient QBs with the need to \"protect\" college sports.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763487_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Our college football experts will pick MVPs from all 37 non-playoff bowl games.",
     "league": "CFB"
    }
   ],
@@ -555,12 +555,12 @@
   ],
   "basketball/mens-college-basketball": [
    {
-    "headline": "Kentucky is first program to be ranked 1,000 weeks in AP men's basketball poll",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50849635/kentucky-becomes-first-program-1000-weeks-ranked-ap-top-25-men-basketball-poll",
-    "published": "2026-12-23T02:30:57.000Z",
-    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1221%252Fr1762900_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Kentucky became the first program to be ranked for 1,000 total weeks in the AP Top 25 men's college basketball poll, when the Wildcats reentered at No. 25.",
+    "headline": "Kam Craft hits 6 3s, scores 20 to help Georgia Tech beat Longwood 84-74",
+    "link": "http://www.espn.com/ncb/recap?gameId=401920314",
+    "published": "2026-12-23T02:37:32Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401920314.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Kam Craft hit 6 of 10 from 3-point range and finished with 20 points, Tylis Jordan scored 16 and Georgia Tech beat Longwood 84-74 on Tuesday night.",
     "league": "NCAAB"
    },
    {
@@ -582,12 +582,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "PCSA to clear '22 recruits for fifth NCAA season, help end glut of lawsuits",
-    "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-    "published": "2026-12-23T02:30:56.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2024%252F1008%252Fr1398075_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Athletes embroiled in lawsuits seeking a fifth season in college sports will be fully cleared to play when the Protect College Sports Act is signed into law.",
+    "headline": "BJ Ranson scores career-high 26 points, Saint Joseph's bests Penn State 66-55",
+    "link": "http://www.espn.com/ncb/recap?gameId=401917179",
+    "published": "2026-12-23T02:34:32Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401917179.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 BJ Ranson scored a career-high 26 points and made a career-best seven 3-pointers as Saint Joseph\u2019s pulled away late for a 66-55 victory over Penn State on Tuesday night at the Giant Center in Hershey, Pennsylvania.",
     "league": "NCAAB"
    },
    {
@@ -609,20 +609,20 @@
     "league": "NCAAB"
    },
    {
-    "headline": "No. 4 LSU stays unbeaten in first game without suspended Wade",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50863504/lsu-beats-louisiana-lafayette-first-game-suspended-coach-wade",
-    "published": "2026-12-23T02:30:56.000Z",
+    "headline": "Kentucky is first program to be ranked 1,000 weeks in AP men's basketball poll",
+    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50849635/kentucky-becomes-first-program-1000-weeks-ranked-ap-top-25-men-basketball-poll",
+    "published": "2026-12-23T02:30:57.000Z",
     "image": "",
-    "blurb": "Playing without suspended coach Will Wade, No. 4 LSU remained unbeaten Tuesday night by beating Louisiana-Lafayette 83-66.",
+    "blurb": "Kentucky became the first program to be ranked for 1,000 total weeks in the AP Top 25 men's college basketball poll, when the Wildcats reentered at No. 25.",
     "source": "ESPN",
     "league": "NCAAB"
    },
    {
-    "headline": "Eagles basketball survives ugly game, defeats Stonehill 57-55",
-    "link": "https://sports.yahoo.com/mens-college-basketball/articles/eagles-basketball-survives-ugly-game-021559064.html",
-    "published": "2026-12-23T02:15:59.000Z",
+    "headline": "Darren Harris scores career-high 39 as No. 13 Indiana routs Fairleigh Dickinson 92-61",
+    "link": "https://sports.yahoo.com/mens-college-basketball/articles/darren-harris-scores-career-high-022005500.html",
+    "published": "2026-12-23T02:20:05.000Z",
     "image": "",
-    "blurb": "So much for it being an easy win right. The Boston College Eagles won their final non-conference regular season game vs the Stonehill Skyhawks, winning 57 to 55 in a thriller.",
+    "blurb": "(AP) \u2014 Darren Harris scored a career-high 39 points, making a career-best nine 3-pointers, and Aiden Sherrell added 12 points and eight rebounds as No. 13 Indiana routed Fairleigh Dickinson 92-61 on Tuesday night to remain undefeated.",
     "source": "YAHOO",
     "league": "NCAAB"
    },
@@ -636,11 +636,11 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Sources: Duke dons new jersey patch believed to be richest deal in NCAA hoops",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50860164/sources-duke-jersey-patch-deal-believed-richest-hoops",
+    "headline": "PCSA to clear '22 recruits for fifth NCAA season, help end glut of lawsuits",
+    "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
     "published": "2026-12-23T02:30:56.000Z",
     "image": "",
-    "blurb": "Duke's new jersey patch deal with alum-founded AI startup Serval is believed to be the most lucrative in college basketball, sources told ESPN.",
+    "blurb": "Athletes embroiled in lawsuits seeking a fifth season in college sports will be fully cleared to play when the Protect College Sports Act is signed into law.",
     "source": "ESPN",
     "league": "NCAAB"
    }
@@ -849,7 +849,7 @@
     "headline": "NASCAR Veteran Reveals What Made One of the Sport\u2019s Greatest Crew Chiefs Different",
     "link": "https://sports.yahoo.com/nascar/articles/nascar-veteran-reveals-made-one-205000748.html",
     "published": "2026-12-22T20:50:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/762cd7d625af64d4ce076dbe24006b3eb40b36913751236c8e71ed77c6621176/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F466bd6f50d81a635b9306bf16f07e7e5.jpg",
+    "image": "",
     "blurb": "With 47 Cup Series victories and some of NASCAR's biggest names on his r\u00e9sum\u00e9, one legendary crew chief left a particularly lasting impression on Jeff Burton.",
     "source": "YAHOO",
     "league": "NASCAR"
@@ -938,11 +938,11 @@
   ],
   "mma/ufc": [
    {
-    "headline": "Merab Dvalishvili reveals UFC told him he\u2019s fighting Song Yadong next, teases showdown in China",
-    "link": "https://sports.yahoo.com/mma/articles/merab-dvalishvili-reveals-ufc-told-000000816.html",
-    "published": "2026-12-23T00:00:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/bfefa7a0047fc0561af449a41737276295df9483182c34abbfb2a28440961184/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa42345443605299674d67b4fc0d41637.jpg",
-    "blurb": "\u201cThe Machine\u201d is getting his wish. Former Ultimate Fighting Championship (UFC) Bantamweight champion Merab Dvalishvili appears to have his next opponent lined up for early 2027, and he could be heading into enemy territory. During a recent livestream with Nina Drama, Dvalishvili ",
+    "headline": "Merab Dvalishvili Reveals UFC Has Offered Him Song Yadong",
+    "link": "https://sports.yahoo.com/mma/articles/merab-dvalishvili-reveals-ufc-offered-022002391.html",
+    "published": "2026-12-23T02:20:02.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/6e89df5c34d9ddedd934d604e86b09ca86f95a6cff533b5930fad848b8b1f85e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F169740d7e5ad7705c4fecfc449b6ff4e.jpg",
+    "blurb": "Former UFC bantamweight champion Merab Dvalishvili says that the UFC has offered him a matchup against Song Yadong next. The post Merab Dvalishvili Reveals UFC Has Offered Him Song Yadong appeared first on HEAVY.",
     "source": "YAHOO",
     "league": "UFC"
    },
@@ -965,11 +965,11 @@
     "league": "UFC"
    },
    {
-    "headline": "Merab Dvalishvili reveals name UFC gave him for next fight",
-    "link": "https://sports.yahoo.com/mma/articles/merab-dvalishvili-reveals-name-ufc-220100041.html",
-    "published": "2026-12-22T22:01:00.000Z",
-    "image": "",
-    "blurb": "Former UFC champ Merab Dvalishvili has a name \u2013 just not a date or location.",
+    "headline": "Merab Dvalishvili reveals UFC told him he\u2019s fighting Song Yadong next, teases showdown in China",
+    "link": "https://sports.yahoo.com/mma/articles/merab-dvalishvili-reveals-ufc-told-000000816.html",
+    "published": "2026-12-23T00:00:00.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/bfefa7a0047fc0561af449a41737276295df9483182c34abbfb2a28440961184/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa42345443605299674d67b4fc0d41637.jpg",
+    "blurb": "\u201cThe Machine\u201d is getting his wish. Former Ultimate Fighting Championship (UFC) Bantamweight champion Merab Dvalishvili appears to have his next opponent lined up for early 2027, and he could be heading into enemy territory. During a recent livestream with Nina Drama, Dvalishvili ",
     "source": "YAHOO",
     "league": "UFC"
    },
@@ -992,11 +992,11 @@
     "league": "UFC"
    },
    {
-    "headline": "Video: Rewatch every single UFC main event of 2026 for free",
-    "link": "https://sports.yahoo.com/mma/articles/video-rewatch-every-single-ufc-220000238.html",
-    "published": "2026-12-22T22:00:00.000Z",
+    "headline": "Merab Dvalishvili reveals name UFC gave him for next fight",
+    "link": "https://sports.yahoo.com/mma/articles/merab-dvalishvili-reveals-name-ufc-220100041.html",
+    "published": "2026-12-22T22:01:00.000Z",
     "image": "",
-    "blurb": "Merry almost Christmas, fight fans! With Ultimate Fighting Championship (UFC) officially on its annual holiday hiatus, mixed martial arts (MMA) fans are going to have to find something else to do with their Saturday nights for the next few weeks. Or \u2026 you could just rewatch every",
+    "blurb": "Former UFC champ Merab Dvalishvili has a name \u2013 just not a date or location.",
     "source": "YAHOO",
     "league": "UFC"
    },
@@ -1019,11 +1019,11 @@
     "league": "UFC"
    },
    {
-    "headline": "Jose Aldo shares Conor McGregor\u2019s post-UFC career ambition as he pleads for freedom",
-    "link": "https://sports.yahoo.com/mma/articles/jose-aldo-shares-conor-mcgregor-153922501.html",
-    "published": "2026-12-22T15:39:22.000Z",
+    "headline": "Video: Rewatch every single UFC main event of 2026 for free",
+    "link": "https://sports.yahoo.com/mma/articles/video-rewatch-every-single-ufc-220000238.html",
+    "published": "2026-12-22T22:00:00.000Z",
     "image": "",
-    "blurb": "Jose Aldo may have hung up his UFC gloves, but he plans to stay very active in combat sports. The Brazilian legend is currently in the midst of his second mixed martial arts retirement, having gone 1-2 during his three-fight UFC comeback.",
+    "blurb": "Merry almost Christmas, fight fans! With Ultimate Fighting Championship (UFC) officially on its annual holiday hiatus, mixed martial arts (MMA) fans are going to have to find something else to do with their Saturday nights for the next few weeks. Or \u2026 you could just rewatch every",
     "source": "YAHOO",
     "league": "UFC"
    }
@@ -1123,6 +1123,33 @@
  },
  "latest": [
   {
+   "headline": "Kam Craft hits 6 3s, scores 20 to help Georgia Tech beat Longwood 84-74",
+   "link": "http://www.espn.com/ncb/recap?gameId=401920314",
+   "published": "2026-12-23T02:37:32Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401920314.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "\u2014 Kam Craft hit 6 of 10 from 3-point range and finished with 20 points, Tylis Jordan scored 16 and Georgia Tech beat Longwood 84-74 on Tuesday night.",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "Who are the top players from every bowl game?",
+   "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "published": "2026-12-23T02:36:06Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763487_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Our college football experts will pick MVPs from all 37 non-playoff bowl games.",
+   "league": "CFB"
+  },
+  {
+   "headline": "BJ Ranson scores career-high 26 points, Saint Joseph's bests Penn State 66-55",
+   "link": "http://www.espn.com/ncb/recap?gameId=401917179",
+   "published": "2026-12-23T02:34:32Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401917179.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "\u2014 BJ Ranson scored a career-high 26 points and made a career-best seven 3-pointers as Saint Joseph\u2019s pulled away late for a 66-55 victory over Penn State on Tuesday night at the Giant Center in Hershey, Pennsylvania.",
+   "league": "NCAAB"
+  },
+  {
    "headline": "Bucks fire GM Jon Horst in wake of suspension over Gary Trent Jr. deal",
    "link": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
    "published": "2026-12-23T02:34:20Z",
@@ -1132,22 +1159,22 @@
    "league": "NBA"
   },
   {
-   "headline": "Kentucky is first program to be ranked 1,000 weeks in AP men's basketball poll",
-   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50849635/kentucky-becomes-first-program-1000-weeks-ranked-ap-top-25-men-basketball-poll",
-   "published": "2026-12-23T02:30:57.000Z",
-   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1221%252Fr1762900_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Kentucky became the first program to be ranked for 1,000 total weeks in the AP Top 25 men's college basketball poll, when the Wildcats reentered at No. 25.",
-   "source": "ESPN",
-   "league": "NCAAB"
+   "headline": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
+   "published": "2026-12-23T02:34:15.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2Fe1602b62-8fb1-4daf-b155-02fcf026f3f3%2Fjets.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
+   "source": "CBS",
+   "league": "NFL"
   },
   {
-   "headline": "PCSA to clear '22 recruits for fifth NCAA season, help end glut of lawsuits",
-   "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-   "published": "2026-12-23T02:30:56.000Z",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2024%252F1008%252Fr1398075_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Athletes embroiled in lawsuits seeking a fifth season in college sports will be fully cleared to play when the Protect College Sports Act is signed into law.",
-   "source": "ESPN",
-   "league": "NCAAB"
+   "headline": "Another Iowa football star announces 2027 return",
+   "link": "https://sports.yahoo.com/college-football/articles/another-iowa-football-star-announces-023140389.html",
+   "published": "2026-12-23T02:31:40.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/1a8a8f6bc88b39ae03de97447098746491bb214eb89583ffce74d4ef701e4d85/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhawkeyes_wire_usa_today_articles_405%2Fc1596b6c46994f947b15cb7dc53929df.jpg",
+   "blurb": "Iowa football's leading receiver, Tony Diaz, announced his intentions to return to the Hawkeyes in 2027.",
+   "source": "YAHOO",
+   "league": "CFB"
   },
   {
    "headline": "Warriors to sit Stephen Curry, Draymond Green, Al Horford vs. Mavericks",
@@ -1168,15 +1195,6 @@
    "league": "CFB"
   },
   {
-   "headline": "Sources: Wake Forest to hire Fresno State's Benedetto as defensive coordinator",
-   "link": "https://www.espn.com/college-football/story/_/id/50863368/wake-forest-add-benedetto-defensive-coordinator",
-   "published": "2026-12-23T02:26:53Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763478_600x600_1-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Wake Forest and new coach Matt Entz are expected to hire Fresno State's Nick Benedetto as the school's new defensive coordinator, sources told ESPN's Pete Thamel Tuesday night, a move that will reunite the two after being on the Bulldogs staff this year.",
-   "league": "CFB"
-  },
-  {
    "headline": "Cincinnati Bearcats go through motions in holiday hoops vs. Marist",
    "link": "https://sports.yahoo.com/mens-college-basketball/articles/cincinnati-bearcats-motions-holiday-hoops-022241060.html",
    "published": "2026-12-23T02:22:41.000Z",
@@ -1193,6 +1211,15 @@
    "blurb": "JT Toppin\u2019s timetable to return will take longer than Grant McCasland and the No. 16 Texas Tech Red Raiders hoped for , which hurts following their 68-48 loss to the No. 6 Duke Blue Devils on Monday night. Toppin tore the ACL in his right knee in a February loss to Arizona State ",
    "source": "YAHOO",
    "league": "NCAAB"
+  },
+  {
+   "headline": "Merab Dvalishvili Reveals UFC Has Offered Him Song Yadong",
+   "link": "https://sports.yahoo.com/mma/articles/merab-dvalishvili-reveals-ufc-offered-022002391.html",
+   "published": "2026-12-23T02:20:02.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6e89df5c34d9ddedd934d604e86b09ca86f95a6cff533b5930fad848b8b1f85e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F169740d7e5ad7705c4fecfc449b6ff4e.jpg",
+   "blurb": "Former UFC bantamweight champion Merab Dvalishvili says that the UFC has offered him a matchup against Song Yadong next. The post Merab Dvalishvili Reveals UFC Has Offered Him Song Yadong appeared first on HEAVY.",
+   "source": "YAHOO",
+   "league": "UFC"
   },
   {
    "headline": "Jalen Brunson\u2019s Knicks injury absence might not be a long one",
@@ -1236,15 +1263,6 @@
    "published": "2026-12-23T02:09:49.000Z",
    "image": "https://s.yimg.com/lo/mysterio/api/e437e7d07d9cd888dd33977df707ba44fc321f304778d29ee98750e9f8ca87b1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fla_sports_report_articles_451%2F1cf29bd745f26e2125a10f60fe888a5d.jpg",
    "blurb": "Nico Iamaleava is returning to UCLA football for the 2027 season on a new deal. See what he brings back and who could challenge him for the starting job. The post UCLA\u2019s Star QB Coming Back for Another Season appeared first on LA Sports Report.",
-   "source": "YAHOO",
-   "league": "CFB"
-  },
-  {
-   "headline": "Aggies WR Craver Could be a Portal Target for the Seminoles",
-   "link": "https://sports.yahoo.com/college-football/articles/aggies-wr-craver-could-portal-015902620.html",
-   "published": "2026-12-23T01:59:02.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/e0e2f0eeef0a17e2635fff531566893af869ff908071cec0bdce3579cd7c57cc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_florida_state_389%2F0c7249b9a2c0454236bce1539b554d7c.jpg",
-   "blurb": "WR Mario Craver was coached by new FSU receivers coach Holmon Wiggins for two seasons at Texas A&M.",
    "source": "YAHOO",
    "league": "CFB"
   },
@@ -1420,15 +1438,6 @@
    "league": "WNBA"
   },
   {
-   "headline": "Merab Dvalishvili reveals name UFC gave him for next fight",
-   "link": "https://sports.yahoo.com/mma/articles/merab-dvalishvili-reveals-name-ufc-220100041.html",
-   "published": "2026-12-22T22:01:00.000Z",
-   "image": "",
-   "blurb": "Former UFC champ Merab Dvalishvili has a name \u2013 just not a date or location.",
-   "source": "YAHOO",
-   "league": "UFC"
-  },
-  {
    "headline": "IGF president Annika Sorenstam calls golf's Olympic uncertainty 'a shock'",
    "link": "https://sports.yahoo.com/golf/articles/igf-president-annika-sorenstam-calls-220048169.html",
    "published": "2026-12-22T22:00:48.000Z",
@@ -1472,21 +1481,12 @@
    "blurb": "Toome's Damian Kennedy is appointed Boxing Ireland High Performance head coach.",
    "source": "YAHOO",
    "league": "Boxing"
-  },
-  {
-   "headline": "NASCAR Veteran Reveals What Made One of the Sport\u2019s Greatest Crew Chiefs Different",
-   "link": "https://sports.yahoo.com/nascar/articles/nascar-veteran-reveals-made-one-205000748.html",
-   "published": "2026-12-22T20:50:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/762cd7d625af64d4ce076dbe24006b3eb40b36913751236c8e71ed77c6621176/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F466bd6f50d81a635b9306bf16f07e7e5.jpg",
-   "blurb": "With 47 Cup Series victories and some of NASCAR's biggest names on his r\u00e9sum\u00e9, one legendary crew chief left a particularly lasting impression on Jeff Burton.",
-   "source": "YAHOO",
-   "league": "NASCAR"
   }
  ],
  "source_mix": {
   "ESPN": 64,
-  "YAHOO": 62,
-  "CBS": 35
+  "CBS": 37,
+  "YAHOO": 60
  },
  "degraded_sources": []
 }
