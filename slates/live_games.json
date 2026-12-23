@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T17:45:53.008999+00:00",
+ "generated_at": "2026-12-23T18:00:52.760999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -12,6 +12,19 @@
      "status": "pre",
      "detail": "12/23 - 11:00 AM PT",
      "score": "UL 0 - JXST 0"
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "games": [
+    {
+     "espn_event_id": "401920578",
+     "matchup": "GTWN @ CONN",
+     "commence": "2026-12-23T20:00Z",
+     "status": "pre",
+     "detail": "12/23 - 12:00 PM PT",
+     "score": "GTWN 0 - CONN 0"
     }
    ]
   }
