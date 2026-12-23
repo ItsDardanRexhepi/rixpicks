@@ -1,16 +1,7 @@
 {
- "generated_at": "2026-12-23T19:51:01.414Z",
+ "generated_at": "2026-12-23T19:55:48.910Z",
  "leagues": {
   "baseball/mlb": [
-   {
-    "headline": "MLB CBA negotiations timeline: League claims it's lost money in seven straight seasons in response to Congress",
-    "link": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
-    "published": "2026-12-23T19:42:54.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F06%2F19%2F4465432d-41bf-4ca8-bdde-cfd9724ed55a%2Fmanfred-tatis-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
-    "source": "CBS",
-    "league": "MLB"
-   },
    {
     "headline": "Manfred, in letter to Congress, says MLB has lost money for 7 straight years",
     "link": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
@@ -30,11 +21,11 @@
     "league": "MLB"
    },
    {
-    "headline": "Bobby Shantz dies at 101: 1952 American League MVP was the last living member of Philadelphia Athletics",
-    "link": "https://www.cbssports.com/mlb/news/bobby-shantz-dies-101-mvp-philadelphia-athletics-yankees-world-series/",
-    "published": "2026-12-23T17:11:54.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F23%2F96b9837d-8d3c-45d6-ae9b-e3f849682b30%2Fshantz-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Shantz also starred for the World Series champion 1958 New York Yankees",
+    "headline": "MLB CBA negotiations timeline: League claims it's lost money in seven straight seasons in response to Congress",
+    "link": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+    "published": "2026-12-23T17:43:22.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F06%2F19%2F4465432d-41bf-4ca8-bdde-cfd9724ed55a%2Fmanfred-tatis-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
     "source": "CBS",
     "league": "MLB"
    },
@@ -57,11 +48,11 @@
     "league": "MLB"
    },
    {
-    "headline": "Ranking the most disappointing MLB free-agent contracts of the century: Anthony Rendon, Kris Bryant, more",
-    "link": "https://www.cbssports.com/mlb/news/most-disappointing-mlb-free-agent-contracts-of-the-century/",
-    "published": "2026-12-23T14:30:34.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F16%2F3cbb6001-702a-4695-ab16-984acab00558%2Fmlb-badcontracts.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "We're looking at the 2000s from the team perspective, breaking down the big-money deals without the results",
+    "headline": "Bobby Shantz dies at 101: 1952 American League MVP was the last living member of Philadelphia Athletics",
+    "link": "https://www.cbssports.com/mlb/news/bobby-shantz-dies-101-mvp-philadelphia-athletics-yankees-world-series/",
+    "published": "2026-12-23T17:11:54.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F23%2F96b9837d-8d3c-45d6-ae9b-e3f849682b30%2Fshantz-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Shantz also starred for the World Series champion 1958 New York Yankees",
     "source": "CBS",
     "league": "MLB"
    },
@@ -84,12 +75,21 @@
     "league": "MLB"
    },
    {
-    "headline": "International leagues open pathway for MLB players if lockout drags into regular season",
-    "link": "https://www.cbssports.com/mlb/news/mlb-lockout-international-leagues-mexico-venezuela/",
-    "published": "2026-12-22T15:59:55.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2F5444807e-23c6-41eb-bfac-755f6939ca2f%2Fmexican-league-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The Mexican and Venezuelan leagues have introduced new avenues for MLB players to join their rosters",
+    "headline": "Ranking the most disappointing MLB free-agent contracts of the century: Anthony Rendon, Kris Bryant, more",
+    "link": "https://www.cbssports.com/mlb/news/most-disappointing-mlb-free-agent-contracts-of-the-century/",
+    "published": "2026-12-23T14:30:34.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F16%2F3cbb6001-702a-4695-ab16-984acab00558%2Fmlb-badcontracts.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "We're looking at the 2000s from the team perspective, breaking down the big-money deals without the results",
     "source": "CBS",
+    "league": "MLB"
+   },
+   {
+    "headline": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
+    "link": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+    "published": "2026-12-23T19:37:35.000Z",
+    "image": "",
+    "blurb": "MLB will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Dodgers and Giants had been able to do since 2023.",
+    "source": "ESPN",
     "league": "MLB"
    }
   ],
@@ -187,20 +187,20 @@
   ],
   "football/college-football": [
    {
-    "headline": "Oklahoma State unveils sprinkles-themed helmets for Pop-Tarts Bowl",
+    "headline": "Sprinkles swag: Oklahoma State unveils must-see Pop-Tarts Bowl helmet",
     "link": "https://www.espn.com/college-football/story/_/id/50867965/oklahoma-state-pop-tarts-bowl-helmet-sprinkles",
-    "published": "2026-12-23T19:40:19Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763666_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "published": "2026-12-23T19:47:28.000Z",
+    "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763666_1200x675_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "An Oklahoma State helmet having a white center stripe and Cowboys wordmark isn't a shock -- but it being filled with sprinkles is.",
+    "source": "ESPN",
     "league": "CFB"
    },
    {
-    "headline": "Washington coasts to 41-23 Independence Bowl victory over Arizona State",
-    "link": "https://sports.yahoo.com/college-football/articles/washington-coasts-41-23-independence-192519167.html",
-    "published": "2026-12-23T19:25:19.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/cb71832cb51743f0bff20b5e997afd3b3bb5a75e0916e0f75983110528d26602/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F93deae7a9267cddc008288ddb1bd25cf.jpg",
-    "blurb": "Demond Williams Jr. and Alex McLaughlin headline Huskies\u2019 fireworks show against old Pac-12 rival in Shreveport.",
+    "headline": "Keli Zinn says key transfer portal issue for Rutgers football has been fixed",
+    "link": "https://sports.yahoo.com/college-football/articles/keli-zinn-says-key-transfer-194227725.html",
+    "published": "2026-12-23T19:42:27.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/af3ec6dd49f2c3c4a7137f223907c09b2fb0ef9b65ff199f60c044bdda81fac1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fapp-com-asbury-park-press%2Fe7702577438a1b1aa27cfb2afa6a015c.jpg",
+    "blurb": "Rutgers athletics director Keli Zinn said the issue affected Rutgers football's ability to land certain players through the transfer portal.",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -214,20 +214,20 @@
     "league": "CFB"
    },
    {
-    "headline": "Why Joe Buck cannot wait to watch Charlie Becker in the NFL",
-    "link": "https://www.espn.com/video/clip/_/id/50868032/why-joe-buck-cannot-wait-watch-charlie-becker-nfl",
-    "published": "2026-12-23T19:27:10Z",
+    "headline": "Hoosiers star receiver Becker taking next step, entering NFL draft",
+    "link": "https://www.espn.com/college-football/story/_/id/50867620/indiana-receiver-charlie-becker-enter-2027-nfl-draft",
+    "published": "2026-12-23T19:45:11.000Z",
+    "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763651_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Indiana wide receiver Charlie Becker, who was third in the FBS with 1,409 receiving yards and 15 touchdowns this season, says he will enter the NFL draft.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1223%2Fss_20261223_141951276_3804688%2Fss_20261223_141951276_3804688.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Why Joe Buck cannot wait to watch Charlie Becker in the NFL",
     "league": "CFB"
    },
    {
-    "headline": "Notre Dame Predicted to Land Kansas State QB as CJ Carr Replacement",
-    "link": "https://sports.yahoo.com/college-football/articles/notre-dame-predicted-land-kansas-192110957.html",
-    "published": "2026-12-23T19:21:10.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/e0b1180af687ef48cf758c56de188d8f8e84e7481569e7f903027b221a2879e9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fd55205db97a462fe466decd65cb6e190.jpg",
-    "blurb": "Notre Dame doesn't yet know what CJ Carr is going to do after this season, and there's still a national title to chase. The post Notre Dame Predicted to Land Kansas State QB as CJ Carr Replacement appeared first on HEAVY.",
+    "headline": "Joe Cox, not Joe Judge, is expected to call plays for LSU football in 2027",
+    "link": "https://sports.yahoo.com/college-football/articles/joe-cox-not-joe-judge-194145606.html",
+    "published": "2026-12-23T19:41:45.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/eda17640e175048d6606ec602910ac4784c2888ee0e3ab259bd35d4be5465d01/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flsu_tigers_wire_usa_today_articles_909%2F2e448d1c44554f1ee03bb46a2f9e9052.jpg",
+    "blurb": "Joe Judge was hired as LSU's offensive coordinator, but Joe Cox is expected to call plays in 2027, per CBS Sports' Matt Zenitz.",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -241,20 +241,20 @@
     "league": "CFB"
    },
    {
-    "headline": "Indiana receiver Charlie Becker to enter 2027 NFL draft",
-    "link": "https://www.espn.com/college-football/story/_/id/50867620/indiana-receiver-charlie-becker-enter-2027-nfl-draft",
-    "published": "2026-12-23T18:52:53Z",
+    "headline": "Sources: Texas A&M hiring UConn athletic director Benedict",
+    "link": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict",
+    "published": "2026-12-23T19:45:11.000Z",
+    "image": "",
+    "blurb": "Texas A&M is hiring UConn athletic director David Benedict as the school's new athletic director, sources told ESPN.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763651_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Indiana wide receiver Charlie Becker, who was third in the FBS with 1,409 receiving yards and 15 touchdowns this season, says he will enter the NFL draft.",
     "league": "CFB"
    },
    {
-    "headline": "Ole Miss Predicted to Land Lane Kiffin\u2019s QB",
-    "link": "https://sports.yahoo.com/college-football/articles/ole-miss-predicted-land-lane-191758903.html",
-    "published": "2026-12-23T19:17:58.000Z",
+    "headline": "THE 24-HOUR RULE: For a Preview of Pryce Tracy\u2019s Offense? Check Out the Peach Bowl",
+    "link": "https://sports.yahoo.com/college-football/articles/24-hour-rule-preview-pryce-194036095.html",
+    "published": "2026-12-23T19:40:36.000Z",
     "image": "",
-    "blurb": "It would be quite the turn of events if Lane Kiffin\u2019s attempt to find his next quarterback at LSU coincided with his current one heading to Oxford.The Ole Miss Rebels could be on the hunt for an experienced successor to Trinidad Chambliss, and one name has surfaced at Kiffin\u2019s ex",
+    "blurb": "Tracy spent some time on Georgia\u2019s staff & their lessons have stuck.",
     "source": "YAHOO",
     "league": "CFB"
    },
@@ -268,12 +268,12 @@
     "league": "CFB"
    },
    {
-    "headline": "UCLA coach Mick Cronin rips 'discriminatory' Protect College Sports Act",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50867017/ucla-coach-rips-discriminatory-protect-college-sports-act",
-    "published": "2026-12-23T18:52:29Z",
+    "headline": "FBS schools owe $148 million to ex-head coaches this season",
+    "link": "https://www.espn.com/college-football/story/_/id/50867220/fbs-schools-owe-148-million-ex-head-football-coaches-season",
+    "published": "2026-12-23T19:45:11.000Z",
+    "image": "",
+    "blurb": "FBS schools owe former head football coaches more than $148 million in so-called dead money for the 2026 season, according to data compiled by ESPN.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763614_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "UCLA men's basketball coach Mick Cronin says the Protect College Sports Act is \"discriminatory\" for capping roster limits at 20% for international players.",
     "league": "CFB"
    }
   ],
@@ -371,12 +371,12 @@
   ],
   "basketball/nba": [
    {
-    "headline": "Dean Wade says 76ers 'not in panic mode yet' despite losing skid",
-    "link": "https://www.espn.com/nba/story/_/id/50867702/76ers-wade-says-team-not-panicking-ahead-game-vs-rockets",
-    "published": "2026-12-23T19:05:53.000Z",
-    "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2014%252F0327%252Fnba_g_76ers01jr_1296x729.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "As the 76ers look to avoid losing six of their last seven games, forward Dean Wade said the team isn't panicking ahead of Wednesday night's game against the Rockets.",
+    "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
+    "link": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus",
+    "published": "2026-12-23T19:53:01Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1223%2Fss_20261223_144147923_3804705%2Fss_20261223_144147923_3804705.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
     "league": "NBA"
    },
    {
@@ -398,11 +398,11 @@
     "league": "NBA"
    },
    {
-    "headline": "NBA owners unanimously approve Las Vegas expansion team",
-    "link": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
+    "headline": "Dean Wade says 76ers 'not in panic mode yet' despite losing skid",
+    "link": "https://www.espn.com/nba/story/_/id/50867702/76ers-wade-says-team-not-panicking-ahead-game-vs-rockets",
     "published": "2026-12-23T19:05:53.000Z",
-    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1025%252Fr1736092_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The NBA board of governors voted unanimously to award an expansion team in Las Vegas to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, for what sources said is $10.5 billion.",
+    "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2014%252F0327%252Fnba_g_76ers01jr_1296x729.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "As the 76ers look to avoid losing six of their last seven games, forward Dean Wade said the team isn't panicking ahead of Wednesday night's game against the Rockets.",
     "source": "ESPN",
     "league": "NBA"
    },
@@ -425,11 +425,11 @@
     "league": "NBA"
    },
    {
-    "headline": "Bucks fire GM Horst in wake of suspension over Trent deal",
-    "link": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
+    "headline": "NBA owners unanimously approve Las Vegas expansion team",
+    "link": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
     "published": "2026-12-23T19:05:53.000Z",
     "image": "",
-    "blurb": "The Bucks have fired general manager Jon Horst in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.",
+    "blurb": "The NBA board of governors voted unanimously to award an expansion team in Las Vegas to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, for what sources said is $10.5 billion.",
     "source": "ESPN",
     "league": "NBA"
    },
@@ -452,16 +452,25 @@
     "league": "NBA"
    },
    {
-    "headline": "Durant attorney slams Nike for 'improperly terminating a legend'",
-    "link": "https://www.espn.com/nba/story/_/id/50859478/kevin-durant-attorney-rips-nike-improper-termination",
+    "headline": "Bucks fire GM Horst in wake of suspension over Trent deal",
+    "link": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
     "published": "2026-12-23T19:05:53.000Z",
     "image": "",
-    "blurb": "An attorney for Kevin Durant called out Nike for \"improperly terminating a legend\" one day after the shoe company ended its lifetime deal with the Rockets star.",
+    "blurb": "The Bucks have fired general manager Jon Horst in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.",
     "source": "ESPN",
     "league": "NBA"
    }
   ],
   "hockey/nhl": [
+   {
+    "headline": "Schaefer's 2 goals in 2 shifts for Islanders sets multiple defenseman marks",
+    "link": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
+    "published": "2026-12-23T19:51:08.000Z",
+    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763520_1024x576_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Islanders 19-year-old star Matthew Schaefer scored two goals on his first two shifts, setting several records for a defenseman in the process.",
+    "source": "ESPN",
+    "league": "NHL"
+   },
    {
     "headline": "After NHL Door Closed, Former Avalanche Star Delivers Spectacular Performance in First Game Back in Russia",
     "link": "https://sports.yahoo.com/nhl/articles/nhl-door-closed-former-avalanche-191842585.html",
@@ -469,15 +478,6 @@
     "image": "https://s.yimg.com/lo/mysterio/api/3f5e12e55b8975c88767c38a6166b17b778e09418095caa9954455258f818555/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_colorado_avalanche_articles_301%2Fdbb7a5ea0a593268df8a04924de8c9d7.jpg_up.jpg",
     "blurb": "Former Colorado Avalanche All-Star Alexandar Georgiev made an impressive return to Spartak Moskva, stopping 33 of 34 shots in a 3-1 win over the Shanghai Dragons after his search for another NHL opportunity came up empty.",
     "source": "YAHOO",
-    "league": "NHL"
-   },
-   {
-    "headline": "Connor and Lauren Kyle McDavid announce they're expecting their first child",
-    "link": "https://www.espn.com/nhl/story/_/id/50866845/connor-mcdavid-lauren-kyle-baby",
-    "published": "2026-12-23T16:07:14Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763608_2_1296x729_16-9.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The McDavids shared a photo of Lauren's baby bump and an ultrasound in a joint Instagram post.",
     "league": "NHL"
    },
    {
@@ -490,21 +490,21 @@
     "league": "NHL"
    },
    {
+    "headline": "Stars forward Robertson exits win in first period with lower-body injury",
+    "link": "https://www.espn.com/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury",
+    "published": "2026-12-23T19:51:08.000Z",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763500_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Stars forward Jason Robertson, the team's leading scorer with 19 goals and 45 points, left a 5-2 victory over the Flames late in the first period because of a lower-body injury.",
+    "source": "ESPN",
+    "league": "NHL"
+   },
+   {
     "headline": "Around The League: Montreal Canadiens' Superstar Forward Is Heating Up",
     "link": "https://sports.yahoo.com/nhl/articles/around-league-montreal-canadiens-superstar-181805896.html",
     "published": "2026-12-23T18:18:05.000Z",
     "image": "https://s.yimg.com/lo/mysterio/api/784f47f90c2b3e4fc819cf892b1fa84c563fe968405fe04bbba1594af5e3e402/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_colorado_avalanche_articles_301%2Fab9845b8b8a7c8234d1d620ef2e89383.jpg_up.jpg",
     "blurb": "Despite Montreal\u2019s recent slide, former Red Wings captain Dylan Larkin is flourishing, defying the transition with a torrid scoring pace and providing the spark his new squad needs.",
     "source": "YAHOO",
-    "league": "NHL"
-   },
-   {
-    "headline": "Islanders' Matthew Schaefer sets defenseman marks with 2 goals in 2 shifts",
-    "link": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
-    "published": "2026-12-23T14:28:46Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763520_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Islanders 19-year-old star Matthew Schaefer scored two goals on his first two shifts, setting several records for a defenseman in the process.",
     "league": "NHL"
    },
    {
@@ -517,21 +517,21 @@
     "league": "NHL"
    },
    {
+    "headline": "U.S., Canada to wear generic jerseys at world junior championship",
+    "link": "https://www.espn.com/olympics/story/_/id/50861583/us-canada-wear-generic-jerseys-world-juniors",
+    "published": "2026-12-23T19:51:08.000Z",
+    "image": "",
+    "blurb": "The U.S. and Canada are set to wear generic jerseys at the upcoming world juniors because of an ongoing dispute with the International Ice Hockey Federation over commercial rights.",
+    "source": "ESPN",
+    "league": "NHL"
+   },
+   {
     "headline": "Police investigating Antti Niemi\u2019s cause of death after wife\u2019s accident reveal",
     "link": "https://sports.yahoo.com/nhl/articles/police-investigating-antti-niemi-cause-181617703.html",
     "published": "2026-12-23T18:16:17.000Z",
     "image": "",
     "blurb": "Antti Niemi's sudden death is now in the hands of Finland police.",
     "source": "YAHOO",
-    "league": "NHL"
-   },
-   {
-    "headline": "Wysh List: One gift for all 32 NHL teams at the holiday break",
-    "link": "https://www.espn.com/nhl/story/_/id/50862846/nhl-2026-27-all-32-teams-players-projections-trades-holiday-break",
-    "published": "2026-12-23T14:28:44Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763567_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "It's the time of year to brighten spirits and be merry. We take the stress out of shopping for your favorite team.",
     "league": "NHL"
    },
    {
@@ -544,12 +544,12 @@
     "league": "NHL"
    },
    {
-    "headline": "Former Golden Knights Top Goal Scorer Struggling After Move to New Team",
-    "link": "https://sports.yahoo.com/nhl/articles/former-golden-knights-top-goal-175149815.html",
-    "published": "2026-12-23T17:51:49.000Z",
+    "headline": "Rangers' Kartye agrees to four-year extension",
+    "link": "https://www.espn.com/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension",
+    "published": "2026-12-23T19:51:08.000Z",
     "image": "",
-    "blurb": "Former Golden Knights leading goal scorer Pavel Dorofeyev is off to a slow start with the New York Rangers after consecutive 35-goal seasons in Vegas.",
-    "source": "YAHOO",
+    "blurb": "Tye Kartye, one of the Rangers' leading scorers after being claimed off waivers in February, agreed to a 4-year extension, the team announced Tuesday.",
+    "source": "ESPN",
     "league": "NHL"
    }
   ],
@@ -837,11 +837,11 @@
   ],
   "racing/nascar-premier": [
    {
-    "headline": "Steve O\u2019Donnell Teases NASCAR to Canada, Other Countries in The Future",
-    "link": "https://sports.yahoo.com/nascar/articles/steve-o-donnell-teases-nascar-183833208.html",
-    "published": "2026-12-23T18:38:33.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/4f1658d658d176b80c69f0335b00f00f53368948b6e011812e98d51d532c644a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F534859f14d024fd64f961da47596b6d2.jpg",
-    "blurb": "NASCAR CEO Steve O'Donnell eyes return to Canada.",
+    "headline": "NASCAR Hall of Famer Reveals He Received Multiple Comeback Offers After Retirement",
+    "link": "https://sports.yahoo.com/nascar/articles/nascar-hall-famer-reveals-received-193500729.html",
+    "published": "2026-12-23T19:35:00.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/9d1dadb90d747748e02241d1fedf82b45010890443a0358ff91abe88e1ee5f73/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2Fafafba262c6dc2139de21bf5cc6f88ab.jpg",
+    "blurb": "Nearly a decade after his abrupt NASCAR retirement, Carl Edwards has opened up about the opportunities that nearly brought him back behind the wheel.",
     "source": "YAHOO",
     "league": "NASCAR"
    },
@@ -855,11 +855,11 @@
     "league": "NASCAR"
    },
    {
-    "headline": "Two Famous NASCAR Heirs Set for Massive Week at Record-Breaking Tulsa Shootout",
-    "link": "https://sports.yahoo.com/nascar/articles/two-famous-nascar-heirs-set-162927165.html",
-    "published": "2026-12-23T16:29:27.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/fa2ed1364859ad819b11a62be029a095441f1c8ee007ce1263f26aacbcd6c35e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2Fe6b245d11b6edeb938eac2c4b608d08c.jpg",
-    "blurb": "Over 2,100 entries are set to race at Oklahoma\u2019s SageNet Center during the 2027 Tulsa Shootout, setting an all-time record. While Kyle Busch will be sorely missed this time around, his son Brexton Busch will be taking on the marquee event once again.",
+    "headline": "Steve O\u2019Donnell Teases NASCAR to Canada, Other Countries in The Future",
+    "link": "https://sports.yahoo.com/nascar/articles/steve-o-donnell-teases-nascar-183833208.html",
+    "published": "2026-12-23T18:38:33.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/4f1658d658d176b80c69f0335b00f00f53368948b6e011812e98d51d532c644a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F534859f14d024fd64f961da47596b6d2.jpg",
+    "blurb": "NASCAR CEO Steve O'Donnell eyes return to Canada.",
     "source": "YAHOO",
     "league": "NASCAR"
    },
@@ -873,11 +873,11 @@
     "league": "NASCAR"
    },
    {
-    "headline": "Dale Earnhardt Jr. Takes a Stand on NASCAR Practice, but Drivers Are Divided",
-    "link": "https://sports.yahoo.com/nascar/articles/dale-earnhardt-jr-takes-stand-160240908.html",
-    "published": "2026-12-23T16:02:40.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/4136f7f5202a22e3c7d6f812dcd9ef53bded6606adda5b901b733a2520ac6d5d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F97e460301161d477abf764f4f2fc3197.jpg",
-    "blurb": "Dale Earnhardt Jr. has reignited a familiar NASCAR conversation. But his position isn't one everyone in the garage shares. The post Dale Earnhardt Jr. Takes a Stand on NASCAR Practice, but Drivers Are Divided appeared first on HEAVY.",
+    "headline": "Two Famous NASCAR Heirs Set for Massive Week at Record-Breaking Tulsa Shootout",
+    "link": "https://sports.yahoo.com/nascar/articles/two-famous-nascar-heirs-set-162927165.html",
+    "published": "2026-12-23T16:29:27.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/fa2ed1364859ad819b11a62be029a095441f1c8ee007ce1263f26aacbcd6c35e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2Fe6b245d11b6edeb938eac2c4b608d08c.jpg",
+    "blurb": "Over 2,100 entries are set to race at Oklahoma\u2019s SageNet Center during the 2027 Tulsa Shootout, setting an all-time record. While Kyle Busch will be sorely missed this time around, his son Brexton Busch will be taking on the marquee event once again.",
     "source": "YAHOO",
     "league": "NASCAR"
    },
@@ -891,11 +891,11 @@
     "league": "NASCAR"
    },
    {
-    "headline": "Retired NASCAR Driver Turns Down Multiple Comeback Offers, Including Trackhouse",
-    "link": "https://sports.yahoo.com/nascar/articles/retired-nascar-driver-turns-down-141831150.html",
-    "published": "2026-12-23T14:18:31.000Z",
+    "headline": "Dale Earnhardt Jr. Takes a Stand on NASCAR Practice, but Drivers Are Divided",
+    "link": "https://sports.yahoo.com/nascar/articles/dale-earnhardt-jr-takes-stand-160240908.html",
+    "published": "2026-12-23T16:02:40.000Z",
     "image": "",
-    "blurb": "A familiar NASCAR name is back in the spotlight after revealing that multiple team owners once tried to bring him back. Some of the approaches were harder to turn down than others. The post Retired NASCAR Driver Turns Down Multiple Comeback Offers, Including Trackhouse appeared f",
+    "blurb": "Dale Earnhardt Jr. has reignited a familiar NASCAR conversation. But his position isn't one everyone in the garage shares. The post Dale Earnhardt Jr. Takes a Stand on NASCAR Practice, but Drivers Are Divided appeared first on HEAVY.",
     "source": "YAHOO",
     "league": "NASCAR"
    },
@@ -909,11 +909,11 @@
     "league": "NASCAR"
    },
    {
-    "headline": "Richard Childress Racing 2026 Season in Review",
-    "link": "https://sports.yahoo.com/nascar/articles/richard-childress-racing-2026-season-090442376.html",
-    "published": "2026-12-23T09:04:42.000Z",
+    "headline": "Retired NASCAR Driver Turns Down Multiple Comeback Offers, Including Trackhouse",
+    "link": "https://sports.yahoo.com/nascar/articles/retired-nascar-driver-turns-down-141831150.html",
+    "published": "2026-12-23T14:18:31.000Z",
     "image": "",
-    "blurb": "Editor\u2019s note: This is the 23rd in a series in which we review the 2026 season for Cup Series drivers and teams. Drivers: Austin Dillon, No. 3 Richard Childress Racing Chevrolet; Austin Hill, No. 33 Richard Childress Racing Chevrolet; Kyle Busch, No. 8 Richard Childress Racing Ch",
+    "blurb": "A familiar NASCAR name is back in the spotlight after revealing that multiple team owners once tried to bring him back. Some of the approaches were harder to turn down than others. The post Retired NASCAR Driver Turns Down Multiple Comeback Offers, Including Trackhouse appeared f",
     "source": "YAHOO",
     "league": "NASCAR"
    },
@@ -1114,6 +1114,51 @@
  },
  "latest": [
   {
+   "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
+   "link": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus",
+   "published": "2026-12-23T19:53:01Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1223%2Fss_20261223_144147923_3804705%2Fss_20261223_144147923_3804705.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
+   "league": "NBA"
+  },
+  {
+   "headline": "Schaefer's 2 goals in 2 shifts for Islanders sets multiple defenseman marks",
+   "link": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
+   "published": "2026-12-23T19:51:08.000Z",
+   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763520_1024x576_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Islanders 19-year-old star Matthew Schaefer scored two goals on his first two shifts, setting several records for a defenseman in the process.",
+   "source": "ESPN",
+   "league": "NHL"
+  },
+  {
+   "headline": "Stars forward Robertson exits win in first period with lower-body injury",
+   "link": "https://www.espn.com/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury",
+   "published": "2026-12-23T19:51:08.000Z",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763500_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Stars forward Jason Robertson, the team's leading scorer with 19 goals and 45 points, left a 5-2 victory over the Flames late in the first period because of a lower-body injury.",
+   "source": "ESPN",
+   "league": "NHL"
+  },
+  {
+   "headline": "Sprinkles swag: Oklahoma State unveils must-see Pop-Tarts Bowl helmet",
+   "link": "https://www.espn.com/college-football/story/_/id/50867965/oklahoma-state-pop-tarts-bowl-helmet-sprinkles",
+   "published": "2026-12-23T19:47:28.000Z",
+   "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763666_1200x675_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "An Oklahoma State helmet having a white center stripe and Cowboys wordmark isn't a shock -- but it being filled with sprinkles is.",
+   "source": "ESPN",
+   "league": "CFB"
+  },
+  {
+   "headline": "Hoosiers star receiver Becker taking next step, entering NFL draft",
+   "link": "https://www.espn.com/college-football/story/_/id/50867620/indiana-receiver-charlie-becker-enter-2027-nfl-draft",
+   "published": "2026-12-23T19:45:11.000Z",
+   "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763651_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Indiana wide receiver Charlie Becker, who was third in the FBS with 1,409 receiving yards and 15 touchdowns this season, says he will enter the NFL draft.",
+   "source": "ESPN",
+   "league": "CFB"
+  },
+  {
    "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
    "link": "https://www.espn.com/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday",
    "published": "2026-12-23T19:44:13Z",
@@ -1132,13 +1177,13 @@
    "league": "NFL"
   },
   {
-   "headline": "MLB CBA negotiations timeline: League claims it's lost money in seven straight seasons in response to Congress",
-   "link": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
-   "published": "2026-12-23T19:42:54.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F06%2F19%2F4465432d-41bf-4ca8-bdde-cfd9724ed55a%2Fmanfred-tatis-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
-   "source": "CBS",
-   "league": "MLB"
+   "headline": "Keli Zinn says key transfer portal issue for Rutgers football has been fixed",
+   "link": "https://sports.yahoo.com/college-football/articles/keli-zinn-says-key-transfer-194227725.html",
+   "published": "2026-12-23T19:42:27.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/af3ec6dd49f2c3c4a7137f223907c09b2fb0ef9b65ff199f60c044bdda81fac1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fapp-com-asbury-park-press%2Fe7702577438a1b1aa27cfb2afa6a015c.jpg",
+   "blurb": "Rutgers athletics director Keli Zinn said the issue affected Rutgers football's ability to land certain players through the transfer portal.",
+   "source": "YAHOO",
+   "league": "CFB"
   },
   {
    "headline": "Fred Warner pops up on the injury report; De\u2019Zhaun Stribling will have to wait a week",
@@ -1159,12 +1204,12 @@
    "league": "MLB"
   },
   {
-   "headline": "Oklahoma State unveils sprinkles-themed helmets for Pop-Tarts Bowl",
-   "link": "https://www.espn.com/college-football/story/_/id/50867965/oklahoma-state-pop-tarts-bowl-helmet-sprinkles",
-   "published": "2026-12-23T19:40:19Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763666_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "An Oklahoma State helmet having a white center stripe and Cowboys wordmark isn't a shock -- but it being filled with sprinkles is.",
+   "headline": "Joe Cox, not Joe Judge, is expected to call plays for LSU football in 2027",
+   "link": "https://sports.yahoo.com/college-football/articles/joe-cox-not-joe-judge-194145606.html",
+   "published": "2026-12-23T19:41:45.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/eda17640e175048d6606ec602910ac4784c2888ee0e3ab259bd35d4be5465d01/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flsu_tigers_wire_usa_today_articles_909%2F2e448d1c44554f1ee03bb46a2f9e9052.jpg",
+   "blurb": "Joe Judge was hired as LSU's offensive coordinator, but Joe Cox is expected to call plays in 2027, per CBS Sports' Matt Zenitz.",
+   "source": "YAHOO",
    "league": "CFB"
   },
   {
@@ -1195,6 +1240,15 @@
    "league": "MLB"
   },
   {
+   "headline": "NASCAR Hall of Famer Reveals He Received Multiple Comeback Offers After Retirement",
+   "link": "https://sports.yahoo.com/nascar/articles/nascar-hall-famer-reveals-received-193500729.html",
+   "published": "2026-12-23T19:35:00.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/9d1dadb90d747748e02241d1fedf82b45010890443a0358ff91abe88e1ee5f73/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2Fafafba262c6dc2139de21bf5cc6f88ab.jpg",
+   "blurb": "Nearly a decade after his abrupt NASCAR retirement, Carl Edwards has opened up about the opportunities that nearly brought him back behind the wheel.",
+   "source": "YAHOO",
+   "league": "NASCAR"
+  },
+  {
    "headline": "Retired UFC star Dustin Poirier says he has 'irreversible damage' to his brain",
    "link": "https://www.espn.com/mma/story/_/id/50867706/ex-ufc-star-poirier-says-irreversible-brain-damage",
    "published": "2026-12-23T19:32:40Z",
@@ -1220,33 +1274,6 @@
    "blurb": "After a \"frustrating\" 2026 season, Shohei Ohtani opens up about his injuries, hitting struggles and future with the Dodgers.",
    "source": "YAHOO",
    "league": "MLB"
-  },
-  {
-   "headline": "Why Joe Buck cannot wait to watch Charlie Becker in the NFL",
-   "link": "https://www.espn.com/video/clip/_/id/50868032/why-joe-buck-cannot-wait-watch-charlie-becker-nfl",
-   "published": "2026-12-23T19:27:10Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1223%2Fss_20261223_141951276_3804688%2Fss_20261223_141951276_3804688.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Why Joe Buck cannot wait to watch Charlie Becker in the NFL",
-   "league": "CFB"
-  },
-  {
-   "headline": "Washington coasts to 41-23 Independence Bowl victory over Arizona State",
-   "link": "https://sports.yahoo.com/college-football/articles/washington-coasts-41-23-independence-192519167.html",
-   "published": "2026-12-23T19:25:19.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/cb71832cb51743f0bff20b5e997afd3b3bb5a75e0916e0f75983110528d26602/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F93deae7a9267cddc008288ddb1bd25cf.jpg",
-   "blurb": "Demond Williams Jr. and Alex McLaughlin headline Huskies\u2019 fireworks show against old Pac-12 rival in Shreveport.",
-   "source": "YAHOO",
-   "league": "CFB"
-  },
-  {
-   "headline": "Notre Dame Predicted to Land Kansas State QB as CJ Carr Replacement",
-   "link": "https://sports.yahoo.com/college-football/articles/notre-dame-predicted-land-kansas-192110957.html",
-   "published": "2026-12-23T19:21:10.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/e0b1180af687ef48cf758c56de188d8f8e84e7481569e7f903027b221a2879e9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fd55205db97a462fe466decd65cb6e190.jpg",
-   "blurb": "Notre Dame doesn't yet know what CJ Carr is going to do after this season, and there's still a national title to chase. The post Notre Dame Predicted to Land Kansas State QB as CJ Carr Replacement appeared first on HEAVY.",
-   "source": "YAHOO",
-   "league": "CFB"
   },
   {
    "headline": "After NHL Door Closed, Former Avalanche Star Delivers Spectacular Performance in First Game Back in Russia",
@@ -1281,15 +1308,6 @@
    "published": "2026-12-23T19:05:53.000Z",
    "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2014%252F0327%252Fnba_g_76ers01jr_1296x729.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "As the 76ers look to avoid losing six of their last seven games, forward Dean Wade said the team isn't panicking ahead of Wednesday night's game against the Rockets.",
-   "source": "ESPN",
-   "league": "NBA"
-  },
-  {
-   "headline": "NBA owners unanimously approve Las Vegas expansion team",
-   "link": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
-   "published": "2026-12-23T19:05:53.000Z",
-   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1025%252Fr1736092_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The NBA board of governors voted unanimously to award an expansion team in Las Vegas to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, for what sources said is $10.5 billion.",
    "source": "ESPN",
    "league": "NBA"
   },
@@ -1411,6 +1429,15 @@
    "league": "PGA"
   },
   {
+   "headline": "MLB CBA negotiations timeline: League claims it's lost money in seven straight seasons in response to Congress",
+   "link": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+   "published": "2026-12-23T17:43:22.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F06%2F19%2F4465432d-41bf-4ca8-bdde-cfd9724ed55a%2Fmanfred-tatis-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
+   "source": "CBS",
+   "league": "MLB"
+  },
+  {
    "headline": "Bobby Shantz dies at 101: 1952 American League MVP was the last living member of Philadelphia Athletics",
    "link": "https://www.cbssports.com/mlb/news/bobby-shantz-dies-101-mvp-philadelphia-athletics-yankees-world-series/",
    "published": "2026-12-23T17:11:54.000Z",
@@ -1438,24 +1465,6 @@
    "league": "WNBA"
   },
   {
-   "headline": "Connor and Lauren Kyle McDavid announce they're expecting their first child",
-   "link": "https://www.espn.com/nhl/story/_/id/50866845/connor-mcdavid-lauren-kyle-baby",
-   "published": "2026-12-23T16:07:14Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763608_2_1296x729_16-9.png&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The McDavids shared a photo of Lauren's baby bump and an ultrasound in a joint Instagram post.",
-   "league": "NHL"
-  },
-  {
-   "headline": "Dale Earnhardt Jr. Takes a Stand on NASCAR Practice, but Drivers Are Divided",
-   "link": "https://sports.yahoo.com/nascar/articles/dale-earnhardt-jr-takes-stand-160240908.html",
-   "published": "2026-12-23T16:02:40.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/4136f7f5202a22e3c7d6f812dcd9ef53bded6606adda5b901b733a2520ac6d5d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F97e460301161d477abf764f4f2fc3197.jpg",
-   "blurb": "Dale Earnhardt Jr. has reignited a familiar NASCAR conversation. But his position isn't one everyone in the garage shares. The post Dale Earnhardt Jr. Takes a Stand on NASCAR Practice, but Drivers Are Divided appeared first on HEAVY.",
-   "source": "YAHOO",
-   "league": "NASCAR"
-  },
-  {
    "headline": "Jaden McDaniels talks Wolves success without Anthony Edwards, more as Minnesota hosts its first Christmas game",
    "link": "https://www.cbssports.com/nba/news/jaden-mcdaniels-timberwolves-christmas-anthony-edwards/",
    "published": "2026-12-23T16:01:22.000Z",
@@ -1463,21 +1472,12 @@
    "blurb": "The Timberwolves forward spoke with CBS Sports about his development, winning without Ant and more",
    "source": "CBS",
    "league": "NBA"
-  },
-  {
-   "headline": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 23",
-   "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-on-december-23/",
-   "published": "2026-12-23T15:43:17.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F10%2F23%2F871a2028-75e9-47e7-9231-f98a971cf6b2%2Fluka-doncic-cbs.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-   "source": "CBS",
-   "league": "NBA"
   }
  ],
  "source_mix": {
-  "ESPN": 64,
-  "CBS": 39,
-  "YAHOO": 57
+  "ESPN": 67,
+  "YAHOO": 56,
+  "CBS": 37
  },
  "degraded_sources": []
 }
