@@ -1,141 +1,19 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T23:46:02.719000+00:00",
+ "generated_at": "2026-12-24T20:00:56.104999+00:00",
  "leagues": [
   {
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874413",
-     "matchup": "UTSA @ AFA",
-     "commence": "2026-12-23T22:30Z",
+     "espn_event_id": "401874415",
+     "matchup": "WYO @ TULN",
+     "commence": "2026-12-24T19:30Z",
      "status": "in",
-     "detail": "3:12 - 2nd",
-     "score": "UTSA 0 - AFA 30",
+     "detail": "6:37 - 1st",
+     "score": "WYO 7 - TULN 7",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401915245",
-     "matchup": "STAN @ ORST",
-     "commence": "2026-12-24T00:30Z",
-     "status": "pre",
-     "detail": "12/23 - 4:30 PM PT",
-     "score": "STAN 0 - ORST 0"
-    }
-   ]
-  },
-  {
-   "league": "NBA",
-   "games": [
-    {
-     "espn_event_id": "401910172",
-     "matchup": "DET @ ATL",
-     "commence": "2026-12-24T00:00Z",
-     "status": "pre",
-     "detail": "12/23 - 4:00 PM PT",
-     "score": "DET 0 - ATL 0"
-    },
-    {
-     "espn_event_id": "401910173",
-     "matchup": "CHA @ ORL",
-     "commence": "2026-12-24T00:00Z",
-     "status": "pre",
-     "detail": "12/23 - 4:00 PM PT",
-     "score": "CHA 0 - ORL 0"
-    },
-    {
-     "espn_event_id": "401910174",
-     "matchup": "CLE @ WAS",
-     "commence": "2026-12-24T00:00Z",
-     "status": "pre",
-     "detail": "12/23 - 4:00 PM PT",
-     "score": "CLE 0 - WAS 0"
-    },
-    {
-     "espn_event_id": "401910175",
-     "matchup": "POR @ BOS",
-     "commence": "2026-12-24T00:30Z",
-     "status": "pre",
-     "detail": "12/23 - 4:30 PM PT",
-     "score": "POR 0 - BOS 0"
-    },
-    {
-     "espn_event_id": "401910176",
-     "matchup": "SA @ BKN",
-     "commence": "2026-12-24T00:30Z",
-     "status": "pre",
-     "detail": "12/23 - 4:30 PM PT",
-     "score": "SA 0 - BKN 0"
-    },
-    {
-     "espn_event_id": "401910177",
-     "matchup": "CHI @ MIA",
-     "commence": "2026-12-24T00:30Z",
-     "status": "pre",
-     "detail": "12/23 - 4:30 PM PT",
-     "score": "CHI 0 - MIA 0"
-    },
-    {
-     "espn_event_id": "401910178",
-     "matchup": "UTAH @ NY",
-     "commence": "2026-12-24T00:30Z",
-     "status": "pre",
-     "detail": "12/23 - 4:30 PM PT",
-     "score": "UTAH 0 - NY 0"
-    },
-    {
-     "espn_event_id": "401910179",
-     "matchup": "HOU @ PHI",
-     "commence": "2026-12-24T00:30Z",
-     "status": "pre",
-     "detail": "12/23 - 4:30 PM PT",
-     "score": "HOU 0 - PHI 0"
-    },
-    {
-     "espn_event_id": "401910180",
-     "matchup": "TOR @ MEM",
-     "commence": "2026-12-24T01:00Z",
-     "status": "pre",
-     "detail": "12/23 - 5:00 PM PT",
-     "score": "TOR 0 - MEM 0"
-    },
-    {
-     "espn_event_id": "401910181",
-     "matchup": "MIN @ MIL",
-     "commence": "2026-12-24T01:00Z",
-     "status": "pre",
-     "detail": "12/23 - 5:00 PM PT",
-     "score": "MIN 0 - MIL 0"
-    },
-    {
-     "espn_event_id": "401910182",
-     "matchup": "OKC @ NO",
-     "commence": "2026-12-24T01:00Z",
-     "status": "pre",
-     "detail": "12/23 - 5:00 PM PT",
-     "score": "OKC 0 - NO 0"
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "games": [
-    {
-     "espn_event_id": "401920578",
-     "matchup": "GTWN @ CONN",
-     "commence": "2026-12-23T20:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "GTWN 63 - CONN 87"
-    },
-    {
-     "espn_event_id": "401920577",
-     "matchup": "SJU @ HALL",
-     "commence": "2026-12-24T01:00Z",
-     "status": "pre",
-     "detail": "12/23 - 5:00 PM PT",
-     "score": "SJU 0 - HALL 0"
     }
    ]
   }
