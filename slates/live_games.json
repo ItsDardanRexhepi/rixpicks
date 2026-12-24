@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T21:46:08.583000+00:00",
+ "generated_at": "2026-12-24T22:01:00.076000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,10 +10,18 @@
      "matchup": "WYO @ TULN",
      "commence": "2026-12-24T19:30Z",
      "status": "in",
-     "detail": "4:17 - 3rd",
+     "detail": "End of 3rd",
      "score": "WYO 27 - TULN 10",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401874416",
+     "matchup": "SDSU @ UNLV",
+     "commence": "2026-12-25T00:00Z",
+     "status": "pre",
+     "detail": "12/24 - 4:00 PM PT",
+     "score": "SDSU 0 - UNLV 0"
     }
    ]
   }
