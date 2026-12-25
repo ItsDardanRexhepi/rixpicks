@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T16:45:49.137999+00:00",
+ "generated_at": "2026-12-25T17:15:47.207000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -22,9 +22,11 @@
      "espn_event_id": "401909097",
      "matchup": "SA @ NY",
      "commence": "2026-12-25T17:00Z",
-     "status": "pre",
-     "detail": "12/25 - 9:00 AM PT",
-     "score": "SA 0 - NY 0"
+     "status": "in",
+     "detail": "9:58 - 1st",
+     "score": "SA 0 - NY 4",
+     "away_to": null,
+     "home_to": null
     }
    ]
   }
