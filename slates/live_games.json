@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T17:15:47.207000+00:00",
+ "generated_at": "2026-12-25T17:30:47.040000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -23,10 +23,18 @@
      "matchup": "SA @ NY",
      "commence": "2026-12-25T17:00Z",
      "status": "in",
-     "detail": "9:58 - 1st",
-     "score": "SA 0 - NY 4",
+     "detail": "3:56 - 1st",
+     "score": "SA 15 - NY 12",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401909098",
+     "matchup": "MIA @ BOS",
+     "commence": "2026-12-25T19:30Z",
+     "status": "pre",
+     "detail": "12/25 - 11:30 AM PT",
+     "score": "MIA 0 - BOS 0"
     }
    ]
   }
