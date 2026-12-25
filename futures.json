@@ -14,14 +14,21 @@
   "fair_price_est": "+900",
   "est_prob": 0.1,
   "resolution": "Super Bowl LXI result (Feb 2027)",
-  "kalshi_quote": null,
+  "kalshi_quote": {
+   "ticker": "KXSB-27-SF",
+   "bid_c": 31,
+   "ask_c": 32,
+   "mid_c": 32,
+   "status": "active",
+   "quoted_at": "2026-12-25T19:20:15+00:00"
+  },
   "polymarket_com": {
    "url": "https://polymarket.com/event/pro-football-2027-champion-20260729185915366",
-   "cents": 31,
+   "cents": 30,
    "verified": true,
    "market_label": "Will the San Francisco 49ers win the 2027 NFL league championship?",
    "source": "gamma",
-   "quoted_at": "2026-12-25T19:15:40+00:00"
+   "quoted_at": "2026-12-25T19:20:18+00:00"
   }
  },
  {
@@ -38,14 +45,21 @@
   "fair_price_est": "-122",
   "est_prob": 0.55,
   "resolution": "Division decided end of NFL regular season (Jan 2027)",
-  "kalshi_quote": null,
+  "kalshi_quote": {
+   "ticker": "KXNFLAFCWEST-27-KC",
+   "bid_c": 7,
+   "ask_c": 8,
+   "mid_c": 8,
+   "status": "active",
+   "quoted_at": "2026-12-25T19:20:15+00:00"
+  },
   "polymarket_com": {
    "url": "https://polymarket.com/event/pro-football-afc-west-champion",
    "cents": 8,
    "verified": true,
    "market_label": "Will Kansas City Chiefs win the 2026 AFC West?",
    "source": "gamma",
-   "quoted_at": "2026-12-25T19:15:40+00:00"
+   "quoted_at": "2026-12-25T19:20:18+00:00"
   }
  },
  {
@@ -110,14 +124,21 @@
   "fair_price_est": "+257",
   "est_prob": 0.28,
   "resolution": "Division decided end of NFL regular season (Jan 2027)",
-  "kalshi_quote": null,
+  "kalshi_quote": {
+   "ticker": "KXNFLNFCNORTH-27-MIN",
+   "bid_c": 13,
+   "ask_c": 14,
+   "mid_c": 14,
+   "status": "active",
+   "quoted_at": "2026-12-25T19:20:16+00:00"
+  },
   "polymarket_com": {
    "url": "https://polymarket.com/event/pro-football-nfc-north-champion",
    "cents": 14,
    "verified": true,
    "market_label": "Will Minnesota Vikings win the 2026 NFC North?",
    "source": "gamma",
-   "quoted_at": "2026-12-25T19:15:40+00:00"
+   "quoted_at": "2026-12-25T19:20:18+00:00"
   }
  },
  {
@@ -134,14 +155,21 @@
   "fair_price_est": "+285",
   "est_prob": 0.26,
   "resolution": "AFC Championship result (Jan 2027)",
-  "kalshi_quote": null,
+  "kalshi_quote": {
+   "ticker": "KXNFLAFCCHAMP-27-BUF",
+   "bid_c": 35,
+   "ask_c": 36,
+   "mid_c": 36,
+   "status": "active",
+   "quoted_at": "2026-12-25T19:20:17+00:00"
+  },
   "polymarket_com": {
    "url": "https://polymarket.com/event/pro-football-2027-afc-champion",
    "cents": 36,
    "verified": true,
    "market_label": "Will Buffalo Bills win the 2027 NFL AFC Championship?",
    "source": "gamma",
-   "quoted_at": "2026-12-25T19:15:40+00:00"
+   "quoted_at": "2026-12-25T19:20:19+00:00"
   }
  },
  {
@@ -158,14 +186,21 @@
   "fair_price_est": "+400",
   "est_prob": 0.2,
   "resolution": "NFC Championship result (Jan 2027)",
-  "kalshi_quote": null,
+  "kalshi_quote": {
+   "ticker": "KXNFLNFCCHAMP-27-SF",
+   "bid_c": 46,
+   "ask_c": 48,
+   "mid_c": 47,
+   "status": "active",
+   "quoted_at": "2026-12-25T19:20:17+00:00"
+  },
   "polymarket_com": {
    "url": "https://polymarket.com/event/pro-football-2027-nfc-champion",
    "cents": 48,
    "verified": true,
    "market_label": "Will San Francisco 49ers win the 2027 NFL NFC Championship?",
    "source": "gamma",
-   "quoted_at": "2026-12-25T19:15:41+00:00"
+   "quoted_at": "2026-12-25T19:20:19+00:00"
   }
  },
  {
