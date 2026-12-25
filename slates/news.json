@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:55:49.130Z",
+ "generated_at": "2026-12-25T15:00:50.115Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,6 +95,15 @@
   ],
   "football/nfl": [
    {
+    "headline": "Revenge game? No. 1 seed? Bills aren't feeding into hype ahead of Broncos matchup",
+    "link": "https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed",
+    "published": "2026-12-25T14:53:53.000Z",
+    "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1221%252Fr1762985_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "With a Christmas showdown in Denver looming, Buffalo is downplaying a game with a ton of playoff implications.",
+    "source": "ESPN",
+    "league": "NFL"
+   },
+   {
     "headline": "NFL odds, picks: Brinson's best bets, NFL Week 16 player props, anytime TD scorers for Christmas Day slate",
     "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-nfl-week-16-player-props-anytime-td-scorers-for-christmas-day-slate/",
     "published": "2026-12-25T14:53:33.000Z",
@@ -143,7 +152,7 @@
     "headline": "Our guide to NFL Week 16 games: Matchup previews, predictions, picks and nuggets",
     "link": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
     "published": "2026-12-25T14:40:41.000Z",
-    "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1221%252Fr1762947_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for 15 remaining games this week -- including three Christmas Day matchups.",
     "source": "ESPN",
     "league": "NFL"
@@ -173,15 +182,6 @@
     "image": "",
     "blurb": "Four sacks for the Bills? An upset for the Steelers? Let's predict 12 things for Week 16.",
     "source": "ESPN",
-    "league": "NFL"
-   },
-   {
-    "headline": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
-    "link": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
-    "published": "2026-12-25T14:04:23.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F24%2Fe666057c-404c-4494-8c3a-7f575187a98f%2Fgettyimages-2308163631-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
-    "source": "CBS",
     "league": "NFL"
    }
   ],
@@ -1114,6 +1114,15 @@
  },
  "latest": [
   {
+   "headline": "Revenge game? No. 1 seed? Bills aren't feeding into hype ahead of Broncos matchup",
+   "link": "https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed",
+   "published": "2026-12-25T14:53:53.000Z",
+   "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1221%252Fr1762985_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "With a Christmas showdown in Denver looming, Buffalo is downplaying a game with a ton of playoff implications.",
+   "source": "ESPN",
+   "league": "NFL"
+  },
+  {
    "headline": "NFL odds, picks: Brinson's best bets, NFL Week 16 player props, anytime TD scorers for Christmas Day slate",
    "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-nfl-week-16-player-props-anytime-td-scorers-for-christmas-day-slate/",
    "published": "2026-12-25T14:53:33.000Z",
@@ -1146,15 +1155,6 @@
    "published": "2026-12-25T14:42:18.000Z",
    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763781_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "What was once the NFL's top rushing attack, led by D'Andre Swift and Kyle Monangai, has fallen into mediocrity.",
-   "source": "ESPN",
-   "league": "NFL"
-  },
-  {
-   "headline": "Our guide to NFL Week 16 games: Matchup previews, predictions, picks and nuggets",
-   "link": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-   "published": "2026-12-25T14:40:41.000Z",
-   "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1221%252Fr1762947_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for 15 remaining games this week -- including three Christmas Day matchups.",
    "source": "ESPN",
    "league": "NFL"
   },
@@ -1475,9 +1475,9 @@
   }
  ],
  "source_mix": {
-  "CBS": 37,
-  "YAHOO": 64,
-  "ESPN": 59
+  "ESPN": 60,
+  "CBS": 36,
+  "YAHOO": 64
  },
  "degraded_sources": []
 }
