@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T22:15:51.887000+00:00",
+ "generated_at": "2026-12-25T23:30:46.159000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,10 +10,18 @@
      "matchup": "BUF @ DEN",
      "commence": "2026-12-25T21:30Z",
      "status": "in",
-     "detail": "14:45 - 2nd",
-     "score": "BUF 3 - DEN 3",
+     "detail": "11:20 - 3rd",
+     "score": "BUF 10 - DEN 6",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401873143",
+     "matchup": "LAR @ SEA",
+     "commence": "2026-12-26T01:15Z",
+     "status": "pre",
+     "detail": "12/25 - 5:15 PM PT",
+     "score": "LAR 0 - SEA 0"
     }
    ]
   },
@@ -21,22 +29,22 @@
    "league": "NBA",
    "games": [
     {
-     "espn_event_id": "401909098",
-     "matchup": "MIA @ BOS",
-     "commence": "2026-12-25T19:30Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "MIA 85 - BOS 131"
-    },
-    {
      "espn_event_id": "401909099",
      "matchup": "PHI @ LAL",
      "commence": "2026-12-25T22:00Z",
      "status": "in",
-     "detail": "10:28 - 1st",
-     "score": "PHI 0 - LAL 5",
+     "detail": "Halftime",
+     "score": "PHI 63 - LAL 61",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401909100",
+     "matchup": "OKC @ MIN",
+     "commence": "2026-12-26T01:00Z",
+     "status": "pre",
+     "detail": "12/25 - 5:00 PM PT",
+     "score": "OKC 0 - MIN 0"
     }
    ]
   }
