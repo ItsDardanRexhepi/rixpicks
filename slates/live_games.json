@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T19:30:46.775000+00:00",
+ "generated_at": "2026-12-25T20:30:46.951000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "GB @ CHI",
      "commence": "2026-12-25T18:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "GB 10 - CHI 7",
+     "detail": "9:32 - 4th",
+     "score": "GB 10 - CHI 21",
      "away_to": null,
      "home_to": null
     },
@@ -32,11 +32,27 @@
      "espn_event_id": "401909097",
      "matchup": "SA @ NY",
      "commence": "2026-12-25T17:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "SA 93 - NY 91"
+    },
+    {
+     "espn_event_id": "401909098",
+     "matchup": "MIA @ BOS",
+     "commence": "2026-12-25T19:30Z",
      "status": "in",
-     "detail": "2:41 - 4th",
-     "score": "SA 79 - NY 76",
+     "detail": "6:20 - 2nd",
+     "score": "MIA 34 - BOS 44",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401909099",
+     "matchup": "PHI @ LAL",
+     "commence": "2026-12-25T22:00Z",
+     "status": "pre",
+     "detail": "12/25 - 2:00 PM PT",
+     "score": "PHI 0 - LAL 0"
     }
    ]
   }
