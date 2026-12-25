@@ -1,27 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T22:15:45.798000+00:00",
+ "generated_at": "2026-12-25T15:45:43.992000+00:00",
  "leagues": [
   {
-   "league": "CFB",
+   "league": "NBA",
    "games": [
     {
-     "espn_event_id": "401874415",
-     "matchup": "WYO @ TULN",
-     "commence": "2026-12-24T19:30Z",
-     "status": "in",
-     "detail": "13:19 - 4th",
-     "score": "WYO 34 - TULN 18",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401874416",
-     "matchup": "SDSU @ UNLV",
-     "commence": "2026-12-25T00:00Z",
+     "espn_event_id": "401909097",
+     "matchup": "SA @ NY",
+     "commence": "2026-12-25T17:00Z",
      "status": "pre",
-     "detail": "12/24 - 4:00 PM PT",
-     "score": "SDSU 0 - UNLV 0"
+     "detail": "12/25 - 9:00 AM PT",
+     "score": "SA 0 - NY 0"
     }
    ]
   }
