@@ -1,20 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T17:30:47.040000+00:00",
+ "generated_at": "2026-12-25T18:00:49.478000+00:00",
  "leagues": [
-  {
-   "league": "NFL",
-   "games": [
-    {
-     "espn_event_id": "401873141",
-     "matchup": "GB @ CHI",
-     "commence": "2026-12-25T18:00Z",
-     "status": "pre",
-     "detail": "12/25 - 10:00 AM PT",
-     "score": "GB 0 - CHI 0"
-    }
-   ]
-  },
   {
    "league": "NBA",
    "games": [
@@ -23,8 +10,8 @@
      "matchup": "SA @ NY",
      "commence": "2026-12-25T17:00Z",
      "status": "in",
-     "detail": "3:56 - 1st",
-     "score": "SA 15 - NY 12",
+     "detail": "3:18 - 2nd",
+     "score": "SA 45 - NY 33",
      "away_to": null,
      "home_to": null
     },
