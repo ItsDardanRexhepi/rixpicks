@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:00:45.129Z",
+ "generated_at": "2026-12-25T16:05:44.695Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,6 +95,15 @@
   ],
   "football/nfl": [
    {
+    "headline": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
+    "link": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record",
+    "published": "2026-12-25T16:01:50Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1225%2Fss_20261225_103931143_3805858647%2Fss_20261225_103931143_3805858647.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
+    "league": "NFL"
+   },
+   {
     "headline": "Week 16 NFL odds, lines, totals, spreads for every game, including Bears-Packers, Seahawks-Rams, and more",
     "link": "https://www.cbssports.com/betting/news/week-16-nfl-betting-lines-odds-totals-spreads/",
     "published": "2026-12-25T15:41:09.000Z",
@@ -143,7 +152,7 @@
     "headline": "What's happened to the Bears' running game?",
     "link": "https://www.espn.com/nfl/story/_/id/50869438/bears-dandre-swift-kyle-monangai",
     "published": "2026-12-25T14:42:18.000Z",
-    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763781_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "What was once the NFL's top rushing attack, led by D'Andre Swift and Kyle Monangai, has fallen into mediocrity.",
     "source": "ESPN",
     "league": "NFL"
@@ -173,15 +182,6 @@
     "image": "",
     "blurb": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for 15 remaining games this week -- including three Christmas Day matchups.",
     "source": "ESPN",
-    "league": "NFL"
-   },
-   {
-    "headline": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
-    "link": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
-    "published": "2026-12-25T14:04:23.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F24%2Fe666057c-404c-4494-8c3a-7f575187a98f%2Fgettyimages-2308163631-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
-    "source": "CBS",
     "league": "NFL"
    }
   ],
@@ -1114,6 +1114,15 @@
  },
  "latest": [
   {
+   "headline": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
+   "link": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record",
+   "published": "2026-12-25T16:01:50Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1225%2Fss_20261225_103931143_3805858647%2Fss_20261225_103931143_3805858647.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
+   "league": "NFL"
+  },
+  {
    "headline": "Notre Dame DC Chris Ash has blunt response to talk about 34-day Cotton Bowl layoff",
    "link": "https://sports.yahoo.com/college-football/articles/notre-dame-dc-chris-ash-154951808.html",
    "published": "2026-12-25T15:49:51.000Z",
@@ -1265,15 +1274,6 @@
    "blurb": "Alex Bowman faced more than on-track challenges during his 2026 campaign. His latest comments reveal what was happening behind the scenes. The post NASCAR Driver Alex Bowman Opens Up About What Happened Behind the Scenes of His 2026 Struggles appeared first on HEAVY.",
    "source": "YAHOO",
    "league": "NASCAR"
-  },
-  {
-   "headline": "What's happened to the Bears' running game?",
-   "link": "https://www.espn.com/nfl/story/_/id/50869438/bears-dandre-swift-kyle-monangai",
-   "published": "2026-12-25T14:42:18.000Z",
-   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763781_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "What was once the NFL's top rushing attack, led by D'Andre Swift and Kyle Monangai, has fallen into mediocrity.",
-   "source": "ESPN",
-   "league": "NFL"
   },
   {
    "headline": "\"Glaring Issue\": Ex-College Player Calls Out Indiana Fever's Biggest Weakness After Disappointing Season",
@@ -1475,9 +1475,9 @@
   }
  ],
  "source_mix": {
+  "ESPN": 59,
   "YAHOO": 65,
-  "CBS": 37,
-  "ESPN": 58
+  "CBS": 36
  },
  "degraded_sources": []
 }
