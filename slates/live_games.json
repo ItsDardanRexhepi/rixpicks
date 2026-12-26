@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T15:45:56.046000+00:00",
+ "generated_at": "2026-12-26T16:00:58.652000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -12,6 +12,19 @@
      "status": "pre",
      "detail": "12/26 - 9:00 AM PT",
      "score": "UVA 0 - NU 0"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
+    {
+     "espn_event_id": "401910187",
+     "matchup": "POR @ WAS",
+     "commence": "2026-12-26T18:00Z",
+     "status": "pre",
+     "detail": "12/26 - 10:00 AM PT",
+     "score": "POR 0 - WAS 0"
     }
    ]
   }
