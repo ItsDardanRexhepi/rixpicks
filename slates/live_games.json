@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T22:15:58.969999+00:00",
+ "generated_at": "2026-12-26T22:30:46.880000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "CIN @ IND",
      "commence": "2026-12-26T21:30Z",
      "status": "in",
-     "detail": "10:06 - 2nd",
-     "score": "CIN 10 - IND 6",
+     "detail": "2:55 - 2nd",
+     "score": "CIN 10 - IND 13",
      "away_to": null,
      "home_to": null
     }
@@ -25,8 +25,8 @@
      "matchup": "JMU @ PITT",
      "commence": "2026-12-26T19:00Z",
      "status": "in",
-     "detail": "4:40 - 4th",
-     "score": "JMU 28 - PITT 17",
+     "detail": "3:58 - 4th",
+     "score": "JMU 31 - PITT 17",
      "away_to": null,
      "home_to": null
     },
@@ -35,18 +35,18 @@
      "matchup": "ILL @ UNC",
      "commence": "2026-12-26T20:30Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "ILL 14 - UNC 7",
+     "detail": "12:03 - 3rd",
+     "score": "ILL 21 - UNC 7",
      "away_to": null,
      "home_to": null
     },
     {
-     "espn_event_id": "401874420",
-     "matchup": "MRSH @ CMU",
-     "commence": "2026-12-26T22:30Z",
+     "espn_event_id": "401874422",
+     "matchup": "MINN @ UCF",
+     "commence": "2026-12-27T00:30Z",
      "status": "pre",
-     "detail": "12/26 - 2:30 PM PT",
-     "score": "MRSH 0 - CMU 0"
+     "detail": "12/26 - 4:30 PM PT",
+     "score": "MINN 0 - UCF 0"
     }
    ]
   },
@@ -58,8 +58,8 @@
      "matchup": "CHA @ ATL",
      "commence": "2026-12-26T20:30Z",
      "status": "in",
-     "detail": "30.0 - 3rd",
-     "score": "CHA 90 - ATL 89",
+     "detail": "7:39 - 4th",
+     "score": "CHA 97 - ATL 98",
      "away_to": null,
      "home_to": null
     },
@@ -68,8 +68,8 @@
      "matchup": "IND @ UTAH",
      "commence": "2026-12-26T22:00Z",
      "status": "in",
-     "detail": "9:24 - 1st",
-     "score": "IND 7 - UTAH 0",
+     "detail": "3:16 - 1st",
+     "score": "IND 20 - UTAH 11",
      "away_to": null,
      "home_to": null
     },
