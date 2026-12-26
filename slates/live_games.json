@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T21:46:27.476000+00:00",
+ "generated_at": "2026-12-26T22:01:31.943000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "CIN @ IND",
      "commence": "2026-12-26T21:30Z",
      "status": "in",
-     "detail": "9:32 - 1st",
-     "score": "CIN 7 - IND 0",
+     "detail": "0:54 - 1st",
+     "score": "CIN 7 - IND 6",
      "away_to": null,
      "home_to": null
     }
@@ -25,7 +25,7 @@
      "matchup": "JMU @ PITT",
      "commence": "2026-12-26T19:00Z",
      "status": "in",
-     "detail": "5:56 - 3rd",
+     "detail": "End of 3rd",
      "score": "JMU 28 - PITT 17",
      "away_to": null,
      "home_to": null
@@ -35,7 +35,7 @@
      "matchup": "ILL @ UNC",
      "commence": "2026-12-26T20:30Z",
      "status": "in",
-     "detail": "2:25 - 2nd",
+     "detail": "Halftime",
      "score": "ILL 14 - UNC 7",
      "away_to": null,
      "home_to": null
@@ -54,30 +54,14 @@
    "league": "NBA",
    "games": [
     {
-     "espn_event_id": "401910187",
-     "matchup": "POR @ WAS",
-     "commence": "2026-12-26T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "POR 113 - WAS 123"
-    },
-    {
      "espn_event_id": "401910188",
      "matchup": "CHA @ ATL",
      "commence": "2026-12-26T20:30Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "CHA 62 - ATL 66",
+     "detail": "7:37 - 3rd",
+     "score": "CHA 74 - ATL 73",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401910189",
-     "matchup": "IND @ UTAH",
-     "commence": "2026-12-26T22:00Z",
-     "status": "pre",
-     "detail": "12/26 - 2:00 PM PT",
-     "score": "IND 0 - UTAH 0"
     },
     {
      "espn_event_id": "401910190",
@@ -86,6 +70,14 @@
      "status": "pre",
      "detail": "12/26 - 3:00 PM PT",
      "score": "NO 0 - BKN 0"
+    },
+    {
+     "espn_event_id": "401910191",
+     "matchup": "TOR @ ORL",
+     "commence": "2026-12-27T00:00Z",
+     "status": "pre",
+     "detail": "12/26 - 4:00 PM PT",
+     "score": "TOR 0 - ORL 0"
     }
    ]
   },
@@ -99,6 +91,54 @@
      "status": "pre",
      "detail": "12/26 - 3:00 PM PT",
      "score": "TB 0 - FLA 0"
+    },
+    {
+     "espn_event_id": "401892995",
+     "matchup": "NYI @ BOS",
+     "commence": "2026-12-27T00:00Z",
+     "status": "pre",
+     "detail": "12/26 - 4:00 PM PT",
+     "score": "NYI 0 - BOS 0"
+    },
+    {
+     "espn_event_id": "401892996",
+     "matchup": "NJ @ BUF",
+     "commence": "2026-12-27T00:00Z",
+     "status": "pre",
+     "detail": "12/26 - 4:00 PM PT",
+     "score": "NJ 0 - BUF 0"
+    },
+    {
+     "espn_event_id": "401892997",
+     "matchup": "TOR @ MTL",
+     "commence": "2026-12-27T00:00Z",
+     "status": "pre",
+     "detail": "12/26 - 4:00 PM PT",
+     "score": "TOR 0 - MTL 0"
+    },
+    {
+     "espn_event_id": "401892999",
+     "matchup": "PIT @ CAR",
+     "commence": "2026-12-27T00:00Z",
+     "status": "pre",
+     "detail": "12/26 - 4:00 PM PT",
+     "score": "PIT 0 - CAR 0"
+    },
+    {
+     "espn_event_id": "401893000",
+     "matchup": "DET @ NSH",
+     "commence": "2026-12-27T00:00Z",
+     "status": "pre",
+     "detail": "12/26 - 4:00 PM PT",
+     "score": "DET 0 - NSH 0"
+    },
+    {
+     "espn_event_id": "401893001",
+     "matchup": "WPG @ MIN",
+     "commence": "2026-12-27T00:00Z",
+     "status": "pre",
+     "detail": "12/26 - 4:00 PM PT",
+     "score": "WPG 0 - MIN 0"
     }
    ]
   }
