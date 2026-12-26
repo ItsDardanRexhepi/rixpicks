@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T16:45:45.878000+00:00",
+ "generated_at": "2026-12-26T17:30:54.767000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -9,9 +9,19 @@
      "espn_event_id": "401874417",
      "matchup": "UVA @ NU",
      "commence": "2026-12-26T17:00Z",
+     "status": "in",
+     "detail": "5:20 - 1st",
+     "score": "UVA 0 - NU 0",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401874418",
+     "matchup": "JMU @ PITT",
+     "commence": "2026-12-26T19:00Z",
      "status": "pre",
-     "detail": "12/26 - 9:00 AM PT",
-     "score": "UVA 0 - NU 0"
+     "detail": "12/26 - 11:00 AM PT",
+     "score": "JMU 0 - PITT 0"
     }
    ]
   },
