@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T20:01:01.672999+00:00",
+ "generated_at": "2026-12-26T20:30:46.392000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -19,32 +19,30 @@
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874417",
-     "matchup": "UVA @ NU",
-     "commence": "2026-12-26T17:00Z",
-     "status": "in",
-     "detail": "2:00 - 4th",
-     "score": "UVA 14 - NU 20",
-     "away_to": null,
-     "home_to": null
-    },
-    {
      "espn_event_id": "401874418",
      "matchup": "JMU @ PITT",
      "commence": "2026-12-26T19:00Z",
      "status": "in",
-     "detail": "13:41 - 2nd",
-     "score": "JMU 7 - PITT 7",
+     "detail": "4:32 - 2nd",
+     "score": "JMU 21 - PITT 10",
      "away_to": null,
      "home_to": null
     },
     {
-     "espn_event_id": "401874419",
-     "matchup": "ILL @ UNC",
-     "commence": "2026-12-26T20:30Z",
+     "espn_event_id": "401874417",
+     "matchup": "UVA @ NU",
+     "commence": "2026-12-26T17:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "UVA 14 - NU 20"
+    },
+    {
+     "espn_event_id": "401874420",
+     "matchup": "MRSH @ CMU",
+     "commence": "2026-12-26T22:30Z",
      "status": "pre",
-     "detail": "12/26 - 12:30 PM PT",
-     "score": "ILL 0 - UNC 0"
+     "detail": "12/26 - 2:30 PM PT",
+     "score": "MRSH 0 - CMU 0"
     }
    ]
   },
@@ -56,18 +54,10 @@
      "matchup": "POR @ WAS",
      "commence": "2026-12-26T18:00Z",
      "status": "in",
-     "detail": "11:19 - 4th",
-     "score": "POR 84 - WAS 97",
+     "detail": "23.2 - 4th",
+     "score": "POR 112 - WAS 119",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401910188",
-     "matchup": "CHA @ ATL",
-     "commence": "2026-12-26T20:30Z",
-     "status": "pre",
-     "detail": "12/26 - 12:30 PM PT",
-     "score": "CHA 0 - ATL 0"
     },
     {
      "espn_event_id": "401910189",
