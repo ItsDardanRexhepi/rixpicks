@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T20:30:46.392000+00:00",
+ "generated_at": "2026-12-26T21:00:55.095000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -23,18 +23,20 @@
      "matchup": "JMU @ PITT",
      "commence": "2026-12-26T19:00Z",
      "status": "in",
-     "detail": "4:32 - 2nd",
+     "detail": "Halftime",
      "score": "JMU 21 - PITT 10",
      "away_to": null,
      "home_to": null
     },
     {
-     "espn_event_id": "401874417",
-     "matchup": "UVA @ NU",
-     "commence": "2026-12-26T17:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "UVA 14 - NU 20"
+     "espn_event_id": "401874419",
+     "matchup": "ILL @ UNC",
+     "commence": "2026-12-26T20:30Z",
+     "status": "in",
+     "detail": "3:49 - 1st",
+     "score": "ILL 7 - UNC 7",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401874420",
@@ -53,9 +55,17 @@
      "espn_event_id": "401910187",
      "matchup": "POR @ WAS",
      "commence": "2026-12-26T18:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "POR 113 - WAS 123"
+    },
+    {
+     "espn_event_id": "401910188",
+     "matchup": "CHA @ ATL",
+     "commence": "2026-12-26T20:30Z",
      "status": "in",
-     "detail": "23.2 - 4th",
-     "score": "POR 112 - WAS 119",
+     "detail": "3:22 - 1st",
+     "score": "CHA 27 - ATL 32",
      "away_to": null,
      "home_to": null
     },
@@ -66,6 +76,27 @@
      "status": "pre",
      "detail": "12/26 - 2:00 PM PT",
      "score": "IND 0 - UTAH 0"
+    },
+    {
+     "espn_event_id": "401910190",
+     "matchup": "NO @ BKN",
+     "commence": "2026-12-26T23:00Z",
+     "status": "pre",
+     "detail": "12/26 - 3:00 PM PT",
+     "score": "NO 0 - BKN 0"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "games": [
+    {
+     "espn_event_id": "401892994",
+     "matchup": "TB @ FLA",
+     "commence": "2026-12-26T23:00Z",
+     "status": "pre",
+     "detail": "12/26 - 3:00 PM PT",
+     "score": "TB 0 - FLA 0"
     }
    ]
   }
