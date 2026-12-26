@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T22:01:31.943000+00:00",
+ "generated_at": "2026-12-26T22:15:58.969999+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "CIN @ IND",
      "commence": "2026-12-26T21:30Z",
      "status": "in",
-     "detail": "0:54 - 1st",
-     "score": "CIN 7 - IND 6",
+     "detail": "10:06 - 2nd",
+     "score": "CIN 10 - IND 6",
      "away_to": null,
      "home_to": null
     }
@@ -25,7 +25,7 @@
      "matchup": "JMU @ PITT",
      "commence": "2026-12-26T19:00Z",
      "status": "in",
-     "detail": "End of 3rd",
+     "detail": "4:40 - 4th",
      "score": "JMU 28 - PITT 17",
      "away_to": null,
      "home_to": null
@@ -58,8 +58,18 @@
      "matchup": "CHA @ ATL",
      "commence": "2026-12-26T20:30Z",
      "status": "in",
-     "detail": "7:37 - 3rd",
-     "score": "CHA 74 - ATL 73",
+     "detail": "30.0 - 3rd",
+     "score": "CHA 90 - ATL 89",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401910189",
+     "matchup": "IND @ UTAH",
+     "commence": "2026-12-26T22:00Z",
+     "status": "in",
+     "detail": "9:24 - 1st",
+     "score": "IND 7 - UTAH 0",
      "away_to": null,
      "home_to": null
     },
