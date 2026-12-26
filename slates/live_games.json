@@ -1,7 +1,22 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T21:30:47.764999+00:00",
+ "generated_at": "2026-12-26T21:46:27.476000+00:00",
  "leagues": [
+  {
+   "league": "NFL",
+   "games": [
+    {
+     "espn_event_id": "401873145",
+     "matchup": "CIN @ IND",
+     "commence": "2026-12-26T21:30Z",
+     "status": "in",
+     "detail": "9:32 - 1st",
+     "score": "CIN 7 - IND 0",
+     "away_to": null,
+     "home_to": null
+    }
+   ]
+  },
   {
    "league": "CFB",
    "games": [
@@ -10,8 +25,8 @@
      "matchup": "JMU @ PITT",
      "commence": "2026-12-26T19:00Z",
      "status": "in",
-     "detail": "8:18 - 3rd",
-     "score": "JMU 21 - PITT 17",
+     "detail": "5:56 - 3rd",
+     "score": "JMU 28 - PITT 17",
      "away_to": null,
      "home_to": null
     },
@@ -20,7 +35,7 @@
      "matchup": "ILL @ UNC",
      "commence": "2026-12-26T20:30Z",
      "status": "in",
-     "detail": "8:33 - 2nd",
+     "detail": "2:25 - 2nd",
      "score": "ILL 14 - UNC 7",
      "away_to": null,
      "home_to": null
@@ -51,8 +66,8 @@
      "matchup": "CHA @ ATL",
      "commence": "2026-12-26T20:30Z",
      "status": "in",
-     "detail": "59.0 - 2nd",
-     "score": "CHA 62 - ATL 62",
+     "detail": "Halftime",
+     "score": "CHA 62 - ATL 66",
      "away_to": null,
      "home_to": null
     },
