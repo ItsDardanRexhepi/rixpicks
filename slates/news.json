@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:50:44.822Z",
+ "generated_at": "2026-12-26T07:56:10.878Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -371,6 +371,15 @@
   ],
   "basketball/nba": [
    {
+    "headline": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James were winners",
+    "link": "https://sports.yahoo.com/nba/articles/winners-losers-nba-christmas-day-074813737.html",
+    "published": "2026-12-26T07:48:13.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/7710c24cf723cb9aa1afac04c02946a27a6a05c2620f0a5131d1c0c2e35ec81c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2F6ec8aa3f09b72cd9eb55a582dd204807.jpg",
+    "blurb": "In the Christmas spirit, we go heavy on winners, like Boston and Chet Holmgren's coat.",
+    "source": "YAHOO",
+    "league": "NBA"
+   },
+   {
     "headline": "Minnesota faces Golden State, looks for 4th straight road win",
     "link": "http://www.espn.com/nba/preview?gameId=401910204",
     "published": "2026-12-26T07:43:32Z",
@@ -419,7 +428,7 @@
     "headline": "Nuggets coach David Adelman addresses DeMar DeRozan situation, status with team",
     "link": "https://sports.yahoo.com/nba/articles/nuggets-coach-david-adelman-addresses-055644949.html",
     "published": "2026-12-26T05:56:44.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/f8ebe907adc7184ea9afb9dee4c7120ea8020fcacef60d2d6f34f27332f3f193/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F50e68c6e7d5d8e5cfc27739f60db4841.jpg",
+    "image": "",
     "blurb": "Nuggets coach David Adelman addresses the situation surrounding DeMar DeRozan and the veteran's reported frustration with the team.",
     "source": "YAHOO",
     "league": "NBA"
@@ -449,15 +458,6 @@
     "image": "",
     "blurb": "Yaxel Lendeborg had to work on Christmas, but the Warriors star rookie still found time to share a heartwarming moment with family on the holiday.",
     "source": "YAHOO",
-    "league": "NBA"
-   },
-   {
-    "headline": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
-    "link": "https://www.espn.com/video/clip/_/id/50882467/game-highlights",
-    "published": "2026-12-26T06:15:25Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1226%2F600744d50c554dc7af8ca9aeac1e1ce075%2F600744d50c554dc7af8ca9aeac1e1ce075.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
     "league": "NBA"
    }
   ],
@@ -1114,6 +1114,15 @@
  },
  "latest": [
   {
+   "headline": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James were winners",
+   "link": "https://sports.yahoo.com/nba/articles/winners-losers-nba-christmas-day-074813737.html",
+   "published": "2026-12-26T07:48:13.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/7710c24cf723cb9aa1afac04c02946a27a6a05c2620f0a5131d1c0c2e35ec81c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2F6ec8aa3f09b72cd9eb55a582dd204807.jpg",
+   "blurb": "In the Christmas spirit, we go heavy on winners, like Boston and Chet Holmgren's coat.",
+   "source": "YAHOO",
+   "league": "NBA"
+  },
+  {
    "headline": "Minnesota faces Golden State, looks for 4th straight road win",
    "link": "http://www.espn.com/nba/preview?gameId=401910204",
    "published": "2026-12-26T07:43:32Z",
@@ -1193,15 +1202,6 @@
    "blurb": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
    "source": "CBS",
    "league": "NFL"
-  },
-  {
-   "headline": "Nuggets coach David Adelman addresses DeMar DeRozan situation, status with team",
-   "link": "https://sports.yahoo.com/nba/articles/nuggets-coach-david-adelman-addresses-055644949.html",
-   "published": "2026-12-26T05:56:44.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f8ebe907adc7184ea9afb9dee4c7120ea8020fcacef60d2d6f34f27332f3f193/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F50e68c6e7d5d8e5cfc27739f60db4841.jpg",
-   "blurb": "Nuggets coach David Adelman addresses the situation surrounding DeMar DeRozan and the veteran's reported frustration with the team.",
-   "source": "YAHOO",
-   "league": "NBA"
   },
   {
    "headline": "\u2018100%,\u2019 \u2018Why Do We Need All This Time Off in the Playoff?\u2019 \u2014 Dan Orlovsky, CFB World React To Radical Idea To Fix CFP Schedule",
@@ -1475,8 +1475,8 @@
   }
  ],
  "source_mix": {
-  "ESPN": 59,
-  "YAHOO": 65,
+  "YAHOO": 66,
+  "ESPN": 58,
   "CBS": 36
  },
  "degraded_sources": []
