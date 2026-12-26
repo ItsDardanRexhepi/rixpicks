@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T22:30:46.880000+00:00",
+ "generated_at": "2026-12-26T23:00:49.824000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,10 +10,18 @@
      "matchup": "CIN @ IND",
      "commence": "2026-12-26T21:30Z",
      "status": "in",
-     "detail": "2:55 - 2nd",
-     "score": "CIN 10 - IND 13",
+     "detail": "Halftime",
+     "score": "CIN 20 - IND 16",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401873147",
+     "matchup": "WAS @ MIN",
+     "commence": "2026-12-27T01:00Z",
+     "status": "pre",
+     "detail": "12/26 - 5:00 PM PT",
+     "score": "WAS 0 - MIN 0"
     }
    ]
   },
@@ -21,22 +29,22 @@
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874418",
-     "matchup": "JMU @ PITT",
-     "commence": "2026-12-26T19:00Z",
-     "status": "in",
-     "detail": "3:58 - 4th",
-     "score": "JMU 31 - PITT 17",
-     "away_to": null,
-     "home_to": null
-    },
-    {
      "espn_event_id": "401874419",
      "matchup": "ILL @ UNC",
      "commence": "2026-12-26T20:30Z",
      "status": "in",
-     "detail": "12:03 - 3rd",
-     "score": "ILL 21 - UNC 7",
+     "detail": "End of 3rd",
+     "score": "ILL 28 - UNC 7",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401874420",
+     "matchup": "MRSH @ CMU",
+     "commence": "2026-12-26T22:30Z",
+     "status": "in",
+     "detail": "6:17 - 1st",
+     "score": "MRSH 0 - CMU 7",
      "away_to": null,
      "home_to": null
     },
@@ -57,29 +65,19 @@
      "espn_event_id": "401910188",
      "matchup": "CHA @ ATL",
      "commence": "2026-12-26T20:30Z",
-     "status": "in",
-     "detail": "7:39 - 4th",
-     "score": "CHA 97 - ATL 98",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "CHA 111 - ATL 107"
     },
     {
      "espn_event_id": "401910189",
      "matchup": "IND @ UTAH",
      "commence": "2026-12-26T22:00Z",
      "status": "in",
-     "detail": "3:16 - 1st",
-     "score": "IND 20 - UTAH 11",
+     "detail": "3:53 - 2nd",
+     "score": "IND 48 - UTAH 40",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401910190",
-     "matchup": "NO @ BKN",
-     "commence": "2026-12-26T23:00Z",
-     "status": "pre",
-     "detail": "12/26 - 3:00 PM PT",
-     "score": "NO 0 - BKN 0"
     },
     {
      "espn_event_id": "401910191",
@@ -88,20 +86,28 @@
      "status": "pre",
      "detail": "12/26 - 4:00 PM PT",
      "score": "TOR 0 - ORL 0"
+    },
+    {
+     "espn_event_id": "401910192",
+     "matchup": "DET @ CHI",
+     "commence": "2026-12-27T01:00Z",
+     "status": "pre",
+     "detail": "12/26 - 5:00 PM PT",
+     "score": "DET 0 - CHI 0"
+    },
+    {
+     "espn_event_id": "401910193",
+     "matchup": "PHX @ DAL",
+     "commence": "2026-12-27T01:00Z",
+     "status": "pre",
+     "detail": "12/26 - 5:00 PM PT",
+     "score": "PHX 0 - DAL 0"
     }
    ]
   },
   {
    "league": "NHL",
    "games": [
-    {
-     "espn_event_id": "401892994",
-     "matchup": "TB @ FLA",
-     "commence": "2026-12-26T23:00Z",
-     "status": "pre",
-     "detail": "12/26 - 3:00 PM PT",
-     "score": "TB 0 - FLA 0"
-    },
     {
      "espn_event_id": "401892995",
      "matchup": "NYI @ BOS",
@@ -149,6 +155,14 @@
      "status": "pre",
      "detail": "12/26 - 4:00 PM PT",
      "score": "WPG 0 - MIN 0"
+    },
+    {
+     "espn_event_id": "401892998",
+     "matchup": "CBJ @ WAS",
+     "commence": "2026-12-27T01:00Z",
+     "status": "pre",
+     "detail": "12/26 - 5:00 PM PT",
+     "score": "CBJ 0 - WAS 0"
     }
    ]
   }
