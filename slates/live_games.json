@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T22:46:01.020999+00:00",
+ "generated_at": "2026-12-27T23:00:56.840000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "TEN @ LV",
      "commence": "2026-12-27T21:05Z",
      "status": "in",
-     "detail": "11:35 - 3rd",
-     "score": "TEN 0 - LV 13",
+     "detail": "7:37 - 3rd",
+     "score": "TEN 0 - LV 16",
      "away_to": null,
      "home_to": null
     },
@@ -20,7 +20,7 @@
      "matchup": "SF @ KC",
      "commence": "2026-12-27T21:25Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "9:57 - 3rd",
      "score": "SF 6 - KC 6",
      "away_to": null,
      "home_to": null
@@ -34,51 +34,9 @@
      "espn_event_id": "401910195",
      "matchup": "OKC @ HOU",
      "commence": "2026-12-27T20:30Z",
-     "status": "in",
-     "detail": "4:37 - 4th",
-     "score": "OKC 111 - HOU 93",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401910196",
-     "matchup": "WAS @ CLE",
-     "commence": "2026-12-27T23:00Z",
-     "status": "pre",
-     "detail": "12/27 - 3:00 PM PT",
-     "score": "WAS 0 - CLE 0"
-    },
-    {
-     "espn_event_id": "401910197",
-     "matchup": "CHA @ MIA",
-     "commence": "2026-12-27T23:00Z",
-     "status": "pre",
-     "detail": "12/27 - 3:00 PM PT",
-     "score": "CHA 0 - MIA 0"
-    },
-    {
-     "espn_event_id": "401910198",
-     "matchup": "BKN @ NY",
-     "commence": "2026-12-27T23:00Z",
-     "status": "pre",
-     "detail": "12/27 - 3:00 PM PT",
-     "score": "BKN 0 - NY 0"
-    },
-    {
-     "espn_event_id": "401910199",
-     "matchup": "MIL @ ORL",
-     "commence": "2026-12-27T23:00Z",
-     "status": "pre",
-     "detail": "12/27 - 3:00 PM PT",
-     "score": "MIL 0 - ORL 0"
-    },
-    {
-     "espn_event_id": "401910200",
-     "matchup": "UTAH @ SAC",
-     "commence": "2026-12-27T23:00Z",
-     "status": "pre",
-     "detail": "12/27 - 3:00 PM PT",
-     "score": "UTAH 0 - SAC 0"
+     "status": "post",
+     "detail": "Final",
+     "score": "OKC 119 - HOU 102"
     },
     {
      "espn_event_id": "401910201",
@@ -95,6 +53,14 @@
      "status": "pre",
      "detail": "12/27 - 4:00 PM PT",
      "score": "ATL 0 - SA 0"
+    },
+    {
+     "espn_event_id": "401910203",
+     "matchup": "IND @ DEN",
+     "commence": "2026-12-28T01:00Z",
+     "status": "pre",
+     "detail": "12/27 - 5:00 PM PT",
+     "score": "IND 0 - DEN 0"
     }
    ]
   },
@@ -114,18 +80,10 @@
      "matchup": "NYR @ STL",
      "commence": "2026-12-27T22:00Z",
      "status": "in",
-     "detail": "End of 1st",
+     "detail": "20:00 - 2nd",
      "score": "NYR 2 - STL 0",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401893006",
-     "matchup": "EDM @ CBJ",
-     "commence": "2026-12-27T23:00Z",
-     "status": "pre",
-     "detail": "12/27 - 3:00 PM PT",
-     "score": "EDM 0 - CBJ 0"
     },
     {
      "espn_event_id": "401893008",
@@ -150,28 +108,20 @@
      "status": "pre",
      "detail": "12/27 - 4:00 PM PT",
      "score": "OTT 0 - NYI 0"
+    },
+    {
+     "espn_event_id": "401893011",
+     "matchup": "COL @ ANA",
+     "commence": "2026-12-28T01:00Z",
+     "status": "pre",
+     "detail": "12/27 - 5:00 PM PT",
+     "score": "COL 0 - ANA 0"
     }
    ]
   },
   {
    "league": "NCAAB",
    "games": [
-    {
-     "espn_event_id": "401920083",
-     "matchup": "MCD @ GMU",
-     "commence": "2026-12-27T21:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "MCD 33 - GMU 93"
-    },
-    {
-     "espn_event_id": "401925784",
-     "matchup": "CLRY @ DUQ",
-     "commence": "2026-12-27T19:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "CLRY 77 - DUQ 100"
-    },
     {
      "espn_event_id": "401911260",
      "matchup": "MOBU @ SLU",
@@ -187,6 +137,14 @@
      "status": "post",
      "detail": "Final",
      "score": "OLLU 70 - SHSU 94"
+    },
+    {
+     "espn_event_id": "401920083",
+     "matchup": "MCD @ GMU",
+     "commence": "2026-12-27T21:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "MCD 33 - GMU 93"
     }
    ]
   }
