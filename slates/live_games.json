@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T19:31:00.896000+00:00",
+ "generated_at": "2026-12-27T19:46:03.616000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,7 +10,7 @@
      "matchup": "TB @ ATL",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "14:04 - 3rd",
      "score": "TB 20 - ATL 6",
      "away_to": null,
      "home_to": null
@@ -20,7 +20,7 @@
      "matchup": "LAC @ MIA",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "13:38 - 3rd",
      "score": "LAC 12 - MIA 7",
      "away_to": null,
      "home_to": null
@@ -30,8 +30,8 @@
      "matchup": "ARI @ NO",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "0:17 - 2nd",
-     "score": "ARI 13 - NO 21",
+     "detail": "Halftime",
+     "score": "ARI 16 - NO 21",
      "away_to": null,
      "home_to": null
     },
@@ -40,7 +40,7 @@
      "matchup": "NE @ NYJ",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "0:03 - 2nd",
+     "detail": "15:00 - 3rd",
      "score": "NE 0 - NYJ 17",
      "away_to": null,
      "home_to": null
@@ -50,7 +50,7 @@
      "matchup": "CAR @ PIT",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "13:41 - 3rd",
      "score": "CAR 7 - PIT 0",
      "away_to": null,
      "home_to": null
@@ -60,7 +60,7 @@
      "matchup": "CLE @ BAL",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "13:07 - 3rd",
      "score": "CLE 6 - BAL 13",
      "away_to": null,
      "home_to": null
@@ -117,8 +117,8 @@
      "matchup": "CLRY @ DUQ",
      "commence": "2026-12-27T19:00Z",
      "status": "in",
-     "detail": "7:53 - 1st",
-     "score": "CLRY 31 - DUQ 20",
+     "detail": "3:48 - 1st",
+     "score": "CLRY 39 - DUQ 35",
      "away_to": null,
      "home_to": null
     },
