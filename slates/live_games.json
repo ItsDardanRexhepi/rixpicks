@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T19:15:48.662000+00:00",
+ "generated_at": "2026-12-27T19:31:00.896000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "TB @ ATL",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "1:03 - 2nd",
-     "score": "TB 20 - ATL 3",
+     "detail": "Halftime",
+     "score": "TB 20 - ATL 6",
      "away_to": null,
      "home_to": null
     },
@@ -20,7 +20,7 @@
      "matchup": "LAC @ MIA",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "2:49 - 2nd",
+     "detail": "Halftime",
      "score": "LAC 12 - MIA 7",
      "away_to": null,
      "home_to": null
@@ -30,8 +30,8 @@
      "matchup": "ARI @ NO",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "3:27 - 2nd",
-     "score": "ARI 12 - NO 14",
+     "detail": "0:17 - 2nd",
+     "score": "ARI 13 - NO 21",
      "away_to": null,
      "home_to": null
     },
@@ -40,8 +40,8 @@
      "matchup": "NE @ NYJ",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "1:37 - 2nd",
-     "score": "NE 0 - NYJ 14",
+     "detail": "0:03 - 2nd",
+     "score": "NE 0 - NYJ 17",
      "away_to": null,
      "home_to": null
     },
@@ -50,7 +50,7 @@
      "matchup": "CAR @ PIT",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "2:00 - 2nd",
+     "detail": "Halftime",
      "score": "CAR 7 - PIT 0",
      "away_to": null,
      "home_to": null
@@ -60,8 +60,8 @@
      "matchup": "CLE @ BAL",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "3:41 - 2nd",
-     "score": "CLE 6 - BAL 10",
+     "detail": "Halftime",
+     "score": "CLE 6 - BAL 13",
      "away_to": null,
      "home_to": null
     },
@@ -72,6 +72,14 @@
      "status": "pre",
      "detail": "12/27 - 1:05 PM PT",
      "score": "TEN 0 - LV 0"
+    },
+    {
+     "espn_event_id": "401873153",
+     "matchup": "SF @ KC",
+     "commence": "2026-12-27T21:25Z",
+     "status": "pre",
+     "detail": "12/27 - 1:25 PM PT",
+     "score": "SF 0 - KC 0"
     }
    ]
   },
@@ -109,8 +117,8 @@
      "matchup": "CLRY @ DUQ",
      "commence": "2026-12-27T19:00Z",
      "status": "in",
-     "detail": "13:13 - 1st",
-     "score": "CLRY 17 - DUQ 14",
+     "detail": "7:53 - 1st",
+     "score": "CLRY 31 - DUQ 20",
      "away_to": null,
      "home_to": null
     },
