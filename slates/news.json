@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:50:54.924Z",
+ "generated_at": "2026-12-27T20:55:55.032Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -189,7 +189,7 @@
    {
     "headline": "Source: Ole Miss' Austin Thomas changes mind, won't be taking UNC GM job",
     "link": "https://www.espn.com/college-football/story/_/id/50893710/ole-miss-austin-thomas-taking-unc-gm-job",
-    "published": "2026-12-27T20:39:45Z",
+    "published": "2026-12-27T20:50:34Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2020%2F0226%2Fr671838_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Ole Miss general manager Austin Thomas has changed his mind and has decided not to take the North Carolina football GM job, a source confirmed to ESPN.",
@@ -1114,6 +1114,15 @@
  },
  "latest": [
   {
+   "headline": "Source: Ole Miss' Austin Thomas changes mind, won't be taking UNC GM job",
+   "link": "https://www.espn.com/college-football/story/_/id/50893710/ole-miss-austin-thomas-taking-unc-gm-job",
+   "published": "2026-12-27T20:50:34Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2020%2F0226%2Fr671838_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Ole Miss general manager Austin Thomas has changed his mind and has decided not to take the North Carolina football GM job, a source confirmed to ESPN.",
+   "league": "CFB"
+  },
+  {
    "headline": "Panthers, Steelers trade turnovers in absurd sequence, with 2 forced fumbles and an interception in 4 snaps",
    "link": "https://sports.yahoo.com/nfl/article/panthers-steelers-trade-turnovers-in-absurd-sequence-with-2-forced-fumbles-and-an-interception-in-4-snaps-204806428.html",
    "published": "2026-12-27T20:48:06.000Z",
@@ -1130,15 +1139,6 @@
    "blurb": "Michael Morales wants to become a two-division Ultimate Fighting Championship ruler, but he plans to establish himself at welterweight before moving up.",
    "source": "YAHOO",
    "league": "UFC"
-  },
-  {
-   "headline": "Source: Ole Miss' Austin Thomas changes mind, won't be taking UNC GM job",
-   "link": "https://www.espn.com/college-football/story/_/id/50893710/ole-miss-austin-thomas-taking-unc-gm-job",
-   "published": "2026-12-27T20:39:45Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2020%2F0226%2Fr671838_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Ole Miss general manager Austin Thomas has changed his mind and has decided not to take the North Carolina football GM job, a source confirmed to ESPN.",
-   "league": "CFB"
   },
   {
    "headline": "Tommy DeVito, multiple Patriots starters benched during blowout vs. Jets",
@@ -1475,8 +1475,8 @@
   }
  ],
  "source_mix": {
-  "YAHOO": 65,
   "ESPN": 59,
+  "YAHOO": 65,
   "CBS": 36
  },
  "degraded_sources": []
