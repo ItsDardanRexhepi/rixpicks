@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T22:16:01.352000+00:00",
+ "generated_at": "2026-12-27T22:30:48.870000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "TEN @ LV",
      "commence": "2026-12-27T21:05Z",
      "status": "in",
-     "detail": "1:01 - 2nd",
-     "score": "TEN 0 - LV 10",
+     "detail": "Halftime",
+     "score": "TEN 0 - LV 13",
      "away_to": null,
      "home_to": null
     },
@@ -20,8 +20,8 @@
      "matchup": "SF @ KC",
      "commence": "2026-12-27T21:25Z",
      "status": "in",
-     "detail": "8:12 - 2nd",
-     "score": "SF 6 - KC 3",
+     "detail": "1:57 - 2nd",
+     "score": "SF 6 - KC 6",
      "away_to": null,
      "home_to": null
     }
@@ -35,8 +35,8 @@
      "matchup": "OKC @ HOU",
      "commence": "2026-12-27T20:30Z",
      "status": "in",
-     "detail": "4:20 - 3rd",
-     "score": "OKC 76 - HOU 74",
+     "detail": "End of 3rd",
+     "score": "OKC 88 - HOU 79",
      "away_to": null,
      "home_to": null
     },
@@ -106,7 +106,7 @@
      "matchup": "PHI @ CHI",
      "commence": "2026-12-27T20:00Z",
      "status": "in",
-     "detail": "10:53 - 3rd",
+     "detail": "4:36 - 3rd",
      "score": "PHI 0 - CHI 1",
      "away_to": null,
      "home_to": null
@@ -116,8 +116,8 @@
      "matchup": "NYR @ STL",
      "commence": "2026-12-27T22:00Z",
      "status": "in",
-     "detail": "15:50 - 1st",
-     "score": "NYR 0 - STL 0",
+     "detail": "8:02 - 1st",
+     "score": "NYR 1 - STL 0",
      "away_to": null,
      "home_to": null
     },
@@ -162,19 +162,17 @@
      "espn_event_id": "401928799",
      "matchup": "OLLU @ SHSU",
      "commence": "2026-12-27T20:30Z",
-     "status": "in",
-     "detail": "2:02 - 2nd",
-     "score": "OLLU 65 - SHSU 89",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "OLLU 70 - SHSU 94"
     },
     {
      "espn_event_id": "401920083",
      "matchup": "MCD @ GMU",
      "commence": "2026-12-27T21:00Z",
      "status": "in",
-     "detail": "13:16 - 2nd",
-     "score": "MCD 24 - GMU 64",
+     "detail": "6:06 - 2nd",
+     "score": "MCD 29 - GMU 78",
      "away_to": null,
      "home_to": null
     },
