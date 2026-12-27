@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T23:16:00.958000+00:00",
+ "generated_at": "2026-12-27T23:45:51.703000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,7 +10,7 @@
      "matchup": "TEN @ LV",
      "commence": "2026-12-27T21:05Z",
      "status": "in",
-     "detail": "0:54 - 3rd",
+     "detail": "4:44 - 4th",
      "score": "TEN 3 - LV 16",
      "away_to": null,
      "home_to": null
@@ -20,10 +20,18 @@
      "matchup": "SF @ KC",
      "commence": "2026-12-27T21:25Z",
      "status": "in",
-     "detail": "3:58 - 3rd",
-     "score": "SF 6 - KC 13",
+     "detail": "8:36 - 4th",
+     "score": "SF 9 - KC 13",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401873154",
+     "matchup": "JAX @ DAL",
+     "commence": "2026-12-28T01:20Z",
+     "status": "pre",
+     "detail": "12/27 - 5:20 PM PT",
+     "score": "JAX 0 - DAL 0"
     }
    ]
   },
@@ -43,8 +51,8 @@
      "matchup": "WAS @ CLE",
      "commence": "2026-12-27T23:00Z",
      "status": "in",
-     "detail": "8:44 - 1st",
-     "score": "WAS 3 - CLE 11",
+     "detail": "8:59 - 2nd",
+     "score": "WAS 37 - CLE 35",
      "away_to": null,
      "home_to": null
     },
@@ -53,8 +61,8 @@
      "matchup": "CHA @ MIA",
      "commence": "2026-12-27T23:00Z",
      "status": "in",
-     "detail": "8:52 - 1st",
-     "score": "CHA 5 - MIA 9",
+     "detail": "9:02 - 2nd",
+     "score": "CHA 35 - MIA 51",
      "away_to": null,
      "home_to": null
     },
@@ -63,8 +71,8 @@
      "matchup": "BKN @ NY",
      "commence": "2026-12-27T23:00Z",
      "status": "in",
-     "detail": "10:35 - 1st",
-     "score": "BKN 0 - NY 4",
+     "detail": "10:06 - 2nd",
+     "score": "BKN 40 - NY 36",
      "away_to": null,
      "home_to": null
     },
@@ -73,8 +81,8 @@
      "matchup": "MIL @ ORL",
      "commence": "2026-12-27T23:00Z",
      "status": "in",
-     "detail": "8:41 - 1st",
-     "score": "MIL 10 - ORL 10",
+     "detail": "8:52 - 2nd",
+     "score": "MIL 31 - ORL 35",
      "away_to": null,
      "home_to": null
     },
@@ -83,8 +91,8 @@
      "matchup": "UTAH @ SAC",
      "commence": "2026-12-27T23:00Z",
      "status": "in",
-     "detail": "8:32 - 1st",
-     "score": "UTAH 5 - SAC 10",
+     "detail": "9:43 - 2nd",
+     "score": "UTAH 46 - SAC 30",
      "away_to": null,
      "home_to": null
     },
@@ -111,6 +119,14 @@
      "status": "pre",
      "detail": "12/27 - 5:00 PM PT",
      "score": "IND 0 - DEN 0"
+    },
+    {
+     "espn_event_id": "401910204",
+     "matchup": "MIN @ GS",
+     "commence": "2026-12-28T01:30Z",
+     "status": "pre",
+     "detail": "12/27 - 5:30 PM PT",
+     "score": "MIN 0 - GS 0"
     }
    ]
   },
@@ -130,8 +146,8 @@
      "matchup": "NYR @ STL",
      "commence": "2026-12-27T22:00Z",
      "status": "in",
-     "detail": "13:06 - 2nd",
-     "score": "NYR 2 - STL 1",
+     "detail": "1:03 - 2nd",
+     "score": "NYR 3 - STL 1",
      "away_to": null,
      "home_to": null
     },
@@ -140,8 +156,8 @@
      "matchup": "EDM @ CBJ",
      "commence": "2026-12-27T23:00Z",
      "status": "in",
-     "detail": "15:26 - 1st",
-     "score": "EDM 1 - CBJ 0",
+     "detail": "End of 1st",
+     "score": "EDM 1 - CBJ 1",
      "away_to": null,
      "home_to": null
     },
