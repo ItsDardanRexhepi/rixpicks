@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T18:15:47.963000+00:00",
+ "generated_at": "2026-12-27T18:46:07.009999+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "TB @ ATL",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "7:18 - 1st",
-     "score": "TB 7 - ATL 0",
+     "detail": "9:47 - 2nd",
+     "score": "TB 10 - ATL 3",
      "away_to": null,
      "home_to": null
     },
@@ -20,8 +20,8 @@
      "matchup": "LAC @ MIA",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "7:38 - 1st",
-     "score": "LAC 3 - MIA 0",
+     "detail": "13:26 - 2nd",
+     "score": "LAC 6 - MIA 0",
      "away_to": null,
      "home_to": null
     },
@@ -30,8 +30,8 @@
      "matchup": "ARI @ NO",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "11:12 - 1st",
-     "score": "ARI 0 - NO 0",
+     "detail": "0:39 - 1st",
+     "score": "ARI 3 - NO 7",
      "away_to": null,
      "home_to": null
     },
@@ -40,8 +40,8 @@
      "matchup": "NE @ NYJ",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "8:54 - 1st",
-     "score": "NE 0 - NYJ 0",
+     "detail": "9:13 - 2nd",
+     "score": "NE 0 - NYJ 7",
      "away_to": null,
      "home_to": null
     },
@@ -50,7 +50,7 @@
      "matchup": "CAR @ PIT",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "11:03 - 1st",
+     "detail": "15:00 - 2nd",
      "score": "CAR 0 - PIT 0",
      "away_to": null,
      "home_to": null
@@ -60,10 +60,23 @@
      "matchup": "CLE @ BAL",
      "commence": "2026-12-27T18:00Z",
      "status": "in",
-     "detail": "10:15 - 1st",
-     "score": "CLE 0 - BAL 7",
+     "detail": "14:10 - 2nd",
+     "score": "CLE 6 - BAL 7",
      "away_to": null,
      "home_to": null
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
+    {
+     "espn_event_id": "401910195",
+     "matchup": "OKC @ HOU",
+     "commence": "2026-12-27T20:30Z",
+     "status": "pre",
+     "detail": "12/27 - 12:30 PM PT",
+     "score": "OKC 0 - HOU 0"
     }
    ]
   },
@@ -98,6 +111,14 @@
      "status": "pre",
      "detail": "12/27 - 12:00 PM PT",
      "score": "MOBU 0 - SLU 0"
+    },
+    {
+     "espn_event_id": "401928799",
+     "matchup": "OLLU @ SHSU",
+     "commence": "2026-12-27T20:30Z",
+     "status": "pre",
+     "detail": "12/27 - 12:30 PM PT",
+     "score": "OLLU 0 - SHSU 0"
     }
    ]
   }
