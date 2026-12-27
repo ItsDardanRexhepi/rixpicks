@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T16:30:43.368999+00:00",
+ "generated_at": "2026-12-27T17:00:57.104999+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -52,6 +52,19 @@
      "status": "pre",
      "detail": "12/27 - 10:00 AM PT",
      "score": "CLE 0 - BAL 0"
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "games": [
+    {
+     "espn_event_id": "401925784",
+     "matchup": "CLRY @ DUQ",
+     "commence": "2026-12-27T19:00Z",
+     "status": "pre",
+     "detail": "12/27 - 11:00 AM PT",
+     "score": "CLRY 0 - DUQ 0"
     }
    ]
   }
