@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T04:45:44.228Z",
+ "generated_at": "2026-12-27T04:51:07.404Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,6 +95,15 @@
   ],
   "football/nfl": [
    {
+    "headline": "Seahawks play Grinch, troll Rams multiple times after Christmas win",
+    "link": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas",
+    "published": "2026-12-27T04:40:14.000Z",
+    "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1226%252Fr1764246_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+    "source": "ESPN",
+    "league": "NFL"
+   },
+   {
     "headline": "The Bears can win the NFC North with a Week 17 win over the Lions",
     "link": "https://sports.yahoo.com/nfl/articles/bears-win-nfc-north-week-043607846.html",
     "published": "2026-12-27T04:36:07.000Z",
@@ -173,15 +182,6 @@
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Ffootball%2Fnfl%2Fevents%2F401873147.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "\u2014 Jayden Daniels threw the tiebreaking 22-yard touchdown pass to Antonio Williams with 6:25 left, as the Washington Commanders bounced back from a crushing loss to beat the ",
-    "league": "NFL"
-   },
-   {
-    "headline": "Former Bengals DC Lou Anarumo congratulates Joe Burrow after win vs. Colts",
-    "link": "https://sports.yahoo.com/nfl/articles/former-bengals-dc-lou-anarumo-041410282.html",
-    "published": "2026-12-27T04:14:10.000Z",
-    "image": "",
-    "blurb": "The two were instrumental in leading the Bengals to back-to-back AFC CHampionship games.",
-    "source": "YAHOO",
     "league": "NFL"
    }
   ],
@@ -1114,6 +1114,15 @@
  },
  "latest": [
   {
+   "headline": "Seahawks play Grinch, troll Rams multiple times after Christmas win",
+   "link": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas",
+   "published": "2026-12-27T04:40:14.000Z",
+   "image": "https://images.weserv.nl/?url=a1.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1226%252Fr1764246_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+   "source": "ESPN",
+   "league": "NFL"
+  },
+  {
    "headline": "The Bears can win the NFC North with a Week 17 win over the Lions",
    "link": "https://sports.yahoo.com/nfl/articles/bears-win-nfc-north-week-043607846.html",
    "published": "2026-12-27T04:36:07.000Z",
@@ -1157,15 +1166,6 @@
    "blurb": "Islanders 19-year-old star Matthew Schaefer scored two goals on his first two shifts, setting several records for a defenseman in the process.",
    "source": "ESPN",
    "league": "NHL"
-  },
-  {
-   "headline": "Anthony Richardson's progress stalls in Colts' turnover-filled loss to Bengals",
-   "link": "https://www.espn.com/nfl/story/_/id/50888793/colts-qb-richardson-keep-trying-turnover-laced-loss",
-   "published": "2026-12-27T04:31:52Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1227%2Fr1764516_600x600_1-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Indianapolis quarterback Anthony Richardson Sr., making his fourth start of the season, authored a five-turnover game in a 41-23 loss to the Cincinnati Bengals on Saturday, but he told reporters afterward he does not plan to back down and change his game.",
-   "league": "NFL"
   },
   {
    "headline": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
@@ -1475,9 +1475,9 @@
   }
  ],
  "source_mix": {
-  "YAHOO": 65,
-  "CBS": 36,
-  "ESPN": 59
+  "ESPN": 60,
+  "YAHOO": 64,
+  "CBS": 36
  },
  "degraded_sources": []
 }
