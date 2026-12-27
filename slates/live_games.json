@@ -1,10 +1,30 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T21:16:07.815000+00:00",
+ "generated_at": "2026-12-27T21:46:12.574000+00:00",
  "leagues": [
   {
    "league": "NFL",
    "games": [
+    {
+     "espn_event_id": "401873152",
+     "matchup": "TEN @ LV",
+     "commence": "2026-12-27T21:05Z",
+     "status": "in",
+     "detail": "15:00 - 2nd",
+     "score": "TEN 0 - LV 3",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401873153",
+     "matchup": "SF @ KC",
+     "commence": "2026-12-27T21:25Z",
+     "status": "in",
+     "detail": "4:32 - 1st",
+     "score": "SF 3 - KC 0",
+     "away_to": null,
+     "home_to": null
+    },
     {
      "espn_event_id": "401873146",
      "matchup": "TB @ ATL",
@@ -30,6 +50,14 @@
      "score": "ARI 16 - NO 41"
     },
     {
+     "espn_event_id": "401873151",
+     "matchup": "NE @ NYJ",
+     "commence": "2026-12-27T18:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "NE 0 - NYJ 34"
+    },
+    {
      "espn_event_id": "401873144",
      "matchup": "CAR @ PIT",
      "commence": "2026-12-27T18:00Z",
@@ -41,37 +69,9 @@
      "espn_event_id": "401873149",
      "matchup": "CLE @ BAL",
      "commence": "2026-12-27T18:00Z",
-     "status": "in",
-     "detail": "9:00 - OT",
-     "score": "CLE 20 - BAL 20",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401873151",
-     "matchup": "NE @ NYJ",
-     "commence": "2026-12-27T18:00Z",
      "status": "post",
-     "detail": "Final",
-     "score": "NE 0 - NYJ 34"
-    },
-    {
-     "espn_event_id": "401873152",
-     "matchup": "TEN @ LV",
-     "commence": "2026-12-27T21:05Z",
-     "status": "in",
-     "detail": "10:08 - 1st",
-     "score": "TEN 0 - LV 0",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401873153",
-     "matchup": "SF @ KC",
-     "commence": "2026-12-27T21:25Z",
-     "status": "pre",
-     "detail": "12/27 - 1:25 PM PT",
-     "score": "SF 0 - KC 0"
+     "detail": "Final/OT",
+     "score": "CLE 20 - BAL 23"
     }
    ]
   },
@@ -83,8 +83,8 @@
      "matchup": "OKC @ HOU",
      "commence": "2026-12-27T20:30Z",
      "status": "in",
-     "detail": "8:34 - 2nd",
-     "score": "OKC 38 - HOU 31",
+     "detail": "Halftime",
+     "score": "OKC 56 - HOU 60",
      "away_to": null,
      "home_to": null
     },
@@ -138,7 +138,7 @@
      "matchup": "PHI @ CHI",
      "commence": "2026-12-27T20:00Z",
      "status": "in",
-     "detail": "14:26 - 2nd",
+     "detail": "End of 2nd",
      "score": "PHI 0 - CHI 0",
      "away_to": null,
      "home_to": null
@@ -169,8 +169,8 @@
      "matchup": "MOBU @ SLU",
      "commence": "2026-12-27T20:00Z",
      "status": "in",
-     "detail": "16:48 - 2nd",
-     "score": "MOBU 35 - SLU 58",
+     "detail": "7:14 - 2nd",
+     "score": "MOBU 49 - SLU 86",
      "away_to": null,
      "home_to": null
     },
@@ -179,8 +179,8 @@
      "matchup": "OLLU @ SHSU",
      "commence": "2026-12-27T20:30Z",
      "status": "in",
-     "detail": "2:02 - 1st",
-     "score": "OLLU 29 - SHSU 47",
+     "detail": "14:49 - 2nd",
+     "score": "OLLU 42 - SHSU 62",
      "away_to": null,
      "home_to": null
     },
@@ -189,8 +189,8 @@
      "matchup": "MCD @ GMU",
      "commence": "2026-12-27T21:00Z",
      "status": "in",
-     "detail": "13:38 - 1st",
-     "score": "MCD 8 - GMU 16",
+     "detail": "Halftime",
+     "score": "MCD 18 - GMU 45",
      "away_to": null,
      "home_to": null
     },
