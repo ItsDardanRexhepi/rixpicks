@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T22:01:10.158000+00:00",
+ "generated_at": "2026-12-27T22:16:01.352000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,7 +10,7 @@
      "matchup": "TEN @ LV",
      "commence": "2026-12-27T21:05Z",
      "status": "in",
-     "detail": "8:07 - 2nd",
+     "detail": "1:01 - 2nd",
      "score": "TEN 0 - LV 10",
      "away_to": null,
      "home_to": null
@@ -20,8 +20,8 @@
      "matchup": "SF @ KC",
      "commence": "2026-12-27T21:25Z",
      "status": "in",
-     "detail": "15:00 - 2nd",
-     "score": "SF 3 - KC 0",
+     "detail": "8:12 - 2nd",
+     "score": "SF 6 - KC 3",
      "away_to": null,
      "home_to": null
     }
@@ -35,8 +35,8 @@
      "matchup": "OKC @ HOU",
      "commence": "2026-12-27T20:30Z",
      "status": "in",
-     "detail": "9:59 - 3rd",
-     "score": "OKC 58 - HOU 61",
+     "detail": "4:20 - 3rd",
+     "score": "OKC 76 - HOU 74",
      "away_to": null,
      "home_to": null
     },
@@ -106,8 +106,18 @@
      "matchup": "PHI @ CHI",
      "commence": "2026-12-27T20:00Z",
      "status": "in",
-     "detail": "End of 2nd",
-     "score": "PHI 0 - CHI 0",
+     "detail": "10:53 - 3rd",
+     "score": "PHI 0 - CHI 1",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401893007",
+     "matchup": "NYR @ STL",
+     "commence": "2026-12-27T22:00Z",
+     "status": "in",
+     "detail": "15:50 - 1st",
+     "score": "NYR 0 - STL 0",
      "away_to": null,
      "home_to": null
     },
@@ -149,20 +159,12 @@
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401911260",
-     "matchup": "MOBU @ SLU",
-     "commence": "2026-12-27T20:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "MOBU 62 - SLU 104"
-    },
-    {
      "espn_event_id": "401928799",
      "matchup": "OLLU @ SHSU",
      "commence": "2026-12-27T20:30Z",
      "status": "in",
-     "detail": "9:22 - 2nd",
-     "score": "OLLU 59 - SHSU 74",
+     "detail": "2:02 - 2nd",
+     "score": "OLLU 65 - SHSU 89",
      "away_to": null,
      "home_to": null
     },
@@ -171,8 +173,8 @@
      "matchup": "MCD @ GMU",
      "commence": "2026-12-27T21:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "MCD 18 - GMU 45",
+     "detail": "13:16 - 2nd",
+     "score": "MCD 24 - GMU 64",
      "away_to": null,
      "home_to": null
     },
@@ -183,6 +185,14 @@
      "status": "post",
      "detail": "Final",
      "score": "CLRY 77 - DUQ 100"
+    },
+    {
+     "espn_event_id": "401911260",
+     "matchup": "MOBU @ SLU",
+     "commence": "2026-12-27T20:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "MOBU 62 - SLU 104"
     }
    ]
   }
