@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:00:58.479Z",
+ "generated_at": "2026-12-28T18:05:53.461Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -97,7 +97,7 @@
    {
     "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
     "link": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
-    "published": "2026-12-28T17:57:48Z",
+    "published": "2026-12-28T18:01:52Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1116%2Fr1746641_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Patriots coach Mike Vrabel said QB Drake Maye will not practice this week, indicating he's out Sunday vs. the Denver Broncos.",
@@ -187,19 +187,82 @@
   ],
   "football/college-football": [
    {
+    "headline": "Rare meteorological event threatening to dump rain on the Rose Bowl for just third time in game's history",
+    "link": "https://www.cbssports.com/college-football/news/rose-bowl-weather-rain/",
+    "published": "2026-12-28T18:03:48.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F7bce888c-0567-4905-83a2-2e09e06a98dd%2Frosebwol.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Weather could significantly alter the College Football Playoff quarterfinal between Texas and Wake Forest",
+    "source": "CBS",
+    "league": "CFB"
+   },
+   {
     "headline": "Sources: USC freshman DE Wafle not with team at Las Vegas Bowl",
     "link": "https://www.espn.com/college-football/story/_/id/50902046/sources-usc-freshman-de-wafle-not-team-las-vegas-bowl",
-    "published": "2026-12-28T17:53:57Z",
+    "published": "2026-12-28T17:59:00Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1007%2Fr1727386_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "USC star freshman defensive end Luke Wafle is not with the team at the Las Vegas Bowl, sources told ESPN's Pete Thamel on Monday.",
     "league": "CFB"
    },
    {
+    "headline": "NCAA extends transfer portal to Feb. 8 to comply with Protect College Sports Act",
+    "link": "https://sports.yahoo.com/college-football/breaking-news/article/ncaa-extends-transfer-portal-to-feb-8-to-comply-with-protect-college-sports-act-175736115.html",
+    "published": "2026-12-28T17:57:36.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/7bbd4e696a5da67999b6b7d9e4ebc9d2f9a7de792c22438c72882cc9529fb06e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb6684459-87db-4484-8812-61ae3f124bbd",
+    "blurb": "College football players will have more time to decide whether they want to transfer.",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
+   {
+    "headline": "USC's\u00a0Luke Wafle exploring a transfer? Star freshman EDGE's absence at Las Vegas Bowl raises questions",
+    "link": "https://www.cbssports.com/college-football/news/usc-luke-wafle-transfer/",
+    "published": "2026-12-28T17:48:22.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F817f2a54-3acf-4d68-8237-7bdbbc632670%2Fwafle.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Wafle would be one of the most coveted players in the portal should he decide to transfer",
+    "source": "CBS",
+    "league": "CFB"
+   },
+   {
+    "headline": "\ud83d\udd2e Predicting the score of every bowl game, including the CFP",
+    "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+    "published": "2026-12-28T17:57:50.000Z",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1206%252Fr1756598_2_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
+    "source": "ESPN",
+    "league": "CFB"
+   },
+   {
+    "headline": "Who will call Oklahoma State football offensive plays in Pop-Tarts Bowl?",
+    "link": "https://sports.yahoo.com/college-football/articles/call-oklahoma-state-football-offensive-175316105.html",
+    "published": "2026-12-28T17:53:16.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/0f46f40f848e0146d8fccb5b9a34ce7f48127189596ef53e51a7bcf56ae0d72a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_oklahoman_natl_articles_469%2Fc208aa5534390ff522e5ed9f9fc136e3.jpg",
+    "blurb": "On Nov. 30, Oklahoma State football offensive coordinator Sean Brophy left. Here is the Cowboys' plan to replae him for the Pop-Tarts Bowl.",
+    "source": "YAHOO",
+    "league": "CFB"
+   },
+   {
+    "headline": "College football transfer portal window extended in 2027 to comply with Protect College Sports Act, per report",
+    "link": "https://www.cbssports.com/college-football/news/college-football-transfer-portal-window-extended-2027-protect-college-sports-act/",
+    "published": "2026-12-28T17:32:41.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2025%2F11%2F21%2Fe2833459-503b-4eb9-9ea5-8de64980816a%2Fncaa-general-logo.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Prepare for the wild, wild west in college football's form of no-holds-barred free agency this cycle, with the window now extended by two weeks",
+    "source": "CBS",
+    "league": "CFB"
+   },
+   {
+    "headline": "USC freshman DE Wafle not with team at Las Vegas Bowl, sources say",
+    "link": "https://www.espn.com/college-football/story/_/id/50902046/sources-usc-freshman-de-wafle-not-team-las-vegas-bowl",
+    "published": "2026-12-28T17:57:49.000Z",
+    "image": "",
+    "blurb": "USC star freshman defensive end Luke Wafle is not with the team at the Las Vegas Bowl, sources told ESPN's Pete Thamel on Monday.",
+    "source": "ESPN",
+    "league": "CFB"
+   },
+   {
     "headline": "Insider sends Deion Sanders hot seat warning entering 2027 season",
     "link": "https://sports.yahoo.com/college-football/articles/insider-sends-deion-sanders-hot-174723729.html",
     "published": "2026-12-28T17:47:23.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/3f04c7b63df512a95c7fb8b0b93d1849ea68e883670b457786837d313b2eed8f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Fa804b129a3d6b8a5ecc62008ae2b7f12.jpg",
+    "image": "",
     "blurb": "Although Deion Sanders avoided dismissal as Colorado\u2019s head coach, an insider warns he may be fired ahead of the 2027 season. Colorado finished 5-7 this fall, two wins better than their 3-9 record in 2025. After a season-opening win over Georgia Tech and a dominant win over Weber",
     "source": "YAHOO",
     "league": "CFB"
@@ -211,69 +274,6 @@
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F27%2F0daa7040-ed2e-42f6-960f-e6c3c7423c6e%2Fmensahmiami.png&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The Hurricanes' Heisman finalist faces a critical decision following this week's CFP quarterfinal",
     "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "Michael Irvin delivers inspirational pep talk to Miami before it faces Utah",
-    "link": "https://www.espn.com/video/clip/_/id/50901858/michael-irvin-delivers-inspirational-pep-talk-miami-faces-utah",
-    "published": "2026-12-28T17:41:38Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1228%2Fss_20261228_121749635_3808351%2Fss_20261228_121749635_3808351.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Michael Irvin delivers inspirational pep talk to Miami before it faces Utah",
-    "league": "CFB"
-   },
-   {
-    "headline": "DE Luke Wafle is reportedly not with No. 12 Trojans ahead of bowl game vs. No. 21 Ole Miss",
-    "link": "https://sports.yahoo.com/college-football/breaking-news/article/de-luke-wafle-is-reportedly-not-with-no-12-trojans-ahead-of-bowl-game-vs-no-21-ole-miss-174151988.html",
-    "published": "2026-12-28T17:41:51.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/c18bcda2a5820c79a59efecc1e3db5119403117e60060fe52ba8e265c3ccd371/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3f61258f-9854-4808-aca1-78828e75995b",
-    "blurb": "Wafle tallied 31 tackles and 6.0 sacks in 12 games this season.",
-    "source": "YAHOO",
-    "league": "CFB"
-   },
-   {
-    "headline": "College football coaching carousel grades: Marks for every FBS hire in the 2026-27 cycle",
-    "link": "https://www.cbssports.com/college-football/news/college-football-coaching-carousel-grades-all-fbs-hires-2026-27-cycle/",
-    "published": "2026-12-28T15:41:18.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F170cece6-62a0-4aad-8ed6-b3c08dd27e68%2Fjake-dickert-michigan.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "A shallow candidate pool sparked unconventional moves, from Philip Rivers landing at NC State and high school coaches getting nods to veteran retreads getting another shot",
-    "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "Notre Dame vs. time: How the Irish are dealing with the playoff layoff",
-    "link": "https://www.espn.com/college-football/story/_/id/50883569/notre-dame-playoff-layoff-iowa",
-    "published": "2026-12-28T17:29:19.000Z",
-    "image": "",
-    "blurb": "CFP quarterfinal teams that earned a bye are 1-7 in the 12-team era. Coaches who have dealt with the extended break offer advice.",
-    "source": "ESPN",
-    "league": "CFB"
-   },
-   {
-    "headline": "New OU football OC Jason Witten prepares for his toughest playcalling challenge yet against Wisconsin",
-    "link": "https://sports.yahoo.com/college-football/articles/ou-football-oc-jason-witten-173200248.html",
-    "published": "2026-12-28T17:32:00.000Z",
-    "image": "",
-    "blurb": "Jason Witten exceeded expectations and play-called his way into the full-time offensive coordinator role for the Sooners in their final four games this season \u2014 four wins and three over ranked opponents. However, in OU\u2019s bowl game this week, he will have his toughest challenge ye",
-    "source": "YAHOO",
-    "league": "CFB"
-   },
-   {
-    "headline": "Duke vs. Arizona Holiday Bowl odds, picks, parlay: Hardwood bluebloods finally clash on the gridiron Monday",
-    "link": "https://www.cbssports.com/betting/news/duke-vs-arizona-holiday-bowl-odds-picks-parlay-hardwood-bluebloods-finally-clash-on-the-gridiron-monday/",
-    "published": "2026-12-28T13:54:48.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2Ff3789999-5e39-49a2-96b9-965481c8a977%2Fnoah-fifita-cbs.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Odds, spread, prediction and opt-out news as Noah Fifita and the No. 16 Wildcats face Nate Sheppard and the Blue Devils in San Diego",
-    "source": "CBS",
-    "league": "CFB"
-   },
-   {
-    "headline": "Wake Forest hires Florida QB coach Joe Craddock as offensive coordinator",
-    "link": "https://www.espn.com/college-football/story/_/id/50901688/wake-forest-hires-florida-qb-coach-joe-craddock-oc",
-    "published": "2026-12-28T17:23:38Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2016%2F0502%2Fr79406_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Wake Forest has hired Florida quarterbacks coach Joe Craddock as its new offensive coordinator.",
     "league": "CFB"
    }
   ],
@@ -371,12 +371,12 @@
   ],
   "basketball/nba": [
    {
-    "headline": "Anthony Davis trade guide: Risks, rewards and five deal proposals",
-    "link": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "published": "2026-12-28T17:56:27.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1206%252Fr1756601_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "A Davis deal seems like a matter of when, not if. We have every angle covered, including five blockbusters the Wizards could consider.",
+    "headline": "Fantasy adds, NBA bets to make for Monday: Big night ahead for Yaxel Lendeborg?",
+    "link": "https://www.espn.com/fantasy/basketball/story/_/id/50901680/fantasy-basketball-tips-nba-betting-picks-today",
+    "published": "2026-12-28T18:02:01Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1228%2Fr1764995_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
     "league": "NBA"
    },
    {
@@ -398,12 +398,12 @@
     "league": "NBA"
    },
    {
-    "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-    "link": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-    "published": "2026-12-28T16:33:56Z",
+    "headline": "Anthony Davis trade guide: Risks, rewards and five deal proposals",
+    "link": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
+    "published": "2026-12-28T17:56:27.000Z",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1206%252Fr1756601_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "A Davis deal seems like a matter of when, not if. We have every angle covered, including five blockbusters the Wizards could consider.",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1015%2Fr1731334_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
     "league": "NBA"
    },
    {
@@ -425,12 +425,12 @@
     "league": "NBA"
    },
    {
-    "headline": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
-    "link": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "published": "2026-12-28T15:43:59Z",
+    "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+    "link": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+    "published": "2026-12-28T16:33:56Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1206%2Fr1756601_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "An Anthony Davis deal seems like a matter of when, not if. We have every angle covered, including five blockbusters the Wizards could consider.",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1015%2Fr1731334_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
     "league": "NBA"
    },
    {
@@ -452,12 +452,12 @@
     "league": "NBA"
    },
    {
-    "headline": "The biggest lesson from the Bucks' salary cap scandal",
-    "link": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
-    "published": "2026-12-28T14:37:24.000Z",
-    "image": "",
-    "blurb": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep.",
+    "headline": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
+    "link": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
+    "published": "2026-12-28T15:43:59Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1206%2Fr1756601_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "An Anthony Davis deal seems like a matter of when, not if. We have every angle covered, including five blockbusters the Wizards could consider.",
     "league": "NBA"
    }
   ],
@@ -472,11 +472,11 @@
     "league": "NHL"
    },
    {
-    "headline": "Lightning @ Hurricanes: Preview and Game Thread",
-    "link": "https://sports.yahoo.com/nhl/articles/lightning-hurricanes-preview-game-thread-171203145.html",
-    "published": "2026-12-28T17:12:03.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/bd17cabe50a43dac2130e5a2d02f558533ab096c2d565888c9d2d9eb0f1d03f1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F58d353b2791ea83afeea00e04d25f719.jpg",
-    "blurb": "The Carolina Hurricanes play game one of a back-to-back situation as the Tampa Bay Lightning visit the Lenovo Center Monday night. Game time is 7 P.M. The team flies to Pittsburgh after the game and will do battle with the Penguins again on Tuesday night. The Canes are coming off",
+    "headline": "Line Combinations: Jets vs. Sharks",
+    "link": "https://sports.yahoo.com/nhl/articles/line-combinations-jets-vs-sharks-173319399.html",
+    "published": "2026-12-28T17:33:19.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/6e7ad9913051530e872b9484c7d94a77b0bb72d562ba452829368b282e40e32d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_winnipeg_jets_articles_459%2F7b9ccb4449fd6aabcc7aef2ec9ef4cfb.jpg",
+    "blurb": "Dylan DeMelo anchors a finally healthy blueline as the surging Jets host San Jose, featuring a high-stakes clash between golden Swedish rookies Viggo Bj\u00f6rck and Ivar Stenberg.",
     "source": "YAHOO",
     "league": "NHL"
    },
@@ -499,11 +499,11 @@
     "league": "NHL"
    },
    {
-    "headline": "Rookie Sandis Vilmanis Expected Back In Florida's Lineup As Panthers Host Nashville Looking To Take Over First In Atlantic Division",
-    "link": "https://sports.yahoo.com/nhl/articles/rookie-sandis-vilmanis-expected-back-154751510.html",
-    "published": "2026-12-28T15:47:51.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/09099dbd64346b6abecda5f44b06483e75ba8a160dc2591c92445f886d71a5f3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_florida_panthers_articles_782%2F2dc2b7fa1e80e1997a027326a588919c.jpg",
-    "blurb": "Florida can seize the Atlantic Division lead with a regulation or overtime win tonight as the surging Panthers are expected to welcome back a dynamic young winger to bolster their deep forward ranks.",
+    "headline": "Lightning @ Hurricanes: Preview and Game Thread",
+    "link": "https://sports.yahoo.com/nhl/articles/lightning-hurricanes-preview-game-thread-171203145.html",
+    "published": "2026-12-28T17:12:03.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/bd17cabe50a43dac2130e5a2d02f558533ab096c2d565888c9d2d9eb0f1d03f1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F58d353b2791ea83afeea00e04d25f719.jpg",
+    "blurb": "The Carolina Hurricanes play game one of a back-to-back situation as the Tampa Bay Lightning visit the Lenovo Center Monday night. Game time is 7 P.M. The team flies to Pittsburgh after the game and will do battle with the Penguins again on Tuesday night. The Canes are coming off",
     "source": "YAHOO",
     "league": "NHL"
    },
@@ -526,11 +526,11 @@
     "league": "NHL"
    },
    {
-    "headline": "Wild's Zach Bogosian Out With Lower-Body Injury, Matt Kiersted Returns To Lineup",
-    "link": "https://sports.yahoo.com/nhl/articles/wilds-zach-bogosian-lower-body-153004137.html",
-    "published": "2026-12-28T15:30:04.000Z",
+    "headline": "Rookie Sandis Vilmanis Expected Back In Florida's Lineup As Panthers Host Nashville Looking To Take Over First In Atlantic Division",
+    "link": "https://sports.yahoo.com/nhl/articles/rookie-sandis-vilmanis-expected-back-154751510.html",
+    "published": "2026-12-28T15:47:51.000Z",
     "image": "",
-    "blurb": "Zach Bogosian will miss Monday's game with a lower-body injury, giving Matt Kiersted another opportunity to prove he belongs in Minnesota's everyday lineup.",
+    "blurb": "Florida can seize the Atlantic Division lead with a regulation or overtime win tonight as the surging Panthers are expected to welcome back a dynamic young winger to bolster their deep forward ranks.",
     "source": "YAHOO",
     "league": "NHL"
    },
@@ -555,6 +555,24 @@
   ],
   "basketball/mens-college-basketball": [
    {
+    "headline": "College basketball rankings: Arizona gets back to work in preparation for Big 12 opener",
+    "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-arizona-top-25-and-1-big-12/",
+    "published": "2026-12-28T18:01:57.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F413778d5-b465-4e61-867e-ddbce33ff636%2Farizona-top25-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "The Wildcats, ranked No. 9 in the CBS Sports Top 25 And 1, are 11-2 heading into Monday's game vs. Incarnate Word",
+    "source": "CBS",
+    "league": "NCAAB"
+   },
+   {
+    "headline": "Villanova's Devin Royal suspended indefinitely after high-speed car chase, arrest",
+    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50902060/villanova-royal-suspended-indefinitely-car-chase-arrest",
+    "published": "2026-12-28T17:59:11Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763644_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Villanova forward Devin Royal has been suspended indefinitely in the wake of last week's arrest stemming from a high-speed car chase in Ohio.",
+    "league": "NCAAB"
+   },
+   {
     "headline": "Florida holds onto top-10 ranking in USA TODAY Sports Coaches Poll",
     "link": "https://sports.yahoo.com/mens-college-basketball/articles/florida-holds-onto-top-10-174728997.html",
     "published": "2026-12-28T17:47:28.000Z",
@@ -564,11 +582,11 @@
     "league": "NCAAB"
    },
    {
-    "headline": "College basketball rankings: Arizona gets back to work in preparation for Big 12 opener",
-    "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-arizona-top-25-and-1-big-12/",
-    "published": "2026-12-28T15:40:37.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F413778d5-b465-4e61-867e-ddbce33ff636%2Farizona-top25-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The Wildcats, ranked No. 9 in the CBS Sports Top 25 And 1, are 11-2 heading into Monday's game vs. Incarnate Word",
+    "headline": "College basketball rankings: Kentucky sneaks back into Coaches Poll as Texas Tech and Utah State drop",
+    "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-coaches-poll-kentucky-texas-tech-utah-state-drop/",
+    "published": "2026-12-28T17:50:33.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F3ba682ee-28e0-43c8-b609-b747feb9b4b4%2Fgettyimages-2310516275.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "A hot and resurgent Kentucky team has re-entered the Coaches Poll in its final version of 2026",
     "source": "CBS",
     "league": "NCAAB"
    },
@@ -603,7 +621,7 @@
     "headline": "Bracketology: Houston, Arizona -- even Baylor! -- have the Big 12 thriving",
     "link": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
     "published": "2026-12-28T14:57:04.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1221%2Fr1762941_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "image": "",
     "blurb": "There's a lot to like about the Big 12's chances, from top-liners and title contenders to the lowest seeds.",
     "source": "ESPN",
     "league": "NCAAB"
@@ -624,24 +642,6 @@
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F24%2F8424dc53-3fd9-47ca-8f0f-e96df92bbd64%2Fuconn-top25.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The Huskies are No. 17 in the Top 25 And 1, but are battling health concerns as Big East play begins",
     "source": "CBS",
-    "league": "NCAAB"
-   },
-   {
-    "headline": "AP Top 25 men's poll breakdown: Kentucky is back, Illinois remains No. 1",
-    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50848650/ap-mens-top-25-poll-reaction-week-7",
-    "published": "2026-12-28T14:57:04.000Z",
-    "image": "",
-    "blurb": "Kentucky is ranked once again after beating Louisville.",
-    "source": "ESPN",
-    "league": "NCAAB"
-   },
-   {
-    "headline": "Where Rick Barnes, Tennessee basketball rank in top 25 polls",
-    "link": "https://sports.yahoo.com/mens-college-basketball/articles/where-rick-barnes-tennessee-basketball-173252333.html",
-    "published": "2026-12-28T17:32:52.000Z",
-    "image": "",
-    "blurb": "Tennessee basketball moved down one spot in the USA TODAY Sports Coaches Poll on Dec. 28.",
-    "source": "YAHOO",
     "league": "NCAAB"
    }
   ],
@@ -705,11 +705,11 @@
   ],
   "golf/pga": [
    {
-    "headline": "One PGA Tour win, five missed cuts: The bizarre story of a $720,000 season",
-    "link": "https://sports.yahoo.com/golf/articles/one-pga-tour-win-five-170049377.html",
-    "published": "2026-12-28T17:00:49.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/78db254555c74f718bf36ff8524ddc70d93b826bc8ad53a444dc6cf9dd25b898/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_golfweek_articles_635%2Fc4db20f9e5229647619b866cabb02bee.jpg",
-    "blurb": "Imagine playing six times on the PGA Tour in 2026 and missing the cut in five of them. And then winning the other one.",
+    "headline": "Next year, the PGA Tour will look very different. Here's how",
+    "link": "https://sports.yahoo.com/golf/articles/next-pga-tour-look-very-174935514.html",
+    "published": "2026-12-28T17:49:35.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/c0b528192c685251ca3abfc26d48fefdd1fbbf777628c179bd60f058bcfe5871/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2Fad97e7a76bc4b91e81420c78f07c3bc9",
+    "blurb": "The PGA Tour's competitive structure is shifting in real time.",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -732,11 +732,11 @@
     "league": "PGA"
    },
    {
-    "headline": "\u2018Rushed to his West Palm Beach golf club\u2019: Donald Trump seen golfing just hours before Cuba strikes",
-    "link": "https://www.yahoo.com/news/politics/articles/rushed-west-palm-beach-golf-163330598.html",
-    "published": "2026-12-28T16:33:30.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/09155c2eb0cd5d969d52ced6a2a1db7fd6c8dd286cc47e87a0994ac8c5a790f6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_comeback_288%2F1b3624aad67acb9f26532668058c2f69.jpg",
-    "blurb": "President Donald Trump is an avid golfer, and it seems like even an impending armed conflict couldn\u2019t keep him off the golf course this weekend. Trump has spent the holidays at Mar-a-Lago, and he has made plenty of trips to his West Palm Beach golf club along the way, even as ten",
+    "headline": "One PGA Tour win, five missed cuts: The bizarre story of a $720,000 season",
+    "link": "https://sports.yahoo.com/golf/articles/one-pga-tour-win-five-170049377.html",
+    "published": "2026-12-28T17:00:49.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/78db254555c74f718bf36ff8524ddc70d93b826bc8ad53a444dc6cf9dd25b898/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_golfweek_articles_635%2Fc4db20f9e5229647619b866cabb02bee.jpg",
+    "blurb": "Imagine playing six times on the PGA Tour in 2026 and missing the cut in five of them. And then winning the other one.",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -759,11 +759,11 @@
     "league": "PGA"
    },
    {
-    "headline": "Golf's 2026 year in review: From Rory's back-to-back Masters wins to Nelly's double majors and Tiger's return",
-    "link": "https://sports.yahoo.com/golf/articles/golfs-2026-review-rorys-back-155738499.html",
-    "published": "2026-12-28T15:57:38.000Z",
+    "headline": "\u2018Rushed to his West Palm Beach golf club\u2019: Donald Trump seen golfing just hours before Cuba strikes",
+    "link": "https://www.yahoo.com/news/politics/articles/rushed-west-palm-beach-golf-163330598.html",
+    "published": "2026-12-28T16:33:30.000Z",
     "image": "",
-    "blurb": "The sport of golf saw everything in 2026, including Rory McIlroy winning a rare second consecutive Masters title, Nelly Korda winning back-to-back majors, LIV disbanding, the PGA Tour getting an overhaul, and Tiger Woods returning. Here's your high-level golf year in review.",
+    "blurb": "President Donald Trump is an avid golfer, and it seems like even an impending armed conflict couldn\u2019t keep him off the golf course this weekend. Trump has spent the holidays at Mar-a-Lago, and he has made plenty of trips to his West Palm Beach golf club along the way, even as ten",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -786,11 +786,11 @@
     "league": "PGA"
    },
    {
-    "headline": "How a journey to the weirdest club in golf changed my golf year for good",
-    "link": "https://sports.yahoo.com/golf/articles/journey-weirdest-club-golf-changed-024609314.html",
-    "published": "2026-12-28T02:46:09.000Z",
+    "headline": "Golf's 2026 year in review: From Rory's back-to-back Masters wins to Nelly's double majors and Tiger's return",
+    "link": "https://sports.yahoo.com/golf/articles/golfs-2026-review-rorys-back-155738499.html",
+    "published": "2026-12-28T15:57:38.000Z",
     "image": "",
-    "blurb": "The best course I played in 2026 was Old Barnwell - a South Carolina golf retreat with a course unlike anything I've seen in the U.S.",
+    "blurb": "The sport of golf saw everything in 2026, including Rory McIlroy winning a rare second consecutive Masters title, Nelly Korda winning back-to-back majors, LIV disbanding, the PGA Tour getting an overhaul, and Tiger Woods returning. Here's your high-level golf year in review.",
     "source": "YAHOO",
     "league": "PGA"
    }
@@ -858,7 +858,7 @@
     "headline": "NASCAR Charters Were $2 Million in 2018; Now, Brad Keselowski Says They Are $150 Million",
     "link": "https://sports.yahoo.com/nascar/articles/nascar-charters-were-2-million-132921786.html",
     "published": "2026-12-28T13:29:21.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/fb588c20558a3b81f19f6f36780a84778c95c9cdbe2346b9ac1eb3a0ce81a5a8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fathlon_sports_articles_610%2F49be467c494e89a899d46fa46afef3e8.jpg",
+    "image": "",
     "blurb": "Brad Keselowski offered a revealing assessment of what it would take to acquire one of the sport\u2019s most valuable assets.",
     "source": "YAHOO",
     "league": "NASCAR"
@@ -1114,13 +1114,76 @@
  },
  "latest": [
   {
+   "headline": "Rare meteorological event threatening to dump rain on the Rose Bowl for just third time in game's history",
+   "link": "https://www.cbssports.com/college-football/news/rose-bowl-weather-rain/",
+   "published": "2026-12-28T18:03:48.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F7bce888c-0567-4905-83a2-2e09e06a98dd%2Frosebwol.png&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Weather could significantly alter the College Football Playoff quarterfinal between Texas and Wake Forest",
+   "source": "CBS",
+   "league": "CFB"
+  },
+  {
+   "headline": "Fantasy adds, NBA bets to make for Monday: Big night ahead for Yaxel Lendeborg?",
+   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50901680/fantasy-basketball-tips-nba-betting-picks-today",
+   "published": "2026-12-28T18:02:01Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1228%2Fr1764995_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+   "league": "NBA"
+  },
+  {
+   "headline": "College basketball rankings: Arizona gets back to work in preparation for Big 12 opener",
+   "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-arizona-top-25-and-1-big-12/",
+   "published": "2026-12-28T18:01:57.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F413778d5-b465-4e61-867e-ddbce33ff636%2Farizona-top25-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "The Wildcats, ranked No. 9 in the CBS Sports Top 25 And 1, are 11-2 heading into Monday's game vs. Incarnate Word",
+   "source": "CBS",
+   "league": "NCAAB"
+  },
+  {
    "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
    "link": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
-   "published": "2026-12-28T17:57:48Z",
+   "published": "2026-12-28T18:01:52Z",
    "source": "ESPN",
    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1116%2Fr1746641_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Patriots coach Mike Vrabel said QB Drake Maye will not practice this week, indicating he's out Sunday vs. the Denver Broncos.",
    "league": "NFL"
+  },
+  {
+   "headline": "Villanova's Devin Royal suspended indefinitely after high-speed car chase, arrest",
+   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50902060/villanova-royal-suspended-indefinitely-car-chase-arrest",
+   "published": "2026-12-28T17:59:11Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1223%2Fr1763644_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Villanova forward Devin Royal has been suspended indefinitely in the wake of last week's arrest stemming from a high-speed car chase in Ohio.",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "Sources: USC freshman DE Wafle not with team at Las Vegas Bowl",
+   "link": "https://www.espn.com/college-football/story/_/id/50902046/sources-usc-freshman-de-wafle-not-team-las-vegas-bowl",
+   "published": "2026-12-28T17:59:00Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1007%2Fr1727386_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "USC star freshman defensive end Luke Wafle is not with the team at the Las Vegas Bowl, sources told ESPN's Pete Thamel on Monday.",
+   "league": "CFB"
+  },
+  {
+   "headline": "\ud83d\udd2e Predicting the score of every bowl game, including the CFP",
+   "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+   "published": "2026-12-28T17:57:50.000Z",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1206%252Fr1756598_2_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
+   "source": "ESPN",
+   "league": "CFB"
+  },
+  {
+   "headline": "NCAA extends transfer portal to Feb. 8 to comply with Protect College Sports Act",
+   "link": "https://sports.yahoo.com/college-football/breaking-news/article/ncaa-extends-transfer-portal-to-feb-8-to-comply-with-protect-college-sports-act-175736115.html",
+   "published": "2026-12-28T17:57:36.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/7bbd4e696a5da67999b6b7d9e4ebc9d2f9a7de792c22438c72882cc9529fb06e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb6684459-87db-4484-8812-61ae3f124bbd",
+   "blurb": "College football players will have more time to decide whether they want to transfer.",
+   "source": "YAHOO",
+   "league": "CFB"
   },
   {
    "headline": "Boxing schedule",
@@ -1141,12 +1204,12 @@
    "league": "NBA"
   },
   {
-   "headline": "Sources: USC freshman DE Wafle not with team at Las Vegas Bowl",
-   "link": "https://www.espn.com/college-football/story/_/id/50902046/sources-usc-freshman-de-wafle-not-team-las-vegas-bowl",
-   "published": "2026-12-28T17:53:57Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1007%2Fr1727386_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "USC star freshman defensive end Luke Wafle is not with the team at the Las Vegas Bowl, sources told ESPN's Pete Thamel on Monday.",
+   "headline": "Who will call Oklahoma State football offensive plays in Pop-Tarts Bowl?",
+   "link": "https://sports.yahoo.com/college-football/articles/call-oklahoma-state-football-offensive-175316105.html",
+   "published": "2026-12-28T17:53:16.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/0f46f40f848e0146d8fccb5b9a34ce7f48127189596ef53e51a7bcf56ae0d72a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_oklahoman_natl_articles_469%2Fc208aa5534390ff522e5ed9f9fc136e3.jpg",
+   "blurb": "On Nov. 30, Oklahoma State football offensive coordinator Sean Brophy left. Here is the Cowboys' plan to replae him for the Pop-Tarts Bowl.",
+   "source": "YAHOO",
    "league": "CFB"
   },
   {
@@ -1168,6 +1231,33 @@
    "league": "NFL"
   },
   {
+   "headline": "College basketball rankings: Kentucky sneaks back into Coaches Poll as Texas Tech and Utah State drop",
+   "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-coaches-poll-kentucky-texas-tech-utah-state-drop/",
+   "published": "2026-12-28T17:50:33.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F3ba682ee-28e0-43c8-b609-b747feb9b4b4%2Fgettyimages-2310516275.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "A hot and resurgent Kentucky team has re-entered the Coaches Poll in its final version of 2026",
+   "source": "CBS",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "Next year, the PGA Tour will look very different. Here's how",
+   "link": "https://sports.yahoo.com/golf/articles/next-pga-tour-look-very-174935514.html",
+   "published": "2026-12-28T17:49:35.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/c0b528192c685251ca3abfc26d48fefdd1fbbf777628c179bd60f058bcfe5871/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2Fad97e7a76bc4b91e81420c78f07c3bc9",
+   "blurb": "The PGA Tour's competitive structure is shifting in real time.",
+   "source": "YAHOO",
+   "league": "PGA"
+  },
+  {
+   "headline": "USC's\u00a0Luke Wafle exploring a transfer? Star freshman EDGE's absence at Las Vegas Bowl raises questions",
+   "link": "https://www.cbssports.com/college-football/news/usc-luke-wafle-transfer/",
+   "published": "2026-12-28T17:48:22.000Z",
+   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F817f2a54-3acf-4d68-8237-7bdbbc632670%2Fwafle.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Wafle would be one of the most coveted players in the portal should he decide to transfer",
+   "source": "CBS",
+   "league": "CFB"
+  },
+  {
    "headline": "Florida holds onto top-10 ranking in USA TODAY Sports Coaches Poll",
    "link": "https://sports.yahoo.com/mens-college-basketball/articles/florida-holds-onto-top-10-174728997.html",
    "published": "2026-12-28T17:47:28.000Z",
@@ -1175,15 +1265,6 @@
    "blurb": "There were no changes among the top 15 schools in the USA TODAY Sports Coaches Poll, including Florida basketball, which remains a top-10 team.",
    "source": "YAHOO",
    "league": "NCAAB"
-  },
-  {
-   "headline": "Insider sends Deion Sanders hot seat warning entering 2027 season",
-   "link": "https://sports.yahoo.com/college-football/articles/insider-sends-deion-sanders-hot-174723729.html",
-   "published": "2026-12-28T17:47:23.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/3f04c7b63df512a95c7fb8b0b93d1849ea68e883670b457786837d313b2eed8f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Fa804b129a3d6b8a5ecc62008ae2b7f12.jpg",
-   "blurb": "Although Deion Sanders avoided dismissal as Colorado\u2019s head coach, an insider warns he may be fired ahead of the 2027 season. Colorado finished 5-7 this fall, two wins better than their 3-9 record in 2025. After a season-opening win over Georgia Tech and a dominant win over Weber",
-   "source": "YAHOO",
-   "league": "CFB"
   },
   {
    "headline": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing",
@@ -1222,24 +1303,6 @@
    "league": "NFL"
   },
   {
-   "headline": "DE Luke Wafle is reportedly not with No. 12 Trojans ahead of bowl game vs. No. 21 Ole Miss",
-   "link": "https://sports.yahoo.com/college-football/breaking-news/article/de-luke-wafle-is-reportedly-not-with-no-12-trojans-ahead-of-bowl-game-vs-no-21-ole-miss-174151988.html",
-   "published": "2026-12-28T17:41:51.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/c18bcda2a5820c79a59efecc1e3db5119403117e60060fe52ba8e265c3ccd371/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3f61258f-9854-4808-aca1-78828e75995b",
-   "blurb": "Wafle tallied 31 tackles and 6.0 sacks in 12 games this season.",
-   "source": "YAHOO",
-   "league": "CFB"
-  },
-  {
-   "headline": "Michael Irvin delivers inspirational pep talk to Miami before it faces Utah",
-   "link": "https://www.espn.com/video/clip/_/id/50901858/michael-irvin-delivers-inspirational-pep-talk-miami-faces-utah",
-   "published": "2026-12-28T17:41:38Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1228%2Fss_20261228_121749635_3808351%2Fss_20261228_121749635_3808351.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Michael Irvin delivers inspirational pep talk to Miami before it faces Utah",
-   "league": "CFB"
-  },
-  {
    "headline": "NBA Stock Up, Stock Down Dec. 28: Cooper Flagg has Mavericks flying",
    "link": "https://sports.yahoo.com/nba/articles/nba-stock-stock-down-dec-173519131.html",
    "published": "2026-12-28T17:35:19.000Z",
@@ -1255,6 +1318,15 @@
    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1228%252Fr1764987_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Begin your fantasy hockey week with forwards, defensemen, goalies and streamers to add to your lineup.",
    "source": "ESPN",
+   "league": "NHL"
+  },
+  {
+   "headline": "Line Combinations: Jets vs. Sharks",
+   "link": "https://sports.yahoo.com/nhl/articles/line-combinations-jets-vs-sharks-173319399.html",
+   "published": "2026-12-28T17:33:19.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6e7ad9913051530e872b9484c7d94a77b0bb72d562ba452829368b282e40e32d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_winnipeg_jets_articles_459%2F7b9ccb4449fd6aabcc7aef2ec9ef4cfb.jpg",
+   "blurb": "Dylan DeMelo anchors a finally healthy blueline as the surging Jets host San Jose, featuring a high-stakes clash between golden Swedish rookies Viggo Bj\u00f6rck and Ivar Stenberg.",
+   "source": "YAHOO",
    "league": "NHL"
   },
   {
@@ -1303,33 +1375,6 @@
    "league": "MLB"
   },
   {
-   "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-   "link": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-   "published": "2026-12-28T16:33:56Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1015%2Fr1731334_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-   "league": "NBA"
-  },
-  {
-   "headline": "\u2018Rushed to his West Palm Beach golf club\u2019: Donald Trump seen golfing just hours before Cuba strikes",
-   "link": "https://www.yahoo.com/news/politics/articles/rushed-west-palm-beach-golf-163330598.html",
-   "published": "2026-12-28T16:33:30.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/09155c2eb0cd5d969d52ced6a2a1db7fd6c8dd286cc47e87a0994ac8c5a790f6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_comeback_288%2F1b3624aad67acb9f26532668058c2f69.jpg",
-   "blurb": "President Donald Trump is an avid golfer, and it seems like even an impending armed conflict couldn\u2019t keep him off the golf course this weekend. Trump has spent the holidays at Mar-a-Lago, and he has made plenty of trips to his West Palm Beach golf club along the way, even as ten",
-   "source": "YAHOO",
-   "league": "PGA"
-  },
-  {
-   "headline": "Will Darian Mensah return to Miami? Why looming NIL payday may keep star QB with Canes, alter 2027 NFL Draft",
-   "link": "https://www.cbssports.com/college-football/news/darian-mensah-miami-return-2027-season-nfl-draft-nil-payday/",
-   "published": "2026-12-28T16:25:47.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F27%2F0daa7040-ed2e-42f6-960f-e6c3c7423c6e%2Fmensahmiami.png&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The Hurricanes' Heisman finalist faces a critical decision following this week's CFP quarterfinal",
-   "source": "CBS",
-   "league": "CFB"
-  },
-  {
    "headline": "David Ortiz claims he was victim in loan scheme that used his name to target teenage baseball prospects",
    "link": "https://www.cbssports.com/mlb/news/david-ortiz-predatory-loan-scheme-interest-rates-dominican-republic/",
    "published": "2026-12-28T16:14:38.000Z",
@@ -1355,33 +1400,6 @@
    "blurb": "We're on Day 28 of baseball's owner-initiated lockout",
    "source": "CBS",
    "league": "MLB"
-  },
-  {
-   "headline": "Rookie Sandis Vilmanis Expected Back In Florida's Lineup As Panthers Host Nashville Looking To Take Over First In Atlantic Division",
-   "link": "https://sports.yahoo.com/nhl/articles/rookie-sandis-vilmanis-expected-back-154751510.html",
-   "published": "2026-12-28T15:47:51.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/09099dbd64346b6abecda5f44b06483e75ba8a160dc2591c92445f886d71a5f3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_florida_panthers_articles_782%2F2dc2b7fa1e80e1997a027326a588919c.jpg",
-   "blurb": "Florida can seize the Atlantic Division lead with a regulation or overtime win tonight as the surging Panthers are expected to welcome back a dynamic young winger to bolster their deep forward ranks.",
-   "source": "YAHOO",
-   "league": "NHL"
-  },
-  {
-   "headline": "College football coaching carousel grades: Marks for every FBS hire in the 2026-27 cycle",
-   "link": "https://www.cbssports.com/college-football/news/college-football-coaching-carousel-grades-all-fbs-hires-2026-27-cycle/",
-   "published": "2026-12-28T15:41:18.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F170cece6-62a0-4aad-8ed6-b3c08dd27e68%2Fjake-dickert-michigan.png&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "A shallow candidate pool sparked unconventional moves, from Philip Rivers landing at NC State and high school coaches getting nods to veteran retreads getting another shot",
-   "source": "CBS",
-   "league": "CFB"
-  },
-  {
-   "headline": "College basketball rankings: Arizona gets back to work in preparation for Big 12 opener",
-   "link": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-arizona-top-25-and-1-big-12/",
-   "published": "2026-12-28T15:40:37.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2F413778d5-b465-4e61-867e-ddbce33ff636%2Farizona-top25-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The Wildcats, ranked No. 9 in the CBS Sports Top 25 And 1, are 11-2 heading into Monday's game vs. Incarnate Word",
-   "source": "CBS",
-   "league": "NCAAB"
   },
   {
    "headline": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
@@ -1420,15 +1438,6 @@
    "league": "NHL"
   },
   {
-   "headline": "Bracketology: Houston, Arizona -- even Baylor! -- have the Big 12 thriving",
-   "link": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
-   "published": "2026-12-28T14:57:04.000Z",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1221%2Fr1762941_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "There's a lot to like about the Big 12's chances, from top-liners and title contenders to the lowest seeds.",
-   "source": "ESPN",
-   "league": "NCAAB"
-  },
-  {
    "headline": "NHL Tonight: Golden Knights-Wild, Lightning-Hurricanes highlight seven-game Monday",
    "link": "https://www.espn.com/nhl/story/_/id/50891872/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
    "published": "2026-12-28T14:22:16.000Z",
@@ -1463,21 +1472,12 @@
    "blurb": "During the WNBA offseason, Dallas Wings players stay busy. With the break lasting from November to May, players often play in other leagues. Many use those months to earn extra money, stay in shape and keep developing. Six Players Are Heading to Unrivaled Most of Dallas\u2019 key play",
    "source": "YAHOO",
    "league": "WNBA"
-  },
-  {
-   "headline": "NASCAR Charters Were $2 Million in 2018; Now, Brad Keselowski Says They Are $150 Million",
-   "link": "https://sports.yahoo.com/nascar/articles/nascar-charters-were-2-million-132921786.html",
-   "published": "2026-12-28T13:29:21.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/fb588c20558a3b81f19f6f36780a84778c95c9cdbe2346b9ac1eb3a0ce81a5a8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fathlon_sports_articles_610%2F49be467c494e89a899d46fa46afef3e8.jpg",
-   "blurb": "Brad Keselowski offered a revealing assessment of what it would take to acquire one of the sport\u2019s most valuable assets.",
-   "source": "YAHOO",
-   "league": "NASCAR"
   }
  ],
  "source_mix": {
-  "ESPN": 62,
-  "YAHOO": 58,
-  "CBS": 40
+  "CBS": 43,
+  "ESPN": 61,
+  "YAHOO": 56
  },
  "degraded_sources": []
 }
