@@ -121,24 +121,24 @@ h1 .tick{color:#3BEBF5}
 <div class="wrap">
 <a class="back" href="./">&larr; Today&rsquo;s picks</a>
 <div class="sect" style="margin-top:18px">Team</div>
-<div class="pick" data-espn="football/college-football" data-team="Virginia Tech Hokies" data-abbr="VT" data-eid="401874423" data-game-day="2026-12-28">
+<div class="pick" data-espn="football/college-football" data-team="Virginia Tech Hokies" data-abbr="VT" data-eid="" data-game-day="">
   <div class="pick-head"><img src="https://a.espncdn.com/i/teamlogos/ncaa/500/259.png" alt="" style="width:26px;height:26px;object-fit:contain;margin-right:8px" onerror="this.remove()"><span class="name">Virginia Tech Hokies</span><span class="odds">6-6</span></div>
-  <div class="sub">Record 6-6</div>
-  <div class="score" id="rpScore">Today: vs Army Black Knights · 11:00 AM PT</div>
+  <div class="sub">Record 6-6 · Streak L1</div>
+  <div class="score" id="rpScore"></div>
 </div>
 
 <div class="sect">Form - last 5</div>
-<div class="sub">No recent games found.</div>
+<div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">L 18-34 vs ARMY · 12-28</div>
 <div class="sect">Scoring - last 10</div>
-<div class="sub">Not enough recent games.</div>
+<div class="sub" style="padding:7px 0">Scored 18.0 &middot; allowed 34.0 per game over last 1</div>
 <div class="sect">Next up</div>
-<div class="sub" style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.15)">vs ARMY · 12-28</div>
+<div class="sub">No upcoming games listed.</div>
 <div class="sect">Injuries</div>
 <div class="sub">Injury data unavailable.</div>
 <div class="foot">Stats refresh with each page rebuild; today&rsquo;s score ticks live during the game.</div>
 </div>
 <script>
-const RP_BUILD='1798495253';
+const RP_BUILD='1798496160';
 function rpPTDay(iso){const d=new Date(iso);if(!isFinite(d.getTime()))return '';
  const z=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(d);
  const y=z.find(x=>x.type==='year'),m=z.find(x=>x.type==='month'),day=z.find(x=>x.type==='day');return y&&m&&day?y.value+'-'+m.value+'-'+day.value:'';}

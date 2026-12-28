@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-28T22:00:50.239000+00:00",
+ "generated_at": "2026-12-28T22:15:57.300999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -9,9 +9,17 @@
      "espn_event_id": "401874423",
      "matchup": "ARMY @ VT",
      "commence": "2026-12-28T19:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "ARMY 34 - VT 18"
+    },
+    {
+     "espn_event_id": "401915453",
+     "matchup": "DUKE @ ARIZ",
+     "commence": "2026-12-28T22:00Z",
      "status": "in",
-     "detail": "3:06 - 4th",
-     "score": "ARMY 34 - VT 18",
+     "detail": "13:53 - 1st",
+     "score": "DUKE 0 - ARIZ 0",
      "away_to": null,
      "home_to": null
     }
