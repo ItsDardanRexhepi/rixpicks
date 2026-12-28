@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:10:53.874Z",
+ "generated_at": "2026-12-28T01:15:46.380Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -97,10 +97,19 @@
    {
     "headline": "Panthers troll Steelers multiple times after win to headline NFL Week 16 trolls",
     "link": "https://www.espn.com/nfl/story/_/id/50896096/nfl-week-16-trolls",
-    "published": "2026-12-28T01:09:33Z",
+    "published": "2026-12-28T01:11:15Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1228%2Fr1764814_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The pettiness was on full display by NFL teams in Week 16, led by the Carolina Panthers.",
+    "league": "NFL"
+   },
+   {
+    "headline": "How did Saturday\u2019s Vikings loss shake up the NFC standings?",
+    "link": "https://sports.yahoo.com/nfl/articles/did-saturday-vikings-loss-shake-040533043.html",
+    "published": "2026-12-28T01:01:38.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/00a15314120e45ad8a0ae7057d3099c5e59ee2ea51174165e4bff09a588e14bc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F9b440bd5b22c407cf276169d2c4adf9f.jpg",
+    "blurb": "The Vikings\u2019 loss isn\u2019t likely to cost them a playoff spot.",
+    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -113,21 +122,21 @@
     "league": "NFL"
    },
    {
-    "headline": "Sunday Night Football: Lions vs. Vikings",
-    "link": "https://sports.yahoo.com/nfl/articles/sunday-night-football-lions-vs-004746185.html",
-    "published": "2026-12-28T00:47:46.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/2de795218407bdecbb18129e92a8930db6922fc02da325ba63e341bceae7d2b8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fb426164c161899de641f565818b4eca9.jpg",
-    "blurb": "Watch SNF here!",
-    "source": "YAHOO",
-    "league": "NFL"
-   },
-   {
     "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
     "link": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
     "published": "2026-12-28T01:07:38Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1228%2Fr1764825_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The Steelers will prepare rookie Drew Allar to start at quarterback in next Sunday's game against the Titans, coach Mike McCarthy said.",
+    "league": "NFL"
+   },
+   {
+    "headline": "Miami Dolphins Discussion: Post-Game Week 16 vs. Los Angeles Chargers Takeaways",
+    "link": "https://sports.yahoo.com/nfl/articles/miami-dolphins-discussion-post-game-010000220.html",
+    "published": "2026-12-28T01:00:00.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/a0df1c2d8018ccbd177ea015ecb92dca4a9da63eb1d5286eecdc9b38ea30a4f7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F0aea4247883f15b16c5435686ce86f33.jpg_up.jpg",
+    "blurb": "We ask Miami Dolphins fans for their thoughts and takeaways from this afternoon\u2019s game against the Los Angeles Chargers.",
+    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -140,15 +149,6 @@
     "league": "NFL"
    },
    {
-    "headline": "Daniel Jones is expected to start again next week",
-    "link": "https://sports.yahoo.com/nfl/articles/daniel-jones-expected-start-again-004520708.html",
-    "published": "2026-12-28T00:45:20.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/366b24b21a769c8ee8446e65ac4b87b8474502c8906bf715c159e86049569e44/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fbe69cb93a9e8488ec05d8f3eef8206fa.jpg",
-    "blurb": "Daniel Jones made his Falcons debut on Sunday, the sixth quarterback to play for the team this season.",
-    "source": "YAHOO",
-    "league": "NFL"
-   },
-   {
     "headline": "Can the Chiefs dominate via defense? Browns' playoff hopes over? NFL Week 16 lingering questions",
     "link": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
     "published": "2026-12-28T01:05:46.000Z",
@@ -158,21 +158,21 @@
     "league": "NFL"
    },
    {
+    "headline": "Sunday Night Football: Lions vs. Vikings",
+    "link": "https://sports.yahoo.com/nfl/articles/sunday-night-football-lions-vs-004746185.html",
+    "published": "2026-12-28T00:47:46.000Z",
+    "image": "",
+    "blurb": "Watch SNF here!",
+    "source": "YAHOO",
+    "league": "NFL"
+   },
+   {
     "headline": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
     "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/",
     "published": "2026-12-28T00:30:51.000Z",
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F27%2Fad7d2333-5cb0-44ec-a45b-466d5cc51dcb%2Ffinschargers.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Titans climb back into No. 2 spot; Jets currently have two picks in the top 9",
     "source": "CBS",
-    "league": "NFL"
-   },
-   {
-    "headline": "Join our Cowboys discussion",
-    "link": "https://sports.yahoo.com/nfl/articles/join-cowboys-discussion-004500201.html",
-    "published": "2026-12-28T00:45:00.000Z",
-    "image": "",
-    "blurb": "Our live thread for today\u2019s Dallas Cowboys game is open.",
-    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -555,21 +555,21 @@
   ],
   "basketball/mens-college-basketball": [
    {
+    "headline": "What to watch for when Arizona men\u2019s basketball finishes nonconference play vs. Incarnate Word",
+    "link": "https://sports.yahoo.com/mens-college-basketball/articles/watch-arizona-men-basketball-finishes-010000747.html",
+    "published": "2026-12-28T01:00:00.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/21bb7eed2cf50f293ac727f288c2fd3b6d244389b466268cf7e5d6e576c0b511/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ffdda3a956479e0ad286fcb9b3d5a54c2.jpg",
+    "blurb": "By the end of this week, the calendar will switch from 2026 to 2027 and Arizona will have already played one of its toughest Big 12 games of the season. But before then is one last tuneup to finish off nonconference play. The Wildcats host Incarnate Word on Monday night in ALKEME",
+    "source": "YAHOO",
+    "league": "NCAAB"
+   },
+   {
     "headline": "McDaniel Green Terror vs. George Mason Patriots: Game Highlights",
     "link": "https://www.espn.com/video/clip/_/id/50895219/game-highlights",
     "published": "2026-12-27T22:48:28Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2Fwsc%2F2026%2F1227%2Ff70c12a7-c505-4601-b0c2-1f72d19e12cc%2Ff70c12a7-c505-4601-b0c2-1f72d19e12cc.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "McDaniel Green Terror vs. George Mason Patriots: Game Highlights",
-    "league": "NCAAB"
-   },
-   {
-    "headline": "Kentucky\u2019s Mark Pope Faces Unexpected Roster Roadblock Amid NCAA Eligibility Changes",
-    "link": "https://sports.yahoo.com/mens-college-basketball/articles/kentucky-mark-pope-faces-unexpected-202953863.html",
-    "published": "2026-12-27T20:29:53.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/4c4404cc2b612bbd71a8fb0fc405d6824c795b023da5f0302ab52399c19f0af8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F97fd84c936aaf757017d63300c642aed.jpg",
-    "blurb": "Kentucky coach Mark Pope faces an unexpected complication as sweeping NCAA eligibility changes create potential opportunities for college basketball programs. The post Kentucky\u2019s Mark Pope Faces Unexpected Roster Roadblock Amid NCAA Eligibility Changes appeared first on HEAVY.",
-    "source": "YAHOO",
     "league": "NCAAB"
    },
    {
@@ -582,21 +582,21 @@
     "league": "NCAAB"
    },
    {
+    "headline": "BattleGrounds: Virginia and Clemson Set To Open ACC Play",
+    "link": "https://sports.yahoo.com/mens-college-basketball/articles/battlegrounds-virginia-clemson-set-open-210001528.html",
+    "published": "2026-12-27T21:00:01.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/1dddc4edf370f454197ab0e685c618e30fc0649a944937ac250068dd229a7d5d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvirginia_cavaliers_on_si_articles_775%2F3c1589aedbd7e0762cb9bc5d676c9a96.jpg_up.jpg",
+    "blurb": "It's the most wonderful time of the year. And no, it has nothing to do with anything festive or jolly. It has everything to do with rivalry, well-mannered hatre",
+    "source": "YAHOO",
+    "league": "NCAAB"
+   },
+   {
     "headline": "Green scores 16 as Saint Louis beats Missouri Baptist 104-62",
     "link": "http://www.espn.com/ncb/recap?gameId=401911260",
     "published": "2026-12-27T22:28:32Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401911260.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "\u2014 Trey Green's 16 points helped Saint Louis defeat Missouri Baptist 104-62 on Sunday.",
-    "league": "NCAAB"
-   },
-   {
-    "headline": "UConn Huskies' injury news makes for brutal January",
-    "link": "https://sports.yahoo.com/mens-college-basketball/articles/uconn-huskies-injury-news-makes-180300354.html",
-    "published": "2026-12-27T18:03:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/8f10e65e46e9dd83274c5ad4b468c01ace9d84ab84e6f1b78bbdfd1d700aed6d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flindy_s_sports_articles_490%2Fcb0bf1239d213679d59429fcf1973ed7.jpg",
-    "blurb": "The Huskies' point guard needs hand surgery, adding to an injury list that already includes two key pieces.",
-    "source": "YAHOO",
     "league": "NCAAB"
    },
    {
@@ -609,21 +609,21 @@
     "league": "NCAAB"
    },
    {
+    "headline": "Kentucky\u2019s Mark Pope Faces Unexpected Roster Roadblock Amid NCAA Eligibility Changes",
+    "link": "https://sports.yahoo.com/mens-college-basketball/articles/kentucky-mark-pope-faces-unexpected-202953863.html",
+    "published": "2026-12-27T20:29:53.000Z",
+    "image": "",
+    "blurb": "Kentucky coach Mark Pope faces an unexpected complication as sweeping NCAA eligibility changes create potential opportunities for college basketball programs. The post Kentucky\u2019s Mark Pope Faces Unexpected Roster Roadblock Amid NCAA Eligibility Changes appeared first on HEAVY.",
+    "source": "YAHOO",
+    "league": "NCAAB"
+   },
+   {
     "headline": "Missouri Baptist Spartans vs. Saint Louis Billikens: Game Highlights",
     "link": "https://www.espn.com/video/clip/_/id/50894869/game-highlights",
     "published": "2026-12-27T22:08:27Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2Fwsc%2F2026%2F1227%2Fec54a193-c91b-41cd-8c24-768eed015804%2Fec54a193-c91b-41cd-8c24-768eed015804.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Missouri Baptist Spartans vs. Saint Louis Billikens: Game Highlights",
-    "league": "NCAAB"
-   },
-   {
-    "headline": "Ranking Illinois Basketball's Biggest Challengers in the Big Ten Title Race",
-    "link": "https://sports.yahoo.com/mens-college-basketball/articles/ranking-illinois-basketballs-biggest-challengers-180002597.html",
-    "published": "2026-12-27T18:00:02.000Z",
-    "image": "",
-    "blurb": "The Illini enter the New Year as the favorite to win the Big Ten, but there are a few teams capable of giving them a run for their money",
-    "source": "YAHOO",
     "league": "NCAAB"
    },
    {
@@ -636,12 +636,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Duquesne wins 100-77 against Cleary",
-    "link": "http://www.espn.com/ncb/recap?gameId=401925784",
-    "published": "2026-12-27T21:58:32Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401925784.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "\u2014 Tarence Guinyard had 29 points in Duquesne's 100-77 win over Cleary on Sunday.",
+    "headline": "UConn Huskies' injury news makes for brutal January",
+    "link": "https://sports.yahoo.com/mens-college-basketball/articles/uconn-huskies-injury-news-makes-180300354.html",
+    "published": "2026-12-27T18:03:00.000Z",
+    "image": "",
+    "blurb": "The Huskies' point guard needs hand surgery, adding to an injury list that already includes two key pieces.",
+    "source": "YAHOO",
     "league": "NCAAB"
    }
   ],
@@ -837,11 +837,11 @@
   ],
   "racing/nascar-premier": [
    {
-    "headline": "Pro skater Zion Wright tries his hand as a NASCAR Jackman - and 48 million people watched",
-    "link": "https://sports.yahoo.com/nascar/articles/pro-skater-zion-wright-tries-002536015.html",
-    "published": "2026-12-28T00:25:36.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/dde74dcc845d10aa93ee7f6fe179cbd773c4ec4c075130c72da218a30acef23d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsport_articles_445%2F80737d5fa96cea2a6a30b7466e99efbd.jpg_up.jpg",
-    "blurb": "Pro skater Zion Wright attempts a one-pump NASCAR jackman lift with Trackhouse Racing in a 48.8M-view Red Bull clip",
+    "headline": "Carson Hocevar\u2019s Daytona 500 Sponsor Possibly Leaked",
+    "link": "https://sports.yahoo.com/nascar/articles/carson-hocevar-daytona-500-sponsor-010650368.html",
+    "published": "2026-12-28T01:06:50.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/e0159461850fa650e38b0938e2d858458d88f0b2fa9ca5dcbd0e58a760849a26/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F802a165d1b16a4d0f9769c23b1a7f3ed.jpg",
+    "blurb": "Carson Hocevar might\u2019ve leaked his sponsor for the 2027 Daytona 500. On Christmas Day, the driver of the No. 77 posted a humorous AI-generated video that seemingly hinted at what will be on the hood of his Spire Motorsports Chevrolet\u2026",
     "source": "YAHOO",
     "league": "NASCAR"
    },
@@ -855,11 +855,11 @@
     "league": "NASCAR"
    },
    {
-    "headline": "Every Full-Time NASCAR Cup Series Car Number for the 2027 Season",
-    "link": "https://sports.yahoo.com/nascar/articles/every-full-time-nascar-cup-235341519.html",
-    "published": "2026-12-27T23:53:41.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/b46ac82349876f05a847e5e3b8c08ad757049da18d7ceb1aa7dac18cbff2c569/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fa6a6cac51de1dbb508ae4a60b2846a10.jpg",
-    "blurb": "From familiar numbers returning to the NASCAR Cup Series to drivers switching rides, here's your complete guide to the 2027 full-time lineup. The post Every Full-Time NASCAR Cup Series Car Number for the 2027 Season appeared first on HEAVY.",
+    "headline": "Pro skater Zion Wright tries his hand as a NASCAR Jackman - and 48 million people watched",
+    "link": "https://sports.yahoo.com/nascar/articles/pro-skater-zion-wright-tries-002536015.html",
+    "published": "2026-12-28T00:25:36.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/dde74dcc845d10aa93ee7f6fe179cbd773c4ec4c075130c72da218a30acef23d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsport_articles_445%2F80737d5fa96cea2a6a30b7466e99efbd.jpg_up.jpg",
+    "blurb": "Pro skater Zion Wright attempts a one-pump NASCAR jackman lift with Trackhouse Racing in a 48.8M-view Red Bull clip",
     "source": "YAHOO",
     "league": "NASCAR"
    },
@@ -873,11 +873,11 @@
     "league": "NASCAR"
    },
    {
-    "headline": "\u201cJust Wrong\u201d \u2013 Former NASCAR Driver Delivers Blunt Verdict on Brian France's Leadership",
-    "link": "https://sports.yahoo.com/nascar/articles/just-wrong-former-nascar-driver-214336113.html",
-    "published": "2026-12-27T21:43:36.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/22bac3b8802d74c20136b17e28180c35ba0da152f733ebe52cabb031410a0179/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2Ff3e4950e40eebaf7dbc941b5781bf05f.jpg",
-    "blurb": "When Brian France took over NASCAR in September 2003, Jeremy Mayfield was driving for Ray Evernham\u2019s relatively young Dodge operation. Within a year, Mayfield would win at Richmond International Raceway and qualify for NASCAR\u2019s inaugural Chase for the championship.",
+    "headline": "Every Full-Time NASCAR Cup Series Car Number for the 2027 Season",
+    "link": "https://sports.yahoo.com/nascar/articles/every-full-time-nascar-cup-235341519.html",
+    "published": "2026-12-27T23:53:41.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/b46ac82349876f05a847e5e3b8c08ad757049da18d7ceb1aa7dac18cbff2c569/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fa6a6cac51de1dbb508ae4a60b2846a10.jpg",
+    "blurb": "From familiar numbers returning to the NASCAR Cup Series to drivers switching rides, here's your complete guide to the 2027 full-time lineup. The post Every Full-Time NASCAR Cup Series Car Number for the 2027 Season appeared first on HEAVY.",
     "source": "YAHOO",
     "league": "NASCAR"
    },
@@ -891,11 +891,11 @@
     "league": "NASCAR"
    },
    {
-    "headline": "\"Josh Berry Is the Guy\": NASCAR Insider Explains Legacy Motor Club's Bold Driver Move Under Jimmie Johnson",
-    "link": "https://sports.yahoo.com/nascar/articles/josh-berry-guy-nascar-insider-214212368.html",
-    "published": "2026-12-27T21:42:12.000Z",
+    "headline": "\u201cJust Wrong\u201d \u2013 Former NASCAR Driver Delivers Blunt Verdict on Brian France's Leadership",
+    "link": "https://sports.yahoo.com/nascar/articles/just-wrong-former-nascar-driver-214336113.html",
+    "published": "2026-12-27T21:43:36.000Z",
     "image": "",
-    "blurb": "NASCAR teams essentially paid to play, absorbing losses just to show up in the Cup Series, for decades before last December\u2019s antitrust settlement began reshaping the garage\u2019s economic outlook. Now, NASCAR insider Jeff Gluck believes the fallout is allowing mid-tier teams to spre",
+    "blurb": "When Brian France took over NASCAR in September 2003, Jeremy Mayfield was driving for Ray Evernham\u2019s relatively young Dodge operation. Within a year, Mayfield would win at Richmond International Raceway and qualify for NASCAR\u2019s inaugural Chase for the championship.",
     "source": "YAHOO",
     "league": "NASCAR"
    },
@@ -909,11 +909,11 @@
     "league": "NASCAR"
    },
    {
-    "headline": "\u201cThis Championship Is Over\u201d \u2013 NASCAR Insider Recalls Denny Hamlin\u2019s Crushing Title Moment",
-    "link": "https://sports.yahoo.com/nascar/articles/championship-over-nascar-insider-recalls-195513431.html",
-    "published": "2026-12-27T19:55:13.000Z",
+    "headline": "\"Josh Berry Is the Guy\": NASCAR Insider Explains Legacy Motor Club's Bold Driver Move Under Jimmie Johnson",
+    "link": "https://sports.yahoo.com/nascar/articles/josh-berry-guy-nascar-insider-214212368.html",
+    "published": "2026-12-27T21:42:12.000Z",
     "image": "",
-    "blurb": "There was a defining moment in Denny Hamlin\u2019s title charge this year, and prominent NASCAR journalist Jordan Bianchi thinks he has identified when the championship fight \u201cfelt over. \u201d While Kyle Larson clinched his second consecutive Bill France Cup, his third overall, at Homeste",
+    "blurb": "NASCAR teams essentially paid to play, absorbing losses just to show up in the Cup Series, for decades before last December\u2019s antitrust settlement began reshaping the garage\u2019s economic outlook. Now, NASCAR insider Jeff Gluck believes the fallout is allowing mid-tier teams to spre",
     "source": "YAHOO",
     "league": "NASCAR"
    },
@@ -1116,7 +1116,7 @@
   {
    "headline": "Panthers troll Steelers multiple times after win to headline NFL Week 16 trolls",
    "link": "https://www.espn.com/nfl/story/_/id/50896096/nfl-week-16-trolls",
-   "published": "2026-12-28T01:09:33Z",
+   "published": "2026-12-28T01:11:15Z",
    "source": "ESPN",
    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1228%2Fr1764814_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "The pettiness was on full display by NFL teams in Week 16, led by the Carolina Panthers.",
@@ -1132,6 +1132,24 @@
    "league": "NFL"
   },
   {
+   "headline": "Carson Hocevar\u2019s Daytona 500 Sponsor Possibly Leaked",
+   "link": "https://sports.yahoo.com/nascar/articles/carson-hocevar-daytona-500-sponsor-010650368.html",
+   "published": "2026-12-28T01:06:50.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/e0159461850fa650e38b0938e2d858458d88f0b2fa9ca5dcbd0e58a760849a26/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F802a165d1b16a4d0f9769c23b1a7f3ed.jpg",
+   "blurb": "Carson Hocevar might\u2019ve leaked his sponsor for the 2027 Daytona 500. On Christmas Day, the driver of the No. 77 posted a humorous AI-generated video that seemingly hinted at what will be on the hood of his Spire Motorsports Chevrolet\u2026",
+   "source": "YAHOO",
+   "league": "NASCAR"
+  },
+  {
+   "headline": "How did Saturday\u2019s Vikings loss shake up the NFC standings?",
+   "link": "https://sports.yahoo.com/nfl/articles/did-saturday-vikings-loss-shake-040533043.html",
+   "published": "2026-12-28T01:01:38.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/00a15314120e45ad8a0ae7057d3099c5e59ee2ea51174165e4bff09a588e14bc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F9b440bd5b22c407cf276169d2c4adf9f.jpg",
+   "blurb": "The Vikings\u2019 loss isn\u2019t likely to cost them a playoff spot.",
+   "source": "YAHOO",
+   "league": "NFL"
+  },
+  {
    "headline": "Demond Williams Jr. speaks on return to Washington",
    "link": "https://sports.yahoo.com/college-football/articles/demond-williams-jr-speaks-return-010024425.html",
    "published": "2026-12-28T01:00:24.000Z",
@@ -1139,6 +1157,24 @@
    "blurb": "After the Independence Bowl, Demond Williams Jr. discussed his decision to re-sign with Washington for the 2027 season.",
    "source": "YAHOO",
    "league": "CFB"
+  },
+  {
+   "headline": "Miami Dolphins Discussion: Post-Game Week 16 vs. Los Angeles Chargers Takeaways",
+   "link": "https://sports.yahoo.com/nfl/articles/miami-dolphins-discussion-post-game-010000220.html",
+   "published": "2026-12-28T01:00:00.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/a0df1c2d8018ccbd177ea015ecb92dca4a9da63eb1d5286eecdc9b38ea30a4f7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F0aea4247883f15b16c5435686ce86f33.jpg_up.jpg",
+   "blurb": "We ask Miami Dolphins fans for their thoughts and takeaways from this afternoon\u2019s game against the Los Angeles Chargers.",
+   "source": "YAHOO",
+   "league": "NFL"
+  },
+  {
+   "headline": "What to watch for when Arizona men\u2019s basketball finishes nonconference play vs. Incarnate Word",
+   "link": "https://sports.yahoo.com/mens-college-basketball/articles/watch-arizona-men-basketball-finishes-010000747.html",
+   "published": "2026-12-28T01:00:00.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/21bb7eed2cf50f293ac727f288c2fd3b6d244389b466268cf7e5d6e576c0b511/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ffdda3a956479e0ad286fcb9b3d5a54c2.jpg",
+   "blurb": "By the end of this week, the calendar will switch from 2026 to 2027 and Arizona will have already played one of its toughest Big 12 games of the season. But before then is one last tuneup to finish off nonconference play. The Wildcats host Incarnate Word on Monday night in ALKEME",
+   "source": "YAHOO",
+   "league": "NCAAB"
   },
   {
    "headline": "Rangers beat the Blues 4-2 for second straight win after 3-game losing streak",
@@ -1186,15 +1222,6 @@
    "league": "NBA"
   },
   {
-   "headline": "Sunday Night Football: Lions vs. Vikings",
-   "link": "https://sports.yahoo.com/nfl/articles/sunday-night-football-lions-vs-004746185.html",
-   "published": "2026-12-28T00:47:46.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/2de795218407bdecbb18129e92a8930db6922fc02da325ba63e341bceae7d2b8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fb426164c161899de641f565818b4eca9.jpg",
-   "blurb": "Watch SNF here!",
-   "source": "YAHOO",
-   "league": "NFL"
-  },
-  {
    "headline": "Source: Ole Miss' Thomas changes mind, won't be taking UNC GM job",
    "link": "https://www.espn.com/college-football/story/_/id/50893710/ole-miss-austin-thomas-taking-unc-gm-job",
    "published": "2026-12-28T00:46:12.000Z",
@@ -1211,15 +1238,6 @@
    "blurb": "Mark Stoops has agreed to a deal to become the new defensive coordinator at Missouri, sources said, after Corey Batoon accepted the job as Stanford's DC.",
    "source": "ESPN",
    "league": "CFB"
-  },
-  {
-   "headline": "Daniel Jones is expected to start again next week",
-   "link": "https://sports.yahoo.com/nfl/articles/daniel-jones-expected-start-again-004520708.html",
-   "published": "2026-12-28T00:45:20.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/366b24b21a769c8ee8446e65ac4b87b8474502c8906bf715c159e86049569e44/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fbe69cb93a9e8488ec05d8f3eef8206fa.jpg",
-   "blurb": "Daniel Jones made his Falcons debut on Sunday, the sixth quarterback to play for the team this season.",
-   "source": "YAHOO",
-   "league": "NFL"
   },
   {
    "headline": "Aaron Glenn's status with Jets for 2027 likely decided, per report",
@@ -1339,15 +1357,6 @@
    "league": "NCAAB"
   },
   {
-   "headline": "\u201cJust Wrong\u201d \u2013 Former NASCAR Driver Delivers Blunt Verdict on Brian France's Leadership",
-   "link": "https://sports.yahoo.com/nascar/articles/just-wrong-former-nascar-driver-214336113.html",
-   "published": "2026-12-27T21:43:36.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/22bac3b8802d74c20136b17e28180c35ba0da152f733ebe52cabb031410a0179/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2Ff3e4950e40eebaf7dbc941b5781bf05f.jpg",
-   "blurb": "When Brian France took over NASCAR in September 2003, Jeremy Mayfield was driving for Ray Evernham\u2019s relatively young Dodge operation. Within a year, Mayfield would win at Richmond International Raceway and qualify for NASCAR\u2019s inaugural Chase for the championship.",
-   "source": "YAHOO",
-   "league": "NASCAR"
-  },
-  {
    "headline": "Rearview mirror: Look back at UFC's craziest commentary moments of 2026",
    "link": "https://sports.yahoo.com/mma/articles/rearview-mirror-look-back-ufcs-214029418.html",
    "published": "2026-12-27T21:40:29.000Z",
@@ -1411,11 +1420,11 @@
    "league": "PGA"
   },
   {
-   "headline": "Kentucky\u2019s Mark Pope Faces Unexpected Roster Roadblock Amid NCAA Eligibility Changes",
-   "link": "https://sports.yahoo.com/mens-college-basketball/articles/kentucky-mark-pope-faces-unexpected-202953863.html",
-   "published": "2026-12-27T20:29:53.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/4c4404cc2b612bbd71a8fb0fc405d6824c795b023da5f0302ab52399c19f0af8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F97fd84c936aaf757017d63300c642aed.jpg",
-   "blurb": "Kentucky coach Mark Pope faces an unexpected complication as sweeping NCAA eligibility changes create potential opportunities for college basketball programs. The post Kentucky\u2019s Mark Pope Faces Unexpected Roster Roadblock Amid NCAA Eligibility Changes appeared first on HEAVY.",
+   "headline": "BattleGrounds: Virginia and Clemson Set To Open ACC Play",
+   "link": "https://sports.yahoo.com/mens-college-basketball/articles/battlegrounds-virginia-clemson-set-open-210001528.html",
+   "published": "2026-12-27T21:00:01.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/1dddc4edf370f454197ab0e685c618e30fc0649a944937ac250068dd229a7d5d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvirginia_cavaliers_on_si_articles_775%2F3c1589aedbd7e0762cb9bc5d676c9a96.jpg_up.jpg",
+   "blurb": "It's the most wonderful time of the year. And no, it has nothing to do with anything festive or jolly. It has everything to do with rivalry, well-mannered hatre",
    "source": "YAHOO",
    "league": "NCAAB"
   },
@@ -1447,15 +1456,6 @@
    "league": "MLB"
   },
   {
-   "headline": "UConn Huskies' injury news makes for brutal January",
-   "link": "https://sports.yahoo.com/mens-college-basketball/articles/uconn-huskies-injury-news-makes-180300354.html",
-   "published": "2026-12-27T18:03:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/8f10e65e46e9dd83274c5ad4b468c01ace9d84ab84e6f1b78bbdfd1d700aed6d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flindy_s_sports_articles_490%2Fcb0bf1239d213679d59429fcf1973ed7.jpg",
-   "blurb": "The Huskies' point guard needs hand surgery, adding to an injury list that already includes two key pieces.",
-   "source": "YAHOO",
-   "league": "NCAAB"
-  },
-  {
    "headline": "Boxing's 2026 Breakthrough Fighter of the Year: Dalton Smith's very own fairy tale of New York",
    "link": "https://sports.yahoo.com/boxing/article/boxings-2026-breakthrough-fighter-of-the-year-dalton-smith-amari-jones-teremoana-teremoana-george-liddard-173805250.html",
    "published": "2026-12-27T17:38:05.000Z",
@@ -1475,8 +1475,8 @@
   }
  ],
  "source_mix": {
-  "ESPN": 61,
-  "YAHOO": 63,
+  "ESPN": 60,
+  "YAHOO": 64,
   "CBS": 36
  },
  "degraded_sources": []
