@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-28T22:10:23+00:00",
+ "ts": "2026-12-28T22:20:27+00:00",
  "connected": {
   "poly": true,
   "kalshi": true
@@ -10,8 +10,8 @@
  },
  "last_msg_age_s": {
   "poly": 0.5,
-  "kalshi": 2.9
+  "kalshi": 9.8
  },
- "keys_tracked": 211,
- "rows_written": 328
+ "keys_tracked": 311,
+ "rows_written": 437
 }
