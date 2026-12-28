@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-28T21:30:46.832999+00:00",
+ "generated_at": "2026-12-28T21:45:52.668000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "ARMY @ VT",
      "commence": "2026-12-28T19:00Z",
      "status": "in",
-     "detail": "14:53 - 4th",
+     "detail": "7:37 - 4th",
      "score": "ARMY 34 - VT 12",
      "away_to": null,
      "home_to": null
@@ -32,11 +32,9 @@
      "espn_event_id": "401893012",
      "matchup": "VGK @ MIN",
      "commence": "2026-12-28T19:00Z",
-     "status": "in",
-     "detail": "3:40 - 3rd",
-     "score": "VGK 2 - MIN 3",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final/OT",
+     "score": "VGK 3 - MIN 4"
     }
    ]
   }
