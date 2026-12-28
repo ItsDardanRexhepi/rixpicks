@@ -1,132 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T23:45:51.703000+00:00",
+ "generated_at": "2026-12-28T17:00:52.006000+00:00",
  "leagues": [
   {
-   "league": "NFL",
+   "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401873152",
-     "matchup": "TEN @ LV",
-     "commence": "2026-12-27T21:05Z",
-     "status": "in",
-     "detail": "4:44 - 4th",
-     "score": "TEN 3 - LV 16",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401873153",
-     "matchup": "SF @ KC",
-     "commence": "2026-12-27T21:25Z",
-     "status": "in",
-     "detail": "8:36 - 4th",
-     "score": "SF 9 - KC 13",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401873154",
-     "matchup": "JAX @ DAL",
-     "commence": "2026-12-28T01:20Z",
+     "espn_event_id": "401874423",
+     "matchup": "ARMY @ VT",
+     "commence": "2026-12-28T19:00Z",
      "status": "pre",
-     "detail": "12/27 - 5:20 PM PT",
-     "score": "JAX 0 - DAL 0"
-    }
-   ]
-  },
-  {
-   "league": "NBA",
-   "games": [
-    {
-     "espn_event_id": "401910195",
-     "matchup": "OKC @ HOU",
-     "commence": "2026-12-27T20:30Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "OKC 119 - HOU 102"
-    },
-    {
-     "espn_event_id": "401910196",
-     "matchup": "WAS @ CLE",
-     "commence": "2026-12-27T23:00Z",
-     "status": "in",
-     "detail": "8:59 - 2nd",
-     "score": "WAS 37 - CLE 35",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401910197",
-     "matchup": "CHA @ MIA",
-     "commence": "2026-12-27T23:00Z",
-     "status": "in",
-     "detail": "9:02 - 2nd",
-     "score": "CHA 35 - MIA 51",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401910198",
-     "matchup": "BKN @ NY",
-     "commence": "2026-12-27T23:00Z",
-     "status": "in",
-     "detail": "10:06 - 2nd",
-     "score": "BKN 40 - NY 36",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401910199",
-     "matchup": "MIL @ ORL",
-     "commence": "2026-12-27T23:00Z",
-     "status": "in",
-     "detail": "8:52 - 2nd",
-     "score": "MIL 31 - ORL 35",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401910200",
-     "matchup": "UTAH @ SAC",
-     "commence": "2026-12-27T23:00Z",
-     "status": "in",
-     "detail": "9:43 - 2nd",
-     "score": "UTAH 46 - SAC 30",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401910201",
-     "matchup": "POR @ DET",
-     "commence": "2026-12-28T00:00Z",
-     "status": "pre",
-     "detail": "12/27 - 4:00 PM PT",
-     "score": "POR 0 - DET 0"
-    },
-    {
-     "espn_event_id": "401910202",
-     "matchup": "ATL @ SA",
-     "commence": "2026-12-28T00:00Z",
-     "status": "pre",
-     "detail": "12/27 - 4:00 PM PT",
-     "score": "ATL 0 - SA 0"
-    },
-    {
-     "espn_event_id": "401910203",
-     "matchup": "IND @ DEN",
-     "commence": "2026-12-28T01:00Z",
-     "status": "pre",
-     "detail": "12/27 - 5:00 PM PT",
-     "score": "IND 0 - DEN 0"
-    },
-    {
-     "espn_event_id": "401910204",
-     "matchup": "MIN @ GS",
-     "commence": "2026-12-28T01:30Z",
-     "status": "pre",
-     "detail": "12/27 - 5:30 PM PT",
-     "score": "MIN 0 - GS 0"
+     "detail": "12/28 - 11:00 AM PT",
+     "score": "ARMY 0 - VT 0"
     }
    ]
   },
@@ -134,93 +19,12 @@
    "league": "NHL",
    "games": [
     {
-     "espn_event_id": "401893005",
-     "matchup": "PHI @ CHI",
-     "commence": "2026-12-27T20:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "PHI 1 - CHI 3"
-    },
-    {
-     "espn_event_id": "401893007",
-     "matchup": "NYR @ STL",
-     "commence": "2026-12-27T22:00Z",
-     "status": "in",
-     "detail": "1:03 - 2nd",
-     "score": "NYR 3 - STL 1",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401893006",
-     "matchup": "EDM @ CBJ",
-     "commence": "2026-12-27T23:00Z",
-     "status": "in",
-     "detail": "End of 1st",
-     "score": "EDM 1 - CBJ 1",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401893008",
-     "matchup": "DAL @ MTL",
-     "commence": "2026-12-28T00:00Z",
+     "espn_event_id": "401893012",
+     "matchup": "VGK @ MIN",
+     "commence": "2026-12-28T19:00Z",
      "status": "pre",
-     "detail": "12/27 - 4:00 PM PT",
-     "score": "DAL 0 - MTL 0"
-    },
-    {
-     "espn_event_id": "401893009",
-     "matchup": "BOS @ NJ",
-     "commence": "2026-12-28T00:00Z",
-     "status": "pre",
-     "detail": "12/27 - 4:00 PM PT",
-     "score": "BOS 0 - NJ 0"
-    },
-    {
-     "espn_event_id": "401893010",
-     "matchup": "OTT @ NYI",
-     "commence": "2026-12-28T00:00Z",
-     "status": "pre",
-     "detail": "12/27 - 4:00 PM PT",
-     "score": "OTT 0 - NYI 0"
-    },
-    {
-     "espn_event_id": "401893011",
-     "matchup": "COL @ ANA",
-     "commence": "2026-12-28T01:00Z",
-     "status": "pre",
-     "detail": "12/27 - 5:00 PM PT",
-     "score": "COL 0 - ANA 0"
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "games": [
-    {
-     "espn_event_id": "401911260",
-     "matchup": "MOBU @ SLU",
-     "commence": "2026-12-27T20:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "MOBU 62 - SLU 104"
-    },
-    {
-     "espn_event_id": "401928799",
-     "matchup": "OLLU @ SHSU",
-     "commence": "2026-12-27T20:30Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "OLLU 70 - SHSU 94"
-    },
-    {
-     "espn_event_id": "401920083",
-     "matchup": "MCD @ GMU",
-     "commence": "2026-12-27T21:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "MCD 33 - GMU 93"
+     "detail": "12/28 - 11:00 AM PT",
+     "score": "VGK 0 - MIN 0"
     }
    ]
   }
