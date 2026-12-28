@@ -1,10 +1,20 @@
 {
  "version": 1,
- "generated_at": "2026-12-28T22:15:57.300999+00:00",
+ "generated_at": "2026-12-28T22:45:57.817999+00:00",
  "leagues": [
   {
    "league": "CFB",
    "games": [
+    {
+     "espn_event_id": "401915453",
+     "matchup": "DUKE @ ARIZ",
+     "commence": "2026-12-28T22:00Z",
+     "status": "in",
+     "detail": "0:08 - 1st",
+     "score": "DUKE 0 - ARIZ 0",
+     "away_to": null,
+     "home_to": null
+    },
     {
      "espn_event_id": "401874423",
      "matchup": "ARMY @ VT",
@@ -12,16 +22,19 @@
      "status": "post",
      "detail": "Final",
      "score": "ARMY 34 - VT 18"
-    },
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
     {
-     "espn_event_id": "401915453",
-     "matchup": "DUKE @ ARIZ",
-     "commence": "2026-12-28T22:00Z",
-     "status": "in",
-     "detail": "13:53 - 1st",
-     "score": "DUKE 0 - ARIZ 0",
-     "away_to": null,
-     "home_to": null
+     "espn_event_id": "401910207",
+     "matchup": "NO @ TOR",
+     "commence": "2026-12-29T00:30Z",
+     "status": "pre",
+     "detail": "12/28 - 4:30 PM PT",
+     "score": "NO 0 - TOR 0"
     }
    ]
   },
@@ -88,6 +101,14 @@
      "status": "pre",
      "detail": "12/28 - 4:00 PM PT",
      "score": "GWEB 0 - UK 0"
+    },
+    {
+     "espn_event_id": "401921138",
+     "matchup": "MVSU @ TTU",
+     "commence": "2026-12-29T00:30Z",
+     "status": "pre",
+     "detail": "12/28 - 4:30 PM PT",
+     "score": "MVSU 0 - TTU 0"
     }
    ]
   }
