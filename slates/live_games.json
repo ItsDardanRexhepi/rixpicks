@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-28T21:45:52.668000+00:00",
+ "generated_at": "2026-12-28T22:00:50.239000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,18 +10,10 @@
      "matchup": "ARMY @ VT",
      "commence": "2026-12-28T19:00Z",
      "status": "in",
-     "detail": "7:37 - 4th",
-     "score": "ARMY 34 - VT 12",
+     "detail": "3:06 - 4th",
+     "score": "ARMY 34 - VT 18",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401915453",
-     "matchup": "DUKE @ ARIZ",
-     "commence": "2026-12-28T22:00Z",
-     "status": "pre",
-     "detail": "12/28 - 2:00 PM PT",
-     "score": "DUKE 0 - ARIZ 0"
     }
    ]
   },
@@ -35,6 +27,59 @@
      "status": "post",
      "detail": "Final/OT",
      "score": "VGK 3 - MIN 4"
+    },
+    {
+     "espn_event_id": "401893013",
+     "matchup": "DET @ BUF",
+     "commence": "2026-12-29T00:00Z",
+     "status": "pre",
+     "detail": "12/28 - 4:00 PM PT",
+     "score": "DET 0 - BUF 0"
+    },
+    {
+     "espn_event_id": "401893014",
+     "matchup": "NSH @ FLA",
+     "commence": "2026-12-29T00:00Z",
+     "status": "pre",
+     "detail": "12/28 - 4:00 PM PT",
+     "score": "NSH 0 - FLA 0"
+    },
+    {
+     "espn_event_id": "401893015",
+     "matchup": "EDM @ WAS",
+     "commence": "2026-12-29T00:00Z",
+     "status": "pre",
+     "detail": "12/28 - 4:00 PM PT",
+     "score": "EDM 0 - WAS 0"
+    },
+    {
+     "espn_event_id": "401893016",
+     "matchup": "TB @ CAR",
+     "commence": "2026-12-29T00:00Z",
+     "status": "pre",
+     "detail": "12/28 - 4:00 PM PT",
+     "score": "TB 0 - CAR 0"
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "games": [
+    {
+     "espn_event_id": "401921041",
+     "matchup": "JKST @ MISS",
+     "commence": "2026-12-29T00:00Z",
+     "status": "pre",
+     "detail": "12/28 - 4:00 PM PT",
+     "score": "JKST 0 - MISS 0"
+    },
+    {
+     "espn_event_id": "401911400",
+     "matchup": "GWEB @ UK",
+     "commence": "2026-12-29T00:00Z",
+     "status": "pre",
+     "detail": "12/28 - 4:00 PM PT",
+     "score": "GWEB 0 - UK 0"
     }
    ]
   }
