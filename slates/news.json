@@ -1,16 +1,7 @@
 {
- "generated_at": "2026-12-28T15:46:07.679Z",
+ "generated_at": "2026-12-28T15:51:11.957Z",
  "leagues": {
   "baseball/mlb": [
-   {
-    "headline": "19-year-old Marlins prospect Pedro Montero dies in motorcycle accident",
-    "link": "https://www.cbssports.com/mlb/news/marlins-pedro-montero-motorcycle-accident/",
-    "published": "2026-12-28T15:09:06.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2Fc78788c5-0cc9-4cc0-a002-f698ce87e34e%2Fmarlins-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Montero crashed while riding with a friend in the Dominican Republic",
-    "source": "CBS",
-    "league": "MLB"
-   },
    {
     "headline": "MLB\u2019s response to Congress is Shakespearean",
     "link": "https://sports.yahoo.com/mlb/articles/mlb-response-congress-shakespearean-150000722.html",
@@ -18,15 +9,6 @@
     "image": "https://s.yimg.com/lo/mysterio/api/a0fc1f08226cbefc38a991564e64684785584322568698afef4c3981757e124e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Faefda24bbd960f7d64e4190c5b627bbf.jpg",
     "blurb": "Alas poor baseball, we knew it well.",
     "source": "YAHOO",
-    "league": "MLB"
-   },
-   {
-    "headline": "One stat that will make or break 2027 for all 15 AL teams",
-    "link": "https://www.espn.com/mlb/story/_/id/50867814/american-league-2027-stat-make-break",
-    "published": "2026-12-28T12:58:21.000Z",
-    "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763710_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Here are the numbers that could define your favorite American League squad in the new year.",
-    "source": "ESPN",
     "league": "MLB"
    },
    {
@@ -39,21 +21,21 @@
     "league": "MLB"
    },
    {
+    "headline": "One stat that will make or break 2027 for all 15 AL teams",
+    "link": "https://www.espn.com/mlb/story/_/id/50867814/american-league-2027-stat-make-break",
+    "published": "2026-12-28T12:58:21.000Z",
+    "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1223%252Fr1763710_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Here are the numbers that could define your favorite American League squad in the new year.",
+    "source": "ESPN",
+    "league": "MLB"
+   },
+   {
     "headline": "Mariners News: Boston Smith, Andrew Chafin, and Patrick Wisdom",
     "link": "https://sports.yahoo.com/mlb/articles/mariners-news-boston-smith-andrew-150000403.html",
     "published": "2026-12-28T15:00:00.000Z",
     "image": "https://s.yimg.com/lo/mysterio/api/c520f700715a4bb2d748895d713fb2e18d2b9d7507c9024099828344faa66df2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fbc36a6b8a7634beaf1c21a84a481c853.jpg",
     "blurb": "Offseason updates from around baseball.",
     "source": "YAHOO",
-    "league": "MLB"
-   },
-   {
-    "headline": "A 12-player blockbuster? Cy Young signings? Ranking the biggest MLB Christmas week moves",
-    "link": "https://www.espn.com/mlb/story/_/id/47391685/mlb-offseason-2025-26-rankings-biggest-christmas-week-trades-signings-yamamoto-mcgwire-zito",
-    "published": "2026-12-28T12:57:45.000Z",
-    "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2025%252F1222%252Fr1592803_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Who says the baseball offseason slows down for the holidays? Let's remember some free agent signings and trades.",
-    "source": "ESPN",
     "league": "MLB"
    },
    {
@@ -66,12 +48,30 @@
     "league": "MLB"
    },
    {
+    "headline": "A 12-player blockbuster? Cy Young signings? Ranking the biggest MLB Christmas week moves",
+    "link": "https://www.espn.com/mlb/story/_/id/47391685/mlb-offseason-2025-26-rankings-biggest-christmas-week-trades-signings-yamamoto-mcgwire-zito",
+    "published": "2026-12-28T12:57:45.000Z",
+    "image": "https://images.weserv.nl/?url=a4.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2025%252F1222%252Fr1592803_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Who says the baseball offseason slows down for the holidays? Let's remember some free agent signings and trades.",
+    "source": "ESPN",
+    "league": "MLB"
+   },
+   {
     "headline": "Juan Soto had a disjointed 2026 campaign",
     "link": "https://sports.yahoo.com/mlb/articles/juan-soto-had-disjointed-2026-150000755.html",
     "published": "2026-12-28T15:00:00.000Z",
     "image": "",
     "blurb": "Soto\u2019s season was halted by multiple injuries that made it hard for him to hit usual heights.",
     "source": "YAHOO",
+    "league": "MLB"
+   },
+   {
+    "headline": "A holiday gift idea for every MLB team: Breakout seasons, better health, new ownership and more",
+    "link": "https://www.cbssports.com/mlb/news/mlb-christmas-wish-list-2026/",
+    "published": "2026-12-24T13:20:47.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F20%2F51c09ae7-b3ba-4731-af39-7a5a9d275a53%2Fsanta-imagn.png&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "With Christmas on the horizon, here's what all 30 teams should be asking for from Santa this year",
+    "source": "CBS",
     "league": "MLB"
    },
    {
@@ -84,23 +84,32 @@
     "league": "MLB"
    },
    {
-    "headline": "A holiday gift idea for every MLB team: Breakout seasons, better health, new ownership and more",
-    "link": "https://www.cbssports.com/mlb/news/mlb-christmas-wish-list-2026/",
-    "published": "2026-12-24T13:20:47.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F20%2F51c09ae7-b3ba-4731-af39-7a5a9d275a53%2Fsanta-imagn.png&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "With Christmas on the horizon, here's what all 30 teams should be asking for from Santa this year",
-    "source": "CBS",
+    "headline": "Monday Rockpile: Roldy Brito took the next step in 2026",
+    "link": "https://sports.yahoo.com/mlb/articles/monday-rockpile-roldy-brito-took-150000529.html",
+    "published": "2026-12-28T15:00:00.000Z",
+    "image": "",
+    "blurb": "The 19-year-old represented the Rockies in the Futures Game this year.",
+    "source": "YAHOO",
     "league": "MLB"
    }
   ],
   "football/nfl": [
    {
-    "headline": "Source: Browns lose starting DT Collins to torn Achilles",
-    "link": "https://www.espn.com/nfl/story/_/id/50901107/browns-lose-dt-maliek-collins-torn-achilles",
-    "published": "2026-12-28T15:41:00.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1228%252Fr1764955_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Browns DT Maliek Collins tore his Achilles in Sunday's loss to the Ravens and will miss the remainder of the season, a source told ESPN's Adam Schefter.",
+    "headline": "Best bets and top prop plays for Monday night's Giants-Lions game",
+    "link": "https://www.espn.com/espn/betting/story/_/id/50676191/nfl-week-16-odds-giants-lions-betting-preview-props",
+    "published": "2026-12-28T15:46:08Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1224%2Fr1763984_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Odds, analysis and recommended plays to help you bet Monday night's Giants-Lions game.",
+    "league": "NFL"
+   },
+   {
+    "headline": "Fantasy Football Waiver Wire Week 17: Caleb Douglas and Antonio Williams break out",
+    "link": "https://sports.yahoo.com/fantasy/articles/fantasy-football-waiver-wire-week-153558902.html",
+    "published": "2026-12-28T15:35:58.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/15c71d4343f542fb118802df65e6ae2e274c88fbdc9291f086e61816877a5426/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Fda180d2b99fd570d16ddd57ff4f1ba52.jpg",
+    "blurb": "Fantasy football championship week is here. Caleb Douglas and Antonio Williams are breaking out just in time to bring home the hardware.",
+    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -113,21 +122,21 @@
     "league": "NFL"
    },
    {
-    "headline": "Jason Garrett suggests that Jerry Jones should hire Mike Tomlin",
-    "link": "https://sports.yahoo.com/nfl/articles/jason-garrett-suggests-jerry-jones-153116229.html",
-    "published": "2026-12-28T15:31:16.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/eee24f0c7a013cb1647973cf5d548d7960358227a8fb93440c9bcca1946f6ca9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fa52ff225954d24e3435f56a5da4992b0.jpg",
-    "blurb": "With Cowboys owner and G.M.",
-    "source": "YAHOO",
+    "headline": "Source: Browns lose starting DT Maliek Collins to torn Achilles",
+    "link": "https://www.espn.com/nfl/story/_/id/50901107/browns-lose-dt-maliek-collins-torn-achilles",
+    "published": "2026-12-28T15:44:43Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1228%2Fr1764955_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Browns DT Maliek Collins tore his Achilles in Sunday's loss to the Ravens and will miss the remainder of the season, a source told ESPN's Adam Schefter.",
     "league": "NFL"
    },
    {
-    "headline": "Cowboys' Jerry Jones says changes to come in 2027, but mum on names, details",
-    "link": "https://www.espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details",
-    "published": "2026-12-28T15:41:00.000Z",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1228%252Fr1764888_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Cowboys owner and general manager Jerry Jones acknowledged there will be changes in 2027 but would not get into the who, how and when after his team's 30-24 loss to the Jaguars on Sunday night.",
-    "source": "ESPN",
+    "headline": "Patriots News: Pats roll over, play dead in dog of an effort",
+    "link": "https://sports.yahoo.com/nfl/articles/patriots-news-pats-roll-over-153549371.html",
+    "published": "2026-12-28T15:35:49.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/37aace33e86d5b72336488365ccb702b6a324f2d33fd4b5c5a7b9bc28d4c3161/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F86ca7621958a8efe3b357b2b560dd5a5.jpg",
+    "blurb": "Daily news and links for Monday, 12/28/26",
+    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -140,21 +149,21 @@
     "league": "NFL"
    },
    {
-    "headline": "Is Caleb Douglas Miami\u2019s future No. 1 receiver?",
-    "link": "https://sports.yahoo.com/nfl/articles/caleb-douglas-miami-future-no-153000919.html",
-    "published": "2026-12-28T15:30:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/ffa4326c98839472a17b53aaf79d8372eb9272688bc8d2a0bbab42b59ab6240f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ff9e883c159ec24ee9a83079972447e84.jpg",
-    "blurb": "Even with the Miami Dolphins (1-14) currently on a nine-game losing streak after falling short against the Los Angeles Chargers. With the game ending with a missed potential game-winning field goal by Daniel Carlson on Sunday, one of the biggest upsides I take away from this game",
-    "source": "YAHOO",
+    "headline": "How Minnesota pressure led to J.J. McCarthy's New York shine",
+    "link": "https://www.espn.com/nfl/story/_/id/50891970/giants-jj-mccarthy-takes-new-york-vikings-mnf",
+    "published": "2026-12-28T15:44:17.000Z",
+    "image": "",
+    "blurb": "All that happened in Minnesota left McCarthy calloused and hardened, and perhaps ready for the challenges ahead in New York.",
+    "source": "ESPN",
     "league": "NFL"
    },
    {
-    "headline": "Heated Jets blow out Pats after QB Smith hurts knee on low hit: Kept 'receipts'",
-    "link": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
-    "published": "2026-12-28T15:41:00.000Z",
+    "headline": "Jason Garrett suggests that Jerry Jones should hire Mike Tomlin",
+    "link": "https://sports.yahoo.com/nfl/articles/jason-garrett-suggests-jerry-jones-153116229.html",
+    "published": "2026-12-28T15:31:16.000Z",
     "image": "",
-    "blurb": "Jets quarterback Geno Smith injured his left knee on a low hit late in the first quarter against the Patriots and was ruled out for the second half.",
-    "source": "ESPN",
+    "blurb": "With Cowboys owner and G.M.",
+    "source": "YAHOO",
     "league": "NFL"
    },
    {
@@ -167,20 +176,11 @@
     "league": "NFL"
    },
    {
-    "headline": "NFL Draft order: Eagles in position for a top 5 pick",
-    "link": "https://sports.yahoo.com/nfl/articles/nfl-draft-order-eagles-position-152923927.html",
-    "published": "2026-12-28T15:29:23.000Z",
+    "headline": "Oral history (and highlights) of Jahmyr Gibbs' 8-TD, 420-yard high school game",
+    "link": "https://www.espn.com/nfl/story/_/id/50869080/jahmyr-gibbs-lions-touchdown-record-dalton-high-school",
+    "published": "2026-12-28T15:44:17.000Z",
     "image": "",
-    "blurb": "Moving on up.",
-    "source": "YAHOO",
-    "league": "NFL"
-   },
-   {
-    "headline": "Dolphins, on cusp of clinching No. 1 pick, express urgency to win",
-    "link": "https://www.espn.com/nfl/story/_/id/50895354/dolphins-cusp-securing-no-1-pick-preach-urgency-win",
-    "published": "2026-12-28T15:41:00.000Z",
-    "image": "",
-    "blurb": "One loss from clinching the No. 1 pick in the 2027 draft, Dolphins players expressed an urgency to win after letting victory slip vs. the Chargers.",
+    "blurb": "Gibbs is on a historic touchdown run in the NFL. Fans of Dalton High School in northwest Georgia saw how it began.",
     "source": "ESPN",
     "league": "NFL"
    }
@@ -434,11 +434,11 @@
     "league": "NBA"
    },
    {
-    "headline": "Bucks vs. Magic Player Grades: Jakucionis flashes, Herro and Rollins do not",
-    "link": "https://sports.yahoo.com/nba/articles/bucks-vs-magic-player-grades-130000570.html",
-    "published": "2026-12-28T13:00:00.000Z",
+    "headline": "Knicks 115, Nets 106: \u201cGot to start a win streak somehow\u201d",
+    "link": "https://sports.yahoo.com/nba/articles/knicks-115-nets-106-got-134446908.html",
+    "published": "2026-12-28T13:44:46.000Z",
     "image": "",
-    "blurb": "Milwaukee got punched in the mouth and had no answer.",
+    "blurb": "16th win in a row against their crosstown rivals is an important one for Knicks.",
     "source": "YAHOO",
     "league": "NBA"
    },
@@ -876,7 +876,7 @@
     "headline": "Carson Hocevar\u2019s Daytona 500 Sponsor Possibly Leaked",
     "link": "https://sports.yahoo.com/nascar/articles/carson-hocevar-daytona-500-sponsor-010650368.html",
     "published": "2026-12-28T01:06:50.000Z",
-    "image": "",
+    "image": "https://s.yimg.com/lo/mysterio/api/e0159461850fa650e38b0938e2d858458d88f0b2fa9ca5dcbd0e58a760849a26/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F802a165d1b16a4d0f9769c23b1a7f3ed.jpg",
     "blurb": "Carson Hocevar might\u2019ve leaked his sponsor for the 2027 Daytona 500. On Christmas Day, the driver of the No. 77 posted a humorous AI-generated video that seemingly hinted at what will be on the hood of his Spire Motorsports Chevrolet\u2026",
     "source": "YAHOO",
     "league": "NASCAR"
@@ -1114,6 +1114,24 @@
  },
  "latest": [
   {
+   "headline": "Best bets and top prop plays for Monday night's Giants-Lions game",
+   "link": "https://www.espn.com/espn/betting/story/_/id/50676191/nfl-week-16-odds-giants-lions-betting-preview-props",
+   "published": "2026-12-28T15:46:08Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1224%2Fr1763984_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Odds, analysis and recommended plays to help you bet Monday night's Giants-Lions game.",
+   "league": "NFL"
+  },
+  {
+   "headline": "Source: Browns lose starting DT Maliek Collins to torn Achilles",
+   "link": "https://www.espn.com/nfl/story/_/id/50901107/browns-lose-dt-maliek-collins-torn-achilles",
+   "published": "2026-12-28T15:44:43Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1228%2Fr1764955_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Browns DT Maliek Collins tore his Achilles in Sunday's loss to the Ravens and will miss the remainder of the season, a source told ESPN's Adam Schefter.",
+   "league": "NFL"
+  },
+  {
    "headline": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
    "link": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
    "published": "2026-12-28T15:43:59Z",
@@ -1130,24 +1148,6 @@
    "blurb": "Our college football experts give their best bets for the Miami-Utah College Football Playoff game.",
    "source": "YAHOO",
    "league": "CFB"
-  },
-  {
-   "headline": "Source: Browns lose starting DT Collins to torn Achilles",
-   "link": "https://www.espn.com/nfl/story/_/id/50901107/browns-lose-dt-maliek-collins-torn-achilles",
-   "published": "2026-12-28T15:41:00.000Z",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1228%252Fr1764955_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Browns DT Maliek Collins tore his Achilles in Sunday's loss to the Ravens and will miss the remainder of the season, a source told ESPN's Adam Schefter.",
-   "source": "ESPN",
-   "league": "NFL"
-  },
-  {
-   "headline": "Cowboys' Jerry Jones says changes to come in 2027, but mum on names, details",
-   "link": "https://www.espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details",
-   "published": "2026-12-28T15:41:00.000Z",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F1228%252Fr1764888_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Cowboys owner and general manager Jerry Jones acknowledged there will be changes in 2027 but would not get into the who, how and when after his team's 30-24 loss to the Jaguars on Sunday night.",
-   "source": "ESPN",
-   "league": "NFL"
   },
   {
    "headline": "This Texas visit to the Rose Bowl is purely a business trip",
@@ -1177,30 +1177,30 @@
    "league": "CFB"
   },
   {
+   "headline": "Fantasy Football Waiver Wire Week 17: Caleb Douglas and Antonio Williams break out",
+   "link": "https://sports.yahoo.com/fantasy/articles/fantasy-football-waiver-wire-week-153558902.html",
+   "published": "2026-12-28T15:35:58.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/15c71d4343f542fb118802df65e6ae2e274c88fbdc9291f086e61816877a5426/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Fda180d2b99fd570d16ddd57ff4f1ba52.jpg",
+   "blurb": "Fantasy football championship week is here. Caleb Douglas and Antonio Williams are breaking out just in time to bring home the hardware.",
+   "source": "YAHOO",
+   "league": "NFL"
+  },
+  {
+   "headline": "Patriots News: Pats roll over, play dead in dog of an effort",
+   "link": "https://sports.yahoo.com/nfl/articles/patriots-news-pats-roll-over-153549371.html",
+   "published": "2026-12-28T15:35:49.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/37aace33e86d5b72336488365ccb702b6a324f2d33fd4b5c5a7b9bc28d4c3161/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F86ca7621958a8efe3b357b2b560dd5a5.jpg",
+   "blurb": "Daily news and links for Monday, 12/28/26",
+   "source": "YAHOO",
+   "league": "NFL"
+  },
+  {
    "headline": "Lions vs. Giants odds, picks, player props: Expert's NFL Week 16 best bets for Monday Night Football battle",
    "link": "https://www.cbssports.com/betting/news/lions-vs-giants-odds-picks-player-props-experts-nfl-week-16-best-bets-for-monday-night-football-battle/",
    "published": "2026-12-28T15:31:44.000Z",
    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F11%2F11%2F762b5be5-785c-477f-af40-39313316d1e8%2Fcam-skattebo-giants.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football as the Lions host the Giants",
    "source": "CBS",
-   "league": "NFL"
-  },
-  {
-   "headline": "Jason Garrett suggests that Jerry Jones should hire Mike Tomlin",
-   "link": "https://sports.yahoo.com/nfl/articles/jason-garrett-suggests-jerry-jones-153116229.html",
-   "published": "2026-12-28T15:31:16.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/eee24f0c7a013cb1647973cf5d548d7960358227a8fb93440c9bcca1946f6ca9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fa52ff225954d24e3435f56a5da4992b0.jpg",
-   "blurb": "With Cowboys owner and G.M.",
-   "source": "YAHOO",
-   "league": "NFL"
-  },
-  {
-   "headline": "Is Caleb Douglas Miami\u2019s future No. 1 receiver?",
-   "link": "https://sports.yahoo.com/nfl/articles/caleb-douglas-miami-future-no-153000919.html",
-   "published": "2026-12-28T15:30:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/ffa4326c98839472a17b53aaf79d8372eb9272688bc8d2a0bbab42b59ab6240f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ff9e883c159ec24ee9a83079972447e84.jpg",
-   "blurb": "Even with the Miami Dolphins (1-14) currently on a nine-game losing streak after falling short against the Los Angeles Chargers. With the game ending with a missed potential game-winning field goal by Daniel Carlson on Sunday, one of the biggest upsides I take away from this game",
-   "source": "YAHOO",
    "league": "NFL"
   },
   {
@@ -1220,15 +1220,6 @@
    "blurb": "The Horned Frogs improved to 11-2 with a 99-79 win at Schollmaier Arena.",
    "source": "YAHOO",
    "league": "NCAAB"
-  },
-  {
-   "headline": "19-year-old Marlins prospect Pedro Montero dies in motorcycle accident",
-   "link": "https://www.cbssports.com/mlb/news/marlins-pedro-montero-motorcycle-accident/",
-   "published": "2026-12-28T15:09:06.000Z",
-   "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F28%2Fc78788c5-0cc9-4cc0-a002-f698ce87e34e%2Fmarlins-getty.png&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Montero crashed while riding with a friend in the Dominican Republic",
-   "source": "CBS",
-   "league": "MLB"
   },
   {
    "headline": "MLB\u2019s response to Congress is Shakespearean",
@@ -1472,12 +1463,21 @@
    "blurb": "The best course I played in 2026 was Old Barnwell - a South Carolina golf retreat with a course unlike anything I've seen in the U.S.",
    "source": "YAHOO",
    "league": "PGA"
+  },
+  {
+   "headline": "Carson Hocevar\u2019s Daytona 500 Sponsor Possibly Leaked",
+   "link": "https://sports.yahoo.com/nascar/articles/carson-hocevar-daytona-500-sponsor-010650368.html",
+   "published": "2026-12-28T01:06:50.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/e0159461850fa650e38b0938e2d858458d88f0b2fa9ca5dcbd0e58a760849a26/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F802a165d1b16a4d0f9769c23b1a7f3ed.jpg",
+   "blurb": "Carson Hocevar might\u2019ve leaked his sponsor for the 2027 Daytona 500. On Christmas Day, the driver of the No. 77 posted a humorous AI-generated video that seemingly hinted at what will be on the hood of his Spire Motorsports Chevrolet\u2026",
+   "source": "YAHOO",
+   "league": "NASCAR"
   }
  ],
  "source_mix": {
   "ESPN": 61,
-  "YAHOO": 59,
-  "CBS": 40
+  "YAHOO": 61,
+  "CBS": 38
  },
  "degraded_sources": []
 }
