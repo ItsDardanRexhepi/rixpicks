@@ -214,17 +214,42 @@ def run_cmds(cmds, rep):
     out = io.StringIO()
     os.chdir(ROOT)
     sys.path[:0] = [ROOT + "/scripts", ROOT]
-    for argv in cmds:
-        sys.argv = list(argv)
-        try:
-            with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
-                runpy.run_path(argv[0], run_name="__main__")
-        except SystemExit as e:
-            if e.code not in (0, None):
-                rep.setdefault("exits", []).append([argv[0], str(e.code)])
-        except Exception:
-            rep.setdefault("errors", []).append([argv[0], traceback.format_exc()[-400:]])
+    # sys.argv is process-wide in the isolate: a job's argv left in place made the next gate check run
+    # validate_ticket_data.py with that job's arguments (futures.json --write), exit 2 on usage, and read
+    # as "ticket data files valid" failing - the false publish-gate HOLD. Put it back after every command.
+    saved_argv = sys.argv
+    try:
+        for argv in cmds:
+            sys.argv = list(argv)
+            try:
+                with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+                    runpy.run_path(argv[0], run_name="__main__")
+            except SystemExit as e:
+                if e.code not in (0, None):
+                    rep.setdefault("exits", []).append([argv[0], str(e.code)])
+            except Exception:
+                rep.setdefault("errors", []).append([argv[0], traceback.format_exc()[-400:]])
+            finally:
+                sys.argv = saved_argv
+    finally:
+        sys.argv = saved_argv
     rep["log_tail"] = out.getvalue()[-300:]
+
+
+def run_ticket_validator():
+    """Run scripts/validate_ticket_data.py in check mode (no arguments, whatever argv a job left behind)
+    and return its output. sys.argv is restored afterwards."""
+    buf = io.StringIO()
+    saved_argv = sys.argv
+    sys.argv = ["scripts/validate_ticket_data.py"]
+    try:
+        with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
+            runpy.run_path("scripts/validate_ticket_data.py", run_name="__main__")
+    except SystemExit:
+        pass
+    finally:
+        sys.argv = saved_argv
+    return buf.getvalue()
 
 
 def read(rel):
@@ -976,14 +1001,8 @@ async def run_gate(env, orig):
         files = {k: orig.get(k) for k in ["slates/nfl_rec_yards.json", "index.html", "scripts/build_gh_page_v2.py", "scripts/_build_nocanon_v2.py", "index_nocanon.html"]}
         files = {k: v for k, v in files.items() if v is not None}
         restore(orig)
-        buf = io.StringIO()
         os.chdir(ROOT)
-        try:
-            with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
-                runpy.run_path("scripts/validate_ticket_data.py", run_name="__main__")
-        except SystemExit:
-            pass
-        ticket_ok = "TICKET DATA OK" in buf.getvalue()
+        ticket_ok = "TICKET DATA OK" in run_ticket_validator()
         pr = {"n": 0, "ok": False}
         if "index.html" in files:
             pr = await _parse_via_gate(env, files["index.html"].decode("utf-8", "replace"))
@@ -1094,6 +1113,50 @@ async def _get_json(url, headers=None):
     return int(r.status), txt, r
 
 
+ALERT_COOLDOWN = 6 * 3600
+
+
+def alert_plan(problems, st, now):
+    """Which problems to alert on this tick, and the watcher state to keep.
+
+    A problem alerts once, then again only after ALERT_COOLDOWN while it lasts. Its cooldown is kept
+    when it drops out for a tick: the key and credit checks run only in the first five minutes of the
+    hour and a held gate can flap, and forgetting the key on the next tick re-opened an issue every
+    hour (odds credits, NIM token) or every few ticks (gate held) - 60 duplicate issues on Dec 28.
+    A key is forgotten once its cooldown has run out with the problem gone."""
+    alerted = dict((st or {}).get("alerted", {}))
+    issues = dict((st or {}).get("issues", {}))
+    new = []
+    for k, msg in problems.items():
+        if now - alerted.get(k, 0) > ALERT_COOLDOWN:
+            new.append((k, msg))
+            alerted[k] = now
+    for k in list(alerted):
+        if k not in problems and now - alerted[k] > ALERT_COOLDOWN:
+            del alerted[k]
+    return new, {"alerted": alerted, "issues": issues}
+
+
+async def raise_alerts(env, new, st):
+    """One GitHub issue per problem key: a repeat alert comments on that key's issue while it is open,
+    and opens a new one only when there is none or it was closed."""
+    issues = st.setdefault("issues", {})
+    stamp = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    for k, msg in new:
+        try:
+            num = issues.get(k)
+            if num:
+                s, iss = await gh(env, "GET", "issues/%d" % int(num))
+                if s == 200 and iss.get("state") == "open":
+                    await gh(env, "POST", "issues/%d/comments" % int(num), {"body": "Still happening at %s: %s" % (stamp, msg)})
+                    continue
+            s, iss = await gh(env, "POST", "issues", {"title": "[cf-watch] " + msg[:90], "body": msg + "\n\nSource: rixpicks-jobs Worker watcher (" + stamp + "). Reports: R2 jobs/*.json. While this issue is open, a repeat after 6h is a comment here, not a new issue."})
+            if s == 201 and iss.get("number"):
+                issues[k] = int(iss["number"])
+        except Exception:
+            pass
+
+
 async def run_watch(env, gate, live_jobs):
     problems = {}
     if gate.get("held"):
@@ -1118,7 +1181,8 @@ async def run_watch(env, gate, live_jobs):
         if p and ("fail" in p or "ref 4" in p or "ref 5" in p or "reject" in p):
             problems["push-" + name] = "%s could not commit: %s" % (name, p[:120])
     tm = time.gmtime()
-    for pat, exp in (("ULTRIX_READ_PAT (rixpicks-ultrix-read-dec2026)", "2027-01-06"), ("rixpicks-push-sep29 token", "2026-12-28")):
+    # rixpicks-push-sep29 lapsed on 2026-12-28 and publishing does not use it (MeshTrix row 831): no longer watched
+    for pat, exp in (("ULTRIX_READ_PAT (rixpicks-ultrix-read-dec2026)", "2027-01-06"),):
         try:
             left = (time.mktime(time.strptime(exp, "%Y-%m-%d")) - now) / 86400
             if left < 10:
@@ -1180,23 +1244,10 @@ async def run_watch(env, gate, live_jobs):
             st = json.loads(await o.text())
     except Exception:
         st = {}
-    alerted = st.get("alerted", {})
-    new = []
-    for k, msg in problems.items():
-        last = alerted.get(k, 0)
-        if now - last > 6 * 3600:
-            new.append((k, msg))
-            alerted[k] = now
-    for k in list(alerted):
-        if k not in problems:
-            del alerted[k]
-    for k, msg in new:
-        try:
-            await gh(env, "POST", "issues", {"title": "[cf-watch] " + msg[:90], "body": msg + "\n\nSource: rixpicks-jobs Worker watcher (" + time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()) + "). Reports: R2 jobs/*.json. Re-alerts every 6h while unresolved."})
-        except Exception:
-            pass
+    new, st = alert_plan(problems, st, now)
+    await raise_alerts(env, new, st)
     try:
-        await env.FEEDS.put("jobs/_state/watch.json", json.dumps({"alerted": alerted}))
+        await env.FEEDS.put("jobs/_state/watch.json", json.dumps(st))
         await env.FEEDS.put("jobs/_watch.json", json.dumps({"ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "problems": problems}))
     except Exception:
         pass
