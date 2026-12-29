@@ -1,17 +1,30 @@
 {
  "version": 1,
- "generated_at": "2026-12-29T16:30:45.836000+00:00",
+ "generated_at": "2026-12-29T17:00:46.668999+00:00",
  "leagues": [
+  {
+   "league": "CFB",
+   "games": [
+    {
+     "espn_event_id": "401874424",
+     "matchup": "ECU @ SC",
+     "commence": "2026-12-29T19:00Z",
+     "status": "pre",
+     "detail": "12/29 - 11:00 AM PT",
+     "score": "ECU 0 - SC 0"
+    }
+   ]
+  },
   {
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401918095",
-     "matchup": "UVA @ CLEM",
-     "commence": "2026-12-29T17:00Z",
+     "espn_event_id": "401925102",
+     "matchup": "AMCC @ HOU",
+     "commence": "2026-12-29T19:00Z",
      "status": "pre",
-     "detail": "12/29 - 9:00 AM PT",
-     "score": "UVA 0 - CLEM 0"
+     "detail": "12/29 - 11:00 AM PT",
+     "score": "AMCC 0 - HOU 0"
     }
    ]
   }
