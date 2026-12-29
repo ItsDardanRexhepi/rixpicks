@@ -1912,8 +1912,8 @@ window.addEventListener('pageshow',function(){{try{{
  window.addEventListener('touchend',function(){{if(y0!==null&&el.dataset.armed==='1'){{el.innerHTML='<span class="spin"></span>Refreshing&hellip;';location.replace(location.pathname+'?r='+Date.now());return;}}el.style.transform='translateY(-100%)';y0=null;}},{{passive:true}});
 }})();
 /* Live odds - POLY chips (public gamma API, ~60s) + headline consensus (ESPN free feed, ~60s). No keys. */
-function rpC2ML(c){{c=Math.round(c);if(c<=0)return null;if(c>=100)return c+'c';const m=c>=50?-Math.round(c/(100-c)*100):Math.round((100-c)/c*100);return Math.abs(m)>1000?c+'c':m;}}
-function rpC2MLn(c){{c=Math.round(c);if(c<=0||c>=100)return null;return c>=50?-Math.round(c/(100-c)*100):Math.round((100-c)/c*100);}}  /* numeric American - comparison math only, never display */
+function rpC2A(c){{c=+c;if(!(c>0&&c<100))return null;if(c===50)return 100;const v=c>50?c/(100-c)*100:(100-c)/c*100;const a=Math.round(v+1e-9);return c>50?(a===100?100:-a):a;}} function rpC2ML(c){{c=+c;const w=Math.round(c);if(!(w>0))return null;if(w>=100)return w+'c';const m=rpC2A(c);return (m==null||Math.abs(m)>1000)?w+'c':m;}}
+function rpC2MLn(c){{c=+c;const w=Math.round(c);if(!(w>0)||w>=100)return null;return rpC2A(c);}}  /* numeric American - comparison math only, never display */
 function rpMkt(a){{try{{const i=a.dataset.mr;if(i==null||typeof RP_MARKETS==='undefined')return null;return RP_MARKETS[+i]||null;}}catch(e){{}}return null;}}
 function rpChipPh(a){{const r=rpMkt(a);return r?r.ph:null;}}
 function rpChipML(a){{const r=rpMkt(a);if(r){{if(r.st!=='ok')return null;if(r.c!=null)return rpC2MLn(r.c);return r.ml;}}if(a.dataset&&a.dataset.cents){{return rpC2MLn(a.dataset.cents);}}const m=a.textContent.match(/([+-]\d+)/);return m?parseInt(m[1]):null;}}  /* canonical truth record first (Matrix design 9/26); text is never a computational source when a record exists */
