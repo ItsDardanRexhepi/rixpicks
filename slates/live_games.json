@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-29T17:00:46.668999+00:00",
+ "generated_at": "2026-12-29T17:30:55.545999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -18,6 +18,16 @@
   {
    "league": "NCAAB",
    "games": [
+    {
+     "espn_event_id": "401918095",
+     "matchup": "UVA @ CLEM",
+     "commence": "2026-12-29T17:00Z",
+     "status": "in",
+     "detail": "7:00 - 1st",
+     "score": "UVA 19 - CLEM 28",
+     "away_to": null,
+     "home_to": null
+    },
     {
      "espn_event_id": "401925102",
      "matchup": "AMCC @ HOU",
