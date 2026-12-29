@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-29T21:45:52.488000+00:00",
+ "generated_at": "2026-12-29T22:45:55.185999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "ECU @ SC",
      "commence": "2026-12-29T19:00Z",
      "status": "in",
-     "detail": "5:19 - 3rd",
-     "score": "ECU 27 - SC 21",
+     "detail": "0:29 - 4th",
+     "score": "ECU 27 - SC 35",
      "away_to": null,
      "home_to": null
     },
@@ -19,9 +19,85 @@
      "espn_event_id": "401874425",
      "matchup": "OKST @ CLEM",
      "commence": "2026-12-29T22:30Z",
+     "status": "in",
+     "detail": "10:45 - 1st",
+     "score": "OKST 0 - CLEM 0",
+     "away_to": null,
+     "home_to": null
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
+    {
+     "espn_event_id": "401910211",
+     "matchup": "CHI @ ATL",
+     "commence": "2026-12-30T00:00Z",
      "status": "pre",
-     "detail": "12/29 - 2:30 PM PT",
-     "score": "OKST 0 - CLEM 0"
+     "detail": "12/29 - 4:00 PM PT",
+     "score": "CHI 0 - ATL 0"
+    },
+    {
+     "espn_event_id": "401910212",
+     "matchup": "ORL @ CHA",
+     "commence": "2026-12-30T00:00Z",
+     "status": "pre",
+     "detail": "12/29 - 4:00 PM PT",
+     "score": "ORL 0 - CHA 0"
+    },
+    {
+     "espn_event_id": "401910213",
+     "matchup": "LAC @ IND",
+     "commence": "2026-12-30T00:00Z",
+     "status": "pre",
+     "detail": "12/29 - 4:00 PM PT",
+     "score": "LAC 0 - IND 0"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "games": [
+    {
+     "espn_event_id": "401893019",
+     "matchup": "CBJ @ MTL",
+     "commence": "2026-12-30T00:00Z",
+     "status": "pre",
+     "detail": "12/29 - 4:00 PM PT",
+     "score": "CBJ 0 - MTL 0"
+    },
+    {
+     "espn_event_id": "401893020",
+     "matchup": "DAL @ OTT",
+     "commence": "2026-12-30T00:00Z",
+     "status": "pre",
+     "detail": "12/29 - 4:00 PM PT",
+     "score": "DAL 0 - OTT 0"
+    },
+    {
+     "espn_event_id": "401893021",
+     "matchup": "NSH @ TB",
+     "commence": "2026-12-30T00:00Z",
+     "status": "pre",
+     "detail": "12/29 - 4:00 PM PT",
+     "score": "NSH 0 - TB 0"
+    },
+    {
+     "espn_event_id": "401893022",
+     "matchup": "DET @ NYR",
+     "commence": "2026-12-30T00:00Z",
+     "status": "pre",
+     "detail": "12/29 - 4:00 PM PT",
+     "score": "DET 0 - NYR 0"
+    },
+    {
+     "espn_event_id": "401893023",
+     "matchup": "CAR @ PIT",
+     "commence": "2026-12-30T00:00Z",
+     "status": "pre",
+     "detail": "12/29 - 4:00 PM PT",
+     "score": "CAR 0 - PIT 0"
     }
    ]
   },
@@ -43,6 +119,22 @@
      "status": "pre",
      "detail": "12/29 - 3:00 PM PT",
      "score": "LIU 0 - FLA 0"
+    },
+    {
+     "espn_event_id": "401913534",
+     "matchup": "SEA @ ILL",
+     "commence": "2026-12-30T00:00Z",
+     "status": "pre",
+     "detail": "12/29 - 4:00 PM PT",
+     "score": "SEA 0 - ILL 0"
+    },
+    {
+     "espn_event_id": "401906859",
+     "matchup": "NORF @ TENN",
+     "commence": "2026-12-30T00:00Z",
+     "status": "pre",
+     "detail": "12/29 - 4:00 PM PT",
+     "score": "NORF 0 - TENN 0"
     }
    ]
   }
