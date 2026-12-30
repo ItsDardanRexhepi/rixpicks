@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T20:30:52.075000+00:00",
+ "generated_at": "2026-12-30T20:45:47.390000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "PSU @ UK",
      "commence": "2026-12-30T20:00Z",
      "status": "in",
-     "detail": "5:23 - 1st",
+     "detail": "0:46 - 1st",
      "score": "PSU 7 - UK 7",
      "away_to": null,
      "home_to": null
@@ -37,11 +37,9 @@
      "espn_event_id": "401926066",
      "matchup": "NHVN @ NEB",
      "commence": "2026-12-30T19:00Z",
-     "status": "in",
-     "detail": "3:45 - 2nd",
-     "score": "NHVN 45 - NEB 89",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "NHVN 53 - NEB 93"
     }
    ]
   }
