@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:26:05.305Z",
+ "generated_at": "2026-12-30T11:30:47.514Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -187,6 +187,15 @@
   ],
   "football/college-football": [
    {
+    "headline": "Utah RB Wayshawn Parker to enter 2027 NFL draft",
+    "link": "https://www.espn.com/college-football/story/_/id/50914701/utah-rb-wayshawn-parker-enter-2027-nfl-draft",
+    "published": "2026-12-30T11:23:39Z",
+    "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1230%2Fr1765448_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Utah running back Wayshawn Parker will enter the 2027 NFL draft, he announced Tuesday.",
+    "league": "CFB"
+   },
+   {
     "headline": "OU football TE Rocky Beers is All-American using Citrus Bowl to 'finish what I started'",
     "link": "https://sports.yahoo.com/college-football/articles/ou-football-te-rocky-beers-111530940.html",
     "published": "2026-12-30T11:15:30.000Z",
@@ -265,15 +274,6 @@
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1230%2Fr1765525_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Our college football experts will pick MVPs from all 37 non-playoff bowl games.",
-    "league": "CFB"
-   },
-   {
-    "headline": "Why is Devon Dampier called Spider-Man? Utah QB's play style, childhood obsession led to nickname",
-    "link": "https://sports.yahoo.com/college-football/articles/why-devon-dampier-called-spider-110651684.html",
-    "published": "2026-12-30T11:06:51.000Z",
-    "image": "",
-    "blurb": "Devon Dampier has a distinct, if not unique nickname in college football: Spider-Man. Here's how the Utah quarterback earned the moniker:",
-    "source": "YAHOO",
     "league": "CFB"
    }
   ],
@@ -696,11 +696,11 @@
   ],
   "golf/pga": [
    {
-    "headline": "McIlroy eyes Masters history before home Ryder Cup",
-    "link": "https://sports.yahoo.com/golf/articles/mcilroy-eyes-masters-history-home-103210590.html",
-    "published": "2026-12-30T10:48:27.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/11ca2304da86fa55b364ff0b0ee86261dbafc875729e4d664180001af521c47b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F0b72c742fe0ccf30b1a7fed756c14380.png",
-    "blurb": "BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.",
+    "headline": "Golf saved my life, now I'm playing for England - amputee Browne",
+    "link": "https://sports.yahoo.com/golf/articles/golf-saved-life-now-im-111238270.html",
+    "published": "2026-12-30T11:12:38.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/9118fc0f4244bd7b0598a4004ed17d7ab73969abc3f3218e540df2abb9e76bdd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F8b63c2f9fc17921595ddbbdfabed82ff.jpg_up.jpg",
+    "blurb": "Amputee golfer Mike Browne on how the sport saved his life after an accident while in the military and being selected for England.",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -723,11 +723,11 @@
     "league": "PGA"
    },
    {
-    "headline": "\u2018Almost Hazed Brooks Back\u2019: Jon Rahm & Co. Could Face PGA Tour Second-Tier Demotion After LIV Exit, Claims Reporter",
-    "link": "https://sports.yahoo.com/golf/articles/almost-hazed-brooks-back-jon-065112360.html",
-    "published": "2026-12-30T06:51:12.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/d7a38b929b7e400b05c6ab85a784950deb85bb107185733509ea3ea72295e836/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2F990cf6e0229fbcec3e8e49b80d5340d6.jpg",
-    "blurb": "When Jon Rahm left LIV Golf in October following its bankruptcy filings, the breakaway league owed him nearly $7. 5 million in overdue participation payments.",
+    "headline": "McIlroy eyes Masters history before home Ryder Cup",
+    "link": "https://sports.yahoo.com/golf/articles/mcilroy-eyes-masters-history-home-103210590.html",
+    "published": "2026-12-30T10:48:27.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/11ca2304da86fa55b364ff0b0ee86261dbafc875729e4d664180001af521c47b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F0b72c742fe0ccf30b1a7fed756c14380.png",
+    "blurb": "BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -750,11 +750,11 @@
     "league": "PGA"
    },
    {
-    "headline": "\u2018It\u2019s Your Job to Fix Me\u2019: PGA Tour Pro Recalls Tense Doctor Confrontation Amid Career-Threatening Health Battle",
-    "link": "https://sports.yahoo.com/golf/articles/job-fix-pga-tour-pro-054918167.html",
-    "published": "2026-12-30T05:49:18.000Z",
+    "headline": "\u2018Almost Hazed Brooks Back\u2019: Jon Rahm & Co. Could Face PGA Tour Second-Tier Demotion After LIV Exit, Claims Reporter",
+    "link": "https://sports.yahoo.com/golf/articles/almost-hazed-brooks-back-jon-065112360.html",
+    "published": "2026-12-30T06:51:12.000Z",
     "image": "",
-    "blurb": "For Bud Cauley, the road back to pro golf was never going to be an easy one. In 2018, a devastating car crash threatened to bring his career to an abrupt end.",
+    "blurb": "When Jon Rahm left LIV Golf in October following its bankruptcy filings, the breakaway league owed him nearly $7. 5 million in overdue participation payments.",
     "source": "YAHOO",
     "league": "PGA"
    },
@@ -777,11 +777,11 @@
     "league": "PGA"
    },
    {
-    "headline": "10 Golfers Who Could Win Their First Major in 2027",
-    "link": "https://sports.yahoo.com/golf/articles/10-golfers-could-win-first-195329147.html",
-    "published": "2026-12-29T19:53:29.000Z",
+    "headline": "\u2018It\u2019s Your Job to Fix Me\u2019: PGA Tour Pro Recalls Tense Doctor Confrontation Amid Career-Threatening Health Battle",
+    "link": "https://sports.yahoo.com/golf/articles/job-fix-pga-tour-pro-054918167.html",
+    "published": "2026-12-30T05:49:18.000Z",
     "image": "",
-    "blurb": "A PGA professional ranks 10 candidates for a first major victory in 2027 and identifies their best-fit championship venues.",
+    "blurb": "For Bud Cauley, the road back to pro golf was never going to be an easy one. In 2018, a devastating car crash threatened to bring his career to an abrupt end.",
     "source": "YAHOO",
     "league": "PGA"
    }
@@ -1105,6 +1105,15 @@
  },
  "latest": [
   {
+   "headline": "Utah RB Wayshawn Parker to enter 2027 NFL draft",
+   "link": "https://www.espn.com/college-football/story/_/id/50914701/utah-rb-wayshawn-parker-enter-2027-nfl-draft",
+   "published": "2026-12-30T11:23:39Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1230%2Fr1765448_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Utah running back Wayshawn Parker will enter the 2027 NFL draft, he announced Tuesday.",
+   "league": "CFB"
+  },
+  {
    "headline": "Our experts' 2027 predictions include big wins for Paige Bueckers, JuJu Watkins, Valkyries",
    "link": "https://sports.yahoo.com/womens-college-basketball/articles/experts-2027-predictions-big-wins-111606446.html",
    "published": "2026-12-30T11:16:06.000Z",
@@ -1121,6 +1130,15 @@
    "blurb": "Rocky Beers didn't need to play in OU football's Citrus Bowl game but he wished to finish what he started with a team that means the world to him.",
    "source": "YAHOO",
    "league": "CFB"
+  },
+  {
+   "headline": "Golf saved my life, now I'm playing for England - amputee Browne",
+   "link": "https://sports.yahoo.com/golf/articles/golf-saved-life-now-im-111238270.html",
+   "published": "2026-12-30T11:12:38.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/9118fc0f4244bd7b0598a4004ed17d7ab73969abc3f3218e540df2abb9e76bdd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F8b63c2f9fc17921595ddbbdfabed82ff.jpg_up.jpg",
+   "blurb": "Amputee golfer Mike Browne on how the sport saved his life after an accident while in the military and being selected for England.",
+   "source": "YAHOO",
+   "league": "PGA"
   },
   {
    "headline": "The 1994 strike stopped MLB cold. It took years to restore what was lost",
@@ -1348,24 +1366,6 @@
    "league": "CFB"
   },
   {
-   "headline": "\u2018Almost Hazed Brooks Back\u2019: Jon Rahm & Co. Could Face PGA Tour Second-Tier Demotion After LIV Exit, Claims Reporter",
-   "link": "https://sports.yahoo.com/golf/articles/almost-hazed-brooks-back-jon-065112360.html",
-   "published": "2026-12-30T06:51:12.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/d7a38b929b7e400b05c6ab85a784950deb85bb107185733509ea3ea72295e836/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2F990cf6e0229fbcec3e8e49b80d5340d6.jpg",
-   "blurb": "When Jon Rahm left LIV Golf in October following its bankruptcy filings, the breakaway league owed him nearly $7. 5 million in overdue participation payments.",
-   "source": "YAHOO",
-   "league": "PGA"
-  },
-  {
-   "headline": "DE Luke Wafle, days after announcing transfer plans, will return to USC",
-   "link": "https://www.espn.com/college-football/story/_/id/50917490/luke-wafle-returning-usc-trojans-2027-season",
-   "published": "2026-12-30T06:37:40Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1230%2Fr1765523_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Star defensive end Luke Wafle is returning to USC for the 2027 season, his adviser Brian Klatsky told ESPN's Pete Thamel on Tuesday.",
-   "league": "CFB"
-  },
-  {
    "headline": "Blue Jackets use a fast start and solid finish to hold off the Canadiens",
    "link": "https://sports.yahoo.com/nhl/articles/blue-jackets-fast-start-solid-061502695.html",
    "published": "2026-12-30T06:15:02.000Z",
@@ -1466,8 +1466,8 @@
   }
  ],
  "source_mix": {
-  "YAHOO": 66,
-  "ESPN": 55,
+  "ESPN": 56,
+  "YAHOO": 65,
   "CBS": 38
  },
  "degraded_sources": []
