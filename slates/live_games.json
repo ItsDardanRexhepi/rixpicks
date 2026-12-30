@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T20:45:47.390000+00:00",
+ "generated_at": "2026-12-30T21:00:58.811000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,23 +10,10 @@
      "matchup": "PSU @ UK",
      "commence": "2026-12-30T20:00Z",
      "status": "in",
-     "detail": "0:46 - 1st",
-     "score": "PSU 7 - UK 7",
+     "detail": "8:26 - 2nd",
+     "score": "PSU 14 - UK 7",
      "away_to": null,
      "home_to": null
-    }
-   ]
-  },
-  {
-   "league": "NHL",
-   "games": [
-    {
-     "espn_event_id": "401893030",
-     "matchup": "WAS @ NYI",
-     "commence": "2026-12-30T21:00Z",
-     "status": "pre",
-     "detail": "12/30 - 1:00 PM PT",
-     "score": "WAS 0 - NYI 0"
     }
    ]
   },
@@ -40,6 +27,22 @@
      "status": "post",
      "detail": "Final",
      "score": "NHVN 53 - NEB 93"
+    },
+    {
+     "espn_event_id": "401920581",
+     "matchup": "SJU @ PROV",
+     "commence": "2026-12-30T23:00Z",
+     "status": "pre",
+     "detail": "12/30 - 3:00 PM PT",
+     "score": "SJU 0 - PROV 0"
+    },
+    {
+     "espn_event_id": "401921892",
+     "matchup": "USC @ PUR",
+     "commence": "2026-12-30T23:00Z",
+     "status": "pre",
+     "detail": "12/30 - 3:00 PM PT",
+     "score": "USC 0 - PUR 0"
     }
    ]
   }
