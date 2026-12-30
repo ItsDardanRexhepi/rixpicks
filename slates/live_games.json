@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T22:45:53.672999+00:00",
+ "generated_at": "2026-12-30T23:15:51.459000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "PSU @ UK",
      "commence": "2026-12-30T20:00Z",
      "status": "in",
-     "detail": "15:00 - 4th",
+     "detail": "7:22 - 4th",
      "score": "PSU 17 - UK 20",
      "away_to": null,
      "home_to": null
@@ -43,6 +43,14 @@
      "status": "pre",
      "detail": "12/30 - 4:30 PM PT",
      "score": "WAS 0 - TOR 0"
+    },
+    {
+     "espn_event_id": "401910222",
+     "matchup": "BOS @ CHI",
+     "commence": "2026-12-31T01:00Z",
+     "status": "pre",
+     "detail": "12/30 - 5:00 PM PT",
+     "score": "BOS 0 - CHI 0"
     }
    ]
   },
@@ -54,7 +62,7 @@
      "matchup": "WAS @ NYI",
      "commence": "2026-12-30T21:00Z",
      "status": "in",
-     "detail": "End of 2nd",
+     "detail": "11:02 - 3rd",
      "score": "WAS 1 - NYI 2",
      "away_to": null,
      "home_to": null
@@ -81,28 +89,24 @@
    "league": "NCAAB",
    "games": [
     {
-     "espn_event_id": "401926066",
-     "matchup": "NHVN @ NEB",
-     "commence": "2026-12-30T19:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "NHVN 53 - NEB 93"
-    },
-    {
      "espn_event_id": "401920581",
      "matchup": "SJU @ PROV",
      "commence": "2026-12-30T23:00Z",
-     "status": "pre",
-     "detail": "12/30 - 3:00 PM PT",
-     "score": "SJU 0 - PROV 0"
+     "status": "in",
+     "detail": "14:29 - 1st",
+     "score": "SJU 12 - PROV 8",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401921892",
      "matchup": "USC @ PUR",
      "commence": "2026-12-30T23:00Z",
-     "status": "pre",
-     "detail": "12/30 - 3:00 PM PT",
-     "score": "USC 0 - PUR 0"
+     "status": "in",
+     "detail": "18:38 - 1st",
+     "score": "USC 2 - PUR 1",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401918098",
