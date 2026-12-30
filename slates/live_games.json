@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T21:45:51.599000+00:00",
+ "generated_at": "2026-12-30T22:00:54.123000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,10 +10,23 @@
      "matchup": "PSU @ UK",
      "commence": "2026-12-30T20:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "15:00 - 3rd",
      "score": "PSU 14 - UK 20",
      "away_to": null,
      "home_to": null
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
+    {
+     "espn_event_id": "401910220",
+     "matchup": "NO @ DET",
+     "commence": "2026-12-31T00:00Z",
+     "status": "pre",
+     "detail": "12/30 - 4:00 PM PT",
+     "score": "NO 0 - DET 0"
     }
    ]
   },
@@ -25,10 +38,18 @@
      "matchup": "WAS @ NYI",
      "commence": "2026-12-30T21:00Z",
      "status": "in",
-     "detail": "0:04 - 1st",
+     "detail": "End of 1st",
      "score": "WAS 0 - NYI 0",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401893031",
+     "matchup": "BUF @ FLA",
+     "commence": "2026-12-31T00:00Z",
+     "status": "pre",
+     "detail": "12/30 - 4:00 PM PT",
+     "score": "BUF 0 - FLA 0"
     }
    ]
   },
