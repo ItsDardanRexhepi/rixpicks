@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T21:00:58.811000+00:00",
+ "generated_at": "2026-12-30T21:15:51.375000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,23 @@
      "matchup": "PSU @ UK",
      "commence": "2026-12-30T20:00Z",
      "status": "in",
-     "detail": "8:26 - 2nd",
-     "score": "PSU 14 - UK 7",
+     "detail": "4:58 - 2nd",
+     "score": "PSU 14 - UK 17",
+     "away_to": null,
+     "home_to": null
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "games": [
+    {
+     "espn_event_id": "401893030",
+     "matchup": "WAS @ NYI",
+     "commence": "2026-12-30T21:00Z",
+     "status": "in",
+     "detail": "15:47 - 1st",
+     "score": "WAS 0 - NYI 0",
      "away_to": null,
      "home_to": null
     }
