@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T18:30:56.055000+00:00",
+ "generated_at": "2026-12-30T19:30:46.528000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "LOU @ AUB",
      "commence": "2026-12-30T16:30Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "LOU 17 - AUB 24",
+     "detail": "11:36 - 4th",
+     "score": "LOU 17 - AUB 51",
      "away_to": null,
      "home_to": null
     },
@@ -26,15 +26,30 @@
    ]
   },
   {
+   "league": "NHL",
+   "games": [
+    {
+     "espn_event_id": "401893030",
+     "matchup": "WAS @ NYI",
+     "commence": "2026-12-30T21:00Z",
+     "status": "pre",
+     "detail": "12/30 - 1:00 PM PT",
+     "score": "WAS 0 - NYI 0"
+    }
+   ]
+  },
+  {
    "league": "NCAAB",
    "games": [
     {
      "espn_event_id": "401926066",
      "matchup": "NHVN @ NEB",
      "commence": "2026-12-30T19:00Z",
-     "status": "pre",
-     "detail": "12/30 - 11:00 AM PT",
-     "score": "NHVN 0 - NEB 0"
+     "status": "in",
+     "detail": "5:20 - 1st",
+     "score": "NHVN 19 - NEB 39",
+     "away_to": null,
+     "home_to": null
     }
    ]
   }
