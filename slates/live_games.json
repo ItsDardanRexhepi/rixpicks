@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T19:15:46.543000+00:00",
+ "generated_at": "2026-12-31T19:30:57.175000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "FLA @ NEB",
      "commence": "2026-12-31T17:00Z",
      "status": "in",
-     "detail": "6:56 - 3rd",
+     "detail": "End of 3rd",
      "score": "FLA 15 - NEB 8",
      "away_to": null,
      "home_to": null
@@ -20,8 +20,8 @@
      "matchup": "SMU @ UCLA",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "13:02 - 1st",
-     "score": "SMU 0 - UCLA 0",
+     "detail": "5:12 - 1st",
+     "score": "SMU 0 - UCLA 7",
      "away_to": null,
      "home_to": null
     },
@@ -43,8 +43,8 @@
      "matchup": "SA @ CHA",
      "commence": "2026-12-31T18:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "SA 55 - CHA 58",
+     "detail": "10:02 - 3rd",
+     "score": "SA 55 - CHA 60",
      "away_to": null,
      "home_to": null
     },
@@ -90,8 +90,8 @@
      "matchup": "PIT @ OTT",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "14:44 - 1st",
-     "score": "PIT 0 - OTT 0",
+     "detail": "7:40 - 1st",
+     "score": "PIT 0 - OTT 1",
      "away_to": null,
      "home_to": null
     },
@@ -100,8 +100,8 @@
      "matchup": "CAR @ DET",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "17:13 - 1st",
-     "score": "CAR 0 - DET 0",
+     "detail": "9:33 - 1st",
+     "score": "CAR 1 - DET 0",
      "away_to": null,
      "home_to": null
     },
@@ -110,7 +110,7 @@
      "matchup": "MTL @ TB",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "15:11 - 1st",
+     "detail": "8:26 - 1st",
      "score": "MTL 0 - TB 0",
      "away_to": null,
      "home_to": null
@@ -120,8 +120,8 @@
      "matchup": "WAS @ CBJ",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "16:18 - 1st",
-     "score": "WAS 1 - CBJ 0",
+     "detail": "6:52 - 1st",
+     "score": "WAS 2 - CBJ 1",
      "away_to": null,
      "home_to": null
     },
