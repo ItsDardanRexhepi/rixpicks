@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T19:45:47.684999+00:00",
+ "generated_at": "2026-12-31T20:00:48.436000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "FLA @ NEB",
      "commence": "2026-12-31T17:00Z",
      "status": "in",
-     "detail": "11:11 - 4th",
+     "detail": "4:36 - 4th",
      "score": "FLA 18 - NEB 8",
      "away_to": null,
      "home_to": null
@@ -20,8 +20,8 @@
      "matchup": "SMU @ UCLA",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "1:00 - 1st",
-     "score": "SMU 0 - UCLA 7",
+     "detail": "12:03 - 2nd",
+     "score": "SMU 0 - UCLA 10",
      "away_to": null,
      "home_to": null
     },
@@ -43,34 +43,10 @@
      "matchup": "SA @ CHA",
      "commence": "2026-12-31T18:00Z",
      "status": "in",
-     "detail": "4:03 - 3rd",
-     "score": "SA 68 - CHA 70",
+     "detail": "10:39 - 4th",
+     "score": "SA 86 - CHA 73",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401910227",
-     "matchup": "MIL @ ATL",
-     "commence": "2026-12-31T20:00Z",
-     "status": "pre",
-     "detail": "12/31 - 12:00 PM PT",
-     "score": "MIL 0 - ATL 0"
-    },
-    {
-     "espn_event_id": "401910228",
-     "matchup": "LAC @ CLE",
-     "commence": "2026-12-31T20:00Z",
-     "status": "pre",
-     "detail": "12/31 - 12:00 PM PT",
-     "score": "LAC 0 - CLE 0"
-    },
-    {
-     "espn_event_id": "401910229",
-     "matchup": "ORL @ IND",
-     "commence": "2026-12-31T20:00Z",
-     "status": "pre",
-     "detail": "12/31 - 12:00 PM PT",
-     "score": "ORL 0 - IND 0"
     },
     {
      "espn_event_id": "401910230",
@@ -90,7 +66,7 @@
      "matchup": "PIT @ OTT",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "1:06 - 1st",
+     "detail": "End of 1st",
      "score": "PIT 0 - OTT 3",
      "away_to": null,
      "home_to": null
@@ -100,8 +76,8 @@
      "matchup": "CAR @ DET",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "3:23 - 1st",
-     "score": "CAR 3 - DET 0",
+     "detail": "End of 1st",
+     "score": "CAR 3 - DET 1",
      "away_to": null,
      "home_to": null
     },
@@ -120,18 +96,10 @@
      "matchup": "WAS @ CBJ",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "1:43 - 1st",
+     "detail": "End of 1st",
      "score": "WAS 2 - CBJ 2",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401893039",
-     "matchup": "STL @ VGK",
-     "commence": "2026-12-31T20:00Z",
-     "status": "pre",
-     "detail": "12/31 - 12:00 PM PT",
-     "score": "STL 0 - VGK 0"
     }
    ]
   }
