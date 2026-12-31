@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T21:45:47.323000+00:00",
+ "generated_at": "2026-12-31T22:00:54.764000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "SMU @ UCLA",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "3:06 - 3rd",
-     "score": "SMU 0 - UCLA 27",
+     "detail": "11:49 - 4th",
+     "score": "SMU 0 - UCLA 30",
      "away_to": null,
      "home_to": null
     },
@@ -20,7 +20,7 @@
      "matchup": "USC @ MISS",
      "commence": "2026-12-31T20:45Z",
      "status": "in",
-     "detail": "9:36 - 2nd",
+     "detail": "4:17 - 2nd",
      "score": "USC 10 - MISS 7",
      "away_to": null,
      "home_to": null
@@ -31,20 +31,12 @@
    "league": "NBA",
    "games": [
     {
-     "espn_event_id": "401910226",
-     "matchup": "SA @ CHA",
-     "commence": "2026-12-31T18:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "SA 115 - CHA 93"
-    },
-    {
      "espn_event_id": "401910227",
      "matchup": "MIL @ ATL",
      "commence": "2026-12-31T20:00Z",
      "status": "in",
-     "detail": "55.8 - 3rd",
-     "score": "MIL 78 - ATL 88",
+     "detail": "6:51 - 4th",
+     "score": "MIL 92 - ATL 106",
      "away_to": null,
      "home_to": null
     },
@@ -53,8 +45,8 @@
      "matchup": "LAC @ CLE",
      "commence": "2026-12-31T20:00Z",
      "status": "in",
-     "detail": "2:45 - 3rd",
-     "score": "LAC 76 - CLE 89",
+     "detail": "8:24 - 4th",
+     "score": "LAC 91 - CLE 112",
      "away_to": null,
      "home_to": null
     },
@@ -63,8 +55,8 @@
      "matchup": "ORL @ IND",
      "commence": "2026-12-31T20:00Z",
      "status": "in",
-     "detail": "1:46 - 3rd",
-     "score": "ORL 92 - IND 69",
+     "detail": "10:45 - 4th",
+     "score": "ORL 98 - IND 78",
      "away_to": null,
      "home_to": null
     },
@@ -73,8 +65,8 @@
      "matchup": "DEN @ MIN",
      "commence": "2026-12-31T21:00Z",
      "status": "in",
-     "detail": "9:49 - 2nd",
-     "score": "DEN 36 - MIN 27",
+     "detail": "3:56 - 2nd",
+     "score": "DEN 43 - MIN 39",
      "away_to": null,
      "home_to": null
     },
@@ -103,11 +95,9 @@
      "espn_event_id": "401893036",
      "matchup": "CAR @ DET",
      "commence": "2026-12-31T19:00Z",
-     "status": "in",
-     "detail": "End of 3rd",
-     "score": "CAR 5 - DET 3",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "CAR 5 - DET 3"
     },
     {
      "espn_event_id": "401893037",
@@ -142,6 +132,19 @@
      "status": "pre",
      "detail": "12/31 - 3:00 PM PT",
      "score": "COL 0 - UTA 0"
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "games": [
+    {
+     "espn_event_id": "401920583",
+     "matchup": "CONN @ BTLR",
+     "commence": "2027-01-01T00:00Z",
+     "status": "pre",
+     "detail": "12/31 - 4:00 PM PT",
+     "score": "CONN 0 - BTLR 0"
     }
    ]
   }
