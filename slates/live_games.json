@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T15:30:56.143000+00:00",
+ "generated_at": "2026-12-31T16:00:50.110000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -12,6 +12,19 @@
      "status": "pre",
      "detail": "12/31 - 9:00 AM PT",
      "score": "FLA 0 - NEB 0"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
+    {
+     "espn_event_id": "401910226",
+     "matchup": "SA @ CHA",
+     "commence": "2026-12-31T18:00Z",
+     "status": "pre",
+     "detail": "12/31 - 10:00 AM PT",
+     "score": "SA 0 - CHA 0"
     }
    ]
   }
