@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T18:00:56.540999+00:00",
+ "generated_at": "2026-12-31T18:15:51.883000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "FLA @ NEB",
      "commence": "2026-12-31T17:00Z",
      "status": "in",
-     "detail": "10:24 - 2nd",
+     "detail": "2:28 - 2nd",
      "score": "FLA 7 - NEB 5",
      "away_to": null,
      "home_to": null
@@ -28,6 +28,16 @@
   {
    "league": "NBA",
    "games": [
+    {
+     "espn_event_id": "401910226",
+     "matchup": "SA @ CHA",
+     "commence": "2026-12-31T18:00Z",
+     "status": "in",
+     "detail": "8:09 - 1st",
+     "score": "SA 7 - CHA 8",
+     "away_to": null,
+     "home_to": null
+    },
     {
      "espn_event_id": "401910227",
      "matchup": "MIL @ ATL",
