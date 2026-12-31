@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T17:46:11.544999+00:00",
+ "generated_at": "2026-12-31T18:00:56.540999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "FLA @ NEB",
      "commence": "2026-12-31T17:00Z",
      "status": "in",
-     "detail": "13:19 - 2nd",
-     "score": "FLA 7 - NEB 3",
+     "detail": "10:24 - 2nd",
+     "score": "FLA 7 - NEB 5",
      "away_to": null,
      "home_to": null
     },
@@ -29,12 +29,28 @@
    "league": "NBA",
    "games": [
     {
-     "espn_event_id": "401910226",
-     "matchup": "SA @ CHA",
-     "commence": "2026-12-31T18:00Z",
+     "espn_event_id": "401910227",
+     "matchup": "MIL @ ATL",
+     "commence": "2026-12-31T20:00Z",
      "status": "pre",
-     "detail": "12/31 - 10:00 AM PT",
-     "score": "SA 0 - CHA 0"
+     "detail": "12/31 - 12:00 PM PT",
+     "score": "MIL 0 - ATL 0"
+    },
+    {
+     "espn_event_id": "401910228",
+     "matchup": "LAC @ CLE",
+     "commence": "2026-12-31T20:00Z",
+     "status": "pre",
+     "detail": "12/31 - 12:00 PM PT",
+     "score": "LAC 0 - CLE 0"
+    },
+    {
+     "espn_event_id": "401910229",
+     "matchup": "ORL @ IND",
+     "commence": "2026-12-31T20:00Z",
+     "status": "pre",
+     "detail": "12/31 - 12:00 PM PT",
+     "score": "ORL 0 - IND 0"
     }
    ]
   },
@@ -72,6 +88,14 @@
      "status": "pre",
      "detail": "12/31 - 11:00 AM PT",
      "score": "WAS 0 - CBJ 0"
+    },
+    {
+     "espn_event_id": "401893039",
+     "matchup": "STL @ VGK",
+     "commence": "2026-12-31T20:00Z",
+     "status": "pre",
+     "detail": "12/31 - 12:00 PM PT",
+     "score": "STL 0 - VGK 0"
     }
    ]
   }
