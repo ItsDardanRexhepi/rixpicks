@@ -1,27 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T20:00:48.436000+00:00",
+ "generated_at": "2026-12-31T21:30:49.900000+00:00",
  "leagues": [
   {
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874429",
-     "matchup": "FLA @ NEB",
-     "commence": "2026-12-31T17:00Z",
-     "status": "in",
-     "detail": "4:36 - 4th",
-     "score": "FLA 18 - NEB 8",
-     "away_to": null,
-     "home_to": null
-    },
-    {
      "espn_event_id": "401874396",
      "matchup": "SMU @ UCLA",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "12:03 - 2nd",
-     "score": "SMU 0 - UCLA 10",
+     "detail": "7:04 - 3rd",
+     "score": "SMU 0 - UCLA 24",
      "away_to": null,
      "home_to": null
     },
@@ -29,9 +19,11 @@
      "espn_event_id": "401874430",
      "matchup": "USC @ MISS",
      "commence": "2026-12-31T20:45Z",
-     "status": "pre",
-     "detail": "12/31 - 12:45 PM PT",
-     "score": "USC 0 - MISS 0"
+     "status": "in",
+     "detail": "End of 1st",
+     "score": "USC 10 - MISS 0",
+     "away_to": null,
+     "home_to": null
     }
    ]
   },
@@ -42,9 +34,37 @@
      "espn_event_id": "401910226",
      "matchup": "SA @ CHA",
      "commence": "2026-12-31T18:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "SA 115 - CHA 93"
+    },
+    {
+     "espn_event_id": "401910227",
+     "matchup": "MIL @ ATL",
+     "commence": "2026-12-31T20:00Z",
      "status": "in",
-     "detail": "10:39 - 4th",
-     "score": "SA 86 - CHA 73",
+     "detail": "7:54 - 3rd",
+     "score": "MIL 55 - ATL 66",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401910228",
+     "matchup": "LAC @ CLE",
+     "commence": "2026-12-31T20:00Z",
+     "status": "in",
+     "detail": "8:24 - 3rd",
+     "score": "LAC 67 - CLE 75",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401910229",
+     "matchup": "ORL @ IND",
+     "commence": "2026-12-31T20:00Z",
+     "status": "in",
+     "detail": "7:42 - 3rd",
+     "score": "ORL 77 - IND 57",
      "away_to": null,
      "home_to": null
     },
@@ -52,9 +72,19 @@
      "espn_event_id": "401910230",
      "matchup": "DEN @ MIN",
      "commence": "2026-12-31T21:00Z",
+     "status": "in",
+     "detail": "2:58 - 1st",
+     "score": "DEN 21 - MIN 20",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401910231",
+     "matchup": "BKN @ SAC",
+     "commence": "2026-12-31T23:00Z",
      "status": "pre",
-     "detail": "12/31 - 1:00 PM PT",
-     "score": "DEN 0 - MIN 0"
+     "detail": "12/31 - 3:00 PM PT",
+     "score": "BKN 0 - SAC 0"
     }
    ]
   },
@@ -66,8 +96,8 @@
      "matchup": "PIT @ OTT",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "End of 1st",
-     "score": "PIT 0 - OTT 3",
+     "detail": "2:32 - 3rd",
+     "score": "PIT 2 - OTT 5",
      "away_to": null,
      "home_to": null
     },
@@ -76,8 +106,8 @@
      "matchup": "CAR @ DET",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "End of 1st",
-     "score": "CAR 3 - DET 1",
+     "detail": "8:35 - 3rd",
+     "score": "CAR 4 - DET 3",
      "away_to": null,
      "home_to": null
     },
@@ -86,8 +116,8 @@
      "matchup": "MTL @ TB",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "End of 1st",
-     "score": "MTL 1 - TB 1",
+     "detail": "9:14 - 3rd",
+     "score": "MTL 4 - TB 1",
      "away_to": null,
      "home_to": null
     },
@@ -96,10 +126,28 @@
      "matchup": "WAS @ CBJ",
      "commence": "2026-12-31T19:00Z",
      "status": "in",
-     "detail": "End of 1st",
-     "score": "WAS 2 - CBJ 2",
+     "detail": "5:00 - 3rd",
+     "score": "WAS 8 - CBJ 3",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401893039",
+     "matchup": "STL @ VGK",
+     "commence": "2026-12-31T20:00Z",
+     "status": "in",
+     "detail": "7:58 - 2nd",
+     "score": "STL 2 - VGK 2",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401891812",
+     "matchup": "COL @ UTA",
+     "commence": "2026-12-31T23:00Z",
+     "status": "pre",
+     "detail": "12/31 - 3:00 PM PT",
+     "score": "COL 0 - UTA 0"
     }
    ]
   }
