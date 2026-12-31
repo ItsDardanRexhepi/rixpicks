@@ -1,17 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T16:45:44.240999+00:00",
+ "generated_at": "2026-12-31T17:00:57.723000+00:00",
  "leagues": [
   {
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874429",
-     "matchup": "FLA @ NEB",
-     "commence": "2026-12-31T17:00Z",
+     "espn_event_id": "401874396",
+     "matchup": "SMU @ UCLA",
+     "commence": "2026-12-31T19:00Z",
      "status": "pre",
-     "detail": "12/31 - 9:00 AM PT",
-     "score": "FLA 0 - NEB 0"
+     "detail": "12/31 - 11:00 AM PT",
+     "score": "SMU 0 - UCLA 0"
     }
    ]
   },
@@ -25,6 +25,43 @@
      "status": "pre",
      "detail": "12/31 - 10:00 AM PT",
      "score": "SA 0 - CHA 0"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "games": [
+    {
+     "espn_event_id": "401893035",
+     "matchup": "PIT @ OTT",
+     "commence": "2026-12-31T19:00Z",
+     "status": "pre",
+     "detail": "12/31 - 11:00 AM PT",
+     "score": "PIT 0 - OTT 0"
+    },
+    {
+     "espn_event_id": "401893036",
+     "matchup": "CAR @ DET",
+     "commence": "2026-12-31T19:00Z",
+     "status": "pre",
+     "detail": "12/31 - 11:00 AM PT",
+     "score": "CAR 0 - DET 0"
+    },
+    {
+     "espn_event_id": "401893037",
+     "matchup": "MTL @ TB",
+     "commence": "2026-12-31T19:00Z",
+     "status": "pre",
+     "detail": "12/31 - 11:00 AM PT",
+     "score": "MTL 0 - TB 0"
+    },
+    {
+     "espn_event_id": "401893038",
+     "matchup": "WAS @ CBJ",
+     "commence": "2026-12-31T19:00Z",
+     "status": "pre",
+     "detail": "12/31 - 11:00 AM PT",
+     "score": "WAS 0 - CBJ 0"
     }
    ]
   }
