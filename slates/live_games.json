@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T03:15:41.620000+00:00",
+ "generated_at": "2027-01-01T03:45:52.056000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -10,8 +10,8 @@
      "matchup": "BAL @ CIN",
      "commence": "2027-01-01T01:15Z",
      "status": "in",
-     "detail": "7:22 - 3rd",
-     "score": "BAL 24 - CIN 20",
+     "detail": "10:56 - 4th",
+     "score": "BAL 27 - CIN 23",
      "away_to": null,
      "home_to": null
     }
@@ -25,7 +25,7 @@
      "matchup": "BAY @ MIZ",
      "commence": "2027-01-01T00:30Z",
      "status": "in",
-     "detail": "13:47 - 4th",
+     "detail": "3:00 - 4th",
      "score": "BAY 22 - MIZ 31",
      "away_to": null,
      "home_to": null
@@ -39,29 +39,25 @@
      "espn_event_id": "401910232",
      "matchup": "LAL @ NO",
      "commence": "2027-01-01T01:00Z",
-     "status": "in",
-     "detail": "5:34 - 4th",
-     "score": "LAL 99 - NO 89",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "LAL 116 - NO 111"
     },
     {
      "espn_event_id": "401910233",
      "matchup": "MIA @ OKC",
      "commence": "2027-01-01T01:00Z",
-     "status": "in",
-     "detail": "6:03 - 4th",
-     "score": "MIA 96 - OKC 98",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "MIA 109 - OKC 114"
     },
     {
      "espn_event_id": "401910234",
      "matchup": "NY @ PHX",
      "commence": "2027-01-01T02:00Z",
      "status": "in",
-     "detail": "1.7 - 2nd",
-     "score": "NY 52 - PHX 69",
+     "detail": "6:50 - 3rd",
+     "score": "NY 66 - PHX 79",
      "away_to": null,
      "home_to": null
     }
@@ -74,19 +70,17 @@
      "espn_event_id": "401893040",
      "matchup": "WPG @ CGY",
      "commence": "2027-01-01T01:00Z",
-     "status": "in",
-     "detail": "11:17 - 3rd",
-     "score": "WPG 1 - CGY 3",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "WPG 2 - CGY 5"
     },
     {
      "espn_event_id": "401893041",
      "matchup": "NYR @ DAL",
      "commence": "2027-01-01T02:00Z",
      "status": "in",
-     "detail": "14:22 - 2nd",
-     "score": "NYR 3 - DAL 1",
+     "detail": "2:12 - 2nd",
+     "score": "NYR 3 - DAL 3",
      "away_to": null,
      "home_to": null
     }
