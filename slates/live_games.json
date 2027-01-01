@@ -1,7 +1,20 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T23:00:46.496000+00:00",
+ "generated_at": "2027-01-01T00:15:43.763000+00:00",
  "leagues": [
+  {
+   "league": "NFL",
+   "games": [
+    {
+     "espn_event_id": "401873156",
+     "matchup": "BAL @ CIN",
+     "commence": "2027-01-01T01:15Z",
+     "status": "pre",
+     "detail": "12/31 - 5:15 PM PT",
+     "score": "BAL 0 - CIN 0"
+    }
+   ]
+  },
   {
    "league": "CFB",
    "games": [
@@ -10,8 +23,8 @@
      "matchup": "USC @ MISS",
      "commence": "2026-12-31T20:45Z",
      "status": "in",
-     "detail": "11:06 - 3rd",
-     "score": "USC 17 - MISS 21",
+     "detail": "2:00 - 4th",
+     "score": "USC 24 - MISS 35",
      "away_to": null,
      "home_to": null
     },
@@ -29,36 +42,20 @@
    "league": "NBA",
    "games": [
     {
-     "espn_event_id": "401910227",
-     "matchup": "MIL @ ATL",
-     "commence": "2026-12-31T20:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "MIL 111 - ATL 128"
-    },
-    {
-     "espn_event_id": "401910228",
-     "matchup": "LAC @ CLE",
-     "commence": "2026-12-31T20:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "LAC 123 - CLE 135"
-    },
-    {
-     "espn_event_id": "401910229",
-     "matchup": "ORL @ IND",
-     "commence": "2026-12-31T20:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "ORL 135 - IND 110"
-    },
-    {
      "espn_event_id": "401910230",
      "matchup": "DEN @ MIN",
      "commence": "2026-12-31T21:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "DEN 123 - MIN 114"
+    },
+    {
+     "espn_event_id": "401910231",
+     "matchup": "BKN @ SAC",
+     "commence": "2026-12-31T23:00Z",
      "status": "in",
-     "detail": "10:27 - 4th",
-     "score": "DEN 92 - MIN 86",
+     "detail": "Halftime",
+     "score": "BKN 66 - SAC 52",
      "away_to": null,
      "home_to": null
     },
@@ -77,6 +74,14 @@
      "status": "pre",
      "detail": "12/31 - 5:00 PM PT",
      "score": "MIA 0 - OKC 0"
+    },
+    {
+     "espn_event_id": "401910234",
+     "matchup": "NY @ PHX",
+     "commence": "2027-01-01T02:00Z",
+     "status": "pre",
+     "detail": "12/31 - 6:00 PM PT",
+     "score": "NY 0 - PHX 0"
     }
    ]
   },
@@ -84,12 +89,14 @@
    "league": "NHL",
    "games": [
     {
-     "espn_event_id": "401893039",
-     "matchup": "STL @ VGK",
-     "commence": "2026-12-31T20:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "STL 4 - VGK 2"
+     "espn_event_id": "401891812",
+     "matchup": "COL @ UTA",
+     "commence": "2026-12-31T23:00Z",
+     "status": "in",
+     "detail": "End of 1st",
+     "score": "COL 0 - UTA 0",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401893040",
@@ -98,6 +105,14 @@
      "status": "pre",
      "detail": "12/31 - 5:00 PM PT",
      "score": "WPG 0 - CGY 0"
+    },
+    {
+     "espn_event_id": "401893041",
+     "matchup": "NYR @ DAL",
+     "commence": "2027-01-01T02:00Z",
+     "status": "pre",
+     "detail": "12/31 - 6:00 PM PT",
+     "score": "NYR 0 - DAL 0"
     }
    ]
   },
@@ -108,9 +123,11 @@
      "espn_event_id": "401920583",
      "matchup": "CONN @ BTLR",
      "commence": "2027-01-01T00:00Z",
-     "status": "pre",
-     "detail": "12/31 - 4:00 PM PT",
-     "score": "CONN 0 - BTLR 0"
+     "status": "in",
+     "detail": "16:53 - 1st",
+     "score": "CONN 2 - BTLR 4",
+     "away_to": null,
+     "home_to": null
     }
    ]
   }
