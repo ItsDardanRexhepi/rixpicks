@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T00:15:43.763000+00:00",
+ "generated_at": "2027-01-01T00:30:42.792999+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -22,19 +22,9 @@
      "espn_event_id": "401874430",
      "matchup": "USC @ MISS",
      "commence": "2026-12-31T20:45Z",
-     "status": "in",
-     "detail": "2:00 - 4th",
-     "score": "USC 24 - MISS 35",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401874431",
-     "matchup": "BAY @ MIZ",
-     "commence": "2027-01-01T00:30Z",
-     "status": "pre",
-     "detail": "12/31 - 4:30 PM PT",
-     "score": "BAY 0 - MIZ 0"
+     "status": "post",
+     "detail": "Final",
+     "score": "USC 24 - MISS 35"
     }
    ]
   },
@@ -54,8 +44,8 @@
      "matchup": "BKN @ SAC",
      "commence": "2026-12-31T23:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "BKN 66 - SAC 52",
+     "detail": "9:27 - 3rd",
+     "score": "BKN 68 - SAC 56",
      "away_to": null,
      "home_to": null
     },
@@ -93,7 +83,7 @@
      "matchup": "COL @ UTA",
      "commence": "2026-12-31T23:00Z",
      "status": "in",
-     "detail": "End of 1st",
+     "detail": "17:38 - 2nd",
      "score": "COL 0 - UTA 0",
      "away_to": null,
      "home_to": null
@@ -124,8 +114,8 @@
      "matchup": "CONN @ BTLR",
      "commence": "2027-01-01T00:00Z",
      "status": "in",
-     "detail": "16:53 - 1st",
-     "score": "CONN 2 - BTLR 4",
+     "detail": "11:37 - 1st",
+     "score": "CONN 15 - BTLR 16",
      "away_to": null,
      "home_to": null
     }
