@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T22:45:56.707000+00:00",
+ "generated_at": "2027-01-01T23:00:49.131000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "BYU @ UGA",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "Halftime",
+     "detail": "12:52 - 3rd",
      "score": "BYU 0 - UGA 17",
      "away_to": null,
      "home_to": null
@@ -25,8 +25,8 @@
      "matchup": "SA @ WAS",
      "commence": "2027-01-01T22:00Z",
      "status": "in",
-     "detail": "9:17 - 2nd",
-     "score": "SA 45 - WAS 35",
+     "detail": "1:37 - 2nd",
+     "score": "SA 59 - WAS 49",
      "away_to": null,
      "home_to": null
     },
@@ -45,20 +45,20 @@
      "status": "pre",
      "detail": "1/1 - 4:30 PM PT",
      "score": "LAC 0 - TOR 0"
+    },
+    {
+     "espn_event_id": "401910238",
+     "matchup": "PHI @ MIL",
+     "commence": "2027-01-02T01:00Z",
+     "status": "pre",
+     "detail": "1/1 - 5:00 PM PT",
+     "score": "PHI 0 - MIL 0"
     }
    ]
   },
   {
    "league": "NHL",
    "games": [
-    {
-     "espn_event_id": "401893042",
-     "matchup": "FLA @ NSH",
-     "commence": "2027-01-01T19:00Z",
-     "status": "post",
-     "detail": "Final/SO",
-     "score": "FLA 3 - NSH 4"
-    },
     {
      "espn_event_id": "401893043",
      "matchup": "BOS @ CHI",
@@ -72,7 +72,7 @@
      "matchup": "NJ @ ANA",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "End of 2nd",
+     "detail": "17:11 - 3rd",
      "score": "NJ 1 - ANA 0",
      "away_to": null,
      "home_to": null
@@ -82,18 +82,10 @@
      "matchup": "PHI @ SJ",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "End of 2nd",
+     "detail": "16:46 - 3rd",
      "score": "PHI 2 - SJ 0",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401893046",
-     "matchup": "MIN @ PIT",
-     "commence": "2027-01-01T23:00Z",
-     "status": "pre",
-     "detail": "1/1 - 3:00 PM PT",
-     "score": "MIN 0 - PIT 0"
     }
    ]
   },
@@ -104,11 +96,9 @@
      "espn_event_id": "401929294",
      "matchup": "WUUT @ USU",
      "commence": "2027-01-01T21:00Z",
-     "status": "in",
-     "detail": "1:21 - 2nd",
-     "score": "WUUT 54 - USU 85",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "WUUT 57 - USU 87"
     }
    ]
   }
