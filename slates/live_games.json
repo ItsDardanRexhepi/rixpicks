@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T22:15:50.416999+00:00",
+ "generated_at": "2027-01-01T22:30:54.721999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "BYU @ UGA",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "4:31 - 2nd",
+     "detail": "0:04 - 2nd",
      "score": "BYU 0 - UGA 14",
      "away_to": null,
      "home_to": null
@@ -25,10 +25,26 @@
      "matchup": "SA @ WAS",
      "commence": "2027-01-01T22:00Z",
      "status": "in",
-     "detail": "8:34 - 1st",
-     "score": "SA 8 - WAS 10",
+     "detail": "1:51 - 1st",
+     "score": "SA 29 - WAS 26",
      "away_to": null,
      "home_to": null
+    },
+    {
+     "espn_event_id": "401910236",
+     "matchup": "ORL @ DET",
+     "commence": "2027-01-02T00:30Z",
+     "status": "pre",
+     "detail": "1/1 - 4:30 PM PT",
+     "score": "ORL 0 - DET 0"
+    },
+    {
+     "espn_event_id": "401910237",
+     "matchup": "LAC @ TOR",
+     "commence": "2027-01-02T00:30Z",
+     "status": "pre",
+     "detail": "1/1 - 4:30 PM PT",
+     "score": "LAC 0 - TOR 0"
     }
    ]
   },
@@ -48,7 +64,7 @@
      "matchup": "BOS @ CHI",
      "commence": "2027-01-01T20:00Z",
      "status": "in",
-     "detail": "14:08 - 3rd",
+     "detail": "6:23 - 3rd",
      "score": "BOS 2 - CHI 3",
      "away_to": null,
      "home_to": null
@@ -58,8 +74,8 @@
      "matchup": "NJ @ ANA",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "14:16 - 2nd",
-     "score": "NJ 0 - ANA 0",
+     "detail": "7:28 - 2nd",
+     "score": "NJ 1 - ANA 0",
      "away_to": null,
      "home_to": null
     },
@@ -68,8 +84,8 @@
      "matchup": "PHI @ SJ",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "11:50 - 2nd",
-     "score": "PHI 1 - SJ 0",
+     "detail": "3:41 - 2nd",
+     "score": "PHI 2 - SJ 0",
      "away_to": null,
      "home_to": null
     },
@@ -91,8 +107,8 @@
      "matchup": "WUUT @ USU",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "12:45 - 2nd",
-     "score": "WUUT 38 - USU 53",
+     "detail": "7:27 - 2nd",
+     "score": "WUUT 44 - USU 66",
      "away_to": null,
      "home_to": null
     }
