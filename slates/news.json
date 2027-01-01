@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:10:52.805Z",
+ "generated_at": "2027-01-01T00:15:48.174Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -95,6 +95,15 @@
   ],
   "football/nfl": [
    {
+    "headline": "Ravens vs. Bengals live updates, inactives, where to watch: Cincinnati eyes AFC North title with win or tie over Baltimore in Week 17",
+    "link": "https://sports.yahoo.com/nfl/live/bengals-ravens-score-live-updates-highlights-stats-week-17-thursday-night-football-000803746.html",
+    "published": "2027-01-01T00:08:03.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/82f0c0cf66e35ac83eb318c3bebdc714ef7144cbf57d9296537de59370cc1d2d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F31a1334d-eae3-4586-8259-0384d958c5f1",
+    "blurb": "The Bengals will clinch the AFC North division title with a win or tie over the Ravens Thursday night.",
+    "source": "YAHOO",
+    "league": "NFL"
+   },
+   {
     "headline": "Ravens vs. Bengals odds, prediction, betting preview, time: Thursday Night Football picks, best bets at bet365",
     "link": "https://www.cbssports.com/betting/news/ravens-vs-bengals-odds-prediction-betting-preview-time-thursday-night-football-picks-best-bets-at-bet365/",
     "published": "2027-01-01T00:00:21.000Z",
@@ -143,7 +152,7 @@
     "headline": "Minnesota Vikings at New York Jets: Second Injury Report",
     "link": "https://sports.yahoo.com/nfl/articles/minnesota-vikings-york-jets-second-232442856.html",
     "published": "2026-12-31T23:24:42.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/b4402fd1ecc25fab12ec9b5f554f3255426458d95ec2e73cb563999a9322e8c6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fae621de3ec968b85f4235fb18c509ada.jpg",
+    "image": "",
     "blurb": "A lot of names for the Vikings",
     "source": "YAHOO",
     "league": "NFL"
@@ -174,22 +183,13 @@
     "blurb": "Renardo Green has a knee injury and was officially limited.",
     "source": "YAHOO",
     "league": "NFL"
-   },
-   {
-    "headline": "Bengals vs. Ravens odds, NFL Week 17 picks and prediction: Best bets, player props for Thursday Night Football",
-    "link": "https://www.cbssports.com/betting/news/bengals-vs-ravens-odds-nfl-week-17-picks-and-prediction-best-bets-player-props-for-thursday-night-football/",
-    "published": "2026-12-31T23:30:18.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2025%2F10%2F24%2Fdbaaee37-10b4-4c20-848f-40aa25138b94%2Fjamarr-chase-bengals-cbs.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 17",
-    "source": "CBS",
-    "league": "NFL"
    }
   ],
   "football/college-football": [
    {
     "headline": "QB Carr '100 percent' in for Irish CFP quarterfinal game with Iowa",
     "link": "https://www.espn.com/college-football/story/_/id/50933078/cj-carr-notre-dame-cfp-quarterfinal-iowa",
-    "published": "2027-01-01T00:07:35Z",
+    "published": "2027-01-01T00:10:19Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1115%2Fr1745915_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Notre Dame quarterback CJ Carr said he's \"100 percent\" physically entering Friday's College Football Playoff quarterfinal game against Iowa.",
@@ -371,16 +371,16 @@
   ],
   "basketball/nba": [
    {
-    "headline": "Sources: Kristaps Porzingis to forgo nearly $20M in buyout with Wizards",
-    "link": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "published": "2027-01-01T00:08:27Z",
+    "headline": "Murray scores 32 points, Nuggets pull away in second half to beat Timberwolves 123-114",
+    "link": "http://www.espn.com/nba/recap?gameId=401910230",
+    "published": "2027-01-01T00:10:36Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1012%2Fr1729848_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability.",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fnba%2Fevents%2F401910230.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Jamal Murray scored 32 points, Cam Johnson added a season-high 27 and the Denver Nuggets pulled away in the second half to beat the Minnesota Timberwolves 123-114 on Thursday.",
     "league": "NBA"
    },
    {
-    "headline": "Kris Dunn, Rudy Gobert charged with Flagrant 1 fouls as tempers flare during Nuggets' 123-114 win over Timberwolves",
+    "headline": "Kris Dunn, Rudy Gobert charged with flagrant 1 fouls as tempers flare during Nuggets' 123-114 win over Timberwolves",
     "link": "https://sports.yahoo.com/nba/breaking-news/article/kris-dunn-rudy-gobert-charged-with-flagrant-1-fouls-as-tempers-flare-during-nuggets-123-114-win-over-timberwolves-000317423.html",
     "published": "2027-01-01T00:03:17.000Z",
     "image": "https://s.yimg.com/lo/mysterio/api/4c9444438fd3b7923d3df3971663d9a1da175a507605559dd15eb1f268313956/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F683c3f26-fb75-41a4-8039-9b127068ecf9",
@@ -398,20 +398,20 @@
     "league": "NBA"
    },
    {
-    "headline": "'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey",
-    "link": "https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey",
-    "published": "2027-01-01T00:06:37Z",
+    "headline": "Sources: Kristaps Porzingis to forgo nearly $20M in buyout with Wizards",
+    "link": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
+    "published": "2027-01-01T00:09:45Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2023%2F0316%2Fr1145234_600x600_1-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The Warriors will retire Draymond Green's No. 23 jersey, with majority owner Joe Lacob saying he's \"forever grateful for his contributions.\"",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1012%2Fr1729848_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability.",
     "league": "NBA"
    },
    {
-    "headline": "Anthony Davis trade official, Warriors send Draymond Green to Wizards",
-    "link": "https://sports.yahoo.com/nba/articles/anthony-davis-trade-official-warriors-234235208.html",
-    "published": "2026-12-31T23:42:35.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/700afe685aa3a0933f2335fccc45299043b07a45d98cb4df95527612d82632e7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fd9a056b437275032c320eefeeae3e109.jpg",
-    "blurb": "The Warriors officially announced their acquisition of 10-time NBA All-Star Anthony Davis in a press release on Thursday.",
+    "headline": "Ex-Clippers star uses Draymond Green to take a shot at Wizards over lack of winning",
+    "link": "https://sports.yahoo.com/nba/articles/ex-clippers-star-uses-draymond-235816178.html",
+    "published": "2026-12-31T23:58:16.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/f8d207f31f8dcef2b4c664b729d069c7231e6fa2b7e0919849d1908baaf270a8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F0fecf6095dafb8aa4b3ad229f449e38d.jpg",
+    "blurb": "It's unknown what the future holds for Draymond Green after he was featured in a blockbuster trade with the Wizards for Anthony Davis earlier this week.",
     "source": "YAHOO",
     "league": "NBA"
    },
@@ -425,20 +425,20 @@
     "league": "NBA"
    },
    {
-    "headline": "Denver Nuggets vs. Minnesota Timberwolves: Game Highlights",
-    "link": "https://www.espn.com/video/clip/_/id/50933291/game-highlights",
-    "published": "2026-12-31T23:48:35Z",
+    "headline": "'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey",
+    "link": "https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey",
+    "published": "2027-01-01T00:06:37Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1231%2F1e796e55c1374781be1ffa4f3fd82f101127%2F1e796e55c1374781be1ffa4f3fd82f101127.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Denver Nuggets vs. Minnesota Timberwolves: Game Highlights",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2023%2F0316%2Fr1145234_600x600_1-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "The Warriors will retire Draymond Green's No. 23 jersey, with majority owner Joe Lacob saying he's \"forever grateful for his contributions.\"",
     "league": "NBA"
    },
    {
-    "headline": "Wizards reportedly allowing Draymond Green to not report as potential other trade is explored",
-    "link": "https://sports.yahoo.com/nba/article/wizards-reportedly-allowing-draymond-green-to-not-report-as-potential-other-trade-is-explored-233553867.html",
-    "published": "2026-12-31T23:34:30.000Z",
+    "headline": "Anthony Davis trade official, Warriors send Draymond Green to Wizards",
+    "link": "https://sports.yahoo.com/nba/articles/anthony-davis-trade-official-warriors-234235208.html",
+    "published": "2026-12-31T23:42:35.000Z",
     "image": "",
-    "blurb": "Washington is also working on a contract buyout with Kristaps Porzi\u0146\u0123is, according to a report.",
+    "blurb": "The Warriors officially announced their acquisition of 10-time NBA All-Star Anthony Davis in a press release on Thursday.",
     "source": "YAHOO",
     "league": "NBA"
    },
@@ -452,22 +452,22 @@
     "league": "NBA"
    },
    {
-    "headline": "Sources: Porzingis to forgo nearly $20M in buyout; Green in limbo with Wizards",
-    "link": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "published": "2026-12-31T23:41:33.000Z",
-    "image": "",
-    "blurb": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability.",
+    "headline": "Denver Nuggets vs. Minnesota Timberwolves: Game Highlights",
+    "link": "https://www.espn.com/video/clip/_/id/50933291/game-highlights",
+    "published": "2026-12-31T23:48:35Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2F2026%2F1231%2F1e796e55c1374781be1ffa4f3fd82f101127%2F1e796e55c1374781be1ffa4f3fd82f101127.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Denver Nuggets vs. Minnesota Timberwolves: Game Highlights",
     "league": "NBA"
    }
   ],
   "hockey/nhl": [
    {
-    "headline": "Red Wings Battle Back, But Fall 5-3 To Hurricanes, Closing Out 2026",
-    "link": "https://sports.yahoo.com/nhl/articles/red-wings-battle-back-fall-234341245.html",
-    "published": "2026-12-31T23:43:41.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/305afc7923eea640f67861376f605de5bfedf850a3a576e11d2da7b14043d357/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_detroit_red_wings_articles_903%2Faa5649852f63d07a901b720f4eca8c09.jpg",
-    "blurb": "The Detroit Red Wings battled back from a three-goal deficit against the Stanley Cup champion Carolina Hurricanes, but ultimately fell by a 5-3 final score in their annual New Year's Eve game in downtown Detroit.",
+    "headline": "NHL Winter Classic latest step in growing hockey in Utah",
+    "link": "https://sports.yahoo.com/nhl/articles/nhl-winter-classic-latest-step-000712477.html",
+    "published": "2027-01-01T00:07:12.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/f01cb740c7f06b895a944049b2735859e5c7205c3411be6a2858a1e411239307/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F6e7404b20793727055f940352e8f17c2.jpg",
+    "blurb": "SALT LAKE CITY (AP) \u2014 Hosting the NHL Winter Classic is simply the latest step in building a thriving hockey community in Utah.Fans eagerly turned out in droves to watch a key divisional clash between the Utah Mammoth and the Colorado Avalanche at Rice-Eccles Stadium on New Year\u2019",
     "source": "YAHOO",
     "league": "NHL"
    },
@@ -490,11 +490,11 @@
     "league": "NHL"
    },
    {
-    "headline": "Instant Analysis: Blues Double Up Golden Knights 4-2 On Strength of Solid Second Period, Locking Game Down Again In Third To End 2026",
-    "link": "https://sports.yahoo.com/nhl/articles/instant-analysis-blues-double-golden-232351282.html",
-    "published": "2026-12-31T23:23:51.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/c5bf60346a852be094c145a67195d5df8730c418ef688e329c217c51e331b87b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_st_louis_blues_articles_393%2F8384c47328c07dc51386765830316f27.jpg",
-    "blurb": "Blues get into game after sluggish start; second period was as good as it gets; team remains unblemished when leading after two periods; Holloway line continues to shine; Binnington with solid game after team gets him lead",
+    "headline": "Lightning left searching for a boost on offense after moving on without Nikita Kucherov",
+    "link": "https://sports.yahoo.com/nhl/articles/lightning-left-searching-boost-offense-235717099.html",
+    "published": "2026-12-31T23:57:17.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/2bab1cd517f391a85c5e86b44fcab67b7ad21efc80ee9b0c792af6283f10b2e8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F30be7fbb84b9354e3fabaf1ffc82e81e.jpg",
+    "blurb": "(AP) \u2014 Inside the Tampa Bay Lightning locker room, the corner area stall belonging to Nikita Kucherov sat vacant on Thursday for the first time in more than 13 years.A day after the reigning MVP was suspended by Lightning general manager Julien BriseBois, the team was looking to ",
     "source": "YAHOO",
     "league": "NHL"
    },
@@ -517,11 +517,11 @@
     "league": "NHL"
    },
    {
-    "headline": "Golden Knights Looking For Fresh Start In 2027 After New Year's Eve Loss To Blues",
-    "link": "https://sports.yahoo.com/nhl/articles/golden-knights-looking-fresh-start-232104091.html",
-    "published": "2026-12-31T23:21:04.000Z",
+    "headline": "Red Wings Battle Back, But Fall 5-3 To Hurricanes, Closing Out 2026",
+    "link": "https://sports.yahoo.com/nhl/articles/red-wings-battle-back-fall-234341245.html",
+    "published": "2026-12-31T23:43:41.000Z",
     "image": "",
-    "blurb": "Vegas squandered two first-period leads and closed December with just five wins in 14 games, losing 4-2 to St. Louis despite milestones from Ivan Barbashev and Noah Hanifin.",
+    "blurb": "The Detroit Red Wings battled back from a three-goal deficit against the Stanley Cup champion Carolina Hurricanes, but ultimately fell by a 5-3 final score in their annual New Year's Eve game in downtown Detroit.",
     "source": "YAHOO",
     "league": "NHL"
    },
@@ -544,23 +544,23 @@
     "league": "NHL"
    },
    {
-    "headline": "2026: The Year Of The Carolina Hurricanes",
-    "link": "https://sports.yahoo.com/nhl/articles/2026-carolina-hurricanes-230002681.html",
-    "published": "2026-12-31T23:00:02.000Z",
+    "headline": "Instant Analysis: Blues Double Up Golden Knights 4-2 On Strength of Solid Second Period, Locking Game Down Again In Third To End 2026",
+    "link": "https://sports.yahoo.com/nhl/articles/instant-analysis-blues-double-golden-232351282.html",
+    "published": "2026-12-31T23:23:51.000Z",
     "image": "",
-    "blurb": "From dominant stretches of play to a historic Stanley Cup run, a look back at the 2026 Carolina Hurricanes.",
+    "blurb": "Blues get into game after sluggish start; second period was as good as it gets; team remains unblemished when leading after two periods; Holloway line continues to shine; Binnington with solid game after team gets him lead",
     "source": "YAHOO",
     "league": "NHL"
    }
   ],
   "basketball/mens-college-basketball": [
    {
-    "headline": "Sutton's 13 lead Southeast Missouri State over Eastern Illinois 88-64",
-    "link": "http://www.espn.com/ncb/recap?gameId=401911547",
-    "published": "2027-01-01T00:03:34Z",
+    "headline": "Trey Beamer scores 22, Tijan Saine adds 21 to help FIU beat New Mexico State 82-71",
+    "link": "http://www.espn.com/ncb/recap?gameId=401905603",
+    "published": "2027-01-01T00:12:32Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401911547.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "\u2014 Darrion Sutton had 13 points in Southeast Missouri State's 88-64 victory against Eastern Illinois on Thursday.",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401905603.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Trey Beamer scored 22 points as Florida International beat New Mexico State 82-71 on Thursday.",
     "league": "NCAAB"
    },
    {
@@ -582,12 +582,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Komin scores 30 as Northern Arizona defeats Weber State 81-67",
-    "link": "http://www.espn.com/ncb/recap?gameId=401913430",
-    "published": "2027-01-01T00:03:32Z",
+    "headline": "Sutton's 13 lead Southeast Missouri State over Eastern Illinois 88-64",
+    "link": "http://www.espn.com/ncb/recap?gameId=401911547",
+    "published": "2027-01-01T00:03:34Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401913430.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "\u2014 Chris Komin's 30 points led Northern Arizona over Weber State 81-67 on Thursday.",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401911547.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Darrion Sutton had 13 points in Southeast Missouri State's 88-64 victory against Eastern Illinois on Thursday.",
     "league": "NCAAB"
    },
    {
@@ -609,12 +609,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: Game Highlights",
-    "link": "https://www.espn.com/video/clip/_/id/50933392/game-highlights",
-    "published": "2027-01-01T00:03:31Z",
+    "headline": "Komin scores 30 as Northern Arizona defeats Weber State 81-67",
+    "link": "http://www.espn.com/ncb/recap?gameId=401913430",
+    "published": "2027-01-01T00:03:32Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2Fwsc%2F2027%2F0101%2Fa1305050-9582-460d-9746-244623677665%2Fa1305050-9582-460d-9746-244623677665.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: Game Highlights",
+    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401913430.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "\u2014 Chris Komin's 30 points led Northern Arizona over Weber State 81-67 on Thursday.",
     "league": "NCAAB"
    },
    {
@@ -636,12 +636,12 @@
     "league": "NCAAB"
    },
    {
-    "headline": "Andrej Acimovic scores 24 as Missouri State beats Sam Houston 76-70 to snap 7-game skid",
-    "link": "http://www.espn.com/ncb/recap?gameId=401905606",
-    "published": "2027-01-01T00:02:32Z",
+    "headline": "Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: Game Highlights",
+    "link": "https://www.espn.com/video/clip/_/id/50933392/game-highlights",
+    "published": "2027-01-01T00:03:31Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401905606.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "\u2014 Andrej Acimovic had 24 points and seven rebounds as Missouri State beat Sam Houston 76-70 on Thursday to snap a seven-game losing streak.",
+    "image": "https://images.weserv.nl/?url=espnmedia-cdn.akamaized.net%2Fespn%2Fmedia%2Fcommon%2Fwsc%2F2027%2F0101%2Fa1305050-9582-460d-9746-244623677665%2Fa1305050-9582-460d-9746-244623677665.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: Game Highlights",
     "league": "NCAAB"
    }
   ],
@@ -920,21 +920,21 @@
   ],
   "mma/ufc": [
    {
-    "headline": "UFC champions in 2027? Bookies double down on Khamzat Chimaev becoming a two-division champion",
-    "link": "https://sports.yahoo.com/mma/articles/ufc-champions-2027-bookies-double-220000315.html",
-    "published": "2026-12-31T22:00:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/3bd1bc7f243ba678c31d304e6ced8213790f87aea646bb58b2d523f2f0aa29c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F2050d17c9d12f8c24f1471d5215bd2ee.jpg",
-    "blurb": "Remember when oddsmakers favored Khamzat Chimaev to end 2026 as a two-division Ultimate Fighting Championship (UFC) champion? Well, \u201cBorz\u201d will enter 2027 with zero belts. Naturally, oddsmakers are running it back. With 2026 nearly in the rearview mirror and another year of mixed",
+    "headline": "10 unranked UFC fighters you must watch out for in 2027",
+    "link": "https://sports.yahoo.com/mma/articles/10-unranked-ufc-fighters-must-000000877.html",
+    "published": "2027-01-01T00:00:00.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/122192ade1e9658d81d95b5af5562d68dde3e76d29a06c4fb10140f4daa274d5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fd5c9cd134d7eb9b1e4c0266037c82199.jpg",
+    "blurb": "Every calendar year, a handful of relatively unknown Ultimate Fighting Championship (UFC) fighters emerge from obscurity and establish themselves as legitimate contenders, fan favorites or, in some cases, future champions. Just look at Quillan Salkilld, who entered 2026 as an exc",
     "source": "YAHOO",
     "league": "UFC"
    },
    {
     "headline": "Which fighters will hold the 11 UFC championships at the end of 2027?",
     "link": "https://www.espn.com/mma/story/_/id/50902564/predicting-11-ufc-champions-end-2027",
-    "published": "2026-12-30T13:14:12Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1228%2Fr1765016_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "published": "2026-12-30T13:20:16.000Z",
+    "image": "",
     "blurb": "Jeff Wagenheim makes his annual predictions on the UFC stars who will end 2027 wearing gold.",
+    "source": "ESPN",
     "league": "UFC"
    },
    {
@@ -947,10 +947,37 @@
     "league": "UFC"
    },
    {
+    "headline": "UFC champions in 2027? Bookies double down on Khamzat Chimaev becoming a two-division champion",
+    "link": "https://sports.yahoo.com/mma/articles/ufc-champions-2027-bookies-double-220000315.html",
+    "published": "2026-12-31T22:00:00.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/3bd1bc7f243ba678c31d304e6ced8213790f87aea646bb58b2d523f2f0aa29c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F2050d17c9d12f8c24f1471d5215bd2ee.jpg",
+    "blurb": "Remember when oddsmakers favored Khamzat Chimaev to end 2026 as a two-division Ultimate Fighting Championship (UFC) champion? Well, \u201cBorz\u201d will enter 2027 with zero belts. Naturally, oddsmakers are running it back. With 2026 nearly in the rearview mirror and another year of mixed",
+    "source": "YAHOO",
+    "league": "UFC"
+   },
+   {
+    "headline": "Heavyweight champ Gane, in UFC first, to face Velasquez in RAF",
+    "link": "https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf",
+    "published": "2026-12-30T13:16:59.000Z",
+    "image": "",
+    "blurb": "Ciryl Gane will become the first active UFC champion to compete in an RAF match when he debuts against Cain Velasquez in February.",
+    "source": "ESPN",
+    "league": "UFC"
+   },
+   {
+    "headline": "UFC Fight Night odds, lines, predictions, time: Song Yadong vs. Deiveson Figueiredo picks by elite MMA expert",
+    "link": "https://www.cbssports.com/mma/news/ufc-fight-night-odds-lines-predictions-time-song-yadong-deiveson-figueiredo-picks-saturday/",
+    "published": "2026-08-12T12:47:25.000Z",
+    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F05%2F30%2F85388ae7-f394-487d-9f18-a80b375ccbe6%2Fsong-yadong.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "SportsLine's Kyle Marley reveals his picks for the UFC Fight Night: Song vs. Figueiredo card on Saturday on Paramount+",
+    "source": "CBS",
+    "league": "UFC"
+   },
+   {
     "headline": "2026 UFC Year-End Awards: 6 Categories Include Fighter of the Year, Biggest Finishes & More",
     "link": "https://sports.yahoo.com/mma/articles/2026-ufc-end-awards-6-220000433.html",
     "published": "2026-12-31T22:00:00.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/690f1b0653ad17f84c85d61a9fbcae4c456ba0ea3dbe847b3269aa3b705bb2c4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsportsnaut_articles_397%2F4853f3a57f54bdab278b28d94fd6cc7a.jpg",
+    "image": "",
     "blurb": "The biggest MMA company on the planet continued to deliver thrilling events to fans around the world throughout 2026. With [\u2026]",
     "source": "YAHOO",
     "league": "UFC"
@@ -965,33 +992,6 @@
     "league": "UFC"
    },
    {
-    "headline": "UFC Fight Night odds, lines, predictions, time: Song Yadong vs. Deiveson Figueiredo picks by elite MMA expert",
-    "link": "https://www.cbssports.com/mma/news/ufc-fight-night-odds-lines-predictions-time-song-yadong-deiveson-figueiredo-picks-saturday/",
-    "published": "2026-08-12T12:47:25.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F05%2F30%2F85388ae7-f394-487d-9f18-a80b375ccbe6%2Fsong-yadong.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "SportsLine's Kyle Marley reveals his picks for the UFC Fight Night: Song vs. Figueiredo card on Saturday on Paramount+",
-    "source": "CBS",
-    "league": "UFC"
-   },
-   {
-    "headline": "UFC analyst supports Navajo Stirling's callout that 'makes sense'",
-    "link": "https://sports.yahoo.com/mma/articles/ufc-analyst-supports-navajo-stirlings-191523573.html",
-    "published": "2026-12-31T19:15:23.000Z",
-    "image": "",
-    "blurb": "If Navajo Stirling won't accept a UFC title fight next against teammate Carlos Ulberg, then who should he face?",
-    "source": "YAHOO",
-    "league": "UFC"
-   },
-   {
-    "headline": "UFC confirms return of London event at O2 Arena for 2027",
-    "link": "https://www.espn.com/ufc/story/_/id/50799271/ufc-london-mma-2027",
-    "published": "2026-12-16T15:32:10Z",
-    "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1216%2Fr1760716_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The UFC has confirmed that its London event will return in March 2027 at The O2 Arena.",
-    "league": "UFC"
-   },
-   {
     "headline": "UFC Fight Night odds, lines, predictions, time: Belal Muhammad vs. Gabriel Bonfim picks by elite MMA expert",
     "link": "https://www.cbssports.com/mma/news/ufc-fight-night-odds-lines-predictions-time-belal-muhammad-gabriel-bonfim-picks-best-bets/",
     "published": "2026-08-12T12:45:39.000Z",
@@ -1001,11 +1001,11 @@
     "league": "UFC"
    },
    {
-    "headline": "MMA Junkie Radio #3731: UFC guest Chidi Njokuani, Poirier's news, more",
-    "link": "https://sports.yahoo.com/mma/articles/mma-junkie-radio-3731-ufc-172858675.html",
-    "published": "2026-12-31T17:28:58.000Z",
+    "headline": "UFC analyst supports Navajo Stirling's callout that 'makes sense'",
+    "link": "https://sports.yahoo.com/mma/articles/ufc-analyst-supports-navajo-stirlings-191523573.html",
+    "published": "2026-12-31T19:15:23.000Z",
     "image": "",
-    "blurb": "Check out the latest episode of MMA Junkie Radio with \"Gorgeous\" George and \"Goze.\"",
+    "blurb": "If Navajo Stirling won't accept a UFC title fight next against teammate Carlos Ulberg, then who should he face?",
     "source": "YAHOO",
     "league": "UFC"
    }
@@ -1018,6 +1018,15 @@
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F31%2F5c81461f-36de-41bf-9a0e-81116eda4b0d%2Fdubois-wardley-foty-2026.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The pair of heavyweights showed what heart and determination in a fight can look like",
     "source": "CBS",
+    "league": "Boxing"
+   },
+   {
+    "headline": "Boxing schedule",
+    "link": "https://www.espn.com/boxing/story/_/id/12508267/boxing-schedule",
+    "published": "2026-12-31T14:21:06.000Z",
+    "image": "",
+    "blurb": "Want to know what fights are on the horizon? Check out the boxing schedule.",
+    "source": "ESPN",
     "league": "Boxing"
    },
    {
@@ -1039,6 +1048,15 @@
     "league": "Boxing"
    },
    {
+    "headline": "Boxing's best of 2026: O'Shaquie Foster, Daniel Dubois-Fabio Wardley and more",
+    "link": "https://www.espn.com/boxing/story/_/id/50884982/best-boxing-2026-ko-fighter-fight-prospect",
+    "published": "2026-12-28T12:35:03.000Z",
+    "image": "",
+    "blurb": "Let's take a look at the fighters, fights, trainers and other breakout performances who defined boxing in 2026.",
+    "source": "ESPN",
+    "league": "Boxing"
+   },
+   {
     "headline": "Boxing's best and worst of 2026: Round of the year, best promoter, biggest disappointment and more",
     "link": "https://sports.yahoo.com/boxing/article/boxings-best-and-worst-of-2026-round-of-the-year-best-promoter-biggest-disappointment-and-more-181433781.html",
     "published": "2026-12-30T18:14:33.000Z",
@@ -1054,6 +1072,15 @@
     "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F22%2Feca97d4d-07f1-499c-b394-b6a498326383%2Fdavid-benavidez-boxing-p4p-december-2026.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "Three of the biggest players in the sport closed out 2026 on a high note and set up some big matchups for 2027",
     "source": "CBS",
+    "league": "Boxing"
+   },
+   {
+    "headline": "Jake Paul tested his limits in boxing, now he's going back to his YouTube roots",
+    "link": "https://www.espn.com/boxing/story/_/id/50875609/jake-paul-boxing-ko-loss-youtube",
+    "published": "2026-12-25T01:31:48.000Z",
+    "image": "",
+    "blurb": "Jake Paul blurred the line between YouTuber and boxer. Now, after a second KO loss, he's going back to his roots.",
+    "source": "ESPN",
     "league": "Boxing"
    },
    {
@@ -1073,63 +1100,63 @@
     "blurb": "The 2027 boxing calendar kicks off with some intriguing fights",
     "source": "CBS",
     "league": "Boxing"
-   },
-   {
-    "headline": "Boxing's 2026 Breakthrough Fighter of the Year: Dalton Smith's very own fairy tale of New York",
-    "link": "https://sports.yahoo.com/boxing/article/boxings-2026-breakthrough-fighter-of-the-year-dalton-smith-amari-jones-teremoana-teremoana-george-liddard-173805250.html",
-    "published": "2026-12-27T17:38:05.000Z",
-    "image": "",
-    "blurb": "Twelve months ago, Dalton Smith was a contender with everything to prove. But after two of the finest wins by a British boxer in 2026, the unexpected world champion is dreaming considerably bigger.",
-    "source": "YAHOO",
-    "league": "Boxing"
-   },
-   {
-    "headline": "Zuffa Boxing 14 results: Aaron McKenna dominates Jevgenijs Aleksejevs to retain the IBF middleweight title",
-    "link": "https://www.cbssports.com/boxing/news/zuffa-boxing-14-results-highlights-aaron-mckenna-winner/",
-    "published": "2026-12-04T20:52:57.000Z",
-    "image": "https://images.weserv.nl/?url=sportshub.cbsistatic.com%2Fi%2F2026%2F12%2F04%2F74eaa164-9bcf-41a2-97dc-a85b7d9b7949%2Faaron-mckenna-winner-zuffa-13.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "The Irishman handled business on Friday to close out a successful year under the Zuffa Boxing banner",
-    "source": "CBS",
-    "league": "Boxing"
-   },
-   {
-    "headline": "Jake Paul gives verdict on boxing future after knockout loss and farcical KSI face-off",
-    "link": "https://sports.yahoo.com/boxing/articles/jake-paul-gives-verdict-boxing-101941063.html",
-    "published": "2026-12-26T10:19:41.000Z",
-    "image": "",
-    "blurb": "Paul had vowed to retire from boxing if he lost to Doumbe but now appears on a collision course for a long-mooted bout with fellow social media titan KSI",
-    "source": "YAHOO",
-    "league": "Boxing"
    }
   ]
  },
  "latest": [
   {
-   "headline": "Sources: Kristaps Porzingis to forgo nearly $20M in buyout with Wizards",
-   "link": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-   "published": "2027-01-01T00:08:27Z",
+   "headline": "Trey Beamer scores 22, Tijan Saine adds 21 to help FIU beat New Mexico State 82-71",
+   "link": "http://www.espn.com/ncb/recap?gameId=401905603",
+   "published": "2027-01-01T00:12:32Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1012%2Fr1729848_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability.",
+   "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401905603.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "\u2014 Trey Beamer scored 22 points as Florida International beat New Mexico State 82-71 on Thursday.",
+   "league": "NCAAB"
+  },
+  {
+   "headline": "Murray scores 32 points, Nuggets pull away in second half to beat Timberwolves 123-114",
+   "link": "http://www.espn.com/nba/recap?gameId=401910230",
+   "published": "2027-01-01T00:10:36Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fnba%2Fevents%2F401910230.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "\u2014 Jamal Murray scored 32 points, Cam Johnson added a season-high 27 and the Denver Nuggets pulled away in the second half to beat the Minnesota Timberwolves 123-114 on Thursday.",
    "league": "NBA"
   },
   {
    "headline": "QB Carr '100 percent' in for Irish CFP quarterfinal game with Iowa",
    "link": "https://www.espn.com/college-football/story/_/id/50933078/cj-carr-notre-dame-cfp-quarterfinal-iowa",
-   "published": "2027-01-01T00:07:35Z",
+   "published": "2027-01-01T00:10:19Z",
    "source": "ESPN",
    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1115%2Fr1745915_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "Notre Dame quarterback CJ Carr said he's \"100 percent\" physically entering Friday's College Football Playoff quarterfinal game against Iowa.",
    "league": "CFB"
   },
   {
-   "headline": "'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey",
-   "link": "https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey",
-   "published": "2027-01-01T00:06:37Z",
+   "headline": "Sources: Kristaps Porzingis to forgo nearly $20M in buyout with Wizards",
+   "link": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
+   "published": "2027-01-01T00:09:45Z",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2023%2F0316%2Fr1145234_600x600_1-1.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The Warriors will retire Draymond Green's No. 23 jersey, with majority owner Joe Lacob saying he's \"forever grateful for his contributions.\"",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F1012%2Fr1729848_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability.",
    "league": "NBA"
+  },
+  {
+   "headline": "Ravens vs. Bengals live updates, inactives, where to watch: Cincinnati eyes AFC North title with win or tie over Baltimore in Week 17",
+   "link": "https://sports.yahoo.com/nfl/live/bengals-ravens-score-live-updates-highlights-stats-week-17-thursday-night-football-000803746.html",
+   "published": "2027-01-01T00:08:03.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/82f0c0cf66e35ac83eb318c3bebdc714ef7144cbf57d9296537de59370cc1d2d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F31a1334d-eae3-4586-8259-0384d958c5f1",
+   "blurb": "The Bengals will clinch the AFC North division title with a win or tie over the Ravens Thursday night.",
+   "source": "YAHOO",
+   "league": "NFL"
+  },
+  {
+   "headline": "NHL Winter Classic latest step in growing hockey in Utah",
+   "link": "https://sports.yahoo.com/nhl/articles/nhl-winter-classic-latest-step-000712477.html",
+   "published": "2027-01-01T00:07:12.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/f01cb740c7f06b895a944049b2735859e5c7205c3411be6a2858a1e411239307/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F6e7404b20793727055f940352e8f17c2.jpg",
+   "blurb": "SALT LAKE CITY (AP) \u2014 Hosting the NHL Winter Classic is simply the latest step in building a thriving hockey community in Utah.Fans eagerly turned out in droves to watch a key divisional clash between the Utah Mammoth and the Colorado Avalanche at Rice-Eccles Stadium on New Year\u2019",
+   "source": "YAHOO",
+   "league": "NHL"
   },
   {
    "headline": "Texas A&M safety Marcus Ratcliffe plans to enter NCAA transfer portal",
@@ -1150,16 +1177,7 @@
    "league": "NCAAB"
   },
   {
-   "headline": "Komin scores 30 as Northern Arizona defeats Weber State 81-67",
-   "link": "http://www.espn.com/ncb/recap?gameId=401913430",
-   "published": "2027-01-01T00:03:32Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Fbasketball%2Fmens-college-basketball%2Fevents%2F401913430.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "\u2014 Chris Komin's 30 points led Northern Arizona over Weber State 81-67 on Thursday.",
-   "league": "NCAAB"
-  },
-  {
-   "headline": "Kris Dunn, Rudy Gobert charged with Flagrant 1 fouls as tempers flare during Nuggets' 123-114 win over Timberwolves",
+   "headline": "Kris Dunn, Rudy Gobert charged with flagrant 1 fouls as tempers flare during Nuggets' 123-114 win over Timberwolves",
    "link": "https://sports.yahoo.com/nba/breaking-news/article/kris-dunn-rudy-gobert-charged-with-flagrant-1-fouls-as-tempers-flare-during-nuggets-123-114-win-over-timberwolves-000317423.html",
    "published": "2027-01-01T00:03:17.000Z",
    "image": "https://s.yimg.com/lo/mysterio/api/4c9444438fd3b7923d3df3971663d9a1da175a507605559dd15eb1f268313956/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F683c3f26-fb75-41a4-8039-9b127068ecf9",
@@ -1186,6 +1204,24 @@
    "league": "CFB"
   },
   {
+   "headline": "10 unranked UFC fighters you must watch out for in 2027",
+   "link": "https://sports.yahoo.com/mma/articles/10-unranked-ufc-fighters-must-000000877.html",
+   "published": "2027-01-01T00:00:00.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/122192ade1e9658d81d95b5af5562d68dde3e76d29a06c4fb10140f4daa274d5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fd5c9cd134d7eb9b1e4c0266037c82199.jpg",
+   "blurb": "Every calendar year, a handful of relatively unknown Ultimate Fighting Championship (UFC) fighters emerge from obscurity and establish themselves as legitimate contenders, fan favorites or, in some cases, future champions. Just look at Quillan Salkilld, who entered 2026 as an exc",
+   "source": "YAHOO",
+   "league": "UFC"
+  },
+  {
+   "headline": "Ex-Clippers star uses Draymond Green to take a shot at Wizards over lack of winning",
+   "link": "https://sports.yahoo.com/nba/articles/ex-clippers-star-uses-draymond-235816178.html",
+   "published": "2026-12-31T23:58:16.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/f8d207f31f8dcef2b4c664b729d069c7231e6fa2b7e0919849d1908baaf270a8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F0fecf6095dafb8aa4b3ad229f449e38d.jpg",
+   "blurb": "It's unknown what the future holds for Draymond Green after he was featured in a blockbuster trade with the Wizards for Anthony Davis earlier this week.",
+   "source": "YAHOO",
+   "league": "NBA"
+  },
+  {
    "headline": "Sources: 49ers expected to be without McCaffrey vs. Eagles due to kidney issue",
    "link": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
    "published": "2026-12-31T23:57:25.000Z",
@@ -1204,6 +1240,15 @@
    "league": "NFL"
   },
   {
+   "headline": "Lightning left searching for a boost on offense after moving on without Nikita Kucherov",
+   "link": "https://sports.yahoo.com/nhl/articles/lightning-left-searching-boost-offense-235717099.html",
+   "published": "2026-12-31T23:57:17.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/2bab1cd517f391a85c5e86b44fcab67b7ad21efc80ee9b0c792af6283f10b2e8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F30be7fbb84b9354e3fabaf1ffc82e81e.jpg",
+   "blurb": "(AP) \u2014 Inside the Tampa Bay Lightning locker room, the corner area stall belonging to Nikita Kucherov sat vacant on Thursday for the first time in more than 13 years.A day after the reigning MVP was suspended by Lightning general manager Julien BriseBois, the team was looking to ",
+   "source": "YAHOO",
+   "league": "NHL"
+  },
+  {
    "headline": "No. 15 UCLA rolls to 30-0 Sun Bowl victory over SMU to set school record with 11 wins",
    "link": "http://www.espn.com/ncf/recap?gameId=401874396",
    "published": "2026-12-31T23:45:38Z",
@@ -1211,24 +1256,6 @@
    "image": "https://images.weserv.nl/?url=s.espncdn.com%2Fstitcher%2Fsports%2Ffootball%2Fcollege-football%2Fevents%2F401874396.png%3FtemplateId%3Despn.applewatch.awayhome.1&w=1200&h=675&fit=cover&q=78&output=webp",
    "blurb": "\u2014 Ty Dieffenbach ran for a touchdown before the quarterback exited with an apparent injury, Madden Iamaleava threw for a score as his replacement and No. 15 UCLA rolled to a 30-0 victory over SMU in the Sun Bowl on Thursday.",
    "league": "CFB"
-  },
-  {
-   "headline": "Red Wings Battle Back, But Fall 5-3 To Hurricanes, Closing Out 2026",
-   "link": "https://sports.yahoo.com/nhl/articles/red-wings-battle-back-fall-234341245.html",
-   "published": "2026-12-31T23:43:41.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/305afc7923eea640f67861376f605de5bfedf850a3a576e11d2da7b14043d357/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_detroit_red_wings_articles_903%2Faa5649852f63d07a901b720f4eca8c09.jpg",
-   "blurb": "The Detroit Red Wings battled back from a three-goal deficit against the Stanley Cup champion Carolina Hurricanes, but ultimately fell by a 5-3 final score in their annual New Year's Eve game in downtown Detroit.",
-   "source": "YAHOO",
-   "league": "NHL"
-  },
-  {
-   "headline": "Anthony Davis trade official, Warriors send Draymond Green to Wizards",
-   "link": "https://sports.yahoo.com/nba/articles/anthony-davis-trade-official-warriors-234235208.html",
-   "published": "2026-12-31T23:42:35.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/700afe685aa3a0933f2335fccc45299043b07a45d98cb4df95527612d82632e7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fd9a056b437275032c320eefeeae3e109.jpg",
-   "blurb": "The Warriors officially announced their acquisition of 10-time NBA All-Star Anthony Davis in a press release on Thursday.",
-   "source": "YAHOO",
-   "league": "NBA"
   },
   {
    "headline": "Jahmyr Gibbs\u2019 injury status revealed as Lions try to lock up NFC North",
@@ -1283,24 +1310,6 @@
    "blurb": "After torching Purdue for a career-high 42 points, the lethal Trojan guard heads to Bloomington, forcing the unbeaten Hoosiers to recalibrate their defense against USC\u2019s explosive backcourt.",
    "source": "YAHOO",
    "league": "NCAAB"
-  },
-  {
-   "headline": "Minnesota Vikings at New York Jets: Second Injury Report",
-   "link": "https://sports.yahoo.com/nfl/articles/minnesota-vikings-york-jets-second-232442856.html",
-   "published": "2026-12-31T23:24:42.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/b4402fd1ecc25fab12ec9b5f554f3255426458d95ec2e73cb563999a9322e8c6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fae621de3ec968b85f4235fb18c509ada.jpg",
-   "blurb": "A lot of names for the Vikings",
-   "source": "YAHOO",
-   "league": "NFL"
-  },
-  {
-   "headline": "Instant Analysis: Blues Double Up Golden Knights 4-2 On Strength of Solid Second Period, Locking Game Down Again In Third To End 2026",
-   "link": "https://sports.yahoo.com/nhl/articles/instant-analysis-blues-double-golden-232351282.html",
-   "published": "2026-12-31T23:23:51.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/c5bf60346a852be094c145a67195d5df8730c418ef688e329c217c51e331b87b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_st_louis_blues_articles_393%2F8384c47328c07dc51386765830316f27.jpg",
-   "blurb": "Blues get into game after sluggish start; second period was as good as it gets; team remains unblemished when leading after two periods; Holloway line continues to shine; Binnington with solid game after team gets him lead",
-   "source": "YAHOO",
-   "league": "NHL"
   },
   {
    "headline": "Mookie Betts sends loud message to Dodgers fans amid MLB lockout",
@@ -1362,15 +1371,6 @@
    "published": "2026-12-31T22:00:00.000Z",
    "image": "https://s.yimg.com/lo/mysterio/api/3bd1bc7f243ba678c31d304e6ced8213790f87aea646bb58b2d523f2f0aa29c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F2050d17c9d12f8c24f1471d5215bd2ee.jpg",
    "blurb": "Remember when oddsmakers favored Khamzat Chimaev to end 2026 as a two-division Ultimate Fighting Championship (UFC) champion? Well, \u201cBorz\u201d will enter 2027 with zero belts. Naturally, oddsmakers are running it back. With 2026 nearly in the rearview mirror and another year of mixed",
-   "source": "YAHOO",
-   "league": "UFC"
-  },
-  {
-   "headline": "2026 UFC Year-End Awards: 6 Categories Include Fighter of the Year, Biggest Finishes & More",
-   "link": "https://sports.yahoo.com/mma/articles/2026-ufc-end-awards-6-220000433.html",
-   "published": "2026-12-31T22:00:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/690f1b0653ad17f84c85d61a9fbcae4c456ba0ea3dbe847b3269aa3b705bb2c4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsportsnaut_articles_397%2F4853f3a57f54bdab278b28d94fd6cc7a.jpg",
-   "blurb": "The biggest MMA company on the planet continued to deliver thrilling events to fans around the world throughout 2026. With [\u2026]",
    "source": "YAHOO",
    "league": "UFC"
   },
@@ -1466,9 +1466,9 @@
   }
  ],
  "source_mix": {
-  "ESPN": 54,
-  "YAHOO": 63,
-  "CBS": 42
+  "ESPN": 57,
+  "YAHOO": 62,
+  "CBS": 40
  },
  "degraded_sources": []
 }
