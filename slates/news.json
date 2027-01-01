@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:25:53.174Z",
+ "generated_at": "2027-01-01T22:31:11.872Z",
  "leagues": {
   "baseball/mlb": [
    {
@@ -158,7 +158,7 @@
     "league": "NFL"
    },
    {
-    "headline": "Giants place J.J. McCarthy on on injured reserve in telling move",
+    "headline": "Giants place J.J. McCarthy on injured reserve in telling move",
     "link": "https://sports.yahoo.com/nfl/articles/giants-place-j-j-mccarthy-220442489.html",
     "published": "2027-01-01T22:04:42.000Z",
     "image": "",
@@ -187,21 +187,21 @@
   ],
   "football/college-football": [
    {
-    "headline": "Blocked punt gives Georgia early lead against BYU in CFP quarterfinal",
-    "link": "https://sports.yahoo.com/college-football/articles/blocked-punt-gives-georgia-early-221758535.html",
-    "published": "2027-01-01T22:17:58.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/8936e3e7b245decbf58e581b6d2b4047fe1a38ce19a6df5244215df0e373837c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fe2df2e034c1c431b6c60674d119ddc2b.jpg",
-    "blurb": "A blocked punt recovered in the end zone in the opening minute of the second quarter gave Georgia a 7-0 lead over BYU in the Peach Bowl.",
-    "source": "YAHOO",
-    "league": "CFB"
-   },
-   {
     "headline": "How every CFP quarterfinal was won and what comes next",
     "link": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
-    "published": "2027-01-01T22:05:45Z",
+    "published": "2027-01-01T22:25:25Z",
     "source": "ESPN",
     "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2027%2F0101%2Fr1766324_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The quarterfinals present underdogs, stylistic battles and star QBs. Here's how they're playing out.",
+    "league": "CFB"
+   },
+   {
+    "headline": "Notre Dame advances to College Football Playoff semifinals despite Iowa's antics",
+    "link": "https://sports.yahoo.com/college-football/articles/notre-dame-advances-college-football-222355522.html",
+    "published": "2027-01-01T22:23:55.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/15961c8c83e12b62d4cdc6ed2670e1045f2d25963e88928eaa1b63f167ec19a7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2F6c1e6375c8da40512271315c28fc923a.jpg",
+    "blurb": "No. 11 Iowa threw everything in the playbook at No. 3 Notre Dame, but the Fighting Irish still prevailed at the Cotton Bowl on New Year's Day, beating the Hawkeyes 34-21 to advance to the College Football Playoff Semifinals.",
+    "source": "YAHOO",
     "league": "CFB"
    },
    {
@@ -214,21 +214,21 @@
     "league": "CFB"
    },
    {
-    "headline": "BYU football fans go crazy for unlimited $2 soda at Peach Bowl vs Georgia",
-    "link": "https://sports.yahoo.com/college-football/articles/byu-football-fans-crazy-unlimited-221452291.html",
-    "published": "2027-01-01T22:14:52.000Z",
-    "image": "https://s.yimg.com/lo/mysterio/api/f2521d92941a5dd0cebf305eede4fedbff03f5e648d18f3a4984f034b5e4a3ec/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2Fffcbc52f79d679d1553acca080a5292b.jpg",
-    "blurb": "Mercedes-Benz Stadium is giving BYU football fans the royal treatment, with $2 unlimited soda during the Peach Bowl.",
-    "source": "YAHOO",
-    "league": "CFB"
-   },
-   {
     "headline": "Connelly: Breaking down how every CFP quarterfinal was won",
     "link": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
     "published": "2027-01-01T22:04:49.000Z",
     "image": "https://images.weserv.nl/?url=a2.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2027%252F0101%252Fr1766324_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
     "blurb": "The quarterfinals present underdogs, stylistic battles and star QBs. Here's how they're playing out.",
     "source": "ESPN",
+    "league": "CFB"
+   },
+   {
+    "headline": "Blocked punt gives Georgia early lead against BYU in CFP quarterfinal",
+    "link": "https://sports.yahoo.com/college-football/articles/blocked-punt-gives-georgia-early-221758535.html",
+    "published": "2027-01-01T22:17:58.000Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/8936e3e7b245decbf58e581b6d2b4047fe1a38ce19a6df5244215df0e373837c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fe2df2e034c1c431b6c60674d119ddc2b.jpg",
+    "blurb": "A blocked punt recovered in the end zone in the opening minute of the second quarter gave Georgia a 7-0 lead over BYU in the Peach Bowl.",
+    "source": "YAHOO",
     "league": "CFB"
    },
    {
@@ -241,21 +241,21 @@
     "league": "CFB"
    },
    {
-    "headline": "BYU vs. Georgia: Live updates, stats and score for Peach Bowl",
-    "link": "https://sports.yahoo.com/college-football/articles/byu-vs-georgia-live-updates-203000479.html",
-    "published": "2027-01-01T22:09:22.000Z",
-    "image": "",
-    "blurb": "Friday afternoon, the third College Football Playoff quarterfinal will take place in Atlanta. That\u2019s where No. 8 seed BYU and No. 1 seed Georgia will square off in the Peach Bowl at Mercedes-Benz Stadium. BYU advanced to the quarterfinals with a first-round victory over Indiana a",
-    "source": "YAHOO",
-    "league": "CFB"
-   },
-   {
     "headline": "First look at the CFP semifinals: Previewing Notre Dame-Utah",
     "link": "https://www.espn.com/college-football/story/_/id/50938931/cfp-playoff-semifinal-first-look-preview",
     "published": "2027-01-01T22:04:49.000Z",
     "image": "",
     "blurb": "An early look at each semifinal matchup and how each team can advance to the national championship.",
     "source": "ESPN",
+    "league": "CFB"
+   },
+   {
+    "headline": "Iowa tricked Notre Dame with penalty to execute beautiful fake punt in CFP",
+    "link": "https://sports.yahoo.com/college-football/articles/iowa-tricked-notre-dame-penalty-221453506.html",
+    "published": "2027-01-01T22:14:53.000Z",
+    "image": "",
+    "blurb": "Iowa pulled off a bold fake punt after taking a delay-of-game penalty, but Notre Dame won the Cotton Bowl 34-21 to advance to the CFP semifinals.",
+    "source": "YAHOO",
     "league": "CFB"
    },
    {
@@ -268,12 +268,12 @@
     "league": "CFB"
    },
    {
-    "headline": "Rutgers OL Moshood Giwa to Enter the Transfer Portal",
-    "link": "https://sports.yahoo.com/college-football/articles/rutgers-ol-moshood-giwa-enter-220451922.html",
-    "published": "2027-01-01T22:04:51.000Z",
+    "headline": "$60M rosters? $2M non-QB starters? Get ready for a wild transfer portal",
+    "link": "https://www.espn.com/college-football/story/_/id/50922318/transfer-portal-preview-60-million-rosters",
+    "published": "2027-01-01T22:04:09.000Z",
     "image": "",
-    "blurb": "Rutgers to lose another OL to the transfer portal",
-    "source": "YAHOO",
+    "blurb": "The college football transfer portal opens Jan. 4. Expect costs to soar.",
+    "source": "ESPN",
     "league": "CFB"
    }
   ],
@@ -371,12 +371,12 @@
   ],
   "basketball/nba": [
    {
-    "headline": "Wizards coach hasn't spoken with Draymond Green since trade",
-    "link": "https://www.espn.com/nba/story/_/id/50940715/wizards-coach-spoken-draymond-green-trade",
-    "published": "2027-01-01T22:23:37Z",
+    "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'low-brow move'",
+    "link": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
+    "published": "2027-01-01T22:27:28Z",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F0331%2Fr1636636_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Wizards interim coach Adam Caporn said he has not spoken with Draymond Green, whose status remains unclear after he was traded to Washington in ",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F0928%2Fr1722984_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
     "league": "NBA"
    },
    {
@@ -398,12 +398,12 @@
     "league": "NBA"
    },
    {
-    "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'low-brow move'",
-    "link": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
-    "published": "2027-01-01T22:00:01Z",
+    "headline": "Wizards coach hasn't spoken with Draymond Green since trade",
+    "link": "https://www.espn.com/nba/story/_/id/50940715/wizards-coach-spoken-draymond-green-trade",
+    "published": "2027-01-01T22:25:28.000Z",
+    "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F0331%252Fr1636636_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "Wizards interim coach Adam Caporn said he has not spoken with Draymond Green, whose status remains unclear after he was traded to Washington in",
     "source": "ESPN",
-    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F0928%2Fr1722984_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-    "blurb": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
     "league": "NBA"
    },
    {
@@ -427,7 +427,7 @@
    {
     "headline": "Sources: Porzingis to forgo nearly $20M in buyout; Green in limbo with Wizards",
     "link": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "published": "2027-01-01T21:50:40.000Z",
+    "published": "2027-01-01T22:25:28.000Z",
     "image": "",
     "blurb": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability.",
     "source": "ESPN",
@@ -454,7 +454,7 @@
    {
     "headline": "Dunleavy: Porzingis' no-show was 'low-brow move,' put Warriors in tough spot",
     "link": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
-    "published": "2027-01-01T21:50:40.000Z",
+    "published": "2027-01-01T22:25:28.000Z",
     "image": "",
     "blurb": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
     "source": "ESPN",
@@ -707,7 +707,7 @@
    {
     "headline": "DeChambeau 'forever released' from LIV Golf, withdraws $15M bankruptcy claim",
     "link": "https://www.espn.com/golf/story/_/id/50910924/bryson-dechambeau-reaches-bankruptcy-settlement-liv-golf",
-    "published": "2026-12-30T04:54:15.000Z",
+    "published": "2026-12-29T18:24:15.000Z",
     "image": "",
     "blurb": "Bryson DeChambeau reached a settlement to subordinate his bankruptcy claim against LIV Golf and is \"discharged from any and all service\" to the defunct league.",
     "source": "ESPN",
@@ -734,7 +734,7 @@
    {
     "headline": "WTGL final matchup set: New York Golf Club vs. Motor City Golf Club",
     "link": "https://www.espn.com/golf/story/_/id/50849934/wtgl-sofi-cup-matchup-new-york-golf-club-vs-motor-city-golf-club",
-    "published": "2026-12-22T23:04:32.000Z",
+    "published": "2026-12-22T12:34:32.000Z",
     "image": "",
     "blurb": "New York and Detroit meet for the inaugural WTGL SoFi Cup starting Tuesday (8 p.m. ET, ESPN2).",
     "source": "ESPN",
@@ -761,10 +761,10 @@
    {
     "headline": "PGA Tour trims '27 fall schedule to 6 events ahead of new model in '28",
     "link": "https://www.espn.com/golf/story/_/id/50849768/pga-tour-trims-fall-schedule-6-events-ahead-new-model",
-    "published": "2026-12-22T04:57:59.000Z",
-    "image": "",
-    "blurb": "The PGA Tour's fall schedule has been trimmed down to six tournaments in 2027 before it transitions to its new model in 2028.",
+    "published": "2026-12-21T18:27:59Z",
     "source": "ESPN",
+    "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2024%2F0520%2Fr1335341_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+    "blurb": "The PGA Tour's fall schedule has been trimmed down to six tournaments in 2027 before it transitions to its new model in 2028.",
     "league": "PGA"
    },
    {
@@ -1105,13 +1105,40 @@
  },
  "latest": [
   {
+   "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'low-brow move'",
+   "link": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
+   "published": "2027-01-01T22:27:28Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F0928%2Fr1722984_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
+   "league": "NBA"
+  },
+  {
    "headline": "Wizards coach hasn't spoken with Draymond Green since trade",
    "link": "https://www.espn.com/nba/story/_/id/50940715/wizards-coach-spoken-draymond-green-trade",
-   "published": "2027-01-01T22:23:37Z",
+   "published": "2027-01-01T22:25:28.000Z",
+   "image": "https://images.weserv.nl/?url=a3.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%252Fphoto%252F2026%252F0331%252Fr1636636_1296x729_16%252D9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "Wizards interim coach Adam Caporn said he has not spoken with Draymond Green, whose status remains unclear after he was traded to Washington in",
    "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F0331%2Fr1636636_600x400_3-2.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Wizards interim coach Adam Caporn said he has not spoken with Draymond Green, whose status remains unclear after he was traded to Washington in ",
    "league": "NBA"
+  },
+  {
+   "headline": "How every CFP quarterfinal was won and what comes next",
+   "link": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
+   "published": "2027-01-01T22:25:25Z",
+   "source": "ESPN",
+   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2027%2F0101%2Fr1766324_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
+   "blurb": "The quarterfinals present underdogs, stylistic battles and star QBs. Here's how they're playing out.",
+   "league": "CFB"
+  },
+  {
+   "headline": "Notre Dame advances to College Football Playoff semifinals despite Iowa's antics",
+   "link": "https://sports.yahoo.com/college-football/articles/notre-dame-advances-college-football-222355522.html",
+   "published": "2027-01-01T22:23:55.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/15961c8c83e12b62d4cdc6ed2670e1045f2d25963e88928eaa1b63f167ec19a7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2F6c1e6375c8da40512271315c28fc923a.jpg",
+   "blurb": "No. 11 Iowa threw everything in the playbook at No. 3 Notre Dame, but the Fighting Irish still prevailed at the Cotton Bowl on New Year's Day, beating the Hawkeyes 34-21 to advance to the College Football Playoff Semifinals.",
+   "source": "YAHOO",
+   "league": "CFB"
   },
   {
    "headline": "Giants claim QB Carson Wentz off waivers, send J.J. McCarthy to injured reserve",
@@ -1148,15 +1175,6 @@
    "blurb": "After adding quarterback Kirk Cousins following Week 9, the Vikings carried four quarterbacks on the 53-man roster for seven weeks.",
    "source": "YAHOO",
    "league": "NFL"
-  },
-  {
-   "headline": "BYU football fans go crazy for unlimited $2 soda at Peach Bowl vs Georgia",
-   "link": "https://sports.yahoo.com/college-football/articles/byu-football-fans-crazy-unlimited-221452291.html",
-   "published": "2027-01-01T22:14:52.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f2521d92941a5dd0cebf305eede4fedbff03f5e648d18f3a4984f034b5e4a3ec/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2Fffcbc52f79d679d1553acca080a5292b.jpg",
-   "blurb": "Mercedes-Benz Stadium is giving BYU football fans the royal treatment, with $2 unlimited soda during the Peach Bowl.",
-   "source": "YAHOO",
-   "league": "CFB"
   },
   {
    "headline": "Siena defeats Iona 84-71",
@@ -1213,15 +1231,6 @@
    "league": "NHL"
   },
   {
-   "headline": "How every CFP quarterfinal was won and what comes next",
-   "link": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
-   "published": "2027-01-01T22:05:45Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2027%2F0101%2Fr1766324_608x342_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "The quarterfinals present underdogs, stylistic battles and star QBs. Here's how they're playing out.",
-   "league": "CFB"
-  },
-  {
    "headline": "Lions RB Gibbs will play, safeties Branch, Joseph ruled out vs. Bears",
    "link": "https://www.espn.com/nfl/story/_/id/50939357/lions-rb-jahmyr-gibbs-good-go-vs-bears-says-campbell",
    "published": "2027-01-01T22:05:30Z",
@@ -1265,15 +1274,6 @@
    "blurb": "A Lot to Like About Alika",
    "source": "YAHOO",
    "league": "MLB"
-  },
-  {
-   "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'low-brow move'",
-   "link": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
-   "published": "2027-01-01T22:00:01Z",
-   "source": "ESPN",
-   "image": "https://images.weserv.nl/?url=a.espncdn.com%2Fphoto%2F2026%2F0928%2Fr1722984_1296x729_16-9.jpg&w=1200&h=675&fit=cover&q=78&output=webp",
-   "blurb": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
-   "league": "NBA"
   },
   {
    "headline": "Can James Wood be an MVP caliber player for the Washington Nationals?",
@@ -1466,8 +1466,8 @@
   }
  ],
  "source_mix": {
-  "ESPN": 58,
-  "YAHOO": 63,
+  "ESPN": 59,
+  "YAHOO": 62,
   "CBS": 38
  },
  "degraded_sources": []
