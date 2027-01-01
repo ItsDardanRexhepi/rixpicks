@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T00:30:42.792999+00:00",
+ "generated_at": "2027-01-01T01:00:42.495000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -19,12 +19,14 @@
    "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401874430",
-     "matchup": "USC @ MISS",
-     "commence": "2026-12-31T20:45Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "USC 24 - MISS 35"
+     "espn_event_id": "401874431",
+     "matchup": "BAY @ MIZ",
+     "commence": "2027-01-01T00:30Z",
+     "status": "in",
+     "detail": "4:17 - 1st",
+     "score": "BAY 0 - MIZ 0",
+     "away_to": null,
+     "home_to": null
     }
    ]
   },
@@ -32,38 +34,14 @@
    "league": "NBA",
    "games": [
     {
-     "espn_event_id": "401910230",
-     "matchup": "DEN @ MIN",
-     "commence": "2026-12-31T21:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "DEN 123 - MIN 114"
-    },
-    {
      "espn_event_id": "401910231",
      "matchup": "BKN @ SAC",
      "commence": "2026-12-31T23:00Z",
      "status": "in",
-     "detail": "9:27 - 3rd",
-     "score": "BKN 68 - SAC 56",
+     "detail": "10:07 - 4th",
+     "score": "BKN 101 - SAC 83",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401910232",
-     "matchup": "LAL @ NO",
-     "commence": "2027-01-01T01:00Z",
-     "status": "pre",
-     "detail": "12/31 - 5:00 PM PT",
-     "score": "LAL 0 - NO 0"
-    },
-    {
-     "espn_event_id": "401910233",
-     "matchup": "MIA @ OKC",
-     "commence": "2027-01-01T01:00Z",
-     "status": "pre",
-     "detail": "12/31 - 5:00 PM PT",
-     "score": "MIA 0 - OKC 0"
     },
     {
      "espn_event_id": "401910234",
@@ -83,18 +61,10 @@
      "matchup": "COL @ UTA",
      "commence": "2026-12-31T23:00Z",
      "status": "in",
-     "detail": "17:38 - 2nd",
-     "score": "COL 0 - UTA 0",
+     "detail": "1:34 - 2nd",
+     "score": "COL 1 - UTA 0",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401893040",
-     "matchup": "WPG @ CGY",
-     "commence": "2027-01-01T01:00Z",
-     "status": "pre",
-     "detail": "12/31 - 5:00 PM PT",
-     "score": "WPG 0 - CGY 0"
     },
     {
      "espn_event_id": "401893041",
@@ -114,8 +84,8 @@
      "matchup": "CONN @ BTLR",
      "commence": "2027-01-01T00:00Z",
      "status": "in",
-     "detail": "11:37 - 1st",
-     "score": "CONN 15 - BTLR 16",
+     "detail": "Halftime",
+     "score": "CONN 35 - BTLR 24",
      "away_to": null,
      "home_to": null
     }
