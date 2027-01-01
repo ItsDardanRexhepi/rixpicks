@@ -1,7 +1,7 @@
 {
  "source": "ESPN season receiving yards (regular season to date)",
  "season": 2026,
- "fetched_at": "2026-12-31T12:15:23Z",
+ "fetched_at": "2027-01-01T06:15:22Z",
  "players": {
   "Chris Olave": {
    "yards": 1333,
@@ -15,13 +15,13 @@
    "yards": 1245,
    "espn_id": "4248528"
   },
+  "Zay Flowers": {
+   "yards": 1222,
+   "espn_id": "4429615"
+  },
   "Drake London": {
    "yards": 1123,
    "espn_id": "4426502"
-  },
-  "Zay Flowers": {
-   "yards": 1102,
-   "espn_id": "4429615"
   },
   "Trey McBride": {
    "yards": 913,
