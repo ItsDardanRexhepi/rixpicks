@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T19:00:58.737999+00:00",
+ "generated_at": "2027-01-01T19:15:52.500000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,8 +10,8 @@
      "matchup": "IOWA @ ND",
      "commence": "2027-01-01T17:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "IOWA 14 - ND 21",
+     "detail": "13:33 - 3rd",
+     "score": "IOWA 20 - ND 21",
      "away_to": null,
      "home_to": null
     },
@@ -28,6 +28,16 @@
   {
    "league": "NHL",
    "games": [
+    {
+     "espn_event_id": "401893042",
+     "matchup": "FLA @ NSH",
+     "commence": "2027-01-01T19:00Z",
+     "status": "in",
+     "detail": "16:23 - 1st",
+     "score": "FLA 0 - NSH 1",
+     "away_to": null,
+     "home_to": null
+    },
     {
      "espn_event_id": "401893043",
      "matchup": "BOS @ CHI",
