@@ -1,5 +1,5 @@
 {
- "pulled_at_utc": "2027-01-01T03:17:26Z",
+ "pulled_at_utc": "2027-01-01T03:30:22Z",
  "source": "the-odds-api v4 nfl scores (daysFrom=1)",
  "games": [
   {
@@ -13,14 +13,14 @@
    "scores": [
     {
      "name": "Cincinnati Bengals",
-     "score": "20"
+     "score": "23"
     },
     {
      "name": "Baltimore Ravens",
      "score": "24"
     }
    ],
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "c96a3e9e40569b4ed5a546dff131c61d",
@@ -31,7 +31,7 @@
    "home_team": "Jacksonville Jaguars",
    "away_team": "Washington Commanders",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "67d842cb73300ef923959105698b63bb",
@@ -42,7 +42,7 @@
    "home_team": "Los Angeles Chargers",
    "away_team": "Kansas City Chiefs",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "e5dd9cc3fd5452d55c250949e946743d",
@@ -53,7 +53,7 @@
    "home_team": "Atlanta Falcons",
    "away_team": "New Orleans Saints",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "d9a186d988a3ede2a33e504f4890fe52",
@@ -64,7 +64,7 @@
    "home_team": "Miami Dolphins",
    "away_team": "Buffalo Bills",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "b009f04b4f61b264a5163157c3439dc1",
@@ -75,7 +75,7 @@
    "home_team": "Carolina Panthers",
    "away_team": "Seattle Seahawks",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "f2e03f9b857485bb13211ee0f5eb5935",
@@ -86,7 +86,7 @@
    "home_team": "Cleveland Browns",
    "away_team": "Indianapolis Colts",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "c8945d476449633912cf51a346ac98ca",
@@ -97,7 +97,7 @@
    "home_team": "Dallas Cowboys",
    "away_team": "New York Giants",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
@@ -108,7 +108,7 @@
    "home_team": "Tampa Bay Buccaneers",
    "away_team": "Los Angeles Rams",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "bfe51fa0034c9d22a69ffd80e2d717f5",
@@ -119,7 +119,7 @@
    "home_team": "New York Jets",
    "away_team": "Minnesota Vikings",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "d0ffa5ed13cbd7610f9176041464404a",
@@ -130,7 +130,7 @@
    "home_team": "Tennessee Titans",
    "away_team": "Pittsburgh Steelers",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "08abdb683fcb6d77f66baed136f47283",
@@ -141,7 +141,7 @@
    "home_team": "Arizona Cardinals",
    "away_team": "Las Vegas Raiders",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "12089441cea51add4694cdde98b4a5b7",
@@ -152,7 +152,7 @@
    "home_team": "Chicago Bears",
    "away_team": "Detroit Lions",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "e7820b1226edbb1ef1fddce6b20f963d",
@@ -163,7 +163,7 @@
    "home_team": "San Francisco 49ers",
    "away_team": "Philadelphia Eagles",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "f62dba1e231083f489c391271a1f171c",
@@ -174,7 +174,7 @@
    "home_team": "New England Patriots",
    "away_team": "Denver Broncos",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   },
   {
    "id": "37bc346543da471e067b695b862ccfe9",
@@ -185,7 +185,7 @@
    "home_team": "Green Bay Packers",
    "away_team": "Houston Texans",
    "scores": null,
-   "last_update": "2027-01-01T03:17:18Z"
+   "last_update": "2027-01-01T03:30:19Z"
   }
  ]
 }
