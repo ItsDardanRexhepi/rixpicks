@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T01:00:42.495000+00:00",
+ "generated_at": "2027-01-01T01:30:45.963000+00:00",
  "leagues": [
   {
    "league": "NFL",
@@ -9,9 +9,11 @@
      "espn_event_id": "401873156",
      "matchup": "BAL @ CIN",
      "commence": "2027-01-01T01:15Z",
-     "status": "pre",
-     "detail": "12/31 - 5:15 PM PT",
-     "score": "BAL 0 - CIN 0"
+     "status": "in",
+     "detail": "6:46 - 1st",
+     "score": "BAL 0 - CIN 0",
+     "away_to": null,
+     "home_to": null
     }
    ]
   },
@@ -23,8 +25,8 @@
      "matchup": "BAY @ MIZ",
      "commence": "2027-01-01T00:30Z",
      "status": "in",
-     "detail": "4:17 - 1st",
-     "score": "BAY 0 - MIZ 0",
+     "detail": "10:02 - 2nd",
+     "score": "BAY 0 - MIZ 14",
      "away_to": null,
      "home_to": null
     }
@@ -37,9 +39,27 @@
      "espn_event_id": "401910231",
      "matchup": "BKN @ SAC",
      "commence": "2026-12-31T23:00Z",
+     "status": "post",
+     "detail": "Final",
+     "score": "BKN 129 - SAC 105"
+    },
+    {
+     "espn_event_id": "401910232",
+     "matchup": "LAL @ NO",
+     "commence": "2027-01-01T01:00Z",
      "status": "in",
-     "detail": "10:07 - 4th",
-     "score": "BKN 101 - SAC 83",
+     "detail": "3:17 - 1st",
+     "score": "LAL 28 - NO 21",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401910233",
+     "matchup": "MIA @ OKC",
+     "commence": "2027-01-01T01:00Z",
+     "status": "in",
+     "detail": "2:56 - 1st",
+     "score": "MIA 15 - OKC 21",
      "away_to": null,
      "home_to": null
     },
@@ -61,8 +81,18 @@
      "matchup": "COL @ UTA",
      "commence": "2026-12-31T23:00Z",
      "status": "in",
-     "detail": "1:34 - 2nd",
+     "detail": "17:03 - 3rd",
      "score": "COL 1 - UTA 0",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401893040",
+     "matchup": "WPG @ CGY",
+     "commence": "2027-01-01T01:00Z",
+     "status": "in",
+     "detail": "12:17 - 1st",
+     "score": "WPG 0 - CGY 2",
      "away_to": null,
      "home_to": null
     },
@@ -84,8 +114,8 @@
      "matchup": "CONN @ BTLR",
      "commence": "2027-01-01T00:00Z",
      "status": "in",
-     "detail": "Halftime",
-     "score": "CONN 35 - BTLR 24",
+     "detail": "14:46 - 2nd",
+     "score": "CONN 45 - BTLR 36",
      "away_to": null,
      "home_to": null
     }
