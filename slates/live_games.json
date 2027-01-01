@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T21:30:58.507000+00:00",
+ "generated_at": "2027-01-01T21:45:50.699000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "BYU @ UGA",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "7:13 - 1st",
+     "detail": "End of 1st",
      "score": "BYU 0 - UGA 0",
      "away_to": null,
      "home_to": null
@@ -38,7 +38,7 @@
      "matchup": "FLA @ NSH",
      "commence": "2027-01-01T19:00Z",
      "status": "in",
-     "detail": "8:12 - 3rd",
+     "detail": "2:13 - 3rd",
      "score": "FLA 3 - NSH 3",
      "away_to": null,
      "home_to": null
@@ -48,7 +48,7 @@
      "matchup": "BOS @ CHI",
      "commence": "2027-01-01T20:00Z",
      "status": "in",
-     "detail": "8:03 - 2nd",
+     "detail": "0:35 - 2nd",
      "score": "BOS 1 - CHI 3",
      "away_to": null,
      "home_to": null
@@ -58,7 +58,7 @@
      "matchup": "NJ @ ANA",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "8:26 - 1st",
+     "detail": "0:36 - 1st",
      "score": "NJ 0 - ANA 0",
      "away_to": null,
      "home_to": null
@@ -68,7 +68,7 @@
      "matchup": "PHI @ SJ",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "6:51 - 1st",
+     "detail": "End of 1st",
      "score": "PHI 1 - SJ 0",
      "away_to": null,
      "home_to": null
@@ -91,8 +91,8 @@
      "matchup": "WUUT @ USU",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "5:06 - 1st",
-     "score": "WUUT 17 - USU 29",
+     "detail": "Halftime",
+     "score": "WUUT 28 - USU 38",
      "away_to": null,
      "home_to": null
     }
