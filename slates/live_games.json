@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-02T03:16:00.550000+00:00",
+ "generated_at": "2027-01-02T03:30:52.640000+00:00",
  "leagues": [
   {
    "league": "NBA",
@@ -25,19 +25,17 @@
      "espn_event_id": "401910238",
      "matchup": "PHI @ MIL",
      "commence": "2027-01-02T01:00Z",
-     "status": "in",
-     "detail": "3:31 - 4th",
-     "score": "PHI 101 - MIL 98",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "PHI 113 - MIL 101"
     },
     {
      "espn_event_id": "401910239",
      "matchup": "DAL @ HOU",
      "commence": "2027-01-02T01:30Z",
      "status": "in",
-     "detail": "3:32 - 3rd",
-     "score": "DAL 81 - HOU 68",
+     "detail": "8:50 - 4th",
+     "score": "DAL 99 - HOU 80",
      "away_to": null,
      "home_to": null
     },
@@ -46,8 +44,8 @@
      "matchup": "BOS @ UTAH",
      "commence": "2027-01-02T02:30Z",
      "status": "in",
-     "detail": "10:27 - 2nd",
-     "score": "BOS 37 - UTAH 34",
+     "detail": "3:14 - 2nd",
+     "score": "BOS 56 - UTAH 55",
      "away_to": null,
      "home_to": null
     }
