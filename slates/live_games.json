@@ -1,53 +1,38 @@
 {
  "version": 1,
- "generated_at": "2027-01-02T03:45:53.459000+00:00",
+ "generated_at": "2027-01-02T15:00:40.934000+00:00",
  "leagues": [
   {
-   "league": "NBA",
+   "league": "CFB",
    "games": [
     {
-     "espn_event_id": "401910236",
-     "matchup": "ORL @ DET",
-     "commence": "2027-01-02T00:30Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "ORL 104 - DET 119"
+     "espn_event_id": "401874432",
+     "matchup": "OU @ WIS",
+     "commence": "2027-01-02T17:00Z",
+     "status": "pre",
+     "detail": "1/2 - 9:00 AM PT",
+     "score": "OU 0 - WIS 0"
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "games": [
+    {
+     "espn_event_id": "401922769",
+     "matchup": "ARIZ @ ISU",
+     "commence": "2027-01-02T17:00Z",
+     "status": "pre",
+     "detail": "1/2 - 9:00 AM PT",
+     "score": "ARIZ 0 - ISU 0"
     },
     {
-     "espn_event_id": "401910237",
-     "matchup": "LAC @ TOR",
-     "commence": "2027-01-02T00:30Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "LAC 95 - TOR 130"
-    },
-    {
-     "espn_event_id": "401910238",
-     "matchup": "PHI @ MIL",
-     "commence": "2027-01-02T01:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "PHI 113 - MIL 101"
-    },
-    {
-     "espn_event_id": "401910239",
-     "matchup": "DAL @ HOU",
-     "commence": "2027-01-02T01:30Z",
-     "status": "in",
-     "detail": "3:04 - 4th",
-     "score": "DAL 109 - HOU 97",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401910240",
-     "matchup": "BOS @ UTAH",
-     "commence": "2027-01-02T02:30Z",
-     "status": "in",
-     "detail": "Halftime",
-     "score": "BOS 74 - UTAH 64",
-     "away_to": null,
-     "home_to": null
+     "espn_event_id": "401922774",
+     "matchup": "TTU @ CIN",
+     "commence": "2027-01-02T17:00Z",
+     "status": "pre",
+     "detail": "1/2 - 9:00 AM PT",
+     "score": "TTU 0 - CIN 0"
     }
    ]
   }
