@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-02T00:30:48.177999+00:00",
+ "generated_at": "2027-01-02T00:45:53.007000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -25,6 +25,26 @@
      "status": "post",
      "detail": "Final",
      "score": "SA 120 - WAS 101"
+    },
+    {
+     "espn_event_id": "401910236",
+     "matchup": "ORL @ DET",
+     "commence": "2027-01-02T00:30Z",
+     "status": "in",
+     "detail": "9:36 - 1st",
+     "score": "ORL 7 - DET 6",
+     "away_to": null,
+     "home_to": null
+    },
+    {
+     "espn_event_id": "401910237",
+     "matchup": "LAC @ TOR",
+     "commence": "2027-01-02T00:30Z",
+     "status": "in",
+     "detail": "10:33 - 1st",
+     "score": "LAC 2 - TOR 1",
+     "away_to": null,
+     "home_to": null
     },
     {
      "espn_event_id": "401910238",
@@ -76,8 +96,8 @@
      "matchup": "MIN @ PIT",
      "commence": "2027-01-01T23:00Z",
      "status": "in",
-     "detail": "7:30 - 2nd",
-     "score": "MIN 1 - PIT 2",
+     "detail": "0:03 - 2nd",
+     "score": "MIN 3 - PIT 2",
      "away_to": null,
      "home_to": null
     }
