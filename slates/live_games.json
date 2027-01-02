@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T23:45:57.803000+00:00",
+ "generated_at": "2027-01-02T00:01:00.047000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -10,7 +10,7 @@
      "matchup": "BYU @ UGA",
      "commence": "2027-01-01T21:00Z",
      "status": "in",
-     "detail": "9:59 - 4th",
+     "detail": "6:16 - 4th",
      "score": "BYU 7 - UGA 24",
      "away_to": null,
      "home_to": null
@@ -25,8 +25,8 @@
      "matchup": "SA @ WAS",
      "commence": "2027-01-01T22:00Z",
      "status": "in",
-     "detail": "2:35 - 3rd",
-     "score": "SA 94 - WAS 64",
+     "detail": "9:36 - 4th",
+     "score": "SA 109 - WAS 78",
      "away_to": null,
      "home_to": null
     },
@@ -67,14 +67,6 @@
   {
    "league": "NHL",
    "games": [
-    {
-     "espn_event_id": "401893043",
-     "matchup": "BOS @ CHI",
-     "commence": "2027-01-01T20:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "BOS 2 - CHI 3"
-    },
     {
      "espn_event_id": "401893044",
      "matchup": "NJ @ ANA",
