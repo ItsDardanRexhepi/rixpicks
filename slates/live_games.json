@@ -1,20 +1,7 @@
 {
  "version": 1,
- "generated_at": "2027-01-02T00:45:53.007000+00:00",
+ "generated_at": "2027-01-02T01:00:52.062000+00:00",
  "leagues": [
-  {
-   "league": "CFB",
-   "games": [
-    {
-     "espn_event_id": "401874342",
-     "matchup": "BYU @ UGA",
-     "commence": "2027-01-01T21:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "BYU 15 - UGA 31"
-    }
-   ]
-  },
   {
    "league": "NBA",
    "games": [
@@ -31,8 +18,8 @@
      "matchup": "ORL @ DET",
      "commence": "2027-01-02T00:30Z",
      "status": "in",
-     "detail": "9:36 - 1st",
-     "score": "ORL 7 - DET 6",
+     "detail": "2:49 - 1st",
+     "score": "ORL 16 - DET 25",
      "away_to": null,
      "home_to": null
     },
@@ -41,18 +28,10 @@
      "matchup": "LAC @ TOR",
      "commence": "2027-01-02T00:30Z",
      "status": "in",
-     "detail": "10:33 - 1st",
-     "score": "LAC 2 - TOR 1",
+     "detail": "3:46 - 1st",
+     "score": "LAC 16 - TOR 24",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401910238",
-     "matchup": "PHI @ MIL",
-     "commence": "2027-01-02T01:00Z",
-     "status": "pre",
-     "detail": "1/1 - 5:00 PM PT",
-     "score": "PHI 0 - MIL 0"
     },
     {
      "espn_event_id": "401910239",
@@ -76,43 +55,14 @@
    "league": "NHL",
    "games": [
     {
-     "espn_event_id": "401893044",
-     "matchup": "NJ @ ANA",
-     "commence": "2027-01-01T21:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "NJ 1 - ANA 3"
-    },
-    {
-     "espn_event_id": "401893045",
-     "matchup": "PHI @ SJ",
-     "commence": "2027-01-01T21:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "PHI 2 - SJ 1"
-    },
-    {
      "espn_event_id": "401893046",
      "matchup": "MIN @ PIT",
      "commence": "2027-01-01T23:00Z",
      "status": "in",
-     "detail": "0:03 - 2nd",
+     "detail": "End of 2nd",
      "score": "MIN 3 - PIT 2",
      "away_to": null,
      "home_to": null
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "games": [
-    {
-     "espn_event_id": "401929294",
-     "matchup": "WUUT @ USU",
-     "commence": "2027-01-01T21:00Z",
-     "status": "post",
-     "detail": "Final",
-     "score": "WUUT 57 - USU 87"
     }
    ]
   }
