@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-02T15:46:05.900999+00:00",
+ "generated_at": "2027-01-02T16:01:03.696000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -12,6 +12,32 @@
      "status": "pre",
      "detail": "1/2 - 9:00 AM PT",
      "score": "OU 0 - WIS 0"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
+    {
+     "espn_event_id": "401910241",
+     "matchup": "CLE @ CHA",
+     "commence": "2027-01-02T18:00Z",
+     "status": "pre",
+     "detail": "1/2 - 10:00 AM PT",
+     "score": "CLE 0 - CHA 0"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "games": [
+    {
+     "espn_event_id": "401893048",
+     "matchup": "MTL @ FLA",
+     "commence": "2027-01-02T18:00Z",
+     "status": "pre",
+     "detail": "1/2 - 10:00 AM PT",
+     "score": "MTL 0 - FLA 0"
     }
    ]
   },
@@ -33,6 +59,14 @@
      "status": "pre",
      "detail": "1/2 - 9:00 AM PT",
      "score": "TTU 0 - CIN 0"
+    },
+    {
+     "espn_event_id": "401902308",
+     "matchup": "UGA @ MISS",
+     "commence": "2027-01-02T18:00Z",
+     "status": "pre",
+     "detail": "1/2 - 10:00 AM PT",
+     "score": "UGA 0 - MISS 0"
     }
    ]
   }
