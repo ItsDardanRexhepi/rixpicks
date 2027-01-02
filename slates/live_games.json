@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-02T01:15:46.472000+00:00",
+ "generated_at": "2027-01-02T01:30:49.096000+00:00",
  "leagues": [
   {
    "league": "NBA",
@@ -18,8 +18,8 @@
      "matchup": "ORL @ DET",
      "commence": "2027-01-02T00:30Z",
      "status": "in",
-     "detail": "9:34 - 2nd",
-     "score": "ORL 26 - DET 46",
+     "detail": "4:38 - 2nd",
+     "score": "ORL 43 - DET 53",
      "away_to": null,
      "home_to": null
     },
@@ -28,8 +28,8 @@
      "matchup": "LAC @ TOR",
      "commence": "2027-01-02T00:30Z",
      "status": "in",
-     "detail": "9:58 - 2nd",
-     "score": "LAC 29 - TOR 37",
+     "detail": "3:24 - 2nd",
+     "score": "LAC 41 - TOR 47",
      "away_to": null,
      "home_to": null
     },
@@ -38,18 +38,10 @@
      "matchup": "PHI @ MIL",
      "commence": "2027-01-02T01:00Z",
      "status": "in",
-     "detail": "8:46 - 1st",
-     "score": "PHI 4 - MIL 9",
+     "detail": "3:36 - 1st",
+     "score": "PHI 16 - MIL 17",
      "away_to": null,
      "home_to": null
-    },
-    {
-     "espn_event_id": "401910239",
-     "matchup": "DAL @ HOU",
-     "commence": "2027-01-02T01:30Z",
-     "status": "pre",
-     "detail": "1/1 - 5:30 PM PT",
-     "score": "DAL 0 - HOU 0"
     },
     {
      "espn_event_id": "401910240",
@@ -69,7 +61,7 @@
      "matchup": "MIN @ PIT",
      "commence": "2027-01-01T23:00Z",
      "status": "in",
-     "detail": "12:54 - 3rd",
+     "detail": "5:28 - 3rd",
      "score": "MIN 4 - PIT 2",
      "away_to": null,
      "home_to": null
