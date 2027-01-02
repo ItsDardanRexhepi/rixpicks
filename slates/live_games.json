@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-02T03:00:52.908999+00:00",
+ "generated_at": "2027-01-02T03:16:00.550000+00:00",
  "leagues": [
   {
    "league": "NBA",
@@ -9,29 +9,25 @@
      "espn_event_id": "401910236",
      "matchup": "ORL @ DET",
      "commence": "2027-01-02T00:30Z",
-     "status": "in",
-     "detail": "1:43 - 4th",
-     "score": "ORL 102 - DET 117",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "ORL 104 - DET 119"
     },
     {
      "espn_event_id": "401910237",
      "matchup": "LAC @ TOR",
      "commence": "2027-01-02T00:30Z",
-     "status": "in",
-     "detail": "End of 4th",
-     "score": "LAC 95 - TOR 130",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "LAC 95 - TOR 130"
     },
     {
      "espn_event_id": "401910238",
      "matchup": "PHI @ MIL",
      "commence": "2027-01-02T01:00Z",
      "status": "in",
-     "detail": "8:23 - 4th",
-     "score": "PHI 91 - MIL 83",
+     "detail": "3:31 - 4th",
+     "score": "PHI 101 - MIL 98",
      "away_to": null,
      "home_to": null
     },
@@ -40,8 +36,8 @@
      "matchup": "DAL @ HOU",
      "commence": "2027-01-02T01:30Z",
      "status": "in",
-     "detail": "8:47 - 3rd",
-     "score": "DAL 71 - HOU 55",
+     "detail": "3:32 - 3rd",
+     "score": "DAL 81 - HOU 68",
      "away_to": null,
      "home_to": null
     },
@@ -50,8 +46,8 @@
      "matchup": "BOS @ UTAH",
      "commence": "2027-01-02T02:30Z",
      "status": "in",
-     "detail": "2:04 - 1st",
-     "score": "BOS 27 - UTAH 22",
+     "detail": "10:27 - 2nd",
+     "score": "BOS 37 - UTAH 34",
      "away_to": null,
      "home_to": null
     }
