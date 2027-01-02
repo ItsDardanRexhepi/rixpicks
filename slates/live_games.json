@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-02T00:15:47.262000+00:00",
+ "generated_at": "2027-01-02T00:30:48.177999+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -9,11 +9,9 @@
      "espn_event_id": "401874342",
      "matchup": "BYU @ UGA",
      "commence": "2027-01-01T21:00Z",
-     "status": "in",
-     "detail": "2:00 - 4th",
-     "score": "BYU 7 - UGA 31",
-     "away_to": null,
-     "home_to": null
+     "status": "post",
+     "detail": "Final",
+     "score": "BYU 15 - UGA 31"
     }
    ]
   },
@@ -24,27 +22,9 @@
      "espn_event_id": "401910235",
      "matchup": "SA @ WAS",
      "commence": "2027-01-01T22:00Z",
-     "status": "in",
-     "detail": "2:16 - 4th",
-     "score": "SA 115 - WAS 95",
-     "away_to": null,
-     "home_to": null
-    },
-    {
-     "espn_event_id": "401910236",
-     "matchup": "ORL @ DET",
-     "commence": "2027-01-02T00:30Z",
-     "status": "pre",
-     "detail": "1/1 - 4:30 PM PT",
-     "score": "ORL 0 - DET 0"
-    },
-    {
-     "espn_event_id": "401910237",
-     "matchup": "LAC @ TOR",
-     "commence": "2027-01-02T00:30Z",
-     "status": "pre",
-     "detail": "1/1 - 4:30 PM PT",
-     "score": "LAC 0 - TOR 0"
+     "status": "post",
+     "detail": "Final",
+     "score": "SA 120 - WAS 101"
     },
     {
      "espn_event_id": "401910238",
@@ -61,6 +41,14 @@
      "status": "pre",
      "detail": "1/1 - 5:30 PM PT",
      "score": "DAL 0 - HOU 0"
+    },
+    {
+     "espn_event_id": "401910240",
+     "matchup": "BOS @ UTAH",
+     "commence": "2027-01-02T02:30Z",
+     "status": "pre",
+     "detail": "1/1 - 6:30 PM PT",
+     "score": "BOS 0 - UTAH 0"
     }
    ]
   },
@@ -88,7 +76,7 @@
      "matchup": "MIN @ PIT",
      "commence": "2027-01-01T23:00Z",
      "status": "in",
-     "detail": "13:09 - 2nd",
+     "detail": "7:30 - 2nd",
      "score": "MIN 1 - PIT 2",
      "away_to": null,
      "home_to": null
