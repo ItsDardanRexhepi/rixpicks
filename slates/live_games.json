@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-02T16:15:44.372999+00:00",
+ "generated_at": "2027-01-02T16:30:45.879000+00:00",
  "leagues": [
   {
    "league": "CFB",
@@ -67,6 +67,14 @@
      "status": "pre",
      "detail": "1/2 - 10:00 AM PT",
      "score": "UGA 0 - MISS 0"
+    },
+    {
+     "espn_event_id": "401922776",
+     "matchup": "WVU @ KU",
+     "commence": "2027-01-02T18:30Z",
+     "status": "pre",
+     "detail": "1/2 - 10:30 AM PT",
+     "score": "WVU 0 - KU 0"
     }
    ]
   }
